@@ -1,0 +1,8372 @@
+// 💡 IL QUIZ — le domande (4777), divise per argomento. Fatto da D:/SG-quiz-prove/domande/fai-dati.js:
+// NON modificarlo a mano. Ogni domanda: [difficoltà 1-3, domanda, GIUSTA, sbagliata, sbagliata, sbagliata]; il gioco mescola le risposte.
+// Le prime vengono dal Muro (data/muro-domande.js, con le sbagliate che mancavano aggiunte), le altre sono nuove con la fonte
+// (D:/SG-quiz-prove/domande/nuove), tutte rilette da un critico (D:/SG-quiz-prove/domande/critica).
+window.SG_QUIZ_ARG = [{"id":"calcio","nome":"Calcio","corto":"Calcio","icona":"⚽","em":"26bd","colore":"#e0225a"},{"id":"sport","nome":"Altri sport","corto":"Sport","icona":"🏅","em":"1f3c5","colore":"#ff8a00"},{"id":"storia","nome":"Storia","corto":"Storia","icona":"🏛️","em":"1f3db","colore":"#a57031"},{"id":"geografia","nome":"Geografia","corto":"Geografia","icona":"🌍","em":"1f30d","colore":"#00b07d"},{"id":"cinema","nome":"Cinema","corto":"Cinema","icona":"🎬","em":"1f3ac","colore":"#9466ff"},{"id":"serietv","nome":"Serie e programmi TV","corto":"Serie TV","icona":"📺","em":"1f4fa","colore":"#7c8aa9"},{"id":"musicaita","nome":"Musica italiana","corto":"Musica italiana","icona":"🎤","em":"1f3a4","colore":"#f858a2"},{"id":"musicamondo","nome":"Musica dal mondo","corto":"Musica dal mondo","icona":"🎸","em":"1f3b8","colore":"#b8f443"},{"id":"scienza","nome":"Scienza","corto":"Scienza","icona":"🔬","em":"1f52c","colore":"#00b4f0"},{"id":"corpo","nome":"Corpo umano e biologia","corto":"Corpo umano","icona":"🫀","em":"1fac0","colore":"#ff9a8a"},{"id":"natura","nome":"Animali e natura","corto":"Natura","icona":"🐾","em":"1f43e","colore":"#36c813"},{"id":"cucina","nome":"Cucina","corto":"Cucina","icona":"🍝","em":"1f35d","colore":"#ffb300"},{"id":"italia","nome":"Italia e tradizioni","corto":"Italia","icona":"🎭","em":"1f3ad","colore":"#007f31"},{"id":"tecnologia","nome":"Tecnologia e invenzioni","corto":"Tecnologia","icona":"📱","em":"1f4f1","colore":"#117cf3"},{"id":"arte","nome":"Arte","corto":"Arte","icona":"🎨","em":"1f3a8","colore":"#e139dd"},{"id":"libri","nome":"Libri e scrittori","corto":"Libri","icona":"📚","em":"1f4da","colore":"#9c4c2a"},{"id":"videogiochi","nome":"Videogiochi","corto":"Videogiochi","icona":"🎮","em":"1f3ae","colore":"#22fe86"},{"id":"cartoni","nome":"Cartoni animati","corto":"Cartoni","icona":"🐭","em":"1f42d","colore":"#f6c79a"},{"id":"anni80","nome":"Anni 80, 90 e 2000","corto":"Anni 80-2000","icona":"📼","em":"1f4fc","colore":"#a0f1fb"},{"id":"famosi","nome":"Personaggi famosi","corto":"Famosi","icona":"⭐","em":"2b50","colore":"#bb9f49"},{"id":"motori","nome":"Motori e viaggi","corto":"Motori","icona":"🏎️","em":"1f3ce","colore":"#ff4a14"},{"id":"diritto","nome":"Diritto e leggi","corto":"Diritto","icona":"⚖️","em":"2696","colore":"#cdd0d8"},{"id":"spazio","nome":"Spazio e astronomia","corto":"Spazio","icona":"🪐","em":"1fa90","colore":"#284bf6"},{"id":"miti","nome":"Miti e leggende","corto":"Miti","icona":"🐉","em":"1f409","colore":"#7b8e35"},{"id":"fumetti","nome":"Fumetti e supereroi","corto":"Fumetti","icona":"💥","em":"1f4a5","colore":"#ffe500"},{"id":"moda","nome":"Moda e stile","corto":"Moda","icona":"👗","em":"1f457","colore":"#ffaee0"},{"id":"numeri","nome":"Numeri e logica","corto":"Numeri e logica","icona":"🔢","em":"1f522","colore":"#31bdb7"},{"id":"parole","nome":"Lingua e modi di dire","corto":"Lingua","icona":"💬","em":"1f4ac","colore":"#a9f6d2"},{"id":"giochi","nome":"Giochi e passatempi","corto":"Giochi","icona":"🎲","em":"1f3b2","colore":"#c9a6ff"}];
+window.SG_QUIZ_DOM = {
+  calcio: [
+    [1,"Quale Nazionale ha vinto i Mondiali del 2006?","Italia","Francia","Germania","Brasile"],
+    [1,"Contro chi l'Italia vinse la finale di Euro 2020 a Wembley?","Inghilterra","Spagna","Belgio","Danimarca"],
+    [2,"Chi era il capitano dell'Italia campione del mondo nel 1982?","Dino Zoff","Gaetano Scirea","Franco Baresi","Claudio Gentile"],
+    [1,"Con quale altra squadra la Sampdoria divide lo stadio Marassi?","Genoa","Torino","Spezia","Bologna"],
+    [1,"Quale squadra rimontò dallo 0-3 al Milan nella finale di Champions 2005 a Istanbul?","Liverpool","Chelsea","Arsenal","Barcellona"],
+    [2,"Da cosa deriva il colore azzurro delle maglie della Nazionale?","Dai colori di Casa Savoia","Dal mare del Tirreno","Dal cielo d'Italia","Dalla bandiera tricolore"],
+    [2,"Chi vinse il Pallone d'Oro nel 2006?","Fabio Cannavaro","Gianluigi Buffon","Andrea Pirlo","Thierry Henry"],
+    [1,"Quale squadra inglese gioca allo stadio Old Trafford?","Manchester United","Liverpool","Chelsea","Arsenal"],
+    [1,"Chi colpì con una testata Zidane nella finale dei Mondiali 2006?","Marco Materazzi","Fabio Cannavaro","Gennaro Gattuso","Luca Toni"],
+    [1,"Quale squadra spagnola è detta «Los Blancos»?","Real Madrid","Barcellona","Atlético Madrid","Valencia"],
+    [1,"Con quale squadra Francesco Totti ha giocato tutta la carriera in Serie A?","Roma","Lazio","Milan","Juventus"],
+    [2,"Quanti Palloni d'Oro ha vinto Cristiano Ronaldo?","5","6","7","4"],
+    [1,"Chi era il CT dell'Italia a Euro 2020?","Roberto Mancini","Antonio Conte","Marcello Lippi","Cesare Prandelli"],
+    [1,"Quale squadra ha vinto più scudetti nella storia della Serie A?","Juventus","Inter","Milan","Roma"],
+    [3,"Chi fu il capocannoniere dei Mondiali 1982 con 6 gol?","Paolo Rossi","Karl-Heinz Rummenigge","Zico","Gary Lineker"],
+    [2,"In che anno il Napoli vinse il suo primo scudetto?","1987","1986","1988","1990"],
+    [2,"Chi allenava il Milan campione d'Europa nel 1989 con Gullit, Rijkaard e Van Basten?","Arrigo Sacchi","Fabio Capello","Carlo Ancelotti","Nils Liedholm"],
+    [1,"Chi allenava l'Inter del Triplete nella stagione 2009-10?","José Mourinho","Roberto Mancini","Rafael Benítez","Luciano Spalletti"],
+    [2,"Contro chi il Milan vinse la finale di Champions 2007 ad Atene?","Liverpool","Manchester United","Chelsea","Bayern Monaco"],
+    [2,"In quale stadio si giocò la finale dei Mondiali 1990?","Olimpico di Roma","San Siro","Luigi Ferraris di Genova","Delle Alpi di Torino"],
+    [1,"Chi vinse i Mondiali del 2010 in Sudafrica?","Spagna","Olanda","Germania","Brasile"],
+    [2,"Quale Nazionale vinse a sorpresa Euro 2004?","Grecia","Portogallo","Repubblica Ceca","Olanda"],
+    [1,"Con quale punteggio la Germania batté il Brasile nella semifinale dei Mondiali 2014?","7-1","5-0","6-1","4-1"],
+    [2,"Contro chi la Juventus vinse la finale di Champions 1996 ai rigori?","Ajax","PSV Eindhoven","Borussia Dortmund","Olympique Marsiglia"],
+    [1,"Quale squadra è chiamata «la Beneamata»?","Inter","Milan","Juventus","Torino"],
+    [2,"Chi segnò l'ultimo rigore, quello della vittoria, nella finale dei Mondiali 2006?","Fabio Grosso","Alessandro Del Piero","Daniele De Rossi","Andrea Pirlo"],
+    [1,"Come fu chiamato il gol di mano di Maradona all'Inghilterra nel 1986?","La mano de Dios","El Pibe de Oro","Il gol del secolo","Il gol fantasma"],
+    [2,"Con quale squadra Roberto Baggio vinse il Pallone d'Oro nel 1993?","Juventus","Fiorentina","Milan","Bologna"],
+    [2,"Chi vinse il Pallone d'Oro nel 2018?","Luka Modrić","Antoine Griezmann","Cristiano Ronaldo","Raphaël Varane"],
+    [1,"Quale numero di maglia ha indossato Paolo Maldini al Milan?","3","6","5","4"],
+    [3,"Chi allenò l'Italia campione del mondo nel 1934 e nel 1938?","Vittorio Pozzo","Carlo Carcano","Augusto Rangone","Enzo Bearzot"],
+    [2,"Contro chi il Milan vinse la finale di Champions 2003 ai rigori?","Juventus","Inter","Barcellona","Manchester United"],
+    [2,"Chi segnò il gol decisivo nella finale dei Mondiali 2010?","Andrés Iniesta","Xavi","David Villa","Cesc Fàbregas"],
+    [2,"In che anno l'Italia vinse il suo primo Europeo, giocato in casa?","1968","1980","1970","1966"],
+    [2,"Chi vinse la Champions League 2012 battendo il Bayern Monaco in casa sua ai rigori?","Chelsea","Real Madrid","Barcellona","Manchester City"],
+    [2,"Contro chi il Real Madrid vinse ai rigori la finale di Champions 2016 a Milano?","Atlético Madrid","Manchester City","Bayern Monaco","Juventus"],
+    [1,"Quale Paese ospitò i Mondiali 2002 insieme al Giappone?","Corea del Sud","Cina","Australia","Thailandia"],
+    [2,"Con quale squadra Ibrahimović vinse lo scudetto 2010-11?","Milan","Inter","Juventus","Roma"],
+    [1,"Quale Nazionale è detta «Albiceleste»?","Argentina","Uruguay","Paraguay","Colombia"],
+    [2,"Chi vinse i Mondiali del 1930, i primi della storia?","Uruguay","Argentina","Brasile","Stati Uniti"],
+    [2,"Quale squadra vinse lo scudetto 2001-02 all'ultima giornata, davanti all'Inter?","Juventus","Roma","Milan","Parma"],
+    [2,"Con quale squadra Arsène Wenger vinse la Premier League 2003-04 da imbattuto?","Arsenal","Chelsea","Manchester United","Liverpool"],
+    [1,"Chi è detto «il Kaiser» del calcio tedesco?","Franz Beckenbauer","Gerd Müller","Lothar Matthäus","Jürgen Klinsmann"],
+    [2,"Quale stadio è chiamato «La Bombonera»?","Quello del Boca Juniors","Quello del River Plate","Quello del Racing Club","Quello dell'Independiente"],
+    [2,"Chi è detto «il Fenomeno»?","Ronaldo Nazário","Ronaldinho","Romário","Rivaldo"],
+    [3,"Da quale Mondiale furono introdotti i cartellini giallo e rosso?","1970","1966","1974","1982"],
+    [3,"In che anno fu introdotta la regola del retropassaggio al portiere?","1992","1998","1986","1994"],
+    [3,"Quale squadra vinse il primo campionato italiano, nel 1898?","Genoa","Pro Vercelli","Football Club Torinese","Internazionale Torino"],
+    [2,"Chi segnò il golden goal della finale di Euro 2000 contro l'Italia?","David Trezeguet","Sylvain Wiltord","Thierry Henry","Robert Pirès"],
+    [3,"Chi batté 1-0 l'Italia a Middlesbrough ai Mondiali 1966, eliminandola?","Corea del Nord","Cile","Messico","Corea del Sud"],
+    [2,"Contro quale Nazionale Pelé segnò due gol nella finale dei Mondiali 1958?","Svezia","Francia","Galles","Germania Ovest"],
+    [3,"Quale squadra italiana vinse l'ultima Coppa delle Coppe, nel 1999?","Lazio","Parma","Sampdoria","Fiorentina"],
+    [2,"Quale squadra vinse la Coppa UEFA 1998 battendo la Lazio 3-0 a Parigi?","Inter","Parma","Juventus","Fiorentina"],
+    [2,"In quale squadra italiana giocò Zico negli anni Ottanta?","Udinese","Fiorentina","Roma","Torino"],
+    [2,"Chi era il CT del Brasile campione del mondo nel 2002?","Luiz Felipe Scolari","Carlos Alberto Parreira","Mário Zagallo","Telê Santana"],
+    [2,"Chi allenava la Lazio campione d'Italia nel 2000?","Sven-Göran Eriksson","Alberto Zaccheroni","Roberto Mancini","Fabio Capello"],
+    [2,"Quanto è larga una porta da calcio regolamentare?","7,32 metri","7,62 metri","7,23 metri","7,50 metri"],
+    [1,"Quale squadra è chiamata «la Vecchia Signora»?","Juventus","Torino","Genoa","Fiorentina"],
+    [1,"Chi ha vinto i Mondiali del 2022 in Qatar?","Argentina","Francia","Croazia","Marocco"],
+    [2,"Chi è il miglior marcatore di sempre della Nazionale italiana?","Gigi Riva","Giuseppe Meazza","Silvio Piola","Alessandro Del Piero"],
+    [1,"Chi ha vinto gli Europei del 2024?","Spagna","Inghilterra","Francia","Germania"],
+    [1,"Quale squadra ha vinto lo scudetto 2022-23?","Napoli","Inter","Milan","Juventus"],
+    [2,"Quale fu la prima squadra italiana a vincere la Coppa dei Campioni, nel 1963?","Milan","Inter","Juventus","Fiorentina"],
+    [1,"Chi vinse i Mondiali del 1998, giocati in casa?","Francia","Brasile","Croazia","Italia"],
+    [1,"Chi vinse i Mondiali del 2014 in Brasile?","Germania","Argentina","Olanda","Spagna"],
+    [2,"Quanti Mondiali ha vinto l'Italia?","4","3","5","2"],
+    [1,"Quale Nazionale vinse il suo quinto Mondiale nel 2002?","Brasile","Germania","Argentina","Francia"],
+    [2,"Quanti Mondiali ha vinto Pelé con il Brasile?","3","2","4","5"],
+    [1,"Con quale squadra ha giocato per 19 anni Alessandro Del Piero?","Juventus","Milan","Inter","Roma"],
+    [1,"Quale stadio dividono Inter e Milan?","San Siro","Olimpico","Marassi","San Paolo"],
+    [1,"Quale stadio dividono Roma e Lazio?","Olimpico","San Siro","Renato Dall'Ara","Franchi"],
+    [1,"Quale colore ha la maglia della Fiorentina?","Viola","Granata","Giallorossa","Azzurra"],
+    [1,"Quale soprannome hanno i tifosi e i giocatori del Milan?","Rossoneri","Nerazzurri","Bianconeri","Giallorossi"],
+    [1,"Come si chiama la Nazionale di calcio francese?","Les Bleus","La Roja","Oranje","Die Mannschaft"],
+    [2,"Come si chiama la Nazionale di calcio spagnola?","La Roja","Les Bleus","La Celeste","La Albiceleste"],
+    [1,"Come si chiama il derby tra Real Madrid e Barcellona?","El Clásico","Derby della Madonnina","Old Firm","Derby della Mole"],
+    [1,"In quale città si trova lo stadio Santiago Bernabéu?","Madrid","Barcellona","Siviglia","Valencia"],
+    [1,"In quale città si trova lo stadio Camp Nou?","Barcellona","Madrid","Valencia","Bilbao"],
+    [1,"In quale città si trova lo stadio Wembley?","Londra","Manchester","Liverpool","Birmingham"],
+    [1,"Quale Paese ospitò i Mondiali del 1994?","Stati Uniti","Messico","Brasile","Francia"],
+    [1,"In quale Paese si giocarono i Mondiali del 2006?","Germania","Francia","Italia","Spagna"],
+    [1,"Quale club ha vinto più Champions League?","Real Madrid","Milan","Bayern Monaco","Liverpool"],
+    [1,"Quanti minuti dura una partita di calcio, senza recupero?","90","80","100","60"],
+    [1,"Quanti punti vale una vittoria in Serie A?","3","2","5","1"],
+    [1,"Cosa si assegna se un difensore tocca volontariamente il pallone con la mano in area?","Rigore","Punizione","Calcio d'angolo","Rimessa dal fondo"],
+    [1,"Come si chiama la coppa nazionale italiana?","Coppa Italia","Coppa Campioni","Supercoppa","Coppa Rimet"],
+    [1,"Quale squadra ha la maglia a righe bianconere?","Juventus","Inter","Roma","Torino"],
+    [2,"Quale Nazionale vinse i Mondiali del 1966, giocati in casa?","Inghilterra","Germania Ovest","Portogallo","Unione Sovietica"],
+    [3,"Chi batté il Brasile nella partita decisiva dei Mondiali del 1950?","Uruguay","Argentina","Paraguay","Spagna"],
+    [2,"Contro chi l'Italia perse la finale dei Mondiali del 1970?","Brasile","Germania Ovest","Argentina","Uruguay"],
+    [2,"Chi vinse Euro 2012 battendo l'Italia in finale 4-0?","Spagna","Germania","Portogallo","Francia"],
+    [2,"Chi vinse Euro 2016 battendo la Francia in finale?","Portogallo","Germania","Spagna","Inghilterra"],
+    [3,"Quale Nazionale vinse Euro 1992 pur essendo stata ripescata?","Danimarca","Germania","Svezia","Olanda"],
+    [2,"In quale città si giocò la finale dei Mondiali del 2006?","Berlino","Monaco","Dortmund","Amburgo"],
+    [1,"Quale Paese ospitò i Mondiali del 2018?","Russia","Brasile","Qatar","Germania"],
+    [2,"Contro chi l'Inter perse la finale di Champions League 2023?","Manchester City","Real Madrid","Liverpool","Chelsea"],
+    [2,"Contro chi l'Inter vinse la finale di Champions League 2010?","Bayern Monaco","Barcellona","Chelsea","Manchester United"],
+    [2,"Chi segnò i due gol dell'Inter nella finale di Champions League 2010?","Diego Milito","Samuel Eto'o","Wesley Sneijder","Goran Pandev"],
+    [1,"Quale squadra vinse lo scudetto 2020-21, dopo nove titoli della Juventus?","Inter","Milan","Napoli","Atalanta"],
+    [1,"Quale squadra vinse lo scudetto 2021-22?","Milan","Inter","Juventus","Napoli"],
+    [2,"Quanti scudetti consecutivi vinse la Juventus dal 2012 al 2020?","9","7","8","10"],
+    [2,"Con quale squadra Mancini e Vialli vinsero lo scudetto 1990-91?","Sampdoria","Inter","Napoli","Milan"],
+    [2,"Chi vinse il Pallone d'Oro nel 1982, dopo i Mondiali?","Paolo Rossi","Karl-Heinz Rummenigge","Zico","Michel Platini"],
+    [2,"Chi vinse il Pallone d'Oro nel 1998 dopo il Mondiale vinto dalla Francia?","Zinedine Zidane","Davor Šuker","Ronaldo Nazário","Dennis Bergkamp"],
+    [2,"Quale brasiliano del Milan vinse il Pallone d'Oro nel 2007?","Kaká","Ronaldinho","Rivaldo","Ronaldo Nazário"],
+    [1,"Come è soprannominato Roberto Baggio?","Divin Codino","Pinturicchio","Il Pupone","Il Principe"],
+    [2,"Quale soprannome ha l'Atalanta?","La Dea","La Viola","Il Grifone","Il Toro"],
+    [1,"Quale soprannome ha il Genoa?","Il Grifone","Il Toro","La Dea","Il Delfino"],
+    [1,"Quale soprannome hanno i tifosi del Palermo?","Rosanero","Rossoblù","Giallorossi","Neroazzurri"],
+    [2,"Quale soprannome ha la Nazionale tedesca?","Die Mannschaft","Les Bleus","La Roja","Seleção"],
+    [2,"Come si chiama il derby di Milano?","Derby della Madonnina","Derby d'Italia","Derby della Mole","Derby della Capitale"],
+    [2,"Come si chiama il derby tra Inter e Juventus?","Derby d'Italia","Derby della Madonnina","Derby della Mole","Derby del Sole"],
+    [1,"In quale città si trova il Maracanã?","Rio de Janeiro","San Paolo","Brasilia","Buenos Aires"],
+    [2,"In quale città si trova l'Allianz Arena?","Monaco di Baviera","Berlino","Stoccarda","Francoforte"],
+    [2,"Quale squadra gioca allo stadio Stamford Bridge?","Chelsea","Fulham","West Ham","Tottenham"],
+    [1,"Che cosa significa la sigla VAR?","Video Assistant Referee","Visual Action Review","Video Arbiter Replay","Verified Assistant Referee"],
+    [2,"A quanti metri dalla porta c'è il dischetto del rigore?","11","10","12","9"],
+    [2,"Quanto dura ciascuno dei due tempi supplementari?","15 minuti","10 minuti","20 minuti","30 minuti"],
+    [2,"Chi allenava la «Grande Inter» degli anni Sessanta?","Helenio Herrera","Nereo Rocco","Fulvio Bernardini","Gipo Viani"],
+    [2,"Quale squadra ha vinto cinque Coppe dei Campioni di fila dal 1956 al 1960?","Real Madrid","Benfica","Milan","Manchester United"],
+    [2,"Chi è l'unico portiere ad aver vinto il Pallone d'Oro?","Lev Yashin","Gianluigi Buffon","Gordon Banks","Dino Zoff"],
+    [3,"Chi vinse il Pallone d'Oro nel 1969 con il Milan?","Gianni Rivera","Sandro Mazzola","Gigi Riva","Gerd Müller"],
+    [3,"Chi fu il primo africano a vincere il Pallone d'Oro, nel 1995?","George Weah","Abedi Pelé","Nwankwo Kanu","Samuel Eto'o"],
+    [2,"Chi vinse il Pallone d'Oro 2004 con il Milan?","Andriy Shevchenko","Kaká","Pavel Nedvěd","Ronaldinho"],
+    [2,"Quale olandese vinse tre Palloni d'Oro negli anni Settanta?","Johan Cruijff","Johan Neeskens","Ruud Krol","Rob Rensenbrink"],
+    [3,"Quale francese vinse tre Palloni d'Oro di fila con la Juventus, dal 1983?","Michel Platini","Zinedine Zidane","Jean-Pierre Papin","Raymond Kopa"],
+    [2,"Come si chiamava il trofeo dei Mondiali vinto per sempre dal Brasile nel 1970?","Coppa Jules Rimet","Coppa Henri Delaunay","Coppa Stanley Rous","Coppa Havelange"],
+    [3,"In che anno nacque la FIFA?","1904","1863","1930","1920"],
+    [3,"A quanti metri dalla palla deve stare la barriera su una punizione?","9,15","8","10,5","7,32"],
+    [2,"Quale Paese ospitò i Mondiali del 1978, vinti dai padroni di casa?","Argentina","Messico","Spagna","Cile"],
+    [2,"Con quale squadra Gigi Riva vinse lo scudetto 1969-70?","Cagliari","Fiorentina","Inter","Torino"],
+    [2,"Quale soprannome ha l'Udinese, per la maglia a strisce?","Zebrette","Tigrotti","Lupi","Aquilotti"],
+    [3,"Quale stadio ospitò due finali dei Mondiali, nel 1970 e nel 1986?","Azteca di Città del Messico","Maracanã","Wembley","Olimpico di Roma"],
+    [3,"Chi segnò il primo gol nella storia dei Mondiali, nel 1930?","Lucien Laurent","Guillermo Stábile","Pedro Cea","Bert Patenaude"],
+    [3,"Quante Nazionali parteciparono ai primi Mondiali, nel 1930?","13","8","16","10"],
+    [3,"Quanti gol segnò il francese Just Fontaine ai Mondiali del 1958?","13","9","11","15"],
+    [2,"Quale Nazionale è l'unica ad aver giocato tutte le edizioni dei Mondiali?","Brasile","Germania","Italia","Argentina"],
+    [3,"In quale campionato gioca il Vaduz, squadra del Liechtenstein?","Quello svizzero","Quello austriaco","Quello tedesco","Quello lussemburghese"],
+    [3,"Quale squadra non inglese ha vinto la FA Cup, nel 1927?","Cardiff City","Swansea Town","Hearts","Wrexham"],
+    [2,"Cosa stava guardando Ken Aston quando gli venne l'idea dei cartellini giallo e rosso?","Un semaforo","Un segnale ferroviario","Una bandiera da regata","Un faro marittimo"],
+    [2,"Quale squadra vinse lo scudetto 1991-92 senza perdere nemmeno una partita?","Milan","Juventus","Inter","Napoli"],
+    [2,"In quale città gioca le partite in casa il Sassuolo?","Reggio Emilia","Modena","Parma","Bologna"],
+    [3,"A quanto davano i bookmaker la vittoria del Leicester in Premier League 2015-16?","5.000 a 1","500 a 1","1.000 a 1","10.000 a 1"],
+    [3,"In che anno l'UEFA ha abolito la regola dei gol in trasferta nelle coppe?","2021","2017","2019","2023"],
+    [3,"Come si chiamava il pallone bianco e nero dei Mondiali 1970, il primo a pentagoni?","Telstar","Tango","Azteca","Etrusco"],
+    [3,"Quanti anni aveva Pelé quando giocò la finale dei Mondiali del 1958?","17","19","20","22"],
+    [2,"Quale Nazionale eliminò l'Inghilterra agli ottavi di Euro 2016?","Islanda","Galles","Irlanda del Nord","Slovacchia"],
+    [3,"Di che colore erano le prime maglie della Juventus, prima del bianconero?","Rosa","Verde","Azzurro","Giallo"],
+    [3,"Quanto tempo dopo il fischio d'inizio segnò il gol più veloce della storia dei Mondiali (Şükür, 2002)?","Circa 11 secondi","Circa 27 secondi","Circa 45 secondi","Circa 1 minuto"],
+    [2,"Quale Nazionale africana fu la prima a raggiungere una semifinale dei Mondiali?","Marocco","Camerun","Senegal","Ghana"],
+    [2,"Quale giocatore ha il record di presenze nella storia della Serie A?","Gianluigi Buffon","Paolo Maldini","Francesco Totti","Javier Zanetti"],
+    [3,"Chi è il miglior marcatore di sempre della Serie A, con 274 gol?","Silvio Piola","Francesco Totti","Giuseppe Meazza","Gunnar Nordahl"],
+    [3,"Quale Nazionale vinse il primo Europeo, nel 1960?","Unione Sovietica","Jugoslavia","Spagna","Cecoslovacchia"],
+    [2,"Quale squadra britannica fu la prima a vincere la Coppa dei Campioni, nel 1967?","Celtic","Rangers","Manchester United","Liverpool"],
+    [2,"Quale squadra francese vinse la prima edizione della Champions League, nel 1993?","Marsiglia","Paris Saint-Germain","Monaco","Bordeaux"],
+    [3,"Chi vinse il primo Pallone d'Oro, nel 1956?","Stanley Matthews","Alfredo Di Stéfano","Raymond Kopa","Ferenc Puskás"],
+    [3,"Di che colore era la maglia del Brasile prima del Mondiale perso nel 1950?","Bianca","Azzurra","Verde","Rossa"],
+    [2,"Quale squadra vinse la prima Premier League, nel 1992-93?","Manchester United","Arsenal","Blackburn Rovers","Liverpool"],
+    [3,"Di quale Nazionale era Antonín Panenka, che ha dato il nome al rigore «a cucchiaio»?","Cecoslovacchia","Polonia","Ungheria","Jugoslavia"],
+    [3,"Quale soprannome hanno i tifosi dell'Atlético Madrid, che significa «materassai»?","Colchoneros","Merengues","Blaugrana","Madrilistas"],
+    [3,"Quale giocatore argentino fu espulso nei quarti dei Mondiali 1966 e non voleva uscire dal campo?","Antonio Rattín","Roberto Perfumo","Ermindo Onega","Alberto González"]
+  ],
+  sport: [
+    [1,"Quale pilota ha vinto 7 titoli mondiali di Formula 1 con Benetton e Ferrari?","Michael Schumacher","Sebastian Vettel","Alain Prost","Fernando Alonso"],
+    [1,"Su quale superficie si gioca il torneo di Wimbledon?","Erba","Terra battuta","Cemento","Moquette"],
+    [1,"Di che colore è la maglia del leader del Giro d'Italia?","Rosa","Gialla","Bianca","Azzurra"],
+    [1,"Quanti giocatori per squadra stanno in campo nella pallavolo?","6","7","5","8"],
+    [1,"Dove si sono svolte le Olimpiadi estive del 2016?","Rio de Janeiro","Città del Messico","Pechino","Londra"],
+    [2,"In quale città italiana si sono svolte le Olimpiadi invernali del 2006?","Torino","Cortina d'Ampezzo","Milano","Bolzano"],
+    [2,"Qual è lo stile più veloce del nuoto?","Stile libero","Rana","Dorso","Farfalla"],
+    [1,"Come si chiamava alla nascita il pugile Muhammad Ali?","Cassius Clay","Joe Frazier","Sonny Liston","Larry Holmes"],
+    [1,"Con quale numero correva in MotoGP Valentino Rossi?","46","64","44","36"],
+    [2,"Negli Slam di tennis maschili si gioca al meglio di quanti set?","5","3","4","7"],
+    [1,"Quale disciplina dello sci alpino è la più veloce?","Discesa libera","Super-G","Slalom gigante","Slalom speciale"],
+    [1,"Michael Jordan ha vinto i suoi titoli NBA con quale squadra?","Chicago Bulls","Los Angeles Lakers","Boston Celtics","New York Knicks"],
+    [2,"Come si chiama il giocatore di pallavolo specializzato in difesa, con maglia diversa?","Libero","Schiacciatore","Palleggiatore","Centrale"],
+    [3,"Quanti punti vale una meta nel rugby a 15?","5","3","4","6"],
+    [3,"Quanti tornei del Grande Slam ha vinto Rafael Nadal?","22","20","21","24"],
+    [2,"Nel golf, come si chiama un colpo sotto il par in una buca?","Birdie","Eagle","Albatross","Condor"],
+    [3,"Quante medaglie d'oro olimpiche ha vinto il nuotatore Michael Phelps?","23","18","21","22"],
+    [1,"Quale soprannome aveva il ciclista Marco Pantani?","Il Pirata","Il Campionissimo","Il Cannibale","Il Tasso"],
+    [3,"Quanti round dura un incontro mondiale di boxe professionistica?","12","15","10","8"],
+    [2,"Quanti secondi ha una squadra per tirare nel basket?","24","30","20","25"],
+    [3,"Quanti titoli mondiali in totale (tutte le classi) ha vinto Valentino Rossi?","9","7","8","10"],
+    [3,"Quale tempo fece Pietro Mennea nel suo record del mondo dei 200 metri nel 1979?","19\"72","19\"92","19\"82","20\"02"],
+    [2,"Quale pilota ha vinto il Mondiale di F1 con la Ferrari nel 2007?","Kimi Räikkönen","Felipe Massa","Fernando Alonso","Lewis Hamilton"],
+    [2,"Quanti titoli mondiali di F1 ha vinto Ayrton Senna?","3","4","5","2"],
+    [2,"Cosa significa la bandiera rossa in una gara di Formula 1?","Gara interrotta","Ultimo giro","Divieto di sorpasso","Pilota squalificato"],
+    [3,"Quanti titoli mondiali ha vinto in totale Giacomo Agostini?","15","12","9","18"],
+    [2,"Con quale marca vinse il Mondiale MotoGP del 2008 Valentino Rossi?","Yamaha","Honda","Ducati","Suzuki"],
+    [3,"Chi vinse il Roland Garros nel 1976?","Adriano Panatta","Björn Borg","Guillermo Vilas","Nicola Pietrangeli"],
+    [2,"Come si dice \"zero\" nel punteggio del tennis?","Love","Deuce","Let","Ace"],
+    [2,"A chi va la maglia a pois del Tour de France?","Al miglior scalatore","Al miglior velocista","Al miglior giovane","Al primo in classifica"],
+    [2,"Quale soprannome aveva il ciclista Fausto Coppi?","Il Campionissimo","Il Cannibale","Il Tasso","Il Pirata"],
+    [3,"Quale squadra ha vinto più scudetti nel basket italiano?","Olimpia Milano","Virtus Bologna","Pall. Varese","Pall. Cantù"],
+    [3,"Nel basket FIBA, con quanti falli personali si viene espulsi?","5","6","4","7"],
+    [2,"Quale di questi ruoli non esiste nella pallavolo?","Pivot","Libero","Opposto","Centrale"],
+    [3,"Chi allenava l'Italia maschile di pallavolo campione del mondo nel 1990?","Julio Velasco","Mauro Berruto","Gian Paolo Montali","Silvano Prandi"],
+    [3,"In quale gara Federica Pellegrini vinse l'oro olimpico a Pechino 2008?","200 stile libero","400 stile libero","800 stile libero","100 stile libero"],
+    [3,"Quanti giocatori, portiere compreso, stanno in acqua per squadra nella pallanuoto?","7","6","8","5"],
+    [2,"Quanti ostacoli ci sono nella gara dei 110 metri a ostacoli?","10","8","12","9"],
+    [1,"Quale italiano ha diviso l'oro nel salto in alto a Tokyo con Barshim?","Gianmarco Tamberi","Marcell Jacobs","Filippo Tortu","Andrew Howe"],
+    [3,"Chi ha vinto sia 5 Tour de France sia 5 Giri d'Italia?","Eddy Merckx","Bernard Hinault","Jacques Anquetil","Fausto Coppi"],
+    [3,"In che anno Roma ha ospitato le Olimpiadi estive?","1960","1956","1964","1952"],
+    [3,"Quante medaglie d'oro olimpiche ha vinto Alberto Tomba?","3","2","4","5"],
+    [2,"Dove si trova la Streif, la pista di discesa libera più famosa?","Kitzbühel","Wengen","Cortina d'Ampezzo","Val Gardena"],
+    [1,"Quale pugile era soprannominato \"Iron Mike\"?","Mike Tyson","Joe Louis","Evander Holyfield","Frank Bruno"],
+    [2,"Quale sport si pratica nell'America's Cup?","Vela","Canottaggio","Golf","Equitazione"],
+    [3,"Chi vinse la prima Coppa del Mondo di rugby, nel 1987?","Nuova Zelanda","Australia","Francia","Inghilterra"],
+    [3,"In che anno l'Italia ha esordito nel Sei Nazioni di rugby?","2000","1999","2001","1998"],
+    [2,"Di che colore è la giacca del vincitore del Masters di golf?","Verde","Blu","Rossa","Gialla"],
+    [3,"Quanti Masters di golf ha vinto Tiger Woods?","5","4","6","3"],
+    [3,"Quante medaglie d'oro olimpiche ha vinto la schermitrice Valentina Vezzali?","6","5","4","7"],
+    [1,"Quale attrezzo dell'atletica è una sfera metallica legata a un cavo d'acciaio?","Martello","Peso","Disco","Giavellotto"],
+    [3,"Con quale scuderia Niki Lauda vinse il primo titolo mondiale nel 1975?","Ferrari","McLaren","Brabham","BRM"],
+    [2,"Nel curling, cosa si fa scivolare sul ghiaccio?","Una pietra di granito","Un disco di gomma","Un blocco di marmo","Una palla di legno"],
+    [1,"Quante buche ha un percorso da golf regolamentare?","18","9","12","16"],
+    [2,"Quanto dura una partita di rugby, senza recupero?","80 minuti","90 minuti","70 minuti","60 minuti"],
+    [1,"Quale tennista italiano ha vinto gli Australian Open nel 2024?","Jannik Sinner","Matteo Berrettini","Lorenzo Musetti","Lorenzo Sonego"],
+    [1,"Quanti cerchi ci sono nel simbolo delle Olimpiadi?","5","4","6","7"],
+    [2,"Quanti set bisogna vincere per vincere una partita di pallavolo?","3","2","4","5"],
+    [2,"Quanto dura un quarto di una partita di basket in Europa?","10 minuti","12 minuti","15 minuti","8 minuti"],
+    [1,"Quanti giocatori per squadra stanno in campo nel basket?","5","6","7","4"],
+    [2,"Quanti giocatori ci sono in una squadra di rugby a 15 in campo?","15","11","13","12"],
+    [2,"Quanti chilometri è lunga la maratona?","42,195","42,125","41,195","42,495"],
+    [1,"Ogni quanti anni si svolgono le Olimpiadi estive?","4","2","3","5"],
+    [1,"Dove si sono svolte le Olimpiadi estive del 2008?","Pechino","Atene","Londra","Sydney"],
+    [1,"Dove si sono svolte le Olimpiadi estive del 2012?","Londra","Pechino","Parigi","Madrid"],
+    [1,"Dove si sono svolte le Olimpiadi estive del 2004?","Atene","Sydney","Atlanta","Barcellona"],
+    [1,"Dove si sono svolte le Olimpiadi estive del 2020, disputate nel 2021?","Tokyo","Rio de Janeiro","Pechino","Seul"],
+    [1,"Quali città italiane hanno ospitato le Olimpiadi invernali del 2026?","Milano e Cortina","Torino e Sestriere","Roma e Bormio","Trento e Bolzano"],
+    [1,"Quale italiano ha vinto i 100 metri alle Olimpiadi di Tokyo 2020?","Marcell Jacobs","Filippo Tortu","Gianmarco Tamberi","Lorenzo Patta"],
+    [1,"Di che colore è la maglia del leader del Tour de France?","Gialla","Rosa","Rossa","Verde"],
+    [1,"Quanti punti vale un tiro da tre nel basket?","3","2","4","1"],
+    [1,"Come si chiama il massimo campionato di basket americano?","NBA","NFL","MLB","NHL"],
+    [1,"Con quale squadra ha giocato per tutta la carriera Kobe Bryant?","Los Angeles Lakers","Chicago Bulls","Boston Celtics","Miami Heat"],
+    [1,"Quale numero indossava Michael Jordan ai Chicago Bulls?","23","10","32","45"],
+    [1,"Quale Slam di tennis si gioca sulla terra rossa?","Roland Garros","Wimbledon","US Open","Australian Open"],
+    [3,"Come si chiama il punteggio di 40 pari nel tennis?","Parità","Vantaggio","Tie-break","Gioco"],
+    [1,"Di quale Paese è il tennista Roger Federer?","Svizzera","Austria","Germania","Svezia"],
+    [1,"Quanti piloti schiera una scuderia di Formula 1 in ogni gara?","2","3","4","1"],
+    [1,"Come si chiama la finale del campionato di football americano?","Super Bowl","World Series","Stanley Cup","Final Four"],
+    [1,"Con cosa si gioca a hockey su ghiaccio?","Un disco","Una palla","Un volano","Una sfera di gomma"],
+    [1,"Quale sport si pratica con una mazza e una pallina su un diamante?","Baseball","Cricket","Hockey su prato","Golf"],
+    [2,"Dove si sono svolte le Olimpiadi estive del 2000?","Sydney","Melbourne","Atlanta","Atene"],
+    [2,"Dove si sono svolte le Olimpiadi estive del 1992?","Barcellona","Seul","Atlanta","Los Angeles"],
+    [3,"In quale città italiana si svolsero le Olimpiadi invernali del 1956?","Cortina d'Ampezzo","Sestriere","Bormio","Torino"],
+    [2,"Dove si sono svolte le Olimpiadi invernali del 2010?","Vancouver","Calgary","Soči","Salt Lake City"],
+    [3,"Dove viene accesa la fiaccola olimpica?","Olimpia","Atene","Sparta","Delfi"],
+    [2,"Quale di questi colori non è presente nei cerchi olimpici?","Viola","Rosso","Verde","Nero"],
+    [2,"Quante gare comprende il decathlon?","10","7","8","12"],
+    [1,"Quanto è lunga una pista di atletica, in metri?","400","300","500","200"],
+    [2,"Chi vinse quattro ori alle Olimpiadi di Berlino 1936?","Jesse Owens","Carl Lewis","Emil Zátopek","Paavo Nurmi"],
+    [3,"Quale italiano ha vinto l'oro nei 1.500 stile libero a Rio 2016?","Gregorio Paltrinieri","Gabriele Detti","Filippo Magnini","Massimiliano Rosolino"],
+    [2,"Quale ciclista è detto «il Cannibale»?","Eddy Merckx","Fausto Coppi","Bernard Hinault","Marco Pantani"],
+    [2,"Chi vinse sia il Giro d'Italia sia il Tour de France nel 1998?","Marco Pantani","Jan Ullrich","Ivan Basso","Gilberto Simoni"],
+    [1,"Quale ciclista italiano vinse il Tour de France 2014?","Vincenzo Nibali","Fabio Aru","Marco Pantani","Damiano Cunego"],
+    [2,"A quale altezza da terra si trova il canestro?","3,05 metri","3,10 metri","2,43 metri","3,25 metri"],
+    [2,"Quale soprannome ebbe la nazionale italiana di pallavolo degli anni Novanta?","Generazione di fenomeni","Dream Team","Il Muro azzurro","I Cavalieri del volley"],
+    [2,"Quale squadra di basket NBA giocava Magic Johnson?","Los Angeles Lakers","Boston Celtics","Detroit Pistons","Chicago Bulls"],
+    [1,"Quale Nazionale vinse l'oro olimpico di basket nel 1992 con il «Dream Team»?","Stati Uniti","Spagna","Croazia","Lituania"],
+    [1,"Quale Slam si gioca sul cemento a New York?","US Open","Roland Garros","Wimbledon","Australian Open"],
+    [3,"Quante volte ha vinto il Roland Garros Rafael Nadal?","14","12","13","15"],
+    [2,"Quale tennista italiana vinse il Roland Garros nel 2010?","Francesca Schiavone","Flavia Pennetta","Roberta Vinci","Sara Errani"],
+    [1,"Quale torneo di tennis si gioca ogni anno al Foro Italico?","Internazionali d'Italia","Masters di Milano","Coppa Davis","Torneo di Capri"],
+    [2,"Con quale scuderia vinse il titolo mondiale Alonso nel 2005 e nel 2006?","Renault","Ferrari","McLaren","Benetton"],
+    [1,"Chi vinse il Mondiale di Formula 1 nel 2021?","Max Verstappen","Lewis Hamilton","Charles Leclerc","Sergio Pérez"],
+    [3,"Cosa significa la bandiera gialla in Formula 1?","Pericolo, niente sorpassi","Gara ferma","Veicolo lento in pista","Lascia passare il più veloce"],
+    [1,"Quale pilota italiano ha vinto il Mondiale MotoGP nel 2022 con la Ducati?","Francesco Bagnaia","Enea Bastianini","Franco Morbidelli","Luca Marini"],
+    [3,"Quale campionessa italiana vinse l'oro in discesa libera a Pyeongchang 2018?","Sofia Goggia","Federica Brignone","Elena Curtoni","Lindsey Vonn"],
+    [1,"Quale sport unisce sci di fondo e tiro a segno?","Biathlon","Combinata nordica","Skeleton","Slittino"],
+    [1,"Quali sono le tre armi della scherma?","Fioretto, spada, sciabola","Spada, lancia, pugnale","Fioretto, scudo, spada","Sciabola, asta, fioretto"],
+    [2,"Come si chiama la fase del rugby con la palla lanciata tra due file di avanti legati?","Mischia","Touche","Ruck","Maul"],
+    [3,"Quanti giocatori della stessa squadra stanno in difesa in campo nel baseball?","9","11","7","10"],
+    [2,"Dove nacquero le Olimpiadi antiche?","Olimpia","Atene","Sparta","Corinto"],
+    [3,"Chi vinse la maratona olimpica di Roma 1960 correndo scalzo?","Abebe Bikila","Emil Zátopek","Mamo Wolde","Waldemar Cierpinski"],
+    [2,"Cosa significa «Citius, Altius, Fortius»?","Più veloce, alto, forte","Più amici, pace, sport","Più giusto, leale, forte","Più lontano, lungo, veloce"],
+    [2,"Dove si sono svolte le Olimpiadi invernali del 1998?","Nagano","Albertville","Lillehammer","Salt Lake City"],
+    [1,"Quale di questi ciclisti italiani ha vinto Giro, Tour e Vuelta?","Vincenzo Nibali","Marco Pantani","Gilberto Simoni","Ivan Basso"],
+    [3,"Cosa premia la maglia ciclamino del Giro d'Italia?","La classifica a punti","Il miglior scalatore","Il miglior giovane","Il leader della generale"],
+    [3,"Chi inventò il basket nel 1891?","James Naismith","William Morgan","Abner Doubleday","Walter Camp"],
+    [3,"Quale Paese vinse l'oro olimpico nel basket maschile ad Atene 2004, battendo l'Italia?","Argentina","Stati Uniti","Spagna","Lituania"],
+    [3,"Chi vinse il Mondiale di Formula 1 nel 1976?","James Hunt","Niki Lauda","Mario Andretti","Jody Scheckter"],
+    [3,"Chi fu il primo campione del mondo di Formula 1, nel 1950?","Giuseppe Farina","Alberto Ascari","Juan Manuel Fangio","Luigi Fagioli"],
+    [1,"Quale Paese vinse la Coppa Davis nel 1976 con Panatta?","Italia","Stati Uniti","Australia","Svezia"],
+    [3,"Quanti tornei del Grande Slam ha vinto Serena Williams?","23","22","24","20"],
+    [3,"Quale pugile italiano vinse l'oro a Roma 1960 e fu campione del mondo dei medi?","Nino Benvenuti","Sandro Mazzinghi","Duilio Loi","Rocky Mattioli"],
+    [2,"Quale pugile italiano fu campione del mondo dei pesi massimi nel 1933?","Primo Carnera","Nino Benvenuti","Tiberio Mitri","Patrizio Oliva"],
+    [3,"In quale città africana Ali sconfisse Foreman nel 1974?","Kinshasa","Lagos","Nairobi","Il Cairo"],
+    [3,"Quale sciatrice italiana vinse il super-G alle Olimpiadi di Albertville 1992?","Deborah Compagnoni","Isolde Kostner","Manuela Di Centa","Paoletta Magoni"]
+  ],
+  storia: [
+    [1,"In che anno Colombo sbarcò per la prima volta nelle Americhe?","1492","1453","1519","1488"],
+    [2,"Chi fu il primo imperatore di Roma?","Augusto","Giulio Cesare","Tiberio","Agrippa"],
+    [1,"In che anno cadde il Muro di Berlino?","1989","1991","1985","1987"],
+    [1,"Chi guidò la spedizione dei Mille nel 1860?","Giuseppe Garibaldi","Giuseppe Mazzini","Camillo Cavour","Vittorio Emanuele II"],
+    [1,"Quale città fu sepolta dalla cenere del Vesuvio nel 79 d.C. insieme a Ercolano?","Pompei","Paestum","Capua","Cuma"],
+    [1,"Quale generale cartaginese attraversò le Alpi con gli elefanti?","Annibale","Scipione","Vercingetorige","Spartaco"],
+    [2,"Quale re di Francia era detto il Re Sole?","Luigi XIV","Luigi XIII","Luigi XV","Luigi XVI"],
+    [1,"Quale famiglia governò Firenze ai tempi di Lorenzo il Magnifico?","I Medici","Gli Sforza","I Visconti","I Gonzaga"],
+    [2,"In quale battaglia del 1815 fu sconfitto definitivamente Napoleone?","Waterloo","Lipsia","Austerlitz","Borodino"],
+    [2,"Quale imperatore romano si dice suonasse la lira durante l'incendio di Roma?","Nerone","Caligola","Domiziano","Commodo"],
+    [2,"Quale re macedone conquistò l'impero persiano?","Alessandro Magno","Filippo II","Tolomeo I","Antigono I"],
+    [2,"Chi era primo ministro britannico quando la Germania si arrese nel 1945?","Winston Churchill","Clement Attlee","Anthony Eden","Stanley Baldwin"],
+    [1,"Quale città greca era famosa per la sua educazione militare severa?","Sparta","Atene","Corinto","Argo"],
+    [1,"In che anno scoppiò la Rivoluzione francese?","1789","1799","1769","1779"],
+    [1,"In che anno scoppiò la Prima guerra mondiale?","1914","1917","1912","1916"],
+    [2,"Chi fu il primo re d'Italia dopo l'unità?","Vittorio Emanuele II","Umberto I","Carlo Alberto","Vittorio Emanuele III"],
+    [2,"In che anno fu proclamato il Regno d'Italia?","1861","1860","1865","1859"],
+    [2,"In che anno gli italiani scelsero la Repubblica con il referendum?","1946","1945","1947","1948"],
+    [3,"Quale senatore, amico di Cesare, partecipò alla congiura delle Idi di marzo?","Bruto","Marco Antonio","Cicerone","Lepido"],
+    [1,"Come si chiamava il capo della Repubblica di Venezia?","Doge","Gonfaloniere","Podestà","Console"],
+    [2,"In che anno ci fu il crollo della Borsa di Wall Street?","1929","1927","1931","1924"],
+    [2,"Quale città insorse contro gli austriaci nelle Cinque Giornate del 1848?","Milano","Torino","Palermo","Napoli"],
+    [2,"In che anno i bersaglieri entrarono a Roma con la Breccia di Porta Pia?","1870","1871","1866","1868"],
+    [3,"Quale imperatore con l'Editto di Milano del 313 permise il culto cristiano?","Costantino","Teodosio","Galerio","Diocleziano"],
+    [3,"Chi sconfisse Annibale a Zama nel 202 a.C.?","Scipione l'Africano","Scipione Emiliano","Fabio Massimo","Claudio Marcello"],
+    [2,"Contro chi combatté Leonida alle Termopili nel 480 a.C.?","I Persiani","I Cartaginesi","I Macedoni","Gli Ateniesi"],
+    [2,"Quale statista guidò Atene nella sua età dell'oro del V secolo a.C.?","Pericle","Cimone","Temistocle","Clistene"],
+    [2,"Chi fu incoronato imperatore dal papa a Roma nell'anno 800?","Carlo Magno","Ottone I","Pipino il Breve","Ludovico il Pio"],
+    [2,"Chi diede il via alla Riforma protestante con le 95 tesi del 1517?","Martin Lutero","Giovanni Calvino","Ulrico Zwingli","Giovanni Hus"],
+    [2,"In che anno i Turchi conquistarono Costantinopoli?","1453","1443","1456","1461"],
+    [2,"Chi comandò la flotta partita nel 1519 per il primo giro del mondo?","Ferdinando Magellano","Vasco da Gama","Bartolomeo Diaz","Francis Drake"],
+    [2,"Quale re d'Inghilterra ebbe sei mogli e ruppe con la Chiesa di Roma?","Enrico VIII","Enrico VII","Edoardo VI","Carlo II"],
+    [1,"Chi era presidente degli Stati Uniti durante la guerra civile americana?","Abraham Lincoln","Thomas Jefferson","Ulysses Grant","Theodore Roosevelt"],
+    [2,"In che anno avvenne lo sbarco alleato in Normandia?","1944","1943","1945","1942"],
+    [2,"Quale cancelliere guidò l'unificazione della Germania nel 1871?","Otto von Bismarck","Klemens von Metternich","Helmuth von Moltke","Leo von Caprivi"],
+    [2,"Quale regina britannica regnò dal 1837 al 1901?","Vittoria","Elisabetta II","Anna","Maria Tudor"],
+    [3,"Su quale fiume si fermò l'esercito italiano dopo Caporetto nel 1917?","Piave","Tagliamento","Brenta","Isonzo"],
+    [3,"Chi conquistò l'impero inca nel XVI secolo?","Francisco Pizarro","Hernán Cortés","Pedro de Alvarado","Francisco de Orellana"],
+    [2,"Quale popolo aveva per capitale Tenochtitlan?","Gli Aztechi","Gli Inca","I Maya","I Toltechi"],
+    [2,"In che anno l'Italia entrò nella Prima guerra mondiale?","1915","1914","1916","1917"],
+    [2,"Dove nel 1571 la Lega Santa sconfisse la flotta ottomana?","Lepanto","Preveza","Azio","Salamina"],
+    [2,"Quale reperto trovato nel 1799 permise di decifrare i geroglifici?","Stele di Rosetta","Stele di Behistun","Pietra di Palermo","Codice di Hammurabi"],
+    [2,"In quale città fu firmato nel 1919 il trattato di pace con la Germania?","Versailles","Saint-Germain","Trianon","Neuilly"],
+    [3,"Quale papa nel 1095 lanciò a Clermont l'appello per la prima crociata?","Urbano II","Gregorio VII","Innocenzo III","Pasquale II"],
+    [3,"Quale imperatore nel 1077 andò a Canossa a chiedere perdono al papa?","Enrico IV","Enrico III","Enrico V","Federico Barbarossa"],
+    [3,"Quale re dei Visigoti saccheggiò Roma nel 410?","Alarico","Genserico","Ataulfo","Radagaiso"],
+    [3,"Chi depose l'ultimo imperatore romano d'Occidente nel 476?","Odoacre","Teodorico","Ricimero","Genserico"],
+    [2,"Quale re d'Inghilterra firmò la Magna Carta nel 1215?","Giovanni Senzaterra","Riccardo Cuor di Leone","Enrico II","Stefano di Blois"],
+    [3,"Quale pace del 1648 pose fine alla guerra dei Trent'anni?","Pace di Westfalia","Pace di Utrecht","Pace di Vienna","Pace di Aquisgrana"],
+    [3,"In che anno Giulio Cesare attraversò il Rubicone?","49 a.C.","44 a.C.","58 a.C.","31 a.C."],
+    [3,"In quale battaglia navale del 480 a.C. i Greci batterono i Persiani?","Salamina","Micale","Platea","Maratona"],
+    [3,"Quale re di Sardegna abdicò nel 1849 dopo la sconfitta di Novara?","Carlo Alberto","Carlo Felice","Vittorio Emanuele I","Carlo Emanuele IV"],
+    [3,"In quale località siciliana fu firmato l'armistizio italiano del 1943?","Cassibile","Gela","Marsala","Licata"],
+    [3,"In che anno la Lega Lombarda batté il Barbarossa a Legnano?","1176","1066","1215","1266"],
+    [2,"Come si chiamava la nave dei Padri Pellegrini arrivati in America nel 1620?","Mayflower","Speedwell","Santa Maria","Golden Hind"],
+    [2,"Quale sovrano britannico ha regnato più a lungo?","Elisabetta II","Vittoria","Giorgio III","Enrico III"],
+    [1,"Chi fu il primo presidente degli Stati Uniti?","George Washington","Abraham Lincoln","Thomas Jefferson","John Adams"],
+    [1,"Di quale faraone fu trovata la tomba quasi intatta nel 1922?","Tutankhamon","Ramses II","Cheope","Akhenaton"],
+    [2,"Su quale isola fu mandato Napoleone la prima volta, nel 1814?","Elba","Sant'Elena","Corsica","Malta"],
+    [2,"Quale città era la capitale dell'Impero Romano d'Oriente?","Costantinopoli","Ravenna","Antiochia","Atene"],
+    [2,"Quale imperatore romano fece costruire un grande muro in Britannia?","Adriano","Traiano","Claudio","Vespasiano"],
+    [2,"Quale città fu la prima capitale del Regno d'Italia?","Torino","Firenze","Milano","Napoli"],
+    [1,"Quale veneziano raccontò il suo viaggio in Cina nel «Milione»?","Marco Polo","Cristoforo Colombo","Amerigo Vespucci","Giovanni Caboto"],
+    [2,"Chi fu il precettore di Alessandro Magno?","Aristotele","Platone","Socrate","Diogene"],
+    [2,"Che cosa si usava per votare l'ostracismo nell'antica Atene?","Cocci di ceramica","Foglie d'ulivo","Tavolette di cera","Gettoni di bronzo"],
+    [1,"Quale popolo antico costruì le piramidi di Giza?","Egizi","Greci","Romani","Sumeri"],
+    [1,"Chi fu ucciso nel 44 a.C. durante le Idi di marzo?","Giulio Cesare","Augusto","Nerone","Pompeo"],
+    [1,"Quale regina d'Egitto fu amata da Cesare e da Marco Antonio?","Cleopatra","Nefertiti","Ipazia","Agrippina"],
+    [1,"Quale città greca è considerata la culla della democrazia?","Atene","Sparta","Corinto","Tebe"],
+    [1,"Quali due città si scontrarono nelle guerre puniche?","Roma e Cartagine","Roma e Atene","Atene e Sparta","Cartagine e Tebe"],
+    [1,"In quale isola nacque Napoleone Bonaparte?","Corsica","Sardegna","Elba","Sicilia"],
+    [1,"Da quale regione provenivano i Vichinghi?","Scandinavia","Mongolia","Anatolia","Iberia"],
+    [1,"Quale prigione fu presa d'assalto a Parigi il 14 luglio 1789?","La Bastiglia","La Conciergerie","Il Louvre","Versailles"],
+    [1,"In che anno finì la Seconda guerra mondiale?","1945","1943","1947","1939"],
+    [1,"In che anno iniziò la Seconda guerra mondiale?","1939","1936","1941","1938"],
+    [1,"Quali due potenze si contrapposero nella Guerra fredda?","USA e Unione Sovietica","Francia e Germania","Cina e Giappone","Regno Unito e Spagna"],
+    [1,"Quale leader guidò l'India all'indipendenza con la non violenza?","Gandhi","Nehru","Tagore","Bose"],
+    [1,"Chi è considerato l'inventore della stampa a caratteri mobili in Europa?","Gutenberg","Leonardo da Vinci","Galileo Galilei","Marco Polo"],
+    [1,"In quale paese vivevano i samurai?","Giappone","Cina","Corea","Thailandia"],
+    [3,"Da quale località partirono i Mille di Garibaldi nel 1860?","Quarto","La Spezia","Livorno","Savona"],
+    [2,"Dove sbarcarono i Mille di Garibaldi nel 1860?","Marsala","Trapani","Palermo","Messina"],
+    [1,"Per quale scopo fu costruita la Grande Muraglia cinese?","Difendersi dalle invasioni","Controllare le piene","Collegare le città","Fare da confine con l'India"],
+    [2,"Su quale isola morì in esilio Napoleone?","Sant'Elena","Elba","Corsica","Ascensione"],
+    [2,"Quale imperatore romano fondò Costantinopoli?","Costantino","Diocleziano","Giustiniano","Adriano"],
+    [1,"Quale schiavo gladiatore guidò una grande rivolta contro Roma nel 73 a.C.?","Spartaco","Vercingetorige","Arminio","Brenno"],
+    [1,"Chi pronunciò il discorso «I have a dream» a Washington nel 1963?","Martin Luther King","Malcolm X","John Kennedy","Muhammad Ali"],
+    [2,"Quale popolo antico usava la scrittura cuneiforme?","Sumeri","Egizi","Fenici","Micenei"],
+    [2,"Quale città è associata ai leggendari giardini pensili?","Babilonia","Ur","Susa","Persepoli"],
+    [2,"In quale battaglia del 490 a.C. gli Ateniesi batterono i Persiani?","Maratona","Salamina","Platea","Termopili"],
+    [2,"Chi era Attila, detto «flagello di Dio»?","Re degli Unni","Re dei Goti","Imperatore romano","Generale cartaginese"],
+    [2,"Chi conquistò l'Inghilterra nel 1066 con la battaglia di Hastings?","Guglielmo il Conquistatore","Canuto il Grande","Guglielmo il Rosso","Aroldo II"],
+    [1,"Quale giovane francese guidò le truppe contro gli inglesi nel Quattrocento?","Giovanna d'Arco","Eleonora d'Aquitania","Caterina de' Medici","Maria Antonietta"],
+    [2,"Quale flotta fu sconfitta dagli inglesi nel 1588?","L'Invincibile Armata","La flotta olandese","La flotta francese","La flotta ottomana"],
+    [1,"Che cosa fu la dichiarazione del 4 luglio 1776?","L'indipendenza americana","La fine della guerra civile","Il voto alle donne","L'abolizione della schiavitù"],
+    [2,"In quale anno Napoleone fu proclamato imperatore dei francesi?","1804","1802","1799","1806"],
+    [2,"In quale Paese ebbe inizio la Rivoluzione industriale?","Inghilterra","Francia","Belgio","Olanda"],
+    [2,"Chi migliorò la macchina a vapore nel Settecento?","James Watt","Thomas Newcomen","Richard Arkwright","John Kay"],
+    [2,"In quale anno scoppiò la Rivoluzione russa che portò i bolscevichi al potere?","1917","1905","1916","1918"],
+    [2,"In quale anno fu costruito il Muro di Berlino?","1961","1958","1962","1965"],
+    [2,"In quale anno si sciolse l'Unione Sovietica?","1991","1989","1990","1992"],
+    [3,"Quale uomo di Stato fu il primo capo del governo del Regno d'Italia, nel 1861?","Camillo Benso di Cavour","Bettino Ricasoli","Massimo d'Azeglio","Urbano Rattazzi"],
+    [2,"Chi fondò nel 1831 la «Giovine Italia»?","Giuseppe Mazzini","Giuseppe Garibaldi","Vincenzo Gioberti","Carlo Cattaneo"],
+    [2,"Quale città fu capitale d'Italia dal 1865 al 1871?","Firenze","Torino","Roma","Milano"],
+    [1,"Quale esploratore fiorentino diede il nome all'America?","Amerigo Vespucci","Giovanni Caboto","Giovanni da Verrazzano","Paolo Toscanelli"],
+    [2,"Chi fondò l'impero mongolo nel 1206?","Gengis Khan","Kublai Khan","Tamerlano","Hulagu Khan"],
+    [2,"Chi conquistò l'impero azteco nel 1521?","Hernán Cortés","Francisco Pizarro","Diego Velázquez","Juan Ponce de León"],
+    [3,"Quale di queste invenzioni nacque in Cina?","La bussola","Gli occhiali","Il telescopio","L'orologio a pendolo"],
+    [2,"Chi realizzò il primo volo a motore nel 1903?","Fratelli Wright","Fratelli Voisin","Fratelli Montgolfier","Fratelli Lumière"],
+    [2,"Chi presentò il cinema al pubblico a Parigi nel 1895?","Fratelli Lumière","Fratelli Skladanowsky","Fratelli Pathé","Fratelli Montgolfier"],
+    [2,"Chi fu l'ultimo re di Roma?","Tarquinio il Superbo","Servio Tullio","Tarquinio Prisco","Anco Marzio"],
+    [2,"Quale imperatore romano istituì la tetrarchia?","Diocleziano","Massimiano","Aureliano","Settimio Severo"],
+    [2,"Quale popolo invase l'Italia nel 568, guidato da Alboino?","Longobardi","Ostrogoti","Unni","Vandali"],
+    [3,"Quale esploratore vichingo raggiunse l'America del Nord intorno all'anno 1000?","Leif Erikson","Erik il Rosso","Harald Hardrada","Ragnar Lothbrok"],
+    [3,"Chi era Federico II di Svevia, detto «Stupor mundi»?","Imperatore e re di Sicilia","Imperatore e re di Boemia","Imperatore e re di Francia","Imperatore e re d'Aragona"],
+    [2,"Chi raggiunse l'India via mare doppiando l'Africa, nel 1498?","Vasco da Gama","Bartolomeo Diaz","Pedro Álvares Cabral","Amerigo Vespucci"],
+    [3,"In quale anno ci fu il Sacco di Roma da parte dei lanzichenecchi?","1527","1494","1559","1453"],
+    [2,"Quale zar fondò la città di San Pietroburgo?","Pietro il Grande","Ivan il Terribile","Alessandro I","Nicola I"],
+    [3,"Quale imperatore unificò la Cina nel 221 a.C.?","Qin Shi Huang","Kublai Khan","Han Wudi","Sun Yat-sen"],
+    [2,"Quale sultano ottomano era detto «il Magnifico»?","Solimano","Selim I","Maometto II","Murad IV"],
+    [3,"Quale regione passò all'Italia dopo la terza guerra d'indipendenza del 1866?","Veneto","Lombardia","Lazio","Trentino"],
+    [2,"In quale battaglia del 1918 l'Italia ottenne l'ultima grande vittoria della Grande guerra?","Vittorio Veneto","Caporetto","Gorizia","Isonzo"],
+    [3,"Dove si incontrarono Garibaldi e Vittorio Emanuele II nell'ottobre 1860?","Teano","Caserta","Capua","Gaeta"],
+    [2,"Come si chiamò il piano di aiuti americani all'Europa dopo la Seconda guerra mondiale?","Piano Marshall","Piano Dawes","Piano Young","Piano Schuman"],
+    [3,"Cleopatra (morta nel 30 a.C.) visse più vicina nel tempo a quale di questi eventi?","Lo sbarco sulla Luna","La Grande Piramide","La costruzione di Stonehenge","L'invenzione della scrittura"],
+    [3,"In quale paese esiste il famoso biscotto con l'uvetta intitolato a Garibaldi?","Regno Unito","Francia","Stati Uniti","Argentina"],
+    [3,"Quante pugnalate ricevette Giulio Cesare alle Idi di marzo secondo Svetonio?","23","13","31","44"],
+    [2,"Quanto durò in realtà la Guerra dei Cent'anni tra Francia e Inghilterra?","116 anni","100 anni","108 anni","127 anni"],
+    [3,"Quanto durò la guerra anglo-zanzibarina del 1896, la più breve della storia?","Meno di un'ora","Circa sei ore","Circa tre giorni","Circa due settimane"],
+    [3,"In che posizione Michelangelo dipinse la volta della Cappella Sistina?","In piedi, su un'impalcatura","Sdraiato sulla schiena","Seduto su un seggiolino","Appeso a delle corde"],
+    [2,"Chi rubò la Gioconda dal Louvre nel 1911?","Un decoratore italiano","Il pittore Pablo Picasso","Un guardiano francese","Un conte russo"],
+    [3,"Quanto durò il volo orbitale di Jurij Gagarin, il primo uomo nello spazio?","1 ora e 48 minuti","15 minuti","5 ore e 30 minuti","24 ore"],
+    [1,"Quale dettaglio dell'aspetto dei guerrieri vichinghi è in realtà un mito?","Gli elmi con le corna","Le asce da battaglia","Gli scudi rotondi","Le lunghe barbe"],
+    [2,"Quale imperatore romano voleva fare console il suo cavallo, Incitato?","Caligola","Nerone","Commodo","Domiziano"],
+    [3,"In quale città siciliana sbarcò la peste nera nel 1347?","Messina","Palermo","Catania","Siracusa"],
+    [3,"In quale città Carlo Magno stabilì la sua residenza e la sua corte dal 794?","Aquisgrana","Parigi","Roma","Colonia"],
+    [2,"Quale animale «vinse» la guerra contro l'esercito australiano nel 1932?","L'emù","Il canguro","Il coniglio","Il dingo"],
+    [2,"In quale Paese di oggi si trova il campo della battaglia di Waterloo?","Belgio","Francia","Paesi Bassi","Germania"],
+    [2,"Chi raggiunse la cima dell'Everest insieme a Edmund Hillary nel 1953?","Tenzing Norgay","Reinhold Messner","George Mallory","Ang Rita"],
+    [2,"Dove si trova oggi la tomba di Napoleone?","A Parigi, agli Invalides","Ad Ajaccio, in Corsica","A Sant'Elena","A Waterloo"],
+    [2,"Come si toglievano olio e polvere dalla pelle alle terme romane?","Raschiandosi con lo strigile","Con un sapone alla lavanda","Con acqua salata di mare","Con foglie di ortica"],
+    [3,"In che anno la Rai cominciò le trasmissioni televisive regolari?","1954","1949","1958","1961"],
+    [3,"In quale paese furono inventati gli occhiali da vista, verso il 1286?","Italia","Paesi Bassi","Germania","Inghilterra"],
+    [3,"Chi comandò la nave Victoria nel viaggio di ritorno del primo giro del mondo?","Juan Sebastián Elcano","Vasco da Gama","Hernán Cortés","Amerigo Vespucci"],
+    [3,"Quale presidente americano fu il primo ad abitare alla Casa Bianca?","John Adams","George Washington","Thomas Jefferson","Abraham Lincoln"],
+    [3,"Per quanti anni regnò Luigi XIV, il Re Sole?","72 anni","42 anni","54 anni","63 anni"],
+    [3,"In quale arcipelago sbarcò Colombo la prima volta, il 12 ottobre 1492?","Le Bahamas","Cuba","Le Canarie","Le Azzorre"],
+    [3,"Quanto durò il primo volo dei fratelli Wright nel 1903?","12 secondi","35 secondi","2 minuti","5 minuti"],
+    [2,"In quale giorno di marzo cadevano le Idi nel calendario romano?","Il 15","Il 1","Il 7","Il 25"]
+  ],
+  geografia: [
+    [2,"Qual è la capitale dell'Australia?","Canberra","Sydney","Melbourne","Brisbane"],
+    [1,"Qual è il fiume più lungo d'Italia?","Po","Tevere","Adige","Arno"],
+    [1,"Qual è il capoluogo della regione Sardegna?","Cagliari","Sassari","Nuoro","Oristano"],
+    [2,"Qual è la capitale del Canada?","Ottawa","Toronto","Montréal","Vancouver"],
+    [2,"Qual è la capitale della Turchia?","Ankara","Istanbul","Smirne","Bursa"],
+    [2,"Qual è il monte più alto delle Alpi?","Monte Bianco","Monte Rosa","Cervino","Grossglockner"],
+    [1,"Qual è il capoluogo della regione Sicilia?","Palermo","Catania","Messina","Siracusa"],
+    [2,"Qual è la capitale del Brasile?","Brasilia","Rio de Janeiro","San Paolo","Salvador"],
+    [1,"Qual è la moneta del Giappone?","Yen","Won","Yuan","Baht"],
+    [1,"Qual è il più grande deserto caldo del mondo?","Sahara","Gobi","Kalahari","Namib"],
+    [1,"Qual è il capoluogo della regione Toscana?","Firenze","Pisa","Siena","Livorno"],
+    [1,"In quale paese si trova la città inca di Machu Picchu?","Perù","Bolivia","Cile","Ecuador"],
+    [1,"Qual è l'isola più grande d'Italia?","Sicilia","Sardegna","Elba","Pantelleria"],
+    [2,"Qual è la capitale della Svizzera?","Berna","Zurigo","Ginevra","Basilea"],
+    [1,"Qual è il lago più grande d'Italia?","Garda","Maggiore","Como","Trasimeno"],
+    [2,"Qual è la capitale della Nuova Zelanda?","Wellington","Auckland","Christchurch","Dunedin"],
+    [1,"Qual è la capitale della Svezia?","Stoccolma","Oslo","Copenaghen","Helsinki"],
+    [3,"Qual è il fiume più lungo d'Europa?","Volga","Danubio","Reno","Don"],
+    [2,"Qual è il capoluogo della regione Basilicata?","Potenza","Matera","Melfi","Policoro"],
+    [2,"Qual è il capoluogo della regione Abruzzo?","L'Aquila","Pescara","Teramo","Chieti"],
+    [3,"Qual è il capoluogo della regione Calabria?","Catanzaro","Reggio Calabria","Cosenza","Crotone"],
+    [2,"Qual è il capoluogo della regione Molise?","Campobasso","Isernia","Termoli","Bojano"],
+    [2,"Qual è il capoluogo della regione Marche?","Ancona","Pesaro","Macerata","Ascoli Piceno"],
+    [2,"Qual è il capoluogo della regione Friuli-Venezia Giulia?","Trieste","Udine","Gorizia","Pordenone"],
+    [3,"Qual è la capitale del Marocco?","Rabat","Casablanca","Marrakech","Fès"],
+    [1,"Qual è la capitale del Vietnam?","Hanoi","Ho Chi Minh","Da Nang","Hué"],
+    [3,"Qual è la capitale della Nigeria?","Abuja","Lagos","Kano","Ibadan"],
+    [1,"Qual è la capitale del Kenya?","Nairobi","Mombasa","Kisumu","Eldoret"],
+    [2,"Qual è la moneta della Polonia?","Zloty","Corona","Forint","Leu"],
+    [1,"Qual è la moneta dell'India?","Rupia","Dinaro","Yuan","Baht"],
+    [1,"Qual è la moneta della Svizzera?","Franco svizzero","Euro","Sterlina","Corona danese"],
+    [1,"Qual è la lingua ufficiale del Brasile?","Portoghese","Spagnolo","Francese","Inglese"],
+    [2,"Qual è la lingua più parlata in Svizzera?","Tedesco","Francese","Italiano","Romancio"],
+    [1,"Qual è lo Stato più piccolo del mondo?","Città del Vaticano","Monaco","San Marino","Liechtenstein"],
+    [1,"Qual è il paese più esteso del mondo?","Russia","Canada","Cina","Stati Uniti"],
+    [2,"Quale stretto separa l'Europa dall'Africa a ovest del Mediterraneo?","Gibilterra","Bosforo","Dardanelli","Otranto"],
+    [3,"In quale catena montuosa si trova il K2?","Karakorum","Hindu Kush","Pamir","Tien Shan"],
+    [3,"Qual è il lago più profondo del mondo?","Bajkal","Tanganica","Superiore","Vittoria"],
+    [3,"Quale fiume attraversa la città di Praga?","Moldava","Elba","Oder","Vistola"],
+    [2,"Qual è la più grande isola del mondo (esclusi i continenti)?","Groenlandia","Borneo","Madagascar","Nuova Guinea"],
+    [1,"Qual è il capoluogo della regione Umbria?","Perugia","Terni","Foligno","Orvieto"],
+    [1,"Quale regione italiana ha più abitanti?","Lombardia","Lazio","Campania","Veneto"],
+    [2,"Qual è la regione più piccola d'Italia?","Valle d'Aosta","Molise","Liguria","Friuli-Venezia Giulia"],
+    [1,"Quale di questi paesi confina con l'Italia?","Slovenia","Germania","Ungheria","Spagna"],
+    [1,"Quale di questi paesi è attraversato dall'equatore?","Ecuador","Perù","Venezuela","Bolivia"],
+    [1,"Qual è la capitale della Colombia?","Bogotà","Medellín","Cali","Barranquilla"],
+    [3,"Qual è la capitale del Myanmar (ex Birmania)?","Naypyidaw","Yangon","Mandalay","Bago"],
+    [3,"Qual è la capitale del Kazakistan?","Astana","Almaty","Taškent","Karaganda"],
+    [3,"Qual è la capitale del Burkina Faso?","Ouagadougou","Bamako","Niamey","Dakar"],
+    [1,"Qual è la montagna più alta dell'Africa?","Kilimangiaro","Monte Kenya","Monte Meru","Monte Camerun"],
+    [2,"Qual è il lago più grande dell'Africa?","Vittoria","Tanganica","Malawi","Ciad"],
+    [2,"Qual è la capitale della Mongolia?","Ulan Bator","Pyongyang","Bishkek","Tashkent"],
+    [2,"Qual è il punto più basso della Terra emersa?","Riva del Mar Morto","Death Valley","Lago Assal","Depressione della Qattara"],
+    [3,"In quale paese si trova la città di Timbuctù?","Mali","Niger","Mauritania","Burkina Faso"],
+    [2,"Quale paese ha l'unica bandiera nazionale non rettangolare?","Nepal","Bhutan","Giappone","Sri Lanka"],
+    [3,"Qual è la capitale della Papua Nuova Guinea?","Port Moresby","Honiara","Suva","Port Vila"],
+    [3,"Quale stretto collega il Mar Nero al Mar di Marmara?","Bosforo","Dardanelli","Stretto di Kerč","Stretto di Otranto"],
+    [2,"Quale deserto si estende tra la Mongolia e la Cina?","Gobi","Taklamakan","Thar","Karakum"],
+    [2,"Quale Paese ha più abitanti al mondo dal 2023?","India","Cina","Stati Uniti","Indonesia"],
+    [1,"In quale Paese si trova la città di Marrakech?","Marocco","Tunisia","Egitto","Algeria"],
+    [1,"Quale fiume attraversa Parigi?","Senna","Loira","Reno","Garonna"],
+    [1,"In quale Paese ci sono i fiordi più famosi?","Norvegia","Svezia","Finlandia","Danimarca"],
+    [1,"In quale città si trova la Sagrada Família?","Barcellona","Madrid","Siviglia","Valencia"],
+    [1,"Quale stretto separa la Sicilia dalla Calabria?","Stretto di Messina","Stretto di Gibilterra","Bocche di Bonifacio","Stretto di Otranto"],
+    [1,"Qual è la capitale della Norvegia?","Oslo","Stoccolma","Helsinki","Copenaghen"],
+    [1,"Qual è la capitale della Spagna?","Madrid","Barcellona","Siviglia","Valencia"],
+    [1,"Qual è la capitale della Germania?","Berlino","Monaco","Amburgo","Francoforte"],
+    [1,"Qual è la capitale della Grecia?","Atene","Salonicco","Patrasso","Corinto"],
+    [1,"Qual è la capitale del Portogallo?","Lisbona","Porto","Coimbra","Faro"],
+    [1,"Qual è la capitale dell'Egitto?","Il Cairo","Alessandria","Luxor","Assuan"],
+    [1,"Qual è la capitale del Giappone?","Tokyo","Osaka","Kyoto","Nagoya"],
+    [1,"Qual è la capitale dell'Argentina?","Buenos Aires","Córdoba","Rosario","Mendoza"],
+    [1,"Qual è la capitale dell'Austria?","Vienna","Salisburgo","Graz","Innsbruck"],
+    [1,"Qual è la capitale del Belgio?","Bruxelles","Anversa","Bruges","Liegi"],
+    [1,"Quale mare separa l'Italia dalla Croazia?","Adriatico","Tirreno","Ionio","Egeo"],
+    [1,"Qual è il continente più esteso?","Asia","Africa","America del Nord","Europa"],
+    [1,"Quale fiume attraversa Roma?","Tevere","Arno","Po","Adige"],
+    [1,"Qual è il capoluogo della Campania?","Napoli","Salerno","Caserta","Avellino"],
+    [1,"Qual è il capoluogo della Puglia?","Bari","Lecce","Taranto","Foggia"],
+    [1,"Qual è il capoluogo del Veneto?","Venezia","Verona","Padova","Treviso"],
+    [1,"Qual è il capoluogo del Piemonte?","Torino","Alessandria","Cuneo","Asti"],
+    [1,"Qual è il capoluogo della Liguria?","Genova","La Spezia","Savona","Imperia"],
+    [1,"Qual è il capoluogo dell'Emilia-Romagna?","Bologna","Modena","Parma","Ravenna"],
+    [1,"Quale vulcano sovrasta la città di Napoli?","Vesuvio","Etna","Stromboli","Vulcano"],
+    [1,"In quale città si trova la Torre Eiffel?","Parigi","Londra","Lione","Bruxelles"],
+    [1,"In quale città si trova la Statua della Libertà?","New York","Washington","Boston","Los Angeles"],
+    [1,"In quale paese si trova la Grande Muraglia?","Cina","Giappone","Vietnam","India"],
+    [1,"Qual è il capoluogo della Lombardia?","Milano","Bergamo","Brescia","Como"],
+    [1,"Qual è la capitale dell'Irlanda?","Dublino","Belfast","Cork","Galway"],
+    [1,"Qual è la capitale dell'Ungheria?","Budapest","Belgrado","Praga","Bratislava"],
+    [2,"Qual è la capitale della Croazia?","Zagabria","Spalato","Lubiana","Sarajevo"],
+    [1,"Qual è la capitale del Perù?","Lima","Cusco","Quito","Bogotà"],
+    [1,"Qual è la capitale del Cile?","Santiago","Valparaíso","Lima","Montevideo"],
+    [1,"Qual è la capitale del Messico?","Città del Messico","Guadalajara","Monterrey","Cancún"],
+    [1,"Qual è la capitale della Thailandia?","Bangkok","Phuket","Chiang Mai","Hanoi"],
+    [1,"Qual è la capitale della Corea del Sud?","Seul","Busan","Pyongyang","Incheon"],
+    [2,"Qual è la capitale dell'Etiopia?","Addis Abeba","Nairobi","Khartum","Asmara"],
+    [2,"Qual è la capitale della Scozia?","Edimburgo","Glasgow","Aberdeen","Dundee"],
+    [1,"Quale fiume attraversa Londra?","Tamigi","Tyne","Severn","Tweed"],
+    [2,"Quale fiume attraversa sia Vienna sia Budapest?","Danubio","Reno","Elba","Vistola"],
+    [1,"Quale fiume attraversa Il Cairo?","Nilo","Giordano","Tigri","Eufrate"],
+    [1,"Qual è la montagna più alta del mondo?","Everest","K2","Kangchenjunga","Lhotse"],
+    [1,"In quale paese si trova il Monte Fuji?","Giappone","Corea del Sud","Cina","Filippine"],
+    [2,"Quale stretto separa l'Asia dall'America del Nord?","Stretto di Bering","Stretto di Gibilterra","Stretto di Magellano","Stretto di Hormuz"],
+    [1,"Quale paese è soprannominato «Paese del Sol Levante»?","Giappone","Cina","Corea del Sud","Thailandia"],
+    [1,"In quale paese si trova il Taj Mahal?","India","Pakistan","Bangladesh","Nepal"],
+    [1,"In quale città si trova la Porta di Brandeburgo?","Berlino","Monaco","Dresda","Vienna"],
+    [1,"Qual è la capitale di Cuba?","L'Avana","Santiago di Cuba","Varadero","Kingston"],
+    [1,"Qual è la capitale dell'Islanda?","Reykjavík","Oslo","Tórshavn","Nuuk"],
+    [1,"Qual è la capitale dell'Iran?","Teheran","Isfahan","Shiraz","Baghdad"],
+    [2,"Qual è la capitale del Pakistan?","Islamabad","Karachi","Lahore","Dhaka"],
+    [2,"Di quale stato americano è capitale Sacramento?","California","Nevada","Oregon","Texas"],
+    [1,"Quale mare bagna la Turchia a nord?","Mar Nero","Mar Caspio","Mar Rosso","Mar Baltico"],
+    [2,"Qual è la capitale della Slovenia?","Lubiana","Maribor","Zagabria","Bratislava"],
+    [1,"Qual è la capitale del Venezuela?","Caracas","Maracaibo","Valencia","Bogotà"],
+    [3,"Qual è la capitale del Mali?","Bamako","Niamey","Dakar","Conakry"],
+    [3,"Qual è la capitale dello Zimbabwe?","Harare","Lusaka","Maputo","Windhoek"],
+    [3,"Qual è la capitale della Namibia?","Windhoek","Gaborone","Lusaka","Harare"],
+    [3,"Qual è la capitale dell'Uzbekistan?","Tashkent","Samarcanda","Bukhara","Almaty"],
+    [1,"Qual è la capitale del Nepal?","Kathmandu","Thimphu","Dhaka","Colombo"],
+    [2,"Qual è la capitale della Lituania?","Vilnius","Riga","Tallinn","Kaunas"],
+    [2,"Qual è la capitale dell'Albania?","Tirana","Durazzo","Scutari","Skopje"],
+    [2,"Qual è la capitale dell'Ecuador?","Quito","Guayaquil","Cuenca","Lima"],
+    [2,"Qual è la capitale dell'Uruguay?","Montevideo","Asunción","La Paz","Santiago"],
+    [3,"Qual è la montagna più alta dell'America del Sud?","Aconcagua","Chimborazo","Huascarán","Cotopaxi"],
+    [1,"Quale grande lago si trova tra Perù e Bolivia?","Titicaca","Maracaibo","Poopó","Nicaragua"],
+    [1,"Quale deserto si trova soprattutto in Cile?","Atacama","Kalahari","Gobi","Namib"],
+    [1,"Qual è il capoluogo della Valle d'Aosta?","Aosta","Courmayeur","Cogne","Saint-Vincent"],
+    [2,"Qual è la capitale della Slovacchia?","Bratislava","Košice","Brno","Lubiana"],
+    [3,"Qual è la capitale ufficiale della Costa d'Avorio?","Yamoussoukro","Abidjan","Bouaké","Korhogo"],
+    [3,"Qual è la capitale ufficiale della Tanzania?","Dodoma","Dar es Salaam","Zanzibar","Arusha"],
+    [3,"Quale Paese ha il maggior numero di fusi orari, contando i territori d'oltremare?","Francia","Russia","Stati Uniti","Cina"],
+    [3,"Qual è il Paese più piccolo dell'Africa per superficie?","Seychelles","Lesotho","Eswatini","Gibuti"],
+    [3,"Quale di questi Paesi ha un drago sulla bandiera nazionale?","Bhutan","Cina","Giappone","Vietnam"],
+    [3,"Sulla bandiera di quale Paese compare un fucile AK-47?","Mozambico","Angola","Kenya","Zimbabwe"],
+    [3,"Da una parola che significa «villaggio» deriva il nome di quale Paese?","Canada","Brasile","Australia","Messico"],
+    [3,"Quale montagna è la più alta del mondo se misurata dalla base alla cima?","Mauna Kea","Everest","K2","Kilimangiaro"],
+    [3,"Quale vetta è il punto della Terra più lontano dal centro del pianeta?","Chimborazo","Everest","Aconcagua","Mauna Kea"],
+    [3,"Qual è il lago più profondo d'Italia?","Lago di Como","Lago di Garda","Lago Maggiore","Lago d'Iseo"],
+    [3,"Qual è il lago più grande interamente in Europa?","Ladoga","Onega","Vänern","Balaton"],
+    [3,"Qual è il deserto più grande del mondo in assoluto?","Antartide","Sahara","Gobi","Deserto arabico"],
+    [2,"Quale stato americano ha la costa più lunga di tutti?","Alaska","Florida","California","Hawaii"],
+    [3,"Quale regione italiana ha la costa più lunga?","Sardegna","Sicilia","Puglia","Calabria"],
+    [2,"Qual è la città più popolosa della Svizzera?","Zurigo","Berna","Ginevra","Basilea"],
+    [2,"Qual è la città più popolosa del Canada?","Toronto","Ottawa","Montréal","Vancouver"],
+    [2,"In quale Paese si trova Cabo da Roca, il punto più a ovest dell'Europa continentale?","Portogallo","Spagna","Irlanda","Francia"],
+    [3,"Quale mare del mondo è delimitato solo da correnti oceaniche e non da coste?","Mar dei Sargassi","Mar Baltico","Mar Rosso","Mar dei Caraibi"],
+    [2,"Quale Paese africano ha più abitanti di tutti?","Nigeria","Etiopia","Egitto","Sudafrica"],
+    [3,"Quanti Paesi attraversa il Danubio?","10","6","8","13"],
+    [2,"Quale grande isola è divisa tra Indonesia, Malesia e Brunei?","Borneo","Sumatra","Nuova Guinea","Sulawesi"],
+    [3,"Qual è lo stato americano più piccolo per superficie?","Rhode Island","Delaware","Connecticut","Hawaii"],
+    [3,"Qual è il lago più grande del mondo per superficie?","Mar Caspio","Lago Superiore","Lago Vittoria","Lago Bajkal"],
+    [2,"Quale continente ha il maggior numero di Stati sovrani?","Africa","Asia","Europa","America"],
+    [2,"Qual è la città più popolosa della Nuova Zelanda?","Auckland","Wellington","Christchurch","Hamilton"],
+    [2,"Il lago di Garda bagna Lombardia, Veneto e quale altra regione?","Trentino-Alto Adige","Piemonte","Emilia-Romagna","Friuli-Venezia Giulia"],
+    [2,"In quale Paese si trova il Kilimangiaro?","Tanzania","Kenya","Uganda","Etiopia"],
+    [2,"Qual è la città più popolosa del Brasile?","San Paolo","Rio de Janeiro","Brasilia","Salvador"]
+  ],
+  cinema: [
+    [1,"Chi interpreta Tony Stark/Iron Man nei film Marvel?","Robert Downey Jr.","Chris Evans","Chris Hemsworth","Mark Ruffalo"],
+    [1,"In «Matrix», di che colore è la pillola che Neo prende per scoprire la verità?","Rossa","Blu","Verde","Nera"],
+    [1,"Chi ha creato e interpretato il ragionier Ugo Fantozzi?","Paolo Villaggio","Renato Pozzetto","Lino Banfi","Diego Abatantuono"],
+    [1,"Che auto è la macchina del tempo in «Ritorno al futuro»?","DeLorean","Ford Mustang","Chevrolet Camaro","Chevrolet Corvette"],
+    [2,"In che anno uscì al cinema il primo «Guerre stellari»?","1977","1980","1983","1975"],
+    [1,"Chi ha diretto «La vita è bella»?","Roberto Benigni","Nanni Moretti","Carlo Verdone","Massimo Troisi"],
+    [2,"Quale film italiano vinse l'Oscar come miglior film straniero nel 2014?","La grande bellezza","La vita è bella","Gomorra","Youth"],
+    [2,"Chi ha diretto «Nuovo Cinema Paradiso»?","Giuseppe Tornatore","Gabriele Salvatores","Paolo Sorrentino","Marco Bellocchio"],
+    [1,"Chi ha diretto «Pulp Fiction»?","Quentin Tarantino","Guy Ritchie","Robert Rodriguez","Martin Scorsese"],
+    [2,"Chi interpreta il protagonista nel film «Joker» del 2019?","Joaquin Phoenix","Heath Ledger","Jack Nicholson","Jared Leto"],
+    [2,"Chi vinse l'Oscar come miglior attore per «Il gladiatore»?","Russell Crowe","Joaquin Phoenix","Tom Hanks","Ed Harris"],
+    [1,"In quale film Schwarzenegger dice «Hasta la vista, baby»?","Terminator 2","Rambo","Die Hard","Predator"],
+    [3,"Chi compose la colonna sonora de «Il Padrino»?","Nino Rota","Ennio Morricone","Riz Ortolani","Carlo Rustichelli"],
+    [2,"Chi ha diretto «La dolce vita»?","Federico Fellini","Luchino Visconti","Michelangelo Antonioni","Pier Paolo Pasolini"],
+    [2,"Chi fu il primo attore a interpretare James Bond al cinema?","Sean Connery","Roger Moore","George Lazenby","Timothy Dalton"],
+    [2,"Quale attrice interpreta la Sposa in «Kill Bill»?","Uma Thurman","Daryl Hannah","Lucy Liu","Vivica Fox"],
+    [2,"Chi ha diretto la trilogia cinematografica de «Il Signore degli Anelli»?","Peter Jackson","Tim Burton","Sam Raimi","George Lucas"],
+    [1,"Quale film coreano ha vinto l'Oscar come miglior film nel 2020?","Parasite","Burning","Oldboy","Train to Busan"],
+    [1,"Chi interpreta Miranda Priestly ne «Il diavolo veste Prada»?","Meryl Streep","Anne Hathaway","Emily Blunt","Julianne Moore"],
+    [2,"Quale film uscito nel 1994 vinse l'Oscar come miglior film, battendo «Pulp Fiction»?","Forrest Gump","Le ali della libertà","Quiz Show","Il re leone"],
+    [2,"Chi interpreta Rick Deckard in «Blade Runner» (1982)?","Harrison Ford","Rutger Hauer","Sean Young","Daryl Hannah"],
+    [1,"Quale film di Kubrick è ambientato nell'Overlook Hotel?","Shining","2001: Odissea nello spazio","Full Metal Jacket","Arancia meccanica"],
+    [2,"Chi ha diretto «Ladri di biciclette»?","Vittorio De Sica","Roberto Rossellini","Luchino Visconti","Pietro Germi"],
+    [2,"Quale attore interpreta «il Buono» in «Il buono, il brutto, il cattivo»?","Clint Eastwood","Lee Van Cleef","Eli Wallach","Charles Bronson"],
+    [3,"Quale attore ha vinto tre Oscar come migliore attore protagonista?","Daniel Day-Lewis","Tom Hanks","Marlon Brando","Dustin Hoffman"],
+    [3,"Chi interpretò Don Camillo nei film degli anni Cinquanta?","Fernandel","Gino Cervi","Totò","Aldo Fabrizi"],
+    [2,"Chi diresse «Il Gattopardo» (1963)?","Luchino Visconti","Federico Fellini","Michelangelo Antonioni","Pier Paolo Pasolini"],
+    [3,"Chi compose la musica de «Il postino», premiata con l'Oscar?","Luis Bacalov","Ennio Morricone","Nicola Piovani","Armando Trovajoli"],
+    [2,"Qual è l'ultima parola pronunciata da Kane in «Quarto potere»?","Rosebud","Xanadu","Rosewood","Redwood"],
+    [2,"Quale film di Nanni Moretti vinse la Palma d'oro a Cannes?","La stanza del figlio","Caro diario","Habemus Papam","Aprile"],
+    [3,"Chi vinse l'Oscar come regista per «Il silenzio degli innocenti»?","Jonathan Demme","Ridley Scott","Steven Spielberg","Martin Scorsese"],
+    [2,"Chi diresse «Roma città aperta» (1945)?","Roberto Rossellini","Pier Paolo Pasolini","Federico Fellini","Luchino Visconti"],
+    [1,"Chi interpreta Jack in «Titanic»?","Leonardo DiCaprio","Brad Pitt","Matt Damon","Christian Bale"],
+    [1,"Chi è il padre di Luke Skywalker?","Darth Vader","Obi-Wan Kenobi","Yoda","Han Solo"],
+    [1,"Chi ha diretto «Jurassic Park»?","Steven Spielberg","James Cameron","George Lucas","Robert Zemeckis"],
+    [1,"Come si chiama la scuola di magia di Harry Potter?","Hogwarts","Beauxbatons","Durmstrang","Ilvermorny"],
+    [1,"Chi interpreta Forrest Gump?","Tom Hanks","Tom Cruise","Kevin Costner","Bill Murray"],
+    [1,"Chi interpreta Neo in «Matrix»?","Keanu Reeves","Brad Pitt","Johnny Depp","Will Smith"],
+    [1,"Chi interpreta Vivian in «Pretty Woman»?","Julia Roberts","Meg Ryan","Sandra Bullock","Demi Moore"],
+    [1,"Chi interpreta Rose in «Titanic»?","Kate Winslet","Cate Blanchett","Naomi Watts","Emma Stone"],
+    [1,"Quale frase dice Terminator nei film?","Tornerò","Sono qui","Tutto a posto","Mi ricordo"],
+    [1,"Quale personaggio dice «Il mio tesssoro»?","Gollum","Gandalf","Frodo","Sauron"],
+    [1,"Chi è l'attore che interpreta Indiana Jones?","Harrison Ford","Tom Selleck","Kurt Russell","Mel Gibson"],
+    [1,"Chi interpreta Hermione nei film di Harry Potter?","Emma Watson","Emma Stone","Keira Knightley","Natalie Portman"],
+    [1,"Chi interpreta Harry Potter nei film?","Daniel Radcliffe","Rupert Grint","Tom Felton","Elijah Wood"],
+    [1,"Chi è il comico inglese che interpreta Mr. Bean?","Rowan Atkinson","Hugh Laurie","Ricky Gervais","John Cleese"],
+    [2,"Chi diresse «E.T. l'extra-terrestre»?","Steven Spielberg","George Lucas","Robert Zemeckis","Joe Dante"],
+    [1,"In quale film il protagonista dice «Sono il re del mondo!»?","Titanic","Avatar","Il gladiatore","Braveheart"],
+    [1,"Chi sono Stanlio e Ollio?","Una coppia comica","Due detective","Due cowboy","Due pirati"],
+    [1,"Quale comico ha interpretato «Quo vado?»?","Checco Zalone","Alessandro Siani","Aldo Baglio","Biagio Izzo"],
+    [1,"Chi è l'attore protagonista di «Rocky»?","Sylvester Stallone","Arnold Schwarzenegger","Jean-Claude Van Damme","Bruce Willis"],
+    [1,"Quale supereroe ha come nome segreto Bruce Wayne?","Batman","Superman","Flash","Daredevil"],
+    [1,"Chi diresse «Inception»?","Christopher Nolan","Denis Villeneuve","David Fincher","Darren Aronofsky"],
+    [2,"Chi diresse «Il Padrino»?","Francis Ford Coppola","Martin Scorsese","Brian De Palma","Sergio Leone"],
+    [1,"Chi diresse «Psycho» e «Gli uccelli»?","Alfred Hitchcock","Orson Welles","Billy Wilder","John Ford"],
+    [2,"Chi diresse «Arancia meccanica»?","Stanley Kubrick","Martin Scorsese","Ridley Scott","David Lynch"],
+    [2,"Chi diresse «Taxi Driver»?","Martin Scorsese","Brian De Palma","Sidney Lumet","Francis Ford Coppola"],
+    [1,"Chi diresse «Edward mani di forbice»?","Tim Burton","Terry Gilliam","Wes Anderson","Sam Raimi"],
+    [1,"Chi diresse «Lo squalo»?","Steven Spielberg","Brian De Palma","John Carpenter","Wes Craven"],
+    [2,"Chi diresse «Gomorra», il film del 2008?","Matteo Garrone","Paolo Sorrentino","Marco Bellocchio","Nanni Moretti"],
+    [2,"Chi diresse il film «Barbie» del 2023?","Greta Gerwig","Sofia Coppola","Kathryn Bigelow","Jane Campion"],
+    [1,"Chi diresse il film «Oppenheimer»?","Christopher Nolan","Denis Villeneuve","Ridley Scott","Martin Scorsese"],
+    [1,"Quale attore è il protagonista di «Il Marchese del Grillo»?","Alberto Sordi","Vittorio Gassman","Ugo Tognazzi","Nino Manfredi"],
+    [1,"Chi interpretò Vito Corleone ne «Il Padrino» (1972)?","Marlon Brando","Al Pacino","Robert Duvall","James Caan"],
+    [1,"Chi interpreta Hannibal Lecter nel «Silenzio degli innocenti»?","Anthony Hopkins","Anthony Perkins","Jack Nicholson","Gary Oldman"],
+    [1,"Chi interpreta Jack Torrance in «Shining»?","Jack Nicholson","Robert De Niro","Al Pacino","Dustin Hoffman"],
+    [2,"Chi interpreta Rick in «Casablanca»?","Humphrey Bogart","Cary Grant","Gary Cooper","Spencer Tracy"],
+    [2,"Chi interpreta Holly Golightly in «Colazione da Tiffany»?","Audrey Hepburn","Marilyn Monroe","Grace Kelly","Natalie Wood"],
+    [1,"Chi interpretò il Joker ne «Il cavaliere oscuro» (2008)?","Heath Ledger","Joaquin Phoenix","Jared Leto","Jack Nicholson"],
+    [1,"In quale film si dice «Nessuno mette Baby in un angolo»?","Dirty Dancing","Footloose","Flashdance","Grease"],
+    [2,"In quale film si dice «Francamente me ne infischio»?","Via col vento","Casablanca","Il mago di Oz","Rebecca"],
+    [1,"Quale pianeta fa da sfondo al film «Avatar»?","Pandora","Marte","Tatooine","Krypton"],
+    [1,"Quale film vinse 11 Oscar nel 1998?","Titanic","Il paziente inglese","Braveheart","Forrest Gump"],
+    [2,"Chi compose la musica di «Star Wars» e «Jurassic Park»?","John Williams","Hans Zimmer","Ennio Morricone","Howard Shore"],
+    [3,"Chi compose la partitura orchestrale de «Il re leone» (1994)?","Hans Zimmer","John Williams","Alan Menken","Danny Elfman"],
+    [2,"Di che colore sono le scarpette di Dorothy nel «Mago di Oz» del 1939?","Rosse","Argentate","Dorate","Blu"],
+    [2,"Quale film ricevette per errore l'annuncio di miglior film agli Oscar 2017?","La La Land","Moonlight","Manchester by the Sea","Hacksaw Ridge"],
+    [2,"Chi interpreta Jep Gambardella ne «La grande bellezza»?","Toni Servillo","Fabrizio Bentivoglio","Elio Germano","Pierfrancesco Favino"],
+    [2,"Quale film di Salvatores vinse l'Oscar come miglior film straniero?","Mediterraneo","Marrakech Express","Io non ho paura","Turné"],
+    [3,"Chi diresse «Il postino» con Massimo Troisi?","Michael Radford","Giuseppe Tornatore","Gabriele Muccino","Ettore Scola"],
+    [2,"Chi diresse «Fight Club»?","David Fincher","Darren Aronofsky","Danny Boyle","Guy Ritchie"],
+    [3,"Chi interpreta Alex in «Arancia meccanica»?","Malcolm McDowell","Terence Stamp","Ralph Fiennes","Tim Roth"],
+    [3,"Chi ha dato la voce originale a Shrek?","Mike Myers","Eddie Murphy","Jim Carrey","Ben Stiller"],
+    [3,"Chi cantò «Eye of the Tiger» per «Rocky III»?","Survivor","Journey","Boston","Foreigner"],
+    [2,"Chi vinse l'Oscar alla miglior colonna sonora per «The Hateful Eight»?","Ennio Morricone","Hans Zimmer","John Williams","Howard Shore"],
+    [3,"Quale regista ha diretto «Lawrence d'Arabia»?","David Lean","Billy Wilder","William Wyler","John Huston"],
+    [3,"Quale attore interpreta Amadeus in «Amadeus» di Forman?","Tom Hulce","F. Murray Abraham","Jeff Bridges","Tim Curry"],
+    [2,"Quale film del 1941 è considerato il capolavoro di Orson Welles?","Quarto potere","L'infernale Quinlan","Il terzo uomo","Il processo"],
+    [3,"Chi diresse «Il sorpasso» con Vittorio Gassman?","Dino Risi","Mario Monicelli","Luigi Comencini","Ettore Scola"],
+    [2,"Che cosa fu usato come sangue nella scena della doccia di «Psycho»?","Sciroppo di cioccolato","Sugo di pomodoro","Marmellata di lamponi","Vino rosso allungato"],
+    [2,"Per quale film Martin Scorsese ha vinto il suo unico Oscar come regista?","The Departed","Taxi Driver","Quei bravi ragazzi","Gangs of New York"],
+    [2,"Per quale film Stanley Kubrick vinse il suo unico Oscar, quello per gli effetti speciali?","2001: Odissea nello spazio","Arancia meccanica","Shining","Full Metal Jacket"],
+    [3,"Come fu soprannominato lo squalo meccanico usato sul set de «Lo squalo»?","Bruce","Larry","Charlie","Jaws Jr."],
+    [3,"Da quante note alternate è fatto il celebre tema musicale de «Lo squalo»?","Due","Tre","Quattro","Cinque"],
+    [3,"Quale film di Kurosawa fu rifatto, senza permesso, in «Per un pugno di dollari»?","La sfida del samurai","I sette samurai","Rashomon","Ran"],
+    [2,"Qual è il vero cognome di Terence Hill, nato Mario?","Girotti","Pedersoli","Zampa","Morelli"],
+    [3,"Quanti Oscar come migliore attrice ha vinto Katharine Hepburn?","4","2","3","5"],
+    [2,"Quale tragedia di Shakespeare ha ispirato la storia de «Il re leone»?","Amleto","Macbeth","Otello","Romeo e Giulietta"],
+    [2,"Da quale scrittore è tratto il romanzo alla base di «Blade Runner»?","Philip K. Dick","Isaac Asimov","Arthur C. Clarke","Ray Bradbury"],
+    [2,"Chi scrisse il romanzo da cui è tratto «Il Padrino»?","Mario Puzo","Truman Capote","Gay Talese","Norman Mailer"],
+    [3,"Chi fu la prima persona afroamericana a vincere un Oscar, per «Via col vento»?","Hattie McDaniel","Sidney Poitier","Dorothy Dandridge","Lena Horne"],
+    [2,"Chi fu la prima voce di Topolino nei cartoni animati?","Walt Disney","Mel Blanc","Clarence Nash","Pinto Colvig"],
+    [3,"Quale film di Hitchcock del 1948 sembra girato in un unico piano sequenza?","Nodo alla gola","La finestra sul cortile","La donna che visse due volte","Il delitto perfetto"],
+    [2,"Chi doppiò Ollio, il compagno di Stanlio, nei vecchi film in italiano?","Alberto Sordi","Paolo Villaggio","Ugo Tognazzi","Nino Manfredi"],
+    [2,"In «Ricomincio da tre» di Troisi, in quale città va a vivere Gaetano?","Firenze","Torino","Milano","Bologna"],
+    [2,"Per quanti anni fu girato «Boyhood», con gli stessi attori che crescono?","12","7","9","15"],
+    [2,"Chi compose la colonna sonora premiata con l'Oscar di «Momenti di gloria»?","Vangelis","Jean-Michel Jarre","Giorgio Moroder","Mike Oldfield"],
+    [2,"Il tema di «Il buono, il brutto, il cattivo» imita il verso di quale animale?","Coyote","Avvoltoio","Gufo","Cavallo"],
+    [2,"Nel «Mago di Oz» del 1939, di che tono sono le scene ambientate in Kansas?","Seppia","Azzurro","Verde","Rosso mattone"],
+    [2,"Quale attrice, scartata per «My Fair Lady», interpretò poi Mary Poppins?","Julie Andrews","Audrey Hepburn","Judy Garland","Shirley MacLaine"],
+    [2,"Chi interpreta il principe di Salina nel «Gattopardo» di Visconti?","Burt Lancaster","Marcello Mastroianni","Gian Maria Volonté","Vittorio Gassman"],
+    [3,"Quale doppiatore italiano ha prestato la voce a De Niro, Pacino e Stallone?","Ferruccio Amendola","Luca Ward","Francesco Pannofino","Pino Insegno"],
+    [2,"Prima di fare l'attore, Bud Spencer fu campione italiano di quale sport?","Nuoto","Pugilato","Lotta libera","Atletica leggera"],
+    [2,"Quale attore interpreta il conte Dracula nel film classico del 1931?","Bela Lugosi","Boris Karloff","Vincent Price","Lon Chaney"],
+    [3,"Quanti Oscar come miglior film straniero ha vinto Federico Fellini?","4","1","2","3"],
+    [3,"Quale regista firma sia «Il mago di Oz» sia «Via col vento», entrambi del 1939?","Victor Fleming","Michael Curtiz","John Ford","Frank Capra"],
+    [3,"Chi diresse «La parola ai giurati» (1957), girato quasi tutto in una stanza?","Sidney Lumet","Elia Kazan","Billy Wilder","Otto Preminger"],
+    [1,"Come si chiama il droide dorato di «Star Wars» che parla moltissime lingue?","C-3PO","R2-D2","BB-8","K-2SO"],
+    [1,"Come si chiama il pugile sovietico che affronta Rocky in «Rocky IV»?","Ivan Drago","Clubber Lang","Apollo Creed","Tommy Gunn"],
+    [1,"Di quale animale ha una paura tremenda Indiana Jones?","Dei serpenti","Dei ragni","Dei topi","Degli scorpioni"],
+    [1,"Come si chiama il mago oscuro che è il grande nemico di Harry Potter?","Voldemort","Grindelwald","Saruman","Sauron"],
+    [1,"In «Jurassic Park», da che cosa viene ricavato il DNA dei dinosauri?","Da zanzare nell'ambra","Da uova fossili","Da ossa nel ghiaccio","Da piume conservate"],
+    [1,"Chi interpreta Michael Corleone ne «Il Padrino»?","Al Pacino","Robert De Niro","James Caan","Robert Duvall"],
+    [1,"Su quale grattacielo di New York sale King Kong nel film del 1933?","Empire State Building","Chrysler Building","Woolworth Building","Flatiron Building"],
+    [1,"Come si chiama la nave spaziale di Han Solo e Chewbacca?","Millennium Falcon","Enterprise","Serenity","Galactica"],
+    [1,"Chi ha creato il personaggio di James Bond?","Ian Fleming","John le Carré","Graham Greene","Frederick Forsyth"],
+    [1,"In quale Paese fu girata la trilogia de «Il Signore degli Anelli»?","Nuova Zelanda","Irlanda","Scozia","Canada"],
+    [1,"Come si chiama il pagliaccio spaventoso del film «It», tratto da Stephen King?","Pennywise","Chucky","Freddy Krueger","Jigsaw"],
+    [1,"Come si chiama la nave pirata di Jack Sparrow?","Perla Nera","Olandese Volante","Fenice","Corsaro Rosso"],
+    [1,"Chi interpreta Katniss Everdeen in «Hunger Games»?","Jennifer Lawrence","Emma Stone","Kristen Stewart","Shailene Woodley"],
+    [2,"Chi interpreta Batman nel film di Tim Burton del 1989?","Michael Keaton","Val Kilmer","George Clooney","Christian Bale"],
+    [2,"In quale città americana è ambientato «Rocky»?","Filadelfia","New York","Boston","Chicago"],
+    [3,"Chi indossava la tuta di Darth Vader sul set dei primi «Star Wars»?","David Prowse","Peter Mayhew","Kenny Baker","Anthony Daniels"],
+    [3,"Per quale film Will Smith rifiutò il ruolo di Neo in «Matrix»?","Wild Wild West","Men in Black II","Ali","Hitch"],
+    [3,"Come si chiama la nave di Morpheus in «Matrix»?","Nabucodonosor","Hammer","Logos","Osiris"],
+    [3,"Chi interpretava Silente nei primi due film di Harry Potter?","Richard Harris","Michael Gambon","Ian McKellen","Christopher Lee"],
+    [3,"Come si chiama il gatto di Hermione in Harry Potter?","Grattastinchi","Crosta","Fierobecco","Edvige"],
+    [3,"Da che cosa prende il nome Indiana Jones?","Dal cane di George Lucas","Da un cavallo di Spielberg","Da una tribù indiana","Da un esploratore vero"],
+    [3,"Qual è il vero nome di battesimo di Indiana Jones?","Henry","Harrison","Jonas","Walter"],
+    [3,"Chi canta la sigla del film di James Bond «Goldfinger»?","Shirley Bassey","Tom Jones","Nancy Sinatra","Lulu"],
+    [2,"Come si chiama il capo dell'organizzazione criminale SPECTRE, nemico di Bond?","Blofeld","Auric Goldfinger","Dr. No","Le Chiffre"],
+    [3,"Qual è il numero della stanza maledetta nel film «Shining» di Kubrick?","237","247","327","273"],
+    [2,"Quale attrice interpreta Wendy in «Shining»?","Shelley Duvall","Sissy Spacek","Jamie Lee Curtis","Sigourney Weaver"],
+    [3,"Come si chiama l'astronave del film «Alien» del 1979?","Nostromo","Sulaco","Prometheus","Covenant"],
+    [2,"Chi diresse «Alien» (1979)?","Ridley Scott","James Cameron","David Fincher","Jean-Pierre Jeunet"],
+    [3,"Come si chiama la spada di Aragorn nei film?","Andúril","Glamdring","Orcrist","Pungolo"],
+    [3,"Quanti Oscar vinse «Il ritorno del re» nel 2004?","11","7","9","13"],
+    [3,"Su quale isola si trova il parco del primo «Jurassic Park»?","Isla Nublar","Isla Sorna","Isla Muerta","Isla Perduta"],
+    [3,"Quale colonnello ama «l'odore del napalm al mattino» in «Apocalypse Now»?","Kilgore","Willard","Chef","Lance"],
+    [2,"Chi interpretava Willy Wonka nel film del 1971?","Gene Wilder","Dustin Hoffman","Peter Sellers","Jack Lemmon"],
+    [1,"Chi interpreta Superman nel film del 1978?","Christopher Reeve","George Reeves","Brandon Routh","Dean Cain"],
+    [2,"Chi interpreta il Mostro nel «Frankenstein» del 1931?","Boris Karloff","Vincent Price","Peter Lorre","Orson Welles"],
+    [3,"Quale attrice urla tra le mani di King Kong nel film del 1933?","Fay Wray","Jean Harlow","Mae West","Ginger Rogers"],
+    [2,"Con chi gioca a scacchi il cavaliere ne «Il settimo sigillo» di Bergman?","Con la Morte","Con il Diavolo","Con un re","Con il suo scudiero"],
+    [2,"Con quale mezzo girano per Roma Joe e Ann in «Vacanze romane»?","Vespa","Lambretta","Fiat 500","Moto Guzzi"],
+    [1,"In quale città francese si tiene il festival del cinema che assegna la Palma d'oro?","Cannes","Nizza","Marsiglia","Lione"],
+    [1,"In quale città italiana si assegna il Leone d'oro per il miglior film?","Venezia","Roma","Milano","Torino"],
+    [1,"In quale città si tiene il festival del cinema che assegna l'Orso d'oro?","Berlino","Vienna","Monaco","Amburgo"],
+    [1,"Come si chiama chi gira al posto dell'attore le scene più rischiose?","Stuntman","Comparsa","Sceneggiatore","Scenografo"],
+    [1,"Come si chiama chi presta la voce italiana a un attore straniero?","Doppiatore","Sceneggiatore","Montatore","Fonico"],
+    [1,"In quale città americana si trova il quartiere di Hollywood?","Los Angeles","New York","San Francisco","Las Vegas"],
+    [1,"Come si chiama un film che racconta che cosa è successo prima di un film già uscito?","Prequel","Sequel","Remake","Spin-off"],
+    [3,"Su quale via di Roma sorgono gli studi di Cinecittà?","Via Tuscolana","Via Appia Nuova","Via Casilina","Via Prenestina"],
+    [3,"Quale film italiano fu il primo film straniero a ricevere un Oscar, nel 1947?","Sciuscià","Ladri di biciclette","Roma città aperta","Paisà"],
+    [3,"Chi fu la prima donna candidata all'Oscar come miglior regista?","Lina Wertmüller","Liliana Cavani","Jane Campion","Sofia Coppola"],
+    [3,"Quale regista ideò «Amici miei» ma morì prima di poterlo girare?","Pietro Germi","Dino Risi","Ettore Scola","Luigi Comencini"],
+    [3,"In quale paese siciliano fu girato «La terra trema» di Visconti?","Aci Trezza","Cefalù","Taormina","Mazara del Vallo"],
+    [3,"Quale attore francese interpreta Alfredo in «Nuovo Cinema Paradiso»?","Philippe Noiret","Jean Gabin","Alain Delon","Yves Montand"],
+    [2,"Da quale film nasce la parola «paparazzo»?","La dolce vita","8½","La strada","Amarcord"],
+    [3,"Come si chiamava il trio comico di Massimo Troisi, Lello Arena ed Enzo Decaro?","La Smorfia","I Trettré","I Gatti di Vicolo Miracoli","Il Quartetto Cetra"],
+    [2,"Con quale film debuttò alla regia Carlo Verdone nel 1980?","Un sacco bello","Borotalco","Troppo forte","Bianco, rosso e Verdone"],
+    [1,"Completa il titolo del film con la celebre lettera dettata: «Totò, Peppino e…»","la malafemmina","i fuorilegge","la dolce vita","le fanatiche"],
+    [2,"Quale film chiude la «trilogia del tempo» di Leone, dopo «C'era una volta il West» e «Giù la testa»?","C'era una volta in America","Il mio nome è Nessuno","Il colosso di Rodi","Per un pugno di dollari"],
+    [2,"Quale attore da sempre «buono» interpreta il cattivo Frank in «C'era una volta il West»?","Henry Fonda","James Stewart","Gregory Peck","John Wayne"],
+    [3,"Chi diresse il primo film su Fantozzi, uscito nel 1975?","Luciano Salce","Mario Monicelli","Dino Risi","Neri Parenti"],
+    [3,"Che cosa mangiano i ladri trovandolo in cucina ne «I soliti ignoti»?","Pasta e ceci","Pasta e fagioli","Minestrone","Pasta e patate"],
+    [3,"Per quale film Anna Magnani vinse l'Oscar come migliore attrice?","La rosa tatuata","Mamma Roma","Bellissima","Roma città aperta"],
+    [3,"Quanti Oscar vinse «L'ultimo imperatore» di Bertolucci, tutti quelli per cui era candidato?","9","7","11","5"],
+    [2,"In quale Paese africano nacque l'attrice Claudia Cardinale?","Tunisia","Egitto","Libia","Marocco"],
+    [3,"Da quale città viene il cavaliere Brancaleone, interpretato da Gassman?","Norcia","Spoleto","Assisi","Gubbio"],
+    [3,"Chi compose le musiche per archi di «Psycho» di Hitchcock?","Bernard Herrmann","Max Steiner","John Barry","Ennio Morricone"],
+    [3,"Chi compose «Moon River», la canzone di «Colazione da Tiffany»?","Henry Mancini","Burt Bacharach","Nino Rota","John Barry"],
+    [3,"Come chiamava Hitchcock l'oggetto che muove la trama ma al pubblico interessa poco?","MacGuffin","Cliffhanger","Flashback","Plot twist"],
+    [3,"Come si chiama il celebre urlo, riusato in tanti film, anche in «Star Wars»?","Urlo di Wilhelm","Urlo di Tarzan","Urlo di Chewbacca","Urlo di Psycho"],
+    [3,"Quale film del 1941 con Humphrey Bogart ruota intorno a una preziosa statuetta?","Il mistero del falco","Casablanca","Il grande sonno","La regina d'Africa"],
+    [2,"Come si chiamano i premi ironici che ogni anno «premiano» i peggiori film?","Razzie Awards","Saturn Awards","Peabody Awards","Critics' Choice"],
+    [2,"Che scritta portava in origine, nel 1923, l'insegna sulla collina di Hollywood?","Hollywoodland","Hollywood Hills","Cinemaland","Filmcity"],
+    [3,"Qual era il vero cognome di John Wayne?","Morrison","Dawson","Winters","Duke"],
+    [3,"Qual era il vero nome di Cary Grant?","Archibald Leach","Bernard Schwartz","Issur Danielovitch","Alexander Hill"],
+    [3,"Che parola leggi se sposti di una lettera avanti ogni lettera di HAL, il computer di «2001»?","IBM","CIA","NSA","MIT"],
+    [2,"Quale località sciistica fa da sfondo a «Vacanze di Natale», il film dei Vanzina del 1983?","Cortina d'Ampezzo","Courmayeur","Madonna di Campiglio","Sestriere"],
+    [3,"Chi diresse «Quando la moglie è in vacanza», con Marilyn Monroe?","Billy Wilder","Howard Hawks","George Cukor","Frank Capra"],
+    [1,"Chi interpreta Ellen Ripley nel film «Alien» del 1979?","Sigourney Weaver","Jodie Foster","Linda Hamilton","Jamie Lee Curtis"],
+    [3,"«Il colore dei soldi» di Scorsese è il seguito di quale film con Paul Newman?","Lo spaccone","La stangata","Il verdetto","Butch Cassidy"],
+    [3,"Da quale opera di Stephen King è tratto il film «Stand by Me»?","Il corpo","Il miglio verde","L'ombra dello scorpione","Misery"],
+    [3,"Quale scrittore argentino scrisse il racconto che ispirò «Blow-Up» di Antonioni?","Julio Cortázar","Jorge Luis Borges","Ernesto Sabato","Adolfo Bioy Casares"],
+    [2,"In quale città si trova la scalinata della celebre scena della «Corazzata Potëmkin»?","Odessa","Kiev","San Pietroburgo","Mosca"],
+    [2,"Quale cocktail beve spesso il Drugo ne «Il grande Lebowski»?","White Russian","Negroni","Cosmopolitan","Moscow Mule"],
+    [3,"Qual è il vero cognome di Woody Allen?","Konigsberg","Rosenberg","Goldstein","Feldman"],
+    [3,"Quanti ruoli interpreta Peter Sellers ne «Il dottor Stranamore» di Kubrick?","3","2","4","5"],
+    [2,"In quale città si svolge la celebre scena sulla ruota panoramica de «Il terzo uomo»?","Vienna","Berlino","Budapest","Praga"],
+    [3,"In quale film Hitchcock «appare» solo nella foto di una finta pubblicità sul giornale?","Prigionieri dell'oceano","La finestra sul cortile","Intrigo internazionale","Psyco"]
+  ],
+  serietv: [
+    [1,"Chi ha interpretato Don Matteo nelle prime stagioni della serie TV omonima?","Terence Hill","Bud Spencer","Nino Manfredi","Gigi Proietti"],
+    [1,"In quale serie TV Walter White diventa un produttore di metanfetamina?","Breaking Bad","Dexter","Narcos","Ozark"],
+    [1,"Quale attore interpreta il commissario Montalbano in TV?","Luca Zingaretti","Michele Placido","Raoul Bova","Claudio Santamaria"],
+    [1,"Quale talent show di Maria De Filippi unisce canto e ballo?","Amici","X Factor","The Voice","Ballando con le Stelle"],
+    [2,"Chi condusse la prima edizione italiana di «Chi vuol essere milionario?», nel 2000?","Gerry Scotti","Paolo Bonolis","Carlo Conti","Fabrizio Frizzi"],
+    [2,"Nella serie spagnola «La casa di carta», quale maschera indossano i ladri?","Salvador Dalí","Pablo Picasso","Joan Miró","Francisco Goya"],
+    [2,"Qual è la casata di Daenerys ne «Il trono di spade»?","Targaryen","Baratheon","Tyrell","Martell"],
+    [2,"Come si chiama il bar frequentato dai protagonisti di «Friends»?","Central Perk","Cheers","Moe's","MacLaren's"],
+    [2,"Da quali libri è tratta la serie TV «L'amica geniale»?","Quelli di Elena Ferrante","Quelli di Roberto Saviano","Quelli di Andrea Camilleri","Quelli di Alessandro Baricco"],
+    [1,"Quale conduttore televisivo era famoso per il saluto «Allegria!»?","Mike Bongiorno","Pippo Baudo","Corrado","Raimondo Vianello"],
+    [2,"Chi interpreta il signor Spock nella serie originale di «Star Trek»?","Leonard Nimoy","William Shatner","DeForest Kelley","Walter Koenig"],
+    [2,"Chi condusse la prima edizione di «Avanti un altro!», nel 2011?","Paolo Bonolis","Gerry Scotti","Enrico Papi","Carlo Conti"],
+    [2,"Come si chiama la fiction girata dentro la serie TV «Boris»?","Gli occhi del cuore 2","Un medico in famiglia","Incantesimo","Don Matteo"],
+    [2,"In quale serie TV compare il locale «Bada Bing»?","I Soprano","Boardwalk Empire","Peaky Blinders","Sons of Anarchy"],
+    [3,"In quale stato americano è ambientata la cittadina di Hawkins, in «Stranger Things»?","Indiana","Ohio","Texas","Michigan"],
+    [1,"In quale serie un «Professore» organizza la rapina alla Zecca di Spagna?","La casa di carta","Narcos","Élite","Gomorra"],
+    [2,"Chi ha ideato e condotto «Ciao Darwin»?","Paolo Bonolis","Gerry Scotti","Carlo Conti","Enrico Papi"],
+    [1,"Come si chiama il personaggio di Jennifer Aniston in «Friends»?","Rachel","Monica","Phoebe","Emily"],
+    [2,"Quanti sono i protagonisti principali di «Friends»?","6","5","7","8"],
+    [1,"In quale città è ambientata «Sex and the City»?","New York","Los Angeles","Chicago","Londra"],
+    [2,"Come si chiama l'agente speciale femminile di «X-Files» che lavora con Mulder?","Scully","Skinner","Doggett","Krycek"],
+    [1,"Quale serie racconta di un gruppo di sopravvissuti a un incidente aereo su un'isola?","Lost","Prison Break","Heroes","24"],
+    [1,"Quale serie coreana del 2021 mostra giochi mortali per bambini?","Squid Game","Alice in Borderland","Kingdom","Sweet Home"],
+    [1,"Quale cane poliziotto è protagonista di una serie TV famosa?","Rex","Lassie","Beethoven","Pluto"],
+    [1,"Quale attore interpreta il nonno Libero in «Un medico in famiglia»?","Lino Banfi","Renato Pozzetto","Paolo Villaggio","Christian De Sica"],
+    [1,"In quale serie TV c'è il motto «L'inverno sta arrivando»?","Il trono di spade","Vikings","The Witcher","Peaky Blinders"],
+    [1,"Come si chiama il protagonista di «House»?","Gregory House","John Dorian","Doug Ross","Alex Karev"],
+    [2,"Come si chiama il protagonista della serie «Prison Break»?","Michael Scofield","Walter White","Jack Shephard","Dexter Morgan"],
+    [1,"Come si chiama la ragazza dai poteri telecinetici di «Stranger Things»?","Undici","Max","Nancy","Joyce"],
+    [1,"Quale serie italiana è ambientata a Napoli e racconta la camorra?","Gomorra","Suburra","Romanzo criminale","Il Capo dei capi"],
+    [1,"Quale famosa serie ha per protagonista il fisico Sheldon Cooper?","The Big Bang Theory","How I Met Your Mother","Modern Family","Two and a Half Men"],
+    [1,"In quale città è ambientata la serie «Suburra»?","Roma","Milano","Napoli","Torino"],
+    [1,"Chi è il protagonista di «Dexter»?","Dexter Morgan","Walter White","Tony Soprano","Don Draper"],
+    [1,"Quale serie ha come protagonista una regina degli scacchi chiamata Beth Harmon?","La regina degli scacchi","The Crown","Bridgerton","Emily in Paris"],
+    [2,"Come si chiama l'auto parlante protagonista di «Supercar»?","KITT","KARR","HAL","Herbie"],
+    [2,"Che lavoro fa Ross in «Friends»?","Paleontologo","Medico","Cuoco","Avvocato"],
+    [2,"Quale canzone canta Phoebe in «Friends»?","Smelly Cat","Hot Dog","Happy Cat","Sleepy Dog"],
+    [2,"Chi interpreta Sheldon Cooper in «The Big Bang Theory»?","Jim Parsons","Johnny Galecki","Simon Helberg","Kunal Nayyar"],
+    [2,"Chi interpreta il dottor House?","Hugh Laurie","Noah Wyle","Zach Braff","Patrick Dempsey"],
+    [2,"Chi interpreta Jack Bauer in «24»?","Kiefer Sutherland","Dennis Quaid","Bruce Willis","Wesley Snipes"],
+    [2,"Chi interpreta Sherlock Holmes nella serie BBC «Sherlock»?","Benedict Cumberbatch","Martin Freeman","Robert Downey Jr.","Jonny Lee Miller"],
+    [1,"Qual è il soprannome di Walter White in «Breaking Bad»?","Heisenberg","Einstein","Newton","Oppenheimer"],
+    [3,"In quale città americana è ambientata «Breaking Bad»?","Albuquerque","Phoenix","Las Vegas","Denver"],
+    [1,"Quale serie ha per spin-off «Better Call Saul»?","Breaking Bad","Dexter","Narcos","Ozark"],
+    [1,"Quale serie racconta la vita di Pablo Escobar?","Narcos","Ozark","Gomorra","El Chapo"],
+    [3,"In quale città inglese è ambientata «Peaky Blinders»?","Birmingham","Londra","Manchester","Liverpool"],
+    [2,"Quale serie racconta le vicende della famiglia Crawley?","Downton Abbey","The Crown","Bridgerton","Peaky Blinders"],
+    [2,"Chi interpreta Jon Snow ne «Il trono di spade»?","Kit Harington","Sean Bean","Richard Madden","Alfie Allen"],
+    [2,"Chi interpreta Daenerys Targaryen ne «Il trono di spade»?","Emilia Clarke","Lena Headey","Sophie Turner","Natalie Dormer"],
+    [2,"Quante stagioni ha «Il trono di spade»?","8","6","10","5"],
+    [2,"Chi interpreta il commissario Cattani ne «La piovra»?","Michele Placido","Luca Zingaretti","Raoul Bova","Beppe Fiorello"],
+    [2,"In quale località immaginaria della Sicilia è ambientato «Il commissario Montalbano»?","Vigàta","Punta Secca","Scicli","Noto"],
+    [1,"Quale invenzione usa sempre MacGyver per cavarsela?","Il coltellino svizzero","Una pistola","Un computer","Una moto"],
+    [1,"Come si chiamano i protagonisti della coppia televisiva «Casa Vianello»?","Sandra e Raimondo","Franca e Valerio","Mina e Alberto","Lucia e Mario"],
+    [1,"Che cosa indossa sempre il tenente Colombo?","Un impermeabile sgualcito","Un cappello da cowboy","Un frac","Una divisa"],
+    [3,"Chi interpreta Elizabeth II nelle prime stagioni di «The Crown»?","Claire Foy","Olivia Colman","Imelda Staunton","Helen Mirren"],
+    [2,"Quale serie ha per protagonista Don Draper?","Mad Men","Suits","The Wire","Boardwalk Empire"],
+    [1,"Quale famosa serie ha come sigla «I'll Be There for You»?","Friends","Scrubs","Seinfeld","How I Met Your Mother"],
+    [1,"In quale serie c'è il personaggio Fonzie?","Happy Days","Arnold","Casa Keaton","Saranno famosi"],
+    [3,"Chi ha cantato la sigla di «Friends», «I'll Be There for You»?","The Rembrandts","Oasis","Blur","The Cranberries"],
+    [3,"In quale città americana è ambientato «Happy Days»?","Milwaukee","Chicago","Detroit","Boston"],
+    [2,"Quale attore interpreta Fonzie in «Happy Days»?","Henry Winkler","Ron Howard","Tom Hanks","Scott Baio"],
+    [2,"Come si chiama la via delle protagoniste di «Desperate Housewives»?","Wisteria Lane","Elm Street","Sesame Street","Baker Street"],
+    [2,"Quale attore interpreta Tony Soprano?","James Gandolfini","Steve Buscemi","Michael Imperioli","Edie Falco"],
+    [2,"Chi interpreta il tenente Colombo?","Peter Falk","Telly Savalas","Raymond Burr","James Garner"],
+    [2,"In quale quartiere romano è ambientata «I Cesaroni»?","Garbatella","Trastevere","Testaccio","Prati"],
+    [2,"Quale attore interpreta Mitch Buchannon in «Baywatch»?","David Hasselhoff","Don Johnson","Tom Selleck","Mark Harmon"],
+    [1,"Quale serie racconta il Texas e i suoi cowboy con la famiglia Ewing?","Dallas","Dynasty","Falcon Crest","Knots Landing"],
+    [2,"Quale serie ha come protagonista lo psichiatra Frasier Crane?","Frasier","Cheers","Seinfeld","Taxi"],
+    [2,"Chi interpreta Barney Stinson in «How I Met Your Mother»?","Neil Patrick Harris","Josh Radnor","Jason Segel","Jon Cryer"],
+    [1,"Quale famiglia di «mostri» ha tra i suoi membri lo zio Fester?","Famiglia Addams","Famiglia Brady","I Flintstones","I Jefferson"],
+    [2,"Di quale razza è Lassie, il cane delle serie TV?","Collie","Pastore tedesco","Labrador","Beagle"],
+    [1,"Chi interpreta Walter White in «Breaking Bad»?","Bryan Cranston","Aaron Paul","Bob Odenkirk","Giancarlo Esposito"],
+    [2,"Chi interpreta Joey in «Friends»?","Matt LeBlanc","David Schwimmer","Matthew Perry","Jon Favreau"],
+    [2,"Chi interpreta Tyrion Lannister ne «Il trono di spade»?","Peter Dinklage","Kit Harington","Nikolaj Coster-Waldau","Charles Dance"],
+    [2,"Chi interpreta Undici (Eleven) in «Stranger Things»?","Millie Bobby Brown","Sadie Sink","Maya Hawke","Natalia Dyer"],
+    [2,"Come si chiama il protagonista vichingo della serie «Vikings»?","Ragnar Lothbrok","Floki","Rollo","Athelstan"],
+    [2,"Chi interpreta Jesse Pinkman in «Breaking Bad»?","Aaron Paul","Bryan Cranston","Dean Norris","RJ Mitte"],
+    [3,"Come si chiama la madre dei figli di Ted in «How I Met Your Mother»?","Tracy","Robin","Lily","Stella"],
+    [1,"In quale città è ambientato «Il commissario Rex» nella serie originale?","Vienna","Berlino","Monaco di Baviera","Zurigo"],
+    [2,"Che numero ha sulla tuta Seong Gi-hun, il protagonista di «Squid Game»?","456","067","218","001"],
+    [2,"Qual è la sequenza di numeri misteriosi che ricorre in «Lost»?","4 8 15 16 23 42","3 7 14 21 33 49","2 9 12 18 25 40","5 8 13 21 34 55"],
+    [3,"In che anno è ambientata la prima stagione di «Stranger Things»?","1983","1980","1985","1986"],
+    [2,"Che auto guida Thomas Magnum nella serie «Magnum, P.I.»?","Ferrari 308 GTS","Lamborghini Countach","Porsche 911 Targa","Chevrolet Corvette"],
+    [2,"Da quale città si trasferisce Will a Bel-Air nel «Principe di Bel-Air»?","Filadelfia","New York","Chicago","Detroit"],
+    [2,"In quale città è ambientata la sitcom «Frasier», nata da «Cheers» (Boston)?","Seattle","Chicago","Portland","Denver"],
+    [3,"Quale canzone suona nella scena finale al ristorante de «I Soprano»?","Don't Stop Believin'","Livin' on a Prayer","Born to Run","Every Breath You Take"],
+    [2,"Che cosa non si vede mai, in tutta la serie «Colombo», pur essendo citata di continuo?","Sua moglie","Il suo cane","Il suo capo","La sua macchina"],
+    [2,"Quanti pacchi ci sono all'inizio del gioco «Affari tuoi», uno per ogni regione?","20","18","21","24"],
+    [2,"Chi NON era tra i giudici della prima edizione di «MasterChef Italia»?","Antonino Cannavacciuolo","Carlo Cracco","Joe Bastianich","Bruno Barbieri"],
+    [2,"Come viene soprannominato Ciro Di Marzio in «Gomorra»?","L'Immortale","Il Boss","Il Principe","Il Re"],
+    [2,"Quale personaggio di «Friends» ha una sorella gemella di nome Ursula?","Phoebe","Rachel","Monica","Janice"],
+    [2,"Da quale pianeta viene l'alieno Mork, di «Mork & Mindy»?","Ork","Zog","Vega","Marte"],
+    [2,"Che auto guida Mr. Bean nella serie TV?","Una Mini verde","Una Fiat 500 rossa","Una Citroën 2CV","Una Volkswagen Maggiolino"],
+    [1,"Quante dita hanno per mano i Simpson?","4","3","5","6"],
+    [2,"Quale cantante ha riportato in classifica «Running Up That Hill» grazie a «Stranger Things»?","Kate Bush","Cyndi Lauper","Blondie","Annie Lennox"],
+    [2,"Che cosa nascondevano nei berretti i Peaky Blinders della serie TV?","Lame di rasoio","Monete d'oro","Chiodi di ferro","Sassi appuntiti"],
+    [1,"Di che colore sono le divise di chi, in «Star Trek», muore più spesso nelle missioni?","Rosse","Blu","Gialle","Verdi"],
+    [3,"In quale stato americano è ambientato l'ospedale della serie «Dr. House»?","New Jersey","New York","Pennsylvania","Massachusetts"],
+    [2,"Qual è il numero preferito di Sheldon Cooper in «The Big Bang Theory»?","73","42","37","12"],
+    [2,"Come si chiama la fidanzata genovese del commissario Montalbano?","Livia","Marta","Beatrice","Elena"],
+    [3,"Come chiama il tenente Colombo il suo cane, un basset hound?","Cane","Rex","Pippo","Bobby"],
+    [2,"Come si chiama la scimmietta che Ross ha nella prima stagione di «Friends»?","Marcel","Bubbles","Cheeta","Rocky"],
+    [3,"Quale gruppo canta la sigla di «The Big Bang Theory»?","Barenaked Ladies","Counting Crows","Weezer","Train"],
+    [3,"Quale città croata fa da Approdo del Re ne «Il trono di spade»?","Dubrovnik","Spalato","Zara","Pola"],
+    [2,"Chi condusse la prima edizione italiana del «Grande Fratello», nel 2000?","Daria Bignardi","Simona Ventura","Barbara d'Urso","Alessia Marcuzzi"],
+    [2,"In quale città è ambientato «Grey's Anatomy»?","Seattle","Boston","Chicago","Los Angeles"],
+    [1,"Che lavoro fa Walter White prima di diventare un produttore di droga?","Insegnante di chimica","Insegnante di fisica","Farmacista","Medico di base"],
+    [1,"A quale gioco di ruolo giocano i ragazzi all'inizio di «Stranger Things»?","Dungeons & Dragons","Magic: The Gathering","Warhammer","Risiko"],
+    [1,"In quale città americana vive e lavora Dexter Morgan?","Miami","Los Angeles","New Orleans","Las Vegas"],
+    [1,"Come si chiama l'astronave del capitano Kirk nella serie originale di «Star Trek»?","Enterprise","Voyager","Nostromo","Millennium Falcon"],
+    [1,"Quale parola esclama Sheldon dopo aver fatto uno scherzo ai suoi amici?","Bazinga","Eureka","Cowabunga","Booyah"],
+    [1,"Come si chiama il cacciatore di mostri dai capelli bianchi protagonista di «The Witcher»?","Geralt di Rivia","Van Helsing","Solomon Kane","Aragorn di Gondor"],
+    [1,"Quale canzone italiana è diventata il simbolo della serie «La casa di carta»?","Bella ciao","Azzurro","Volare","Con te partirò"],
+    [1,"Che lavoro fa Monica Geller in «Friends»?","La cuoca","La giornalista","La dentista","L'insegnante"],
+    [1,"Quale animale compare nello stemma della casata Lannister ne «Il trono di spade»?","Il leone","Il lupo","Il cervo","Il drago"],
+    [1,"Come si chiama il primo gioco mortale della serie «Squid Game»?","Un, due, tre, stella!","Nascondino","Tiro alla fune","Palla prigioniera"],
+    [1,"Quale frase ripete Ross a proposito di Rachel in «Friends»?","Eravamo in pausa!","Non era niente!","Ti ho vista prima io!","Era solo un bacio!"],
+    [1,"Di che colore sono le tute dei concorrenti di «Squid Game»?","Verdi","Gialle","Blu","Arancioni"],
+    [1,"Chi è il grande nemico di Sherlock Holmes nella serie BBC «Sherlock»?","Moriarty","Mycroft","Irene Adler","Hannibal Lecter"],
+    [2,"Quanti draghi nascono dalle uova di Daenerys nella prima stagione de «Il trono di spade»?","3","2","4","5"],
+    [1,"Su quale pianeta è nato Spock, di «Star Trek»?","Vulcano","Marte","Romulus","Krypton"],
+    [1,"Che cosa usa per camminare il dottor House a causa del dolore alla gamba?","Un bastone","Una stampella","Un deambulatore","Una sedia a rotelle"],
+    [2,"Qual è il cognome della famiglia di gangster protagonista di «Peaky Blinders»?","Shelby","Gallagher","Crawley","Sullivan"],
+    [2,"Quale farmaco antidolorifico prende il dottor House per la sua gamba?","Vicodin","Aspirina","Morfina","Tachipirina"],
+    [2,"Quale mistero apre la serie «Twin Peaks»?","L'omicidio di Laura Palmer","La rapina alla banca","La scomparsa di un bambino","Un incendio doloso"],
+    [2,"Che mestiere faceva Rick Grimes prima dell'apocalisse in «The Walking Dead»?","Vicesceriffo","Pompiere","Medico","Agente dell'FBI"],
+    [1,"Che cosa vende la Dunder Mifflin, l'azienda di «The Office»?","Carta","Mobili per ufficio","Computer","Assicurazioni"],
+    [3,"Come si chiama il medico che Joey interpreta nella soap opera in «Friends»?","Drake Ramoray","Mark Sloan","Doug Ross","Rick Hunter"],
+    [3,"Quale auto guida Walter White per buona parte di «Breaking Bad»?","Pontiac Aztek","Ford Taurus","Chevrolet Malibu","Toyota Camry"],
+    [2,"Qual è il vero nome dell'avvocato Saul Goodman?","Jimmy McGill","Chuck McGill","Howard Hamlin","Mike Ehrmantraut"],
+    [3,"Che lavoro fa Dexter alla polizia di Miami?","Analista di tracce di sangue","Medico legale","Esperto di balistica","Esperto di impronte"],
+    [3,"Come si chiama la psichiatra di Tony Soprano?","Jennifer Melfi","Rosalie Aprile","Charmaine Bucco","Gloria Trillo"],
+    [3,"Quali animali nuotano nella piscina di Tony Soprano nel primo episodio?","Anatre","Oche","Cigni","Pesci rossi"],
+    [2,"A che cosa si riferisce il titolo «Black Mirror»?","Agli schermi spenti","A uno specchio stregato","A un vecchio film horror","A un'azienda tecnologica"],
+    [2,"Che nome in codice ha il fratello del Professore ne «La casa di carta»?","Berlino","Tokyo","Mosca","Rio"],
+    [2,"Come si chiama il dolce di zucchero caramellato da ritagliare nel secondo gioco di «Squid Game»?","Dalgona","Mochi","Torrone","Croccante"],
+    [3,"Qual è la sigla di registro dell'astronave Enterprise di Kirk?","NCC-1701","NCC-1017","NCC-2701","NCC-1071"],
+    [3,"In quale stato americano inizia la storia di «The Walking Dead»?","Georgia","Texas","Florida","Carolina del Nord"],
+    [3,"Chi spara a J.R. Ewing nel celebre finale di stagione di «Dallas»?","Kristin Shepard","Sue Ellen Ewing","Cliff Barnes","Bobby Ewing"],
+    [2,"Quali due elementi si aggiungono a sasso-carta-forbici nella versione di Sheldon?","Lucertola e Spock","Fuoco e acqua","Pistola e serpente","Drago e mago"],
+    [2,"In quale città americana è ambientata la serie «The Wire»?","Baltimora","Chicago","Detroit","Filadelfia"],
+    [2,"Come si chiamano i più celebri nemici alieni del Dottore in «Doctor Who»?","Dalek","Cylon","Borg","Klingon"],
+    [3,"Qual è il numero del volo Oceanic precipitato in «Lost»?","815","714","237","1023"],
+    [3,"In quale città della Pennsylvania è ambientata la versione americana di «The Office»?","Scranton","Pittsburgh","Allentown","Erie"],
+    [2,"Che cosa usa Joyce Byers per comunicare con il figlio Will in «Stranger Things»?","Luci di Natale","Un walkie-talkie","Una radio a onde corte","Il telefono di casa"],
+    [2,"Chi interpreta il dottor Watson nella serie BBC «Sherlock»?","Martin Freeman","Jude Law","Rupert Graves","Andrew Scott"],
+    [3,"Come si chiama il maggiordomo di «Downton Abbey»?","Carson","Bates","Branson","Molesley"],
+    [3,"Con che cosa è stato forgiato il Trono di Spade?","Spade dei nemici sconfitti","Ossa di drago","Ferro delle Isole di Ferro","Pietra di Roccia del Drago"],
+    [2,"Che lavoro fa Steve Harrington nel centro commerciale Starcourt di «Stranger Things»?","Il gelataio","Il magazziniere","Il barista","La guardia giurata"],
+    [2,"Chi interpreta la contessa vedova Violet Crawley in «Downton Abbey»?","Maggie Smith","Judi Dench","Helen Mirren","Julie Walters"],
+    [1,"Come si chiama il gioco finale de «L'eredità»?","La Ghigliottina","La Tagliola","Il Patibolo","La Mannaia"],
+    [1,"Come si chiama il pupazzo rosso di «Striscia la notizia»?","Gabibbo","Capitan Ventosa","Il Tapiro","Il Mascarato"],
+    [1,"Quale programma di Rai 3 aiuta a ritrovare le persone scomparse?","Chi l'ha visto?","Quarto grado","Porta a Porta","Report"],
+    [1,"Come si chiamano le ragazze che affiancavano i conduttori di «Striscia la notizia»?","Veline","Letterine","Schedine","Cartelline"],
+    [1,"Quale conduttore era soprannominato «il re dei quiz»?","Mike Bongiorno","Pippo Baudo","Corrado","Raimondo Vianello"],
+    [2,"Come si chiamava il personaggio con cui Cino Tortorella presentava lo Zecchino d'Oro?","Mago Zurlì","Mago Merlino","Mago Zeb","Mago Oronzo"],
+    [1,"Quale programma scientifico di Rai 1 è stato condotto per anni da Piero Angela?","Superquark","Voyager","Ulisse","Report"],
+    [1,"Come si chiama il contenitore Rai della domenica pomeriggio nato nel 1976?","Domenica in","Verissimo","La vita in diretta","Pomeriggio Cinque"],
+    [1,"Quale serie italiana è ambientata in un carcere minorile di Napoli?","Mare fuori","Gomorra","Il Cacciatore","Suburra"],
+    [1,"Quale serie TV italiana si ispira alla storia della Banda della Magliana?","Romanzo criminale","Il capo dei capi","Squadra antimafia","Suburra"],
+    [1,"Quale programma di Corrado mostrava i dilettanti giudicati dal pubblico?","La Corrida","Il Musichiere","Portobello","Fantastico"],
+    [2,"Quale attore interpreta il vicequestore Rocco Schiavone?","Marco Giallini","Claudio Amendola","Pierfrancesco Favino","Luca Zingaretti"],
+    [3,"In quale località siciliana si trova la casa sul mare di Montalbano?","Punta Secca","Marzamemi","Scoglitti","Donnalucata"],
+    [2,"Come si chiama il medico legale scontroso e amante dei cannoli in «Montalbano»?","Pasquano","Fazio","Augello","Catarella"],
+    [3,"Come si chiamava il pappagallo di «Portobello» di Enzo Tortora?","Loreto","Cocò","Romeo","Giacomino"],
+    [3,"Quale attrice, dopo cinque anni di tentativi, fece parlare il pappagallo di «Portobello»?","Paola Borboni","Andreina Pagnani","Lina Volonghi","Wanda Capodaglio"],
+    [3,"Quale castello piemontese fa da Castello di Rivombrosa in «Elisa di Rivombrosa»?","Castello Ducale di Agliè","Reggia di Venaria","Castello di Racconigi","Palazzina di Stupinigi"],
+    [3,"Quale attore, il Mimì Augello di «Montalbano», è il dottor Ceppi in «Elisa di Rivombrosa»?","Cesare Bocci","Peppino Mazzotta","Angelo Russo","Luca Zingaretti"],
+    [3,"Quale carcere minorile ha ispirato l'istituto di «Mare fuori»?","Nisida","Beccaria","Casal del Marmo","Airola"],
+    [2,"Come si intitola la sigla di «Mare fuori»?","'O mar for","Napule è","'A marina","Mare nostro"],
+    [2,"In quale città ha sede la sezione RIS di «R.I.S. - Delitti imperfetti»?","Parma","Bologna","Torino","Milano"],
+    [3,"Di quale nazionalità erano gli arbitri Olivieri e Pancaldi di «Giochi senza frontiere»?","Svizzera","Italiana","Francese","Belga"],
+    [3,"Chi condusse con Giulio Marchetti le prime edizioni italiane di «Giochi senza frontiere»?","Enzo Tortora","Mike Bongiorno","Pippo Baudo","Corrado"],
+    [3,"In quale celebre programma americano comparve spesso Topo Gigio?","The Ed Sullivan Show","The Tonight Show","I Love Lucy","Saturday Night Live"],
+    [3,"Chi ha dato la voce a Topo Gigio per quarantacinque anni?","Peppino Mazzullo","Oreste Lionello","Ferruccio Amendola","Renato Rascel"],
+    [2,"Quale marchio di pentole pubblicizzava «La Linea» di Cavandoli in Carosello?","Lagostina","Bialetti","Ballarini","Tefal"],
+    [3,"Per quali biscotti faceva pubblicità Topo Gigio in Carosello?","Pavesini","Saiwa","Doria","Colussi"],
+    [3,"Chi condusse con Donatella Raffai la prima edizione di «Chi l'ha visto?», nel 1989?","Paolo Guzzanti","Piero Badaloni","Gianni Minà","Enzo Biagi"],
+    [3,"Chi realizzò le animazioni di «Quark», il programma di Piero Angela?","Bruno Bozzetto","Osvaldo Cavandoli","Emanuele Luzzati","Guido Manuli"],
+    [2,"Di quale compositore è la musica della sigla di «Quark»?","Johann Sebastian Bach","Antonio Vivaldi","Wolfgang Amadeus Mozart","Georg Friedrich Händel"],
+    [3,"Chi condusse con Ezio Greggio la prima edizione di «Striscia la notizia», nel 1988?","Gianfranco D'Angelo","Enzo Iacchetti","Teo Teocoli","Massimo Boldi"],
+    [3,"Quale dialetto parla il Gabibbo?","Genovese","Milanese","Napoletano","Romanesco"],
+    [3,"Come fu trasmesso il primo Festival di Sanremo, nel 1951?","Soltanto per radio","In diretta in TV","Solo in differita TV","Nei cinegiornali al cinema"],
+    [3,"Chi era il «Signor No» del «Rischiatutto»?","Ludovico Peregrini","Piero Turchetti","Gianluigi Marianini","Luciano Zeppegno"],
+    [3,"Quale compositore d'avanguardia andò a «Lascia o raddoppia?» come esperto di funghi?","John Cage","Karlheinz Stockhausen","Luciano Berio","Pierre Boulez"],
+    [2,"Con quale attore ballò il «Tuca Tuca» Raffaella Carrà a «Canzonissima» 1971?","Alberto Sordi","Ugo Tognazzi","Vittorio Gassman","Nino Manfredi"],
+    [3,"In «Romanzo criminale», come si chiama il personaggio ispirato a Enrico De Pedis?","Il Dandi","Il Freddo","Il Libanese","Il Nero"],
+    [2,"Come viene chiamata da tutti la moglie di Pietro Savastano in «Gomorra»?","Donna Imma","Donna Rosa","Donna Maria","Donna Concetta"],
+    [3,"Quale attore interpreta Roberto Ardenzi in «Distretto di polizia»?","Giorgio Tirabassi","Ricky Memphis","Simone Corrente","Stefano Pesce"],
+    [3,"In quale città è ambientata la serie «Il maresciallo Rocca»?","Viterbo","Orvieto","Spoleto","Perugia"],
+    [3,"Chi diresse la miniserie «Sandokan» del 1976?","Sergio Sollima","Sergio Leone","Sergio Corbucci","Dario Argento"],
+    [3,"Chi condusse la prima edizione di «Domenica in», nel 1976?","Corrado","Pippo Baudo","Mike Bongiorno","Mino Damato"],
+    [2,"Qual è il cognome da nubile di Marge, la moglie di Homer ne «I Simpson»?","Bouvier","Van Houten","Hibbert","Gumble"],
+    [2,"In quale azienda lavora Peter Griffin ne «I Griffin»?","Una fabbrica di birra","Una banca","Una compagnia aerea","Un cantiere navale"],
+    [2,"Come si chiama il lupo (metalupo) di Arya Stark ne «Il trono di spade»?","Nymeria","Summer","Lady","Spettro"],
+    [3,"Qual è la specializzazione medica di James Wilson, l'amico del dottor House?","Oncologia","Cardiologia","Neurologia","Ortopedia"],
+    [2,"Che cosa coltiva la fattoria di famiglia di Dwight in «The Office»?","Barbabietole","Patate","Mais","Zucche"],
+    [2,"Qual è il secondo nome di Chandler Bing in «Friends»?","Muriel","Maxwell","Edward","Gregory"],
+    [2,"Come si chiama il bar dove si ritrovano i protagonisti di «How I Met Your Mother»?","MacLaren's Pub","O'Malley's Tavern","Murphy's Bar","Moe's Tavern"],
+    [3,"Come si chiama la strana creaturina che Dustin trova e tiene nella seconda stagione di «Stranger Things»?","Dart","Rocky","Fang","Bolt"],
+    [2,"Qual è il vero nome del Professore ne «La casa di carta»?","Sergio Marquina","Andrés de Fonollosa","Daniel Ramos","Martín Berrote"],
+    [3,"Quale attore interpreta Winston Churchill nella prima stagione di «The Crown»?","John Lithgow","Gary Oldman","Brian Cox","Timothy Spall"],
+    [3,"In quale stato americano si trova la scuola Nevermore di «Mercoledì»?","Vermont","Maine","New Hampshire","Massachusetts"],
+    [3,"Come si chiama la sitcom degli anni '90 che ha reso famoso il cavallo BoJack Horseman?","Horsin' Around","Stable Family","Mister Hoof","Pony Express"],
+    [2,"Quale canzone di Belinda Carlisle dà il tono all'episodio «San Junipero» di «Black Mirror»?","Heaven Is a Place on Earth","Circle in the Sand","Leave a Light On","Mad About You"],
+    [3,"Quale azienda ha fondato Walter White con Elliott Schwartz prima di lasciarla?","Gray Matter Technologies","Madrigal Electromotive","Vamonos Pest","Schwartz & White"],
+    [2,"Da quale programma della BBC deriva «Ballando con le stelle»?","Strictly Come Dancing","The Voice UK","Britain's Got Talent","Dancing on Ice"],
+    [3,"Di quale paese è il format originale della sitcom «Camera Café»?","Francia","Spagna","Regno Unito","Stati Uniti"],
+    [3,"Con quale titolo nacque nel 2001 il talent «Amici» di Maria De Filippi?","Saranno famosi","Fama","Stelle in cammino","Il sogno di Maria"],
+    [3,"Di quale paese è il format «Deal or No Deal», da cui nasce «Affari tuoi»?","Paesi Bassi","Stati Uniti","Regno Unito","Francia"],
+    [3,"Da quale programma britannico è tratto «Il Collegio»?","That'll Teach 'Em","Back to School","Teachers' Pet","The Class of 1960"],
+    [3,"Su quale giornale uscì la rubrica di Candace Bushnell da cui nasce «Sex and the City»?","New York Observer","The New York Times","Village Voice","Vogue"],
+    [3,"In quale isola delle Hawaii è stata girata «Lost»?","Oahu","Maui","Kauai","Hawaii (Big Island)"],
+    [2,"Da quale quiz americano prese l'idea Mike Bongiorno per «Rischiatutto»?","Jeopardy!","Wheel of Fortune","The Price Is Right","Family Feud"],
+    [3,"Chi condusse la prima edizione italiana di «X Factor», nel 2008?","Francesco Facchinetti","Alessandro Cattelan","Simona Ventura","Pippo Baudo"],
+    [3,"Da quale quiz americano deriva «Lascia o raddoppia?» di Mike Bongiorno?","The $64,000 Question","Twenty One","Beat the Clock","You Bet Your Life"],
+    [3,"Quale scrittore francese ha ispirato la serie «Il paradiso delle signore»?","Émile Zola","Honoré de Balzac","Victor Hugo","Gustave Flaubert"],
+    [3,"Come si chiama il capufficio di «The Office» britannico, interpretato da Ricky Gervais?","David Brent","Michael Scott","Gareth Keenan","Tim Canterbury"]
+  ],
+  musicaita: [
+    [1,"Chi canta «Volare (Nel blu dipinto di blu)»?","Domenico Modugno","Adriano Celentano","Claudio Villa","Mina"],
+    [1,"Quale gruppo ha vinto Sanremo 2021 con «Zitti e buoni»?","Måneskin","Negramaro","Pooh","Subsonica"],
+    [1,"Quale strumento suona il compositore Ludovico Einaudi?","Pianoforte","Violino","Chitarra","Violoncello"],
+    [1,"Chi ha inciso «Azzurro» nel 1968?","Adriano Celentano","Lucio Battisti","Gianni Morandi","Little Tony"],
+    [2,"Chi ha cantato «Con te partirò» a Sanremo 1995?","Andrea Bocelli","Luciano Pavarotti","Il Volo","Zucchero"],
+    [1,"Chi ha composto l'aria «Nessun dorma»?","Giacomo Puccini","Giuseppe Verdi","Gioachino Rossini","Gaetano Donizetti"],
+    [1,"Chi ha vinto Sanremo 2019 con «Soldi»?","Mahmood","Ultimo","Irama","Achille Lauro"],
+    [3,"In che anno si è tenuto il primo Festival di Sanremo?","1951","1946","1958","1953"],
+    [2,"Chi vinse l'Eurovision 1964 con «Non ho l'età»?","Gigliola Cinquetti","Mina","Rita Pavone","Caterina Caselli"],
+    [2,"Chi compose «Il barbiere di Siviglia» (1816)?","Gioachino Rossini","Gaetano Donizetti","Vincenzo Bellini","Giacomo Puccini"],
+    [1,"Quale strumento suonava Niccolò Paganini?","Violino","Violoncello","Flauto","Arpa"],
+    [1,"Chi scrisse i testi di gran parte delle canzoni di Lucio Battisti?","Mogol","Paolo Conte","Fabrizio De André","Lucio Dalla"],
+    [1,"Chi canta «Caruso» (1986)?","Lucio Dalla","Pino Daniele","Eros Ramazzotti","Vasco Rossi"],
+    [1,"Chi ha vinto Sanremo 2023 con «Due vite»?","Marco Mengoni","Lazza","Mr. Rain","Ultimo"],
+    [2,"Dove nacque l'opera lirica, alla fine del Cinquecento?","In Italia","In Francia","In Germania","In Inghilterra"],
+    [2,"Chi ha composto l'opera «Aida»?","Giuseppe Verdi","Giacomo Puccini","Vincenzo Bellini","Gaetano Donizetti"],
+    [1,"In quale città si trova il Teatro La Fenice?","Venezia","Firenze","Torino","Genova"],
+    [2,"Chi vinse l'Eurovision 1990 per l'Italia con «Insieme: 1992»?","Toto Cutugno","Eros Ramazzotti","Umberto Tozzi","Raf"],
+    [1,"Insieme a Plácido Domingo e José Carreras, chi formava i Tre Tenori?","Luciano Pavarotti","Andrea Bocelli","Salvatore Licitra","Roberto Alagna"],
+    [2,"Chi ha scritto e cantato «La cura»?","Franco Battiato","Fabrizio De André","Lucio Battisti","Francesco Guccini"],
+    [3,"Quale gruppo vinse Sanremo 1990 con «Uomini soli»?","Pooh","Ricchi e Poveri","Matia Bazar","Nomadi"],
+    [3,"Qual è il vero nome del rapper J-Ax?","Alessandro Aleotti","Federico Lucia","Stefano Belisari","Gianluca Grignani"],
+    [2,"Chi canta «Una lacrima sul viso» (1964)?","Bobby Solo","Little Tony","Gianni Morandi","Adriano Celentano"],
+    [3,"Chi canta «Il mondo» (1965)?","Jimmy Fontana","Peppino di Capri","Bobby Solo","Tony Renis"],
+    [2,"Chi ha scritto l'opera «La traviata»?","Giuseppe Verdi","Giacomo Puccini","Gioachino Rossini","Gaetano Donizetti"],
+    [2,"Chi ha scritto e cantato «La donna cannone»?","Francesco De Gregori","Lucio Battisti","Fabrizio De André","Lucio Dalla"],
+    [3,"Chi ha composto la musica dell'Inno di Mameli?","Michele Novaro","Giuseppe Verdi","Goffredo Mameli","Giovanni Paisiello"],
+    [1,"Chi canta «Albachiara»?","Vasco Rossi","Luciano Ligabue","Zucchero","Piero Pelù"],
+    [2,"Chi ha cantato «Il ragazzo della via Gluck»?","Adriano Celentano","Gianni Morandi","Lucio Dalla","Little Tony"],
+    [2,"Chi ha cantato «Tintarella di luna»?","Mina","Patty Pravo","Ornella Vanoni","Milva"],
+    [2,"Chi ha cantato «La bambola»?","Patty Pravo","Mina","Caterina Caselli","Rita Pavone"],
+    [1,"Chi ha cantato «Certe notti»?","Luciano Ligabue","Vasco Rossi","Eros Ramazzotti","Max Pezzali"],
+    [1,"Chi ha cantato «Emozioni»?","Lucio Battisti","Claudio Baglioni","Lucio Dalla","Renato Zero"],
+    [1,"Chi ha cantato «Questo piccolo grande amore»?","Claudio Baglioni","Antonello Venditti","Riccardo Cocciante","Umberto Tozzi"],
+    [2,"Chi ha cantato «Gloria» (1979)?","Umberto Tozzi","Eros Ramazzotti","Gianni Togni","Toto Cutugno"],
+    [1,"Chi ha cantato «Penso positivo»?","Jovanotti","Max Pezzali","Eros Ramazzotti","Fiorello"],
+    [2,"Chi ha scritto l'opera «La bohème»?","Giacomo Puccini","Giuseppe Verdi","Gioachino Rossini","Gaetano Donizetti"],
+    [2,"Chi ha scritto l'opera «Rigoletto»?","Giuseppe Verdi","Giacomo Puccini","Vincenzo Bellini","Pietro Mascagni"],
+    [1,"In quale città si trova il Teatro alla Scala?","Milano","Roma","Torino","Venezia"],
+    [1,"In quale città si trova il Teatro San Carlo?","Napoli","Palermo","Bologna","Genova"],
+    [1,"Quale band italiana ha vinto l'Eurovision nel 2021?","Måneskin","Il Volo","Negramaro","Pooh"],
+    [1,"In quale teatro si svolge il Festival di Sanremo?","Ariston","Fenice","Argentina","Regio"],
+    [2,"Quale trio di giovani cantanti ha vinto Sanremo 2015 con «Grande amore»?","Il Volo","Boomdabash","Dear Jack","Stadio"],
+    [1,"Chi ha vinto Sanremo 2017 con «Occidentali's Karma»?","Francesco Gabbani","Ermal Meta","Fabrizio Moro","Marco Mengoni"],
+    [1,"Di quale città era il cantautore Pino Daniele?","Napoli","Palermo","Bari","Roma"],
+    [1,"In uno spartito, quale parola indica un andamento lento?","Adagio","Allegro","Presto","Vivace"],
+    [1,"Cosa indica la parola «piano» in uno spartito?","Suonare a volume basso","Suonare a volume alto","Suonare a ritmo veloce","Ripetere il brano"],
+    [1,"Quale cantante ha vinto Sanremo 2022 insieme a Blanco con «Brividi»?","Mahmood","Achille Lauro","Fabrizio Moro","Ultimo"],
+    [1,"Chi ha cantato «La solitudine» (1993)?","Laura Pausini","Giorgia","Elisa","Irene Grandi"],
+    [2,"Chi ha cantato «Terra promessa»?","Eros Ramazzotti","Zucchero","Tiziano Ferro","Biagio Antonacci"],
+    [2,"Chi ha cantato «Senza una donna»?","Zucchero","Vasco Rossi","Pino Daniele","Ligabue"],
+    [3,"Chi ha vinto il primo Festival di Sanremo, nel 1951?","Nilla Pizzi","Gino Latilla","Carla Boni","Achille Togliani"],
+    [2,"Chi ha vinto Sanremo 2013 con «L'essenziale»?","Marco Mengoni","Max Gazzè","Annalisa","Elio"],
+    [2,"Chi ha vinto Sanremo 2012 con «Non è l'inferno»?","Emma","Arisa","Noemi","Giusy Ferreri"],
+    [2,"Chi ha vinto Sanremo 2018 con «Non mi avete fatto niente»?","Ermal Meta e Fabrizio Moro","Lo Stato Sociale","Annalisa","Gazzè e Silvestri"],
+    [2,"Chi ha vinto Sanremo 2020 con «Fai rumore»?","Diodato","Francesco Gabbani","Elodie","Tiziano Ferro"],
+    [1,"Chi ha vinto Sanremo 2024 con «La noia»?","Angelina Mango","Annalisa","Geolier","Ghali"],
+    [3,"Chi ha vinto Sanremo 2001 con «Luce (Tramonti a nord est)»?","Elisa","Giorgia","Alexia","Irene Grandi"],
+    [2,"Di quale città sono i Litfiba?","Firenze","Torino","Cagliari","Napoli"],
+    [2,"Di quale città sono i Subsonica?","Torino","Milano","Bologna","Genova"],
+    [2,"Di quale paese emiliano è originario Luciano Ligabue?","Correggio","Zocca","Carpi","Cesena"],
+    [1,"Di quale città era il cantautore Fabrizio De André?","Genova","Bologna","Torino","Livorno"],
+    [1,"Di quale città è il cantautore Lucio Dalla?","Bologna","Modena","Ferrara","Parma"],
+    [1,"Chi ha cantato «Notte prima degli esami»?","Antonello Venditti","Francesco De Gregori","Renato Zero","Edoardo Bennato"],
+    [1,"Chi ha cantato «Attenti al lupo»?","Lucio Dalla","Francesco Guccini","Ivano Fossati","Enrico Ruggeri"],
+    [2,"Chi ha cantato «I migliori anni della nostra vita»?","Renato Zero","Riccardo Cocciante","Claudio Baglioni","Ron"],
+    [1,"Chi ha cantato «Tanti auguri»?","Raffaella Carrà","Mina","Loretta Goggi","Orietta Berti"],
+    [2,"Chi ha cantato «Quello che le donne non dicono»?","Fiorella Mannoia","Mia Martini","Gianna Nannini","Giuni Russo"],
+    [2,"Chi ha cantato «Minuetto»?","Mia Martini","Ornella Vanoni","Loredana Bertè","Patty Pravo"],
+    [2,"Chi ha cantato «Vieni a ballare in Puglia»?","Caparezza","Fabri Fibra","Jovanotti","Frankie hi-nrg"],
+    [2,"Chi ha cantato «Call Me» (1987)?","Spagna","Sabrina Salerno","Alexia","Gazebo"],
+    [1,"Chi ha scritto l'opera «Tosca»?","Giacomo Puccini","Giuseppe Verdi","Pietro Mascagni","Umberto Giordano"],
+    [1,"Quale celebre coro fa parte del «Nabucco» di Verdi?","Va' pensiero","Brindisi","Coro dei Gondolieri","Inno di Mameli"],
+    [2,"In quale città toscana è nato Giacomo Puccini?","Lucca","Pisa","Siena","Livorno"],
+    [1,"In quale città nacque Antonio Vivaldi?","Venezia","Padova","Verona","Bologna"],
+    [1,"In quale città lavorava il liutaio Antonio Stradivari?","Cremona","Mantova","Brescia","Parma"],
+    [2,"Con quale cantante inglese Andrea Bocelli ha inciso «Time to Say Goodbye»?","Sarah Brightman","Adele","Dido","Celine Dion"],
+    [2,"In quale città emiliana è nato il tenore Luciano Pavarotti?","Modena","Parma","Reggio Emilia","Piacenza"],
+    [3,"Chi ha vinto Sanremo nel 1995 con «Come saprei»?","Giorgia","Laura Pausini","Alexia","Syria"],
+    [2,"Chi ha vinto Sanremo 2007 con «Ti regalerò una rosa»?","Simone Cristicchi","Fabrizio Moro","Max Gazzè","Marco Carta"],
+    [3,"Chi ha vinto Sanremo 2011 con «Chiamami ancora amore»?","Roberto Vecchioni","Max Pezzali","Luca Barbarossa","Anna Tatangelo"],
+    [2,"Quale trio vinse Sanremo 1987 con «Si può dare di più»?","Morandi, Ruggeri, Tozzi","Pooh, Nomadi, Camaleonti","Dalla, De Gregori, Venditti","Zero, Baglioni, Cocciante"],
+    [3,"Quale gruppo vinse Sanremo 2002 con «Messaggio d'amore»?","Matia Bazar","Ricchi e Poveri","Nomadi","Pooh"],
+    [3,"Chi ha vinto Sanremo 2003 con «Per dire di no»?","Alexia","Giorgia","Syria","Gianluca Grignani"],
+    [3,"Chi ha cantato «I Like Chopin» (1983)?","Gazebo","Spagna","Raf","Righeira"],
+    [2,"Quale artista usava il soprannome «Casco d'oro»?","Caterina Caselli","Patty Pravo","Rita Pavone","Ombretta Colli"],
+    [3,"Qual è il vero cognome di Renato Zero?","Fiacchini","Zerini","Renati","Fiaccadori"],
+    [2,"Chi compose l'opera «Cavalleria rusticana»?","Pietro Mascagni","Ruggero Leoncavallo","Umberto Giordano","Giacomo Puccini"],
+    [3,"Chi compose l'opera «Pagliacci»?","Ruggero Leoncavallo","Pietro Mascagni","Giacomo Puccini","Gaetano Donizetti"],
+    [2,"Chi compose l'opera «Norma», con l'aria «Casta diva»?","Vincenzo Bellini","Gaetano Donizetti","Gioachino Rossini","Giuseppe Verdi"],
+    [3,"Chi inventò il pianoforte a inizio Settecento?","Bartolomeo Cristofori","Antonio Stradivari","Antonio Vivaldi","Domenico Scarlatti"],
+    [2,"Quale compositore italiano scrisse «L'Orfeo» nel 1607, tra le prime grandi opere?","Claudio Monteverdi","Antonio Vivaldi","Giovanni Pergolesi","Alessandro Scarlatti"],
+    [2,"Quale direttore d'orchestra, nato a Parma, dirigeva alla Scala negli anni Venti?","Arturo Toscanini","Riccardo Muti","Claudio Abbado","Carlo Maria Giulini"],
+    [2,"Chi ha scritto «Il cielo in una stanza», portata al successo da Mina?","Gino Paoli","Luigi Tenco","Sergio Endrigo","Bruno Lauzi"],
+    [3,"Quale pittore, secondo Migliacci, gli ispirò «Nel blu dipinto di blu»?","Marc Chagall","Pablo Picasso","René Magritte","Vincent van Gogh"],
+    [3,"Che posto ottenne «Volare» di Modugno all'Eurovision 1958?","Terzo","Primo","Secondo","Quinto"],
+    [3,"Chi ha composto la musica di «Azzurro», cantata da Celentano?","Paolo Conte","Gino Paoli","Lucio Dalla","Sergio Endrigo"],
+    [2,"Dove si svolgeva il Festival di Sanremo fino al 1976?","Nel Casinò","Al Palafiori","Al Teatro Sociale","Al Teatro Nazionale"],
+    [2,"Dove si tenne nel 1990 il primo concerto dei Tre Tenori?","Terme di Caracalla","Arena di Verona","Circo Massimo","Colosseo"],
+    [2,"Con chi cantò Gianna Nannini «Un'estate italiana» per i Mondiali 1990?","Edoardo Bennato","Zucchero","Vasco Rossi","Pino Daniele"],
+    [2,"Cosa significa «Måneskin» in danese?","Chiaro di luna","Notte stellata","Lupo solitario","Figli del tuono"],
+    [2,"Qual è il vero nome di Mogol, paroliere di Battisti?","Giulio Rapetti","Mario Mogliani","Guido Maggiolini","Carlo Mazzuca"],
+    [3,"Qual è il vero nome di Zucchero?","Adelmo Fornaciari","Alberto Fornaciari","Aldo Fornaciari","Adriano Fornaciari"],
+    [2,"Per quale film Ennio Morricone vinse il suo Oscar nel 2016?","The Hateful Eight","C'era una volta il West","Il buono, il brutto, il cattivo","Nuovo Cinema Paradiso"],
+    [2,"In quale materia si laureò Bocelli all'Università di Pisa nel 1986?","Giurisprudenza","Medicina","Lettere","Economia"],
+    [3,"Per quale film Laura Pausini fu candidata all'Oscar con «Io sì»?","La vita davanti a sé","Pinocchio","Hammamet","Volevo nascondermi"],
+    [3,"Quale fu il primo LP italiano a superare il milione di copie?","La voce del padrone","Q Disc","Bollicine","Banana Republic"],
+    [3,"Che posto ottenne Rino Gaetano con «Gianna» a Sanremo 1978?","Terzo","Primo","Secondo","Settimo"],
+    [2,"Chi ha scritto «Dio è morto», resa famosa dai Nomadi?","Francesco Guccini","Fabrizio De André","Francesco De Gregori","Giorgio Gaber"],
+    [3,"Quale conduttore TV scrisse il testo di «Se telefonando» di Mina?","Maurizio Costanzo","Mike Bongiorno","Corrado","Pippo Baudo"],
+    [2,"Che posto ottenne Mahmood all'Eurovision 2019 con «Soldi»?","Secondo","Primo","Terzo","Quinto"],
+    [3,"Dopo quale opera, a 37 anni, Rossini smise di scrivere per il teatro?","Guglielmo Tell","Il barbiere di Siviglia","La Cenerentola","La gazza ladra"],
+    [3,"Chi completò «Turandot» dopo la morte di Puccini?","Franco Alfano","Pietro Mascagni","Ottorino Respighi","Ildebrando Pizzetti"],
+    [2,"Cosa voleva dire per i patrioti la scritta «Viva VERDI»?","Vittorio Emanuele Re d'Italia","Venezia e Roma d'Italia","Vittoria Eterna, Re D'Italia","Viva Eroe Risorto D'Italia"],
+    [2,"Che lavoro faceva Pavarotti da giovane, prima di fare il tenore?","Maestro elementare","Postino","Geometra","Cameriere"],
+    [3,"Quanti spettatori ebbe Vasco Rossi a Modena Park, nel 2017?","Circa 225.000","Circa 120.000","Circa 160.000","Circa 300.000"],
+    [3,"Quale leggenda del jazz cantò a Sanremo 1968 in coppia con Lara Saint Paul?","Louis Armstrong","Duke Ellington","Miles Davis","Count Basie"],
+    [2,"Cosa indica la data nel titolo di «4/3/1943» di Lucio Dalla?","La nascita di Lucio Dalla","L'armistizio dell'Italia","La caduta di Mussolini","Lo sbarco in Sicilia"],
+    [3,"Quante edizioni di Sanremo ha condotto Pippo Baudo, record assoluto?","13","9","11","15"],
+    [2,"In quale città fu rappresentata per la prima volta «Aida» nel 1871?","Il Cairo","Milano","Parigi","Venezia"]
+  ],
+  musicamondo: [
+    [1,"Quale band britannica ha inciso «Hey Jude»?","The Beatles","The Rolling Stones","Queen","The Beach Boys"],
+    [1,"Chi è stato il cantante dei Queen?","Freddie Mercury","David Bowie","Elton John","Robert Plant"],
+    [1,"Quale gruppo svedese vinse l'Eurovision 1974 con «Waterloo»?","ABBA","Roxette","Europe","Ace of Base"],
+    [1,"Quante corde ha una chitarra classica?","6","4","8","5"],
+    [1,"Chi ha composto «Il flauto magico»?","Wolfgang Amadeus Mozart","Giuseppe Verdi","Ludwig van Beethoven","Antonio Vivaldi"],
+    [1,"Chi è il cantante degli U2?","Bono","Sting","Bruce Springsteen","Chris Martin"],
+    [1,"Quale band ha pubblicato l'album «The Dark Side of the Moon»?","Pink Floyd","Led Zeppelin","Genesis","Deep Purple"],
+    [1,"Chi canta «Rolling in the Deep»?","Adele","Amy Winehouse","Dua Lipa","Lady Gaga"],
+    [1,"Chi ha scritto e cantato «Imagine»?","John Lennon","Paul McCartney","George Harrison","Ringo Starr"],
+    [1,"Quale compositore scrisse la Nona Sinfonia con l'«Inno alla gioia»?","Ludwig van Beethoven","Johannes Brahms","Franz Schubert","Felix Mendelssohn"],
+    [2,"Chi ha cantato «Born in the U.S.A.»?","Bruce Springsteen","Bob Dylan","Billy Joel","Bryan Adams"],
+    [3,"In che anno uscì l'album «Thriller» di Michael Jackson?","1982","1979","1987","1984"],
+    [2,"Quale soprannome ha la cantante Aretha Franklin?","La Regina del Soul","La Regina del Gospel","La Regina del Jazz","La Regina del Blues"],
+    [1,"Chi canta «Purple Rain»?","Prince","Michael Jackson","Stevie Wonder","David Bowie"],
+    [1,"Quale cantante è nata con il nome Stefani Germanotta?","Lady Gaga","Katy Perry","Lana Del Rey","Rihanna"],
+    [2,"Chi compose «Il lago dei cigni»?","Pëtr Il'ič Čajkovskij","Sergej Rachmaninov","Igor Stravinskij","Dmitrij Šostakovič"],
+    [2,"Quale strumento è associato a Miles Davis?","Tromba","Sassofono","Pianoforte","Clarinetto"],
+    [1,"Di quale band è cantante Mick Jagger?","The Rolling Stones","The Who","The Kinks","Led Zeppelin"],
+    [2,"Quale soprannome ha la cantante lirica Maria Callas?","La Divina","L'Usignolo svedese","La voce d'angelo","La Voce d'Oro"],
+    [1,"Quale cantante francese scrisse il testo e incise nel 1947 «La vie en rose»?","Édith Piaf","Charles Aznavour","Juliette Gréco","Jacques Brel"],
+    [2,"Quale strumento suona il musicista Yo-Yo Ma?","Violoncello","Violino","Viola","Contrabbasso"],
+    [1,"In quale paese è nato il flamenco?","Spagna","Portogallo","Messico","Grecia"],
+    [3,"In quale paese si tenne la prima edizione dell'Eurovision, nel 1956?","Svizzera","Italia","Francia","Germania"],
+    [2,"Chi compose «Rapsodia in blu» (1924)?","George Gershwin","Leonard Bernstein","Aaron Copland","Cole Porter"],
+    [2,"In che anno uscì «Sgt. Pepper's Lonely Hearts Club Band»?","1967","1965","1969","1963"],
+    [2,"Chi compose l'opera «Carmen»?","Georges Bizet","Jules Massenet","Charles Gounod","Camille Saint-Saëns"],
+    [3,"In che anno morì Wolfgang Amadeus Mozart?","1791","1827","1801","1809"],
+    [1,"Quale gruppo ha cantato «Bohemian Rhapsody»?","Queen","Beatles","Rolling Stones","Pink Floyd"],
+    [1,"Di quale città erano i Beatles?","Liverpool","Londra","Manchester","Birmingham"],
+    [1,"Quale strumento suonava Jimi Hendrix?","Chitarra elettrica","Batteria","Basso","Violino"],
+    [1,"Chi ha cantato «Billie Jean»?","Michael Jackson","Prince","Stevie Wonder","Lionel Richie"],
+    [1,"Chi ha cantato «Like a Prayer»?","Madonna","Cher","Whitney Houston","Kylie Minogue"],
+    [1,"Chi ha cantato «Dancing Queen»?","ABBA","Bee Gees","Boney M.","Village People"],
+    [1,"Chi ha cantato «Yesterday»?","The Beatles","The Rolling Stones","The Who","The Beach Boys"],
+    [1,"Chi ha cantato «Shape of You»?","Ed Sheeran","Bruno Mars","Justin Bieber","Harry Styles"],
+    [1,"Chi ha cantato «Hello» nel 2015?","Adele","Rihanna","Beyoncé","Lady Gaga"],
+    [1,"Chi ha cantato «Waka Waka (This Time for Africa)»?","Shakira","Jennifer Lopez","Rihanna","Katy Perry"],
+    [1,"Chi ha cantato «Gangnam Style»?","Psy","BTS","Jay Chou","Rain"],
+    [2,"Chi ha cantato «Despacito» insieme a Daddy Yankee?","Luis Fonsi","Enrique Iglesias","Ricky Martin","Bad Bunny"],
+    [1,"Chi ha cantato «Toxic»?","Britney Spears","Christina Aguilera","Avril Lavigne","Pink"],
+    [1,"Chi ha cantato «Umbrella»?","Rihanna","Beyoncé","Alicia Keys","Katy Perry"],
+    [1,"Chi ha cantato «Bad Romance»?","Lady Gaga","Katy Perry","Taylor Swift","Madonna"],
+    [1,"Chi è chiamata «la Regina del pop»?","Madonna","Cher","Tina Turner","Donna Summer"],
+    [1,"Chi era il batterista dei Beatles?","Ringo Starr","George Harrison","Paul McCartney","John Lennon"],
+    [1,"Di quale paese era Bob Marley?","Giamaica","Cuba","Brasile","Haiti"],
+    [1,"Quale genere musicale è nato in Giamaica?","Reggae","Samba","Salsa","Flamenco"],
+    [1,"Quale ballo e genere musicale è tipico del Brasile?","Samba","Tango","Flamenco","Polka"],
+    [2,"Quante note ci sono nella scala musicale diatonica?","7","5","6","12"],
+    [1,"Qual è lo strumento ad arco più piccolo e acuto dell'orchestra?","Violino","Viola","Violoncello","Contrabbasso"],
+    [2,"Chi ha composto «Per Elisa»?","Ludwig van Beethoven","Wolfgang Amadeus Mozart","Johann Sebastian Bach","Franz Schubert"],
+    [1,"Quale famiglia di strumenti comprende flauto e clarinetto?","Legni","Ottoni","Percussioni","Archi"],
+    [1,"Quale cantante ha inciso «My Heart Will Go On», dal film «Titanic»?","Céline Dion","Whitney Houston","Mariah Carey","Dolly Parton"],
+    [1,"Quanti musicisti suonano in un quartetto?","4","3","5","6"],
+    [1,"Chi ha cantato «Highway to Hell»?","AC/DC","Metallica","Iron Maiden","Kiss"],
+    [2,"Chi ha cantato «Hotel California»?","Eagles","Fleetwood Mac","Lynyrd Skynyrd","Creedence Clearwater Revival"],
+    [1,"Chi ha cantato «Wonderwall»?","Oasis","Blur","Radiohead","The Verve"],
+    [1,"Chi ha cantato «Viva la Vida»?","Coldplay","Muse","Keane","Snow Patrol"],
+    [1,"Chi ha cantato «Stayin' Alive»?","Bee Gees","ABBA","Earth, Wind & Fire","Commodores"],
+    [1,"Chi ha cantato «Sweet Child o' Mine»?","Guns N' Roses","Bon Jovi","Aerosmith","Mötley Crüe"],
+    [1,"Chi ha cantato «My Way» nella versione più famosa?","Frank Sinatra","Dean Martin","Tony Bennett","Bing Crosby"],
+    [2,"Chi ha cantato «What a Wonderful World»?","Louis Armstrong","Ray Charles","Nat King Cole","Duke Ellington"],
+    [1,"Chi ha cantato «Lose Yourself»?","Eminem","Jay-Z","50 Cent","Snoop Dogg"],
+    [1,"Chi ha cantato «Shake It Off»?","Taylor Swift","Selena Gomez","Ariana Grande","Miley Cyrus"],
+    [1,"Chi ha cantato «Blinding Lights»?","The Weeknd","Drake","Post Malone","Justin Bieber"],
+    [1,"Chi ha cantato «Jailhouse Rock»?","Elvis Presley","Buddy Holly","Johnny Cash","Roy Orbison"],
+    [2,"Chi ha cantato «Another Brick in the Wall»?","Pink Floyd","Led Zeppelin","Genesis","Deep Purple"],
+    [2,"Quale trio britannico guidava Sting?","The Police","Dire Straits","The Cure","Duran Duran"],
+    [2,"Come si chiamava l'alter ego di David Bowie, extraterrestre rock star?","Ziggy Stardust","Aladdin Sane","Major Tom","Thin White Duke"],
+    [2,"Chi era il chitarrista dei Queen?","Brian May","Jimmy Page","Keith Richards","Eric Clapton"],
+    [1,"Chi era il cantante dei Nirvana?","Kurt Cobain","Eddie Vedder","Chris Cornell","Dave Grohl"],
+    [2,"Chi è il cantante dei Coldplay?","Chris Martin","Thom Yorke","Brandon Flowers","Matt Bellamy"],
+    [1,"Quale soprannome ha il cantante Bruce Springsteen?","The Boss","The King","The Kid","The Man"],
+    [1,"Come si chiama la casa di Elvis Presley a Memphis?","Graceland","Neverland","Hollywood Manor","Heartbreak Hotel"],
+    [1,"Con quale gruppo di fratelli iniziò Michael Jackson?","Jackson 5","Bee Gees","Osmonds","Temptations"],
+    [2,"In quale anno si tenne il festival di Woodstock?","1969","1965","1972","1977"],
+    [2,"In quale città americana è nato il jazz?","New Orleans","New York","Chicago","Memphis"],
+    [3,"Chi ha scritto le musiche di «West Side Story»?","Leonard Bernstein","George Gershwin","Aaron Copland","Cole Porter"],
+    [1,"Quale strumento inventò il belga Adolphe Sax?","Sassofono","Clarinetto","Fagotto","Oboe"],
+    [2,"Da quale gruppo è partita la carriera solista di Beyoncé?","Destiny's Child","TLC","Pussycat Dolls","Little Mix"],
+    [1,"In quale paese è nato il gruppo BTS?","Corea del Sud","Giappone","Cina","Thailandia"],
+    [2,"In quale città è nato Mozart?","Salisburgo","Vienna","Praga","Monaco di Baviera"],
+    [2,"Chi ha composto «Clair de lune»?","Claude Debussy","Maurice Ravel","Erik Satie","Frédéric Chopin"],
+    [2,"Chi ha composto «La cavalcata delle Valchirie»?","Richard Wagner","Johannes Brahms","Gustav Mahler","Richard Strauss"],
+    [2,"In quale paese è nato Frédéric Chopin?","Polonia","Francia","Austria","Ungheria"],
+    [2,"Chi ha cantato «Smoke on the Water»?","Deep Purple","Black Sabbath","Uriah Heep","Scorpions"],
+    [3,"Chi ha cantato «Hey Ya!»?","OutKast","Black Eyed Peas","Gnarls Barkley","Pharrell Williams"],
+    [2,"Chi ha cantato «Seven Nation Army»?","The White Stripes","The Strokes","The Black Keys","Arctic Monkeys"],
+    [2,"Chi ha cantato «Hit the Road Jack»?","Ray Charles","Marvin Gaye","Otis Redding","Sam Cooke"],
+    [1,"Chi era il cantante dei Doors?","Jim Morrison","Jimi Hendrix","Iggy Pop","Lou Reed"],
+    [2,"Chi era il cantante dei Led Zeppelin?","Robert Plant","Roger Daltrey","Ian Gillan","Ozzy Osbourne"],
+    [1,"Quale album dei Nirvana uscì nel 1991?","Nevermind","In Utero","Bleach","Unplugged"],
+    [2,"Quale album dei Queen contiene «Bohemian Rhapsody»?","A Night at the Opera","Jazz","The Game","News of the World"],
+    [2,"Quale concerto benefico del 1985 si svolse a Londra e Filadelfia?","Live Aid","Woodstock","Concert for Bangladesh","Wight Festival"],
+    [2,"Quale compositore scrisse il «Messiah», con l'«Hallelujah»?","Georg Friedrich Händel","Joseph Haydn","Henry Purcell","Antonio Vivaldi"],
+    [3,"Quale compositore scrisse la sinfonia «Dal nuovo mondo»?","Antonín Dvořák","Gustav Mahler","Bedřich Smetana","Jean Sibelius"],
+    [3,"Quale compositore norvegese scrisse le musiche di «Peer Gynt»?","Edvard Grieg","Jean Sibelius","Carl Nielsen","Franz Berwald"],
+    [3,"Quale compositore scrisse le «Gymnopédies»?","Erik Satie","Claude Debussy","Maurice Ravel","Camille Saint-Saëns"],
+    [3,"In quale città è nato Ludwig van Beethoven?","Bonn","Vienna","Salisburgo","Lipsia"],
+    [3,"Quante corde ha un'arpa da concerto a pedali?","47","32","25","61"],
+    [3,"Chi ha scritto «I Will Always Love You», resa celebre da Whitney Houston?","Dolly Parton","Linda Ronstadt","Aretha Franklin","Carole King"],
+    [3,"Per quale gruppo Prince scrisse «Nothing Compares 2 U», prima di Sinéad O'Connor?","The Family","The Revolution","Vanity 6","The Time"],
+    [2,"Chi ha scritto «All Along the Watchtower», che Jimi Hendrix ha reso famosa?","Bob Dylan","Eric Clapton","Neil Young","Jim Morrison"],
+    [3,"Chi scrisse e incise per primo «Respect», poi trasformata in inno da Aretha Franklin?","Otis Redding","Sam Cooke","Ray Charles","Marvin Gaye"],
+    [3,"Chi ha scritto «Hurt», la versione più famosa è di Johnny Cash?","Trent Reznor","Dave Grohl","Chris Cornell","Bob Dylan"],
+    [3,"Chi incise per prima «Hound Dog», nel 1952, quattro anni prima di Elvis?","Big Mama Thornton","Billie Holiday","Bessie Smith","Dinah Washington"],
+    [3,"Chi incise per prima «Tainted Love», nel 1964, prima dei Soft Cell?","Gloria Jones","Dionne Warwick","Tina Turner","Diana Ross"],
+    [3,"Qual è il vero nome del cantante Bruno Mars?","Peter Hernandez","Paul Hernandez","Peter Martinez","Philip Hernandez"],
+    [2,"Qual è il vero cognome del cantante Sting?","Sumner","Summers","Sumter","Sullivan"],
+    [2,"Qual è il vero nome del cantante degli U2, noto come Bono?","Paul Hewson","David Evans","Paul McGuinness","Larry Hewson"],
+    [2,"Qual è il vero cognome di Madonna?","Ciccone","Giordano","Ferrante","Bellucci"],
+    [2,"Dove suonarono i Pink Floyd nel 1971, per un film, senza alcun pubblico?","Anfiteatro di Pompei","Colosseo di Roma","Arena di Verona","Teatro greco di Siracusa"],
+    [2,"Di quale paese è il duo Los del Río, autore di «Macarena»?","Spagna","Messico","Cuba","Colombia"],
+    [3,"In quale paese si formò il gruppo O-Zone, quello di «Dragostea din tei»?","Moldavia","Bulgaria","Ucraina","Russia"],
+    [3,"Per quale paese Céline Dion vinse l'Eurovision del 1988?","Svizzera","Canada","Francia","Belgio"],
+    [3,"Di quale paese è originaria la melodia di «Brilla brilla piccola stella»?","Francia","Inghilterra","Germania","Austria"],
+    [3,"Quale gruppo pubblicò nel 1971 un album senza titolo né nome in copertina?","Led Zeppelin","Black Sabbath","Deep Purple","The Who"],
+    [2,"Chi compose «4'33''», un pezzo fatto di silenzio?","John Cage","Philip Glass","Erik Satie","Karlheinz Stockhausen"],
+    [3,"Quale musicista nigeriano è considerato l'inventore dell'afrobeat?","Fela Kuti","Manu Dibango","Youssou N'Dour","King Sunny Adé"],
+    [1,"In quale città tedesca i Beatles suonarono nei locali prima di diventare famosi?","Amburgo","Berlino","Colonia","Monaco"],
+    [2,"Quale video fu il primo a superare il miliardo di visualizzazioni su YouTube, nel 2012?","Gangnam Style","Baby","Call Me Maybe","Waka Waka"],
+    [3,"Chi incise nel 1979 «Rapper's Delight», primo grande successo rap in classifica?","The Sugarhill Gang","Run-DMC","Grandmaster Flash","Beastie Boys"],
+    [2,"Quale cantante rese famoso l'effetto Auto-Tune con «Believe» nel 1998?","Cher","Madonna","Britney Spears","Janet Jackson"],
+    [3,"Qual è il grido che accompagnava Celia Cruz, regina della salsa?","¡Azúcar!","¡Fuego!","¡Olé!","¡Amor!"],
+    [1,"Chi cambiò il proprio nome in un simbolo impronunciabile?","Prince","George Michael","David Bowie","Sting"],
+    [2,"Come si chiama lo strumento inventato in Russia che si suona senza toccarlo?","Theremin","Mellotron","Clavinet","Balalaika"],
+    [3,"Quale titolo aveva all'origine la melodia di «Tanti auguri a te»?","Good Morning to All","Merry Little Birthday","Sing Along Together","Welcome Dear Child"]
+  ],
+  scienza: [
+    [1,"Qual è il simbolo chimico dell'oro?","Au","Ag","Or","Pt"],
+    [1,"Chi elaborò la teoria della relatività?","Albert Einstein","Isaac Newton","Niels Bohr","Max Planck"],
+    [1,"Qual è il simbolo chimico del ferro?","Fe","Fr","F","Fo"],
+    [1,"Secondo la leggenda, chi scoprì la gravità vedendo cadere una mela?","Isaac Newton","Galileo Galilei","Albert Einstein","Johannes Kepler"],
+    [1,"A che temperatura bolle l'acqua al livello del mare?","100 °C","80 °C","120 °C","90 °C"],
+    [1,"Quale particella dell'atomo ha carica negativa?","Elettrone","Protone","Neutrone","Neutrino"],
+    [1,"Dove il suono NON può viaggiare?","Nel vuoto","Nell'acqua","Nell'aria","Nell'acciaio"],
+    [1,"Qual è il simbolo chimico del sodio?","Na","So","Sd","Sa"],
+    [2,"Qual è l'elemento più abbondante nell'universo?","Idrogeno","Elio","Ossigeno","Carbonio"],
+    [2,"Quale gas è il più abbondante nell'aria che respiriamo?","Azoto","Ossigeno","Anidride carbonica","Argon"],
+    [1,"Una soluzione con pH 7 è...","Neutra","Acida","Basica","Ossidante"],
+    [1,"Qual è l'unità di misura della forza?","Newton","Joule","Watt","Pascal"],
+    [2,"In quali due discipline vinse il Nobel Marie Curie?","Fisica e Chimica","Chimica e Medicina","Fisica e Medicina","Medicina e Pace"],
+    [2,"Chi ideò la tavola periodica degli elementi nel 1869?","Dmitrij Mendeleev","Antoine Lavoisier","John Dalton","Ernest Rutherford"],
+    [1,"Qual è il minerale naturale più duro?","Diamante","Quarzo","Topazio","Corindone"],
+    [1,"Qual è la formula chimica del sale da cucina?","NaCl","KCl","NaOH","CaCl2"],
+    [2,"Quale fisico italiano guidò il primo reattore nucleare, nel 1942?","Enrico Fermi","Ettore Majorana","Emilio Segrè","Bruno Pontecorvo"],
+    [2,"Con James Watson, chi scoprì la doppia elica del DNA nel 1953?","Francis Crick","Linus Pauling","Erwin Chargaff","Gregor Mendel"],
+    [1,"In quale campo vinse il Nobel Rita Levi-Montalcini nel 1986?","Medicina","Chimica","Fisica","Letteratura"],
+    [2,"A quanti gradi Celsius si trova lo zero assoluto?","-273 °C","-100 °C","-373 °C","-173 °C"],
+    [3,"Qual è il simbolo chimico del tungsteno?","W","T","Tu","Tn"],
+    [2,"Qual è l'unità di misura della pressione nel Sistema Internazionale?","Pascal","Joule","Hertz","Watt"],
+    [2,"Chi scoprì i raggi X nel 1895?","Wilhelm Röntgen","Henri Becquerel","Marie Curie","Max Planck"],
+    [2,"Chi formulò il principio di indeterminazione, nel 1927?","Werner Heisenberg","Erwin Schrödinger","Niels Bohr","Paul Dirac"],
+    [1,"Cosa misura un contatore Geiger?","La radioattività","Il campo magnetico","L'umidità","La pressione"],
+    [2,"Quanti protoni ha un atomo di carbonio?","6","12","8","4"],
+    [1,"Quale metallo è liquido a temperatura ambiente?","Mercurio","Piombo","Alluminio","Rame"],
+    [1,"Qual è la formula chimica dell'acqua?","H2O","CO2","O2","HO2"],
+    [2,"Qual è il simbolo chimico dell'ossigeno?","O","Os","Ox","Oz"],
+    [1,"Qual è il simbolo chimico del carbonio?","C","Ca","Co","Cr"],
+    [2,"Qual è il simbolo chimico dell'argento?","Ag","Ar","Au","Al"],
+    [1,"Qual è il simbolo chimico dell'elio?","He","El","H","Hl"],
+    [1,"Quale gas emettiamo espirando?","Anidride carbonica","Ossigeno","Elio","Metano"],
+    [1,"Quale scienziato gridò «Eureka!» uscendo dalla vasca da bagno?","Archimede","Pitagora","Euclide","Talete"],
+    [1,"Come si chiama il passaggio dell'acqua da liquido a vapore?","Evaporazione","Fusione","Solidificazione","Sublimazione"],
+    [1,"Come si chiama il passaggio da solido a liquido?","Fusione","Condensazione","Evaporazione","Solidificazione"],
+    [1,"Quale unità misura la tensione elettrica?","Volt","Ampere","Ohm","Watt"],
+    [1,"Quale unità misura la potenza?","Watt","Joule","Newton","Pascal"],
+    [2,"Quale unità misura la frequenza?","Hertz","Volt","Ohm","Watt"],
+    [1,"Qual è l'unità di misura della lunghezza nel Sistema Internazionale?","Metro","Centimetro","Chilometro","Piede"],
+    [1,"Che cosa attira una calamita?","Il ferro","Il legno","La plastica","Il vetro"],
+    [1,"Che cosa ha causato la caduta della mela secondo Newton?","La gravità","Il vento","Il magnetismo","L'inerzia"],
+    [1,"Quale gas riempie i palloncini che volano?","Elio","Ossigeno","Azoto","Anidride carbonica"],
+    [1,"Quale strumento serve per misurare la temperatura?","Termometro","Barometro","Igrometro","Anemometro"],
+    [2,"Qual è il simbolo chimico del potassio?","K","P","Po","Pt"],
+    [2,"Qual è il simbolo chimico del piombo?","Pb","Pl","P","Po"],
+    [2,"Qual è il simbolo chimico del mercurio?","Hg","Me","Mr","Mg"],
+    [2,"Qual è il simbolo chimico del rame?","Cu","Ra","Co","Cr"],
+    [3,"Qual è il simbolo chimico dello stagno?","Sn","St","Sg","Tn"],
+    [2,"Qual è il simbolo chimico del calcio?","Ca","C","Cl","Cc"],
+    [2,"Qual è il simbolo chimico del cloro?","Cl","C","Cr","Co"],
+    [1,"Qual è la formula chimica dell'anidride carbonica?","CO2","CO","C2O","O2C"],
+    [2,"Qual è la formula chimica dell'ozono?","O3","O2","O4","O"],
+    [2,"Qual è la formula chimica del metano?","CH4","CH3","C2H6","CO"],
+    [2,"Qual è la formula chimica dell'ammoniaca?","NH3","NH4","N2O","HNO3"],
+    [2,"Quale acido si trova nello stomaco?","Acido cloridrico","Acido solforico","Acido nitrico","Acido acetico"],
+    [2,"Quali elementi formano il diamante e la grafite?","Solo carbonio","Carbonio e silicio","Silicio e ossigeno","Carbonio e azoto"],
+    [1,"Quale gas nobile è usato nelle insegne luminose rosse?","Neon","Elio","Argon","Radon"],
+    [2,"Qual è il più leggero tra tutti gli elementi?","Idrogeno","Elio","Litio","Ossigeno"],
+    [2,"Qual è l'unità di misura dell'energia nel Sistema Internazionale?","Joule","Watt","Newton","Pascal"],
+    [2,"Qual è l'unità di misura della resistenza elettrica?","Ohm","Volt","Ampere","Watt"],
+    [2,"Qual è l'unità di misura della temperatura nel Sistema Internazionale?","Kelvin","Celsius","Fahrenheit","Rankine"],
+    [2,"Chi scoprì la legge di caduta dei gravi con esperimenti sul piano inclinato?","Galileo Galilei","Isaac Newton","Archimede","Evangelista Torricelli"],
+    [3,"Chi inventò il barometro a mercurio?","Evangelista Torricelli","Blaise Pascal","Galileo Galilei","Robert Boyle"],
+    [2,"Chi sviluppò il vaccino contro la rabbia, nel 1885?","Louis Pasteur","Edward Jenner","Alexander Fleming","Robert Koch"],
+    [3,"Per quale scoperta Einstein vinse il premio Nobel?","L'effetto fotoelettrico","La relatività generale","L'equazione E=mc²","I buchi neri"],
+    [3,"Chi scoprì il nucleo dell'atomo nel 1911?","Ernest Rutherford","Niels Bohr","James Chadwick","J.J. Thomson"],
+    [2,"Quale scienziato è noto per l'esperimento del gatto nella scatola?","Erwin Schrödinger","Werner Heisenberg","Niels Bohr","Max Planck"],
+    [1,"Quale scienziato ha scritto «Una breve storia del tempo»?","Stephen Hawking","Carl Sagan","Richard Feynman","Brian Cox"],
+    [2,"Quale fenomeno scompone la luce bianca nei colori dell'arcobaleno?","La rifrazione","La fusione","L'induzione","La combustione"],
+    [1,"Quanti colori si contano per tradizione nell'arcobaleno?","7","5","6","9"],
+    [1,"Come si chiama la forza che ci tiene attaccati al suolo?","Gravità","Attrito","Inerzia","Tensione"],
+    [1,"Su quale corpo celeste il peso di una persona è circa un sesto di quello sulla Terra?","Luna","Marte","Venere","Mercurio"],
+    [1,"Che cosa si usa per misurare l'intensità dei terremoti?","Sismografo","Barometro","Contatore Geiger","Spettrometro"],
+    [1,"Come si chiama il processo con cui le sostanze bruciano combinandosi con l'ossigeno?","Combustione","Fusione","Evaporazione","Fermentazione"],
+    [3,"Qual è il simbolo chimico dell'antimonio?","Sb","An","Am","At"],
+    [2,"Qual è il simbolo chimico dello zinco?","Zn","Z","Zi","Zr"],
+    [3,"Qual è la formula chimica del glucosio?","C6H12O6","C12H22O11","CH3OH","C2H5OH"],
+    [3,"Quale scienziato scoprì la radioattività nel 1896?","Henri Becquerel","Wilhelm Röntgen","Marie Curie","Ernest Rutherford"],
+    [3,"Quale scienziato propose il modello dell'atomo con gli elettroni su orbite, nel 1913?","Niels Bohr","Ernest Rutherford","Max Planck","Werner Heisenberg"],
+    [3,"Chi è considerato il padre della teoria dei quanti, nel 1900?","Max Planck","Albert Einstein","Erwin Schrödinger","Louis de Broglie"],
+    [2,"Chi inventò il parafulmine?","Benjamin Franklin","Thomas Edison","Alessandro Volta","Michael Faraday"],
+    [2,"Quale scienziato scoprì l'induzione elettromagnetica nel 1831?","Michael Faraday","James Maxwell","Heinrich Hertz","André Ampère"],
+    [2,"Quale grandezza si misura in ampere?","La corrente elettrica","La tensione","La resistenza","La potenza"],
+    [2,"Chi enunciò la legge di conservazione della massa nelle reazioni chimiche?","Antoine Lavoisier","John Dalton","Joseph Proust","Amedeo Avogadro"],
+    [1,"Quale elemento ha numero atomico 1?","Idrogeno","Elio","Litio","Ossigeno"],
+    [3,"Quale elemento è il più abbondante nella crosta terrestre?","Ossigeno","Silicio","Ferro","Alluminio"],
+    [2,"A che velocità circa viaggia il suono nell'aria?","340 m/s","34 m/s","3.400 m/s","300.000 km/s"],
+    [1,"Qual è il simbolo chimico dell'idrogeno?","H","Hi","Id","Hd"],
+    [2,"Qual è il simbolo chimico dell'azoto?","N","Az","Nt","A"],
+    [1,"Quale scienziato è famoso per la formula E=mc²?","Albert Einstein","Isaac Newton","Galileo Galilei","Stephen Hawking"],
+    [3,"Quale pianta ispirò l'inventore del velcro?","La bardana","L'edera","L'ortica","Il vischio"],
+    [3,"Oltre al mercurio, quale elemento è liquido a temperatura ambiente?","Bromo","Cloro","Iodio","Zolfo"],
+    [3,"Quanti secondi impiega il tuono, circa, a percorrere 1 km?","Circa 3","Circa 1","Circa 10","Circa 30"],
+    [3,"Di che colore è il Sole visto dallo spazio?","Bianco","Giallo","Arancione","Rosso"],
+    [3,"Quanto dura una rotazione completa di Venere su sé stesso?","243 giorni terrestri","24 ore","30 giorni terrestri","65 giorni terrestri"],
+    [2,"Quale materiale antiaderente nacque per caso cercando un gas per frigoriferi?","Il teflon","Il nylon","Il silicone","La bachelite"],
+    [3,"Quale vertebrato conosciuto vive più a lungo?","Lo squalo della Groenlandia","La tartaruga gigante","La balena della Groenlandia","Il coccodrillo marino"],
+    [2,"A quale temperatura Celsius e Fahrenheit segnano lo stesso numero?","-40 °","-30 °","-50 °","-32 °"],
+    [3,"Quale elemento contiene la sostanza che fa lacrimare tagliando la cipolla?","Zolfo","Cloro","Fluoro","Azoto"],
+    [3,"Chi diede il nome «cellula» alle cellule, guardando al microscopio il sughero?","Robert Hooke","Antoni van Leeuwenhoek","Gregor Mendel","Louis Pasteur"],
+    [3,"Quale carica offrì Israele a Einstein nel 1952, e lui rifiutò?","Presidente d'Israele","Ministro della Scienza","Rettore di un'università","Ambasciatore negli USA"],
+    [3,"Circa quante volte è più veloce il suono nell'acqua che nell'aria?","Circa 4 volte","Circa 2 volte","Circa 10 volte","Circa 20 volte"],
+    [3,"Quale atomo definisce la durata del secondo?","Cesio","Rubidio","Idrogeno","Uranio"],
+    [3,"Di che colore è il pelo dell'orso polare?","Trasparente","Bianco","Giallo pallido","Grigio chiaro"],
+    [3,"Scoprendo il fondo cosmico, quali animali incolparono prima del rumore nell'antenna?","I piccioni","I topi","I pipistrelli","Le cavallette"],
+    [3,"A circa quale temperatura bolle l'acqua in cima all'Everest?","Circa 70 °C","Circa 50 °C","Circa 85 °C","Circa 95 °C"],
+    [3,"Di quanto si allontana la Luna dalla Terra ogni anno?","Circa 4 cm","Circa 4 mm","Circa 40 cm","Circa 4 metri"],
+    [1,"Cosa successe lasciando cadere un martello e una piuma sulla Luna nel 1971?","Toccarono terra insieme","Il martello arrivò prima","La piuma restò sospesa","La piuma arrivò prima"],
+    [3,"Quanta parte dell'energia del corpo consuma a riposo il cervello, che pesa il 2%?","Circa il 20%","Circa il 5%","Circa il 40%","Circa l'80%"],
+    [3,"Quando l'acqua gela, di quanto aumenta circa il suo volume?","Circa il 9%","Circa il 2%","Circa il 25%","Circa il 40%"],
+    [3,"Su Mercurio, quanto passa tra un'alba e l'altra?","Circa 176 giorni terrestri","Circa 88 giorni terrestri","Circa 59 giorni terrestri","Circa 24 ore"],
+    [1,"Quale gas dell'aria, insieme all'acqua, fa arrugginire il ferro?","Ossigeno","Azoto","Elio","Neon"],
+    [1,"Come si chiama il passaggio dell'acqua da liquido a ghiaccio?","Solidificazione","Condensazione","Sublimazione","Evaporazione"],
+    [1,"Come si chiama il passaggio da vapore a liquido, come sullo specchio del bagno?","Condensazione","Fusione","Evaporazione","Sublimazione"],
+    [1,"Di quale metallo sono fatte di solito le lattine delle bibite?","Alluminio","Rame","Piombo","Zinco"],
+    [1,"Perché il ghiaccio galleggia sull'acqua?","È meno denso dell'acqua","È più caldo dell'acqua","Contiene molto sale","È più pesante ma si regge"],
+    [1,"Di che colore diventa la cartina al tornasole in un acido?","Rosso","Blu","Verde","Giallo"],
+    [1,"Il succo di limone è una sostanza...","Acida","Basica","Neutra","Salina"],
+    [1,"Quale gas inodore e velenoso può uscire da stufe e caldaie guaste?","Monossido di carbonio","Ossigeno","Elio","Argon"],
+    [1,"Qual è l'ingrediente principale del vetro?","Sabbia","Argilla","Gesso","Carbone"],
+    [1,"Che cosa resta dopo l'evaporazione dell'acqua di mare nelle saline?","Il sale","Lo zucchero","La sabbia","Il carbone"],
+    [1,"Quale gas rende frizzanti l'acqua e le bibite gassate?","Anidride carbonica","Ossigeno","Azoto","Elio"],
+    [1,"Di che colore è la fiamma del gas quando brucia bene?","Azzurra","Gialla","Rossa","Verde"],
+    [1,"Quale elemento si usa per disinfettare l'acqua delle piscine?","Cloro","Elio","Calcio","Neon"],
+    [1,"Quale di questi metalli NON arrugginisce?","Oro","Ferro","Acciaio comune","Ghisa"],
+    [2,"Di che materiale è fatta la mina delle matite?","Grafite","Piombo","Carbone di legna","Argilla pura"],
+    [1,"Quale metallo si usa soprattutto per i fili elettrici di casa?","Rame","Piombo","Stagno","Zinco"],
+    [1,"Perché d'inverno si sparge il sale sulle strade?","Per evitare il ghiaccio","Per scaldare l'asfalto","Per fare più attrito","Per asciugare la neve"],
+    [1,"Come si chiama il deposito bianco che si forma su bollitori e rubinetti?","Calcare","Ruggine","Salnitro","Muffa"],
+    [2,"Il bronzo è una lega di rame e di quale altro metallo?","Stagno","Argento","Cobalto","Oro"],
+    [1,"Quale metallo leggero è usato nelle batterie di telefoni e auto elettriche?","Litio","Piombo","Mercurio","Stagno"],
+    [2,"Quale acido si trova nell'aceto?","Acido acetico","Acido citrico","Acido solforico","Acido lattico"],
+    [2,"Qual è il simbolo chimico del fosforo?","P","Ph","F","Pt"],
+    [2,"Quale acido contengono le batterie delle automobili?","Acido solforico","Acido acetico","Acido citrico","Acido muriatico"],
+    [1,"Quale elemento si aggiunge al dentifricio contro la carie?","Fluoro","Cloro","Magnesio","Zolfo"],
+    [2,"Di che cosa è fatto il «ghiaccio secco»?","Anidride carbonica solida","Acqua ghiacciata","Azoto congelato","Sale e acqua"],
+    [2,"L'ottone è una lega di rame e di quale altro metallo?","Zinco","Argento","Cobalto","Oro"],
+    [2,"Quale gas ha il tipico odore di uova marce?","Idrogeno solforato","Anidride carbonica","Ammoniaca","Cloro"],
+    [3,"Quale metallo si scioglie nel palmo della mano, a circa 30 °C?","Gallio","Stagno","Zinco","Bismuto"],
+    [3,"Quanti elementi prendono il nome da un solo villaggio svedese, Ytterby?","4","2","6","9"],
+    [2,"Da quale sostanza ricavò il fosforo l'alchimista Brand, nel 1669?","Urina","Latte","Sale marino","Carbone"],
+    [3,"Che cosa significa, alla lettera, il nome «ossigeno»?","Generatore di acidi","Che dà la vita","Che fa bruciare","Aria pura"],
+    [3,"Che cosa significa in greco il nome del gas nobile «xeno»?","Straniero","Nascosto","Nuovo","Pigro"],
+    [3,"Quale metallo, nell'Ottocento, costava più dell'oro perché difficile da ottenere?","Alluminio","Zinco","Stagno","Piombo"],
+    [2,"Quale minerale è soprannominato «oro dei pazzi»?","Pirite","Quarzo","Ametista","Granato"],
+    [3,"Qual è il terzo gas più abbondante nell'aria, dopo azoto e ossigeno?","Argon","Anidride carbonica","Neon","Elio"],
+    [3,"Quanto è più acida una soluzione con pH 3 rispetto a una con pH 4?","10 volte","2 volte","3 volte","100 volte"],
+    [3,"A circa quale temperatura gela l'acqua di mare?","-2 °C","0 °C","-10 °C","-5 °C"],
+    [3,"Che cosa si forma se un diamante puro brucia ad alta temperatura?","Anidride carbonica","Cenere nera","Grafite","Vetro"],
+    [3,"Che cosa è la nuvoletta bianca sopra una pentola d'acqua che bolle?","Minuscole gocce d'acqua","Vapore acqueo puro","Fumo del fornello","Aria riscaldata"],
+    [2,"Perché i quaderni di Marie Curie stanno in scatole rivestite di piombo?","Sono ancora radioattivi","Sono molto fragili","Sono magnetici","Hanno inchiostro velenoso"],
+    [3,"Come si chiama la prima materia plastica sintetica, inventata nel 1907?","Bachelite","Celluloide","Nylon","PVC"],
+    [3,"Dalla corteccia di quale albero deriva il principio dell'aspirina?","Salice","Quercia","Pino","Olmo"],
+    [2,"Quale gas è noto come «gas esilarante»?","Protossido d'azoto","Monossido di carbonio","Idrogeno solforato","Anidride solforosa"],
+    [2,"Da che cosa prende il nome l'elemento selenio?","Dalla Luna","Dal Sole","Da Selinunte","Dalla Terra"],
+    [1,"Da che cosa prende il nome il polonio, scoperto dai coniugi Curie?","Dalla Polonia","Dal Polo Nord","Da Apollo","Da un minerale polacco"],
+    [3,"Quale metallo ha il punto di fusione più alto di tutti?","Tungsteno","Ferro","Platino","Titanio"],
+    [2,"Dove fu osservato per la prima volta l'elio, nel 1868?","Nel Sole","In un vulcano","Nell'aria","Nell'acqua del mare"],
+    [2,"Quale elemento rende «inossidabile» l'acciaio inox?","Cromo","Piombo","Stagno","Zinco"],
+    [3,"Da quale isola prende il nome l'elemento rame?","Cipro","Creta","Malta","Rodi"],
+    [3,"Quale elemento colora di rosso i fuochi d'artificio?","Stronzio","Sodio","Potassio","Rame"],
+    [1,"Perché vediamo il lampo prima di sentire il tuono?","La luce corre più del suono","Il tuono è più debole","Il lampo nasce più in alto","L'aria blocca il suono"],
+    [1,"Quale strumento misura la pressione dell'aria?","Barometro","Termometro","Igrometro","Pluviometro"],
+    [2,"Come si chiama la roccia fusa che si trova sotto la superficie terrestre?","Magma","Lava","Cenere","Lapillo"],
+    [1,"Che cosa indica l'ago di una bussola?","Il nord magnetico","Il sud geografico","Dove sorge il Sole","Il centro della Terra"],
+    [1,"Strofinato sui capelli, che cosa accumula un palloncino?","Carica elettrica","Calore","Magnetismo","Gas"],
+    [1,"Che cosa misura la scala Richter?","La magnitudo di un terremoto","La velocità del vento","La temperatura della lava","La profondità del mare"],
+    [1,"Che cosa studia un paleontologo?","Fossili e vita del passato","Le rocce dei vulcani","Le stelle lontane","Le antiche civiltà"],
+    [1,"Che cos'è la grandine?","Chicchi di ghiaccio","Neve sciolta e rigelata","Rugiada ghiacciata","Nebbia congelata"],
+    [1,"Quale strumento misura la velocità del vento?","Anemometro","Igrometro","Pluviometro","Sismografo"],
+    [2,"Come si chiama il punto della superficie che sta sopra l'origine di un terremoto?","Epicentro","Ipocentro","Faglia","Magnitudo"],
+    [2,"Come si chiama la formazione che pende dal soffitto di una grotta?","Stalattite","Stalagmite","Geode","Guglia"],
+    [2,"Quale nuvola porta i temporali, i fulmini e la grandine?","Cumulonembo","Cirro","Stratocumulo","Altostrato"],
+    [2,"Quante punte o rami ha di solito un cristallo di neve?","6","4","5","8"],
+    [2,"Che cos'è l'ambra?","Resina fossile","Una roccia vulcanica","Un corallo pietrificato","Un osso fossile"],
+    [3,"Che forma ha davvero una grossa goccia di pioggia in caduta?","Piatta sotto, come un panino","A lacrima","Sfera perfetta","Allungata come un ago"],
+    [3,"Perché i vetri molto vecchi sono spesso più spessi in basso?","Erano fabbricati irregolari","Il vetro scorre piano piano","Il caldo lo fa scendere","L'umidità lo ingrossa"],
+    [3,"Che forma ha davvero un arcobaleno, visto da un aereo?","Un cerchio intero","Un semicerchio","Un'ellisse","Una parabola"],
+    [3,"Quale minerale è il numero 1 della scala di Mohs, il più tenero?","Talco","Gesso","Calcite","Fluorite"],
+    [2,"Quale roccia vulcanica è così leggera da galleggiare sull'acqua?","Pomice","Ossidiana","Basalto","Tufo"],
+    [2,"Come si chiama il vetro naturale nero che nasce dalla lava raffreddata in fretta?","Ossidiana","Quarzo","Basalto","Granito"],
+    [2,"Da quale inventore prende il nome il «bel», da cui il decibel?","Alexander Graham Bell","Thomas Edison","Antonio Meucci","Guglielmo Marconi"],
+    [2,"Che cosa dimostra il pendolo di Foucault?","La rotazione della Terra","La forza di gravità","La forma sferica della Terra","Il campo magnetico"],
+    [3,"Che cosa misura la scala Mercalli?","Gli effetti del terremoto","L'energia liberata","La profondità","La durata della scossa"],
+    [3,"Qual è il primo periodo dell'era dei dinosauri, il Mesozoico?","Triassico","Giurassico","Cretaceo","Permiano"],
+    [3,"Quale di questi dinosauri è vissuto più vicino a noi nel tempo?","Tyrannosaurus rex","Stegosauro","Diplodoco","Brachiosauro"],
+    [3,"Da quale tecnologia nacque, per caso, il forno a microonde?","Dal radar","Dalla radio","Dalla televisione","Dal telefono"],
+    [3,"Quale di questi metalli conduce meglio l'elettricità?","Argento","Rame","Oro","Alluminio"],
+    [3,"Come si chiamano le onde di un terremoto che arrivano per prime ai sismografi?","Onde P","Onde S","Onde L","Onde T"],
+    [2,"Da quale roccia si forma il marmo, con calore e pressione?","Dal calcare","Dal granito","Dall'arenaria","Dal basalto"],
+    [3,"Da che cosa si è formato soprattutto il petrolio?","Plancton e alghe antichi","Dinosauri morti","Foreste di felci","Rocce fuse dai vulcani"],
+    [3,"In quale mese la Terra è più vicina al Sole?","Gennaio","Giugno","Luglio","Marzo"],
+    [3,"Nella scala originale di Celsius, a che cosa corrispondeva lo 0?","Al bollore dell'acqua","Al gelo dell'acqua","Alla temperatura del corpo","Allo zero assoluto"],
+    [3,"Fino al 2019, che cosa definiva il chilogrammo?","Un cilindro platino-iridio","Un blocco di rame puro","Un cubo di piombo puro","Una sfera d'oro"],
+    [2,"Chi misurò la circonferenza della Terra, oltre 2.000 anni fa, usando le ombre?","Eratostene","Tolomeo","Pitagora","Euclide"],
+    [3,"Perché in auto durante un fulmine si è al riparo?","È una gabbia di Faraday","Le gomme isolano da terra","Il vetro blocca i fulmini","L'auto ha il parafulmine"],
+    [3,"Come si chiama la grande conca che si forma quando un vulcano sprofonda su sé stesso?","Caldera","Faglia","Fumarola","Guglia"],
+    [2,"Quale animale di oggi è considerato un dinosauro vivente?","Gli uccelli","I coccodrilli","Le lucertole","Le tartarughe"],
+    [3,"Chi scoprì per caso, nel 1839, la vulcanizzazione della gomma con lo zolfo?","Charles Goodyear","John Dunlop","Thomas Edison","Louis Pasteur"],
+    [1,"Come si chiama l'effetto per cui la sirena di un'ambulanza cambia tono mentre passa?","Effetto Doppler","Effetto Venturi","Effetto Joule","Effetto Magnus"],
+    [2,"In quale strato dell'atmosfera si trova lo strato di ozono?","Stratosfera","Troposfera","Mesosfera","Esosfera"],
+    [3,"Quale dolcificante artificiale fu scoperto per caso da un chimico in laboratorio, nell'Ottocento?","Saccarina","Aspartame","Ciclamato","Sucralosio"],
+    [3,"A circa quale temperatura si scalda l'aria lungo il canale di un fulmine?","30.000 °C","3.000 °C","300 °C","300.000 °C"]
+  ],
+  corpo: [
+    [1,"Quante cavità (camere) ha il cuore umano?","4","2","3","5"],
+    [1,"Quale vitamina produce la pelle con l'esposizione al sole?","Vitamina D","Vitamina C","Vitamina A","Vitamina B12"],
+    [1,"Qual è l'organo più grande del corpo umano?","Pelle","Fegato","Polmoni","Cervello"],
+    [2,"Quante ossa ha un adulto?","206","306","186","256"],
+    [2,"Quale organo produce l'insulina?","Pancreas","Fegato","Tiroide","Milza"],
+    [1,"Quali cellule del sangue trasportano l'ossigeno?","Globuli rossi","Globuli bianchi","Piastrine","Linfociti"],
+    [2,"Quanti cromosomi ha una normale cellula del corpo umano?","46","23","48","44"],
+    [1,"Qual è l'osso più lungo del corpo umano?","Femore","Omero","Tibia","Perone"],
+    [2,"Quale organo produce la bile?","Fegato","Pancreas","Milza","Stomaco"],
+    [2,"La mancanza di quale vitamina causa lo scorbuto?","Vitamina C","Vitamina A","Vitamina B1","Vitamina E"],
+    [2,"Quale gruppo sanguigno è considerato donatore universale?","0 negativo","AB positivo","A negativo","B positivo"],
+    [3,"Chi descrisse la circolazione del sangue nel 1628?","William Harvey","Galeno","Andrea Vesalio","Ippocrate"],
+    [2,"Quanti denti ha un adulto, compresi quelli del giudizio?","32","28","36","34"],
+    [2,"Quanti litri di sangue ha più o meno un adulto?","Circa 5","Circa 2","Circa 10","Circa 15"],
+    [2,"Quale parte dell'occhio dà il colore agli occhi?","Iride","Pupilla","Retina","Cornea"],
+    [1,"Quale organo pompa il sangue in tutto il corpo?","Cuore","Fegato","Polmoni","Reni"],
+    [1,"Quali organi usiamo per respirare?","Polmoni","Reni","Intestino","Stomaco"],
+    [1,"Quali organi filtrano il sangue producendo l'urina?","Reni","Polmoni","Fegato","Milza"],
+    [1,"Quale osso protegge il cervello?","Cranio","Sterno","Bacino","Clavicola"],
+    [1,"Quale osso si trova nel ginocchio?","Rotula","Perone","Omero","Radio"],
+    [1,"Quali ossa proteggono polmoni e cuore?","Costole","Vertebre","Femori","Tibie"],
+    [1,"Quanti sono i sensi tradizionali dell'uomo?","5","3","4","7"],
+    [1,"Quale organo di senso ci permette di sentire gli odori?","Naso","Lingua","Orecchio","Occhio"],
+    [1,"Con quale organo di senso percepiamo i sapori?","Lingua","Naso","Pelle","Orecchio"],
+    [2,"Quale parte dell'occhio è trasparente e copre l'iride?","Cornea","Retina","Pupilla","Sclera"],
+    [1,"Quale organo controlla tutto il sistema nervoso?","Cervello","Cuore","Fegato","Midollo osseo"],
+    [1,"Come si chiama il liquido rosso che scorre nelle vene?","Sangue","Linfa","Bile","Saliva"],
+    [1,"Dove avviene la prima parte della digestione, dopo la bocca?","Stomaco","Fegato","Colon","Pancreas"],
+    [1,"Quale gas assorbono le piante dall'aria per la fotosintesi?","Anidride carbonica","Ossigeno","Azoto","Elio"],
+    [1,"Quale gas producono le piante con la fotosintesi?","Ossigeno","Anidride carbonica","Metano","Idrogeno"],
+    [1,"Quale parte della pianta assorbe acqua dal terreno?","Radici","Foglie","Fiori","Frutti"],
+    [1,"Che colore danno alle foglie le molecole di clorofilla?","Verde","Giallo","Rosso","Arancione"],
+    [1,"Quale vitamina è abbondante negli agrumi?","Vitamina C","Vitamina D","Vitamina K","Vitamina B12"],
+    [1,"Quale minerale rende forti ossa e denti?","Calcio","Sodio","Potassio","Zinco"],
+    [1,"Come si chiamano le cellule del sistema nervoso?","Neuroni","Globuli","Osteociti","Epiteli"],
+    [1,"Dove si trova l'osso chiamato sterno?","Al centro del petto","Nella testa","Nel braccio","Nel piede"],
+    [2,"Quale organo è la ghiandola più grande del corpo umano?","Fegato","Pancreas","Tiroide","Milza"],
+    [2,"Dove sono prodotte le cellule del sangue?","Nel midollo osseo","Nel fegato","Nei reni","Nei polmoni"],
+    [2,"Qual è l'osso più piccolo del corpo umano?","Staffa","Incudine","Martello","Rotula"],
+    [2,"Qual è il muscolo più grande del corpo umano?","Grande gluteo","Bicipite","Quadricipite","Deltoide"],
+    [2,"Quante basi azotate diverse ci sono nel DNA?","4","2","3","6"],
+    [2,"Con quale base azotata si appaia l'adenina nel DNA?","Timina","Citosina","Guanina","Uracile"],
+    [1,"Quale organello della cellula produce energia?","Mitocondrio","Ribosoma","Nucleo","Lisosoma"],
+    [2,"Quale struttura circonda le cellule vegetali ma non quelle animali?","Parete cellulare","Membrana","Nucleo","Citoplasma"],
+    [3,"Chi scoprì i gruppi sanguigni del sistema AB0?","Karl Landsteiner","Louis Pasteur","Alexander Fleming","Robert Koch"],
+    [2,"Quale vitamina è importante per la vista?","Vitamina A","Vitamina C","Vitamina D","Vitamina E"],
+    [3,"Quale vitamina è fondamentale per la coagulazione del sangue?","Vitamina K","Vitamina A","Vitamina C","Vitamina D"],
+    [1,"Quale minerale è contenuto nell'emoglobina?","Ferro","Calcio","Sodio","Magnesio"],
+    [3,"Come si chiama il liquido che trasporta acqua e sali nelle piante?","Linfa","Resina","Latte","Bile"],
+    [2,"Da quale parte del fiore si forma il frutto?","Ovario","Petalo","Stame","Sepalo"],
+    [1,"Che cosa si può contare per stimare l'età di un albero abbattuto?","Gli anelli del tronco","Le foglie","I rami","Le radici"],
+    [2,"Quale ghiandola si trova nel collo, davanti alla trachea?","Tiroide","Ipofisi","Pancreas","Timo"],
+    [2,"Come si chiama la parte dell'occhio che regola la quantità di luce che entra?","Pupilla","Retina","Cornea","Cristallino"],
+    [1,"Quale parte dell'orecchio vibra quando arrivano le onde sonore?","Timpano","Staffa","Coclea","Padiglione"],
+    [1,"Quale cromosoma sessuale è presente solo nei maschi?","Y","X","Z","W"],
+    [1,"Come si chiamano le cellule che combattono le infezioni?","Globuli bianchi","Globuli rossi","Piastrine","Plasma"],
+    [2,"Come si chiamano le cellule che aiutano il sangue a coagularsi?","Piastrine","Globuli rossi","Linfociti","Neuroni"],
+    [2,"Come si chiama il tubo che porta l'aria ai polmoni?","Trachea","Esofago","Faringe","Uretere"],
+    [2,"Come si chiama il tubo che porta il cibo dalla bocca allo stomaco?","Esofago","Trachea","Laringe","Uretere"],
+    [3,"In quale parte del corpo si trova l'osso chiamato «ulna»?","Avambraccio","Gamba","Piede","Bacino"],
+    [2,"Quale tipo di cellule produce la melanina nella pelle?","Melanociti","Neuroni","Osteociti","Globuli rossi"],
+    [1,"Come si chiama il processo con cui le piante producono zuccheri usando la luce?","Fotosintesi","Respirazione","Digestione","Traspirazione"],
+    [1,"Quale organo ha la forma di un grande fagiolo ed è presente due volte nel corpo?","Rene","Milza","Pancreas","Cuore"],
+    [2,"Come si chiama la parte dell'occhio che contiene i coni e i bastoncelli?","Retina","Cornea","Iride","Sclera"],
+    [3,"Come si chiamano le cellule della retina responsabili della visione notturna?","Bastoncelli","Coni","Neuroni","Cristalli"],
+    [2,"Come si chiama l'organello delle cellule vegetali in cui avviene la fotosintesi?","Cloroplasto","Mitocondrio","Ribosoma","Vacuolo"],
+    [1,"Come si chiama l'unità di base dell'ereditarietà, un tratto di DNA?","Gene","Atomo","Enzima","Ormone"],
+    [3,"Quale ormone regola il livello di zucchero nel sangue, insieme all'insulina?","Glucagone","Adrenalina","Cortisolo","Tiroxina"],
+    [3,"Quale ghiandola è chiamata «direttore d'orchestra» del sistema ormonale?","Ipofisi","Tiroide","Timo","Surrene"],
+    [2,"Quale parte del cervello coordina equilibrio e movimenti?","Cervelletto","Ipotalamo","Corteccia","Midollo spinale"],
+    [3,"Quanto è lungo più o meno l'intestino tenue di un adulto?","Circa 6-7 metri","Circa 1 metro","Circa 2 metri","Circa 20 metri"],
+    [1,"Come si chiama il pigmento rosso che trasporta l'ossigeno nel sangue?","Emoglobina","Clorofilla","Melanina","Insulina"],
+    [3,"Quale parte della pianta produce il polline?","Antera","Pistillo","Ovulo","Stigma"],
+    [2,"Come si chiama lo strato più esterno della pelle?","Epidermide","Derma","Ipoderma","Endotelio"],
+    [2,"Quale sostanza dà il colore ai capelli e alla pelle?","Melanina","Cheratina","Emoglobina","Collagene"],
+    [2,"Quale proteina è la principale componente di capelli e unghie?","Cheratina","Collagene","Melanina","Emoglobina"],
+    [1,"Quale pecora fu il primo mammifero clonato, nel 1996?","Dolly","Molly","Polly","Bella"],
+    [1,"Quale ormone è detto «dell'attacco o fuga»?","Adrenalina","Insulina","Melatonina","Tiroxina"],
+    [2,"Come si chiamano le molecole che accelerano le reazioni chimiche del corpo?","Enzimi","Ormoni","Anticorpi","Vitamine"],
+    [2,"Come si chiama la parte liquida e giallina del sangue?","Plasma","Linfa","Bile","Muco"],
+    [3,"Quante vertebre ha il collo dell'uomo?","7","5","9","12"],
+    [1,"Quale organo di senso ci permette di sentire i suoni?","Orecchio","Naso","Lingua","Pelle"],
+    [3,"Quante ossa ha circa un neonato, prima che alcune si fondano?","Circa 270","Circa 206","Circa 150","Circa 450"],
+    [3,"Quanta saliva produce in media una persona in un giorno?","Circa 1,5 litri","Circa 0,1 litri","Circa 5 litri","Circa 10 litri"],
+    [2,"Quanto dura la gravidanza dell'elefante africano?","Circa 22 mesi","Circa 9 mesi","Circa 12 mesi","Circa 16 mesi"],
+    [3,"Dove si trovano circa due terzi dei neuroni di un polpo?","Nelle braccia","Nella testa","Intorno agli occhi","Nel mantello"],
+    [3,"Quanto può crescere in 24 ore il bambù più veloce?","Circa 1 metro","Circa 10 cm","Circa 30 cm","Circa 5 metri"],
+    [3,"Quale di questi animali ha la pupilla rettangolare, orizzontale?","Capra","Gatto","Volpe","Coccodrillo"],
+    [3,"Quanti occhi ha un'ape, contando anche i piccoli occhi semplici?","5","2","3","8"],
+    [3,"Quale osso del collo non è collegato a nessun altro osso?","Ioide","Atlante","Clavicola","Sterno"],
+    [3,"Quanto vive più o meno un globulo rosso nel sangue?","Circa 120 giorni","Circa 12 giorni","Circa 30 giorni","Circa 1 anno"],
+    [3,"Quanto sarebbe lungo il DNA di una cellula umana se lo si stendesse?","Circa 2 metri","Circa 2 millimetri","Circa 20 centimetri","Circa 200 metri"],
+    [3,"Quale di questi frutti è una vera bacca per i botanici?","Banana","Fragola","Lampone","Mora"],
+    [2,"Per quanto tempo può ricordare un pesce rosso ciò che ha imparato?","Mesi","3 secondi","30 secondi","Un'ora"],
+    [3,"Quale marsupiale ha impronte digitali quasi identiche alle nostre?","Koala","Canguro","Wombat","Opossum"],
+    [2,"Di che colore diventa la secrezione sulla pelle dell'ippopotamo?","Rosso-arancio","Blu","Verde","Nero"],
+    [2,"Quanti denti da latte ha un bambino?","20","16","24","28"],
+    [2,"Più o meno che percentuale del peso di un uomo adulto è acqua?","Circa il 60%","Circa il 30%","Circa il 45%","Circa l'80%"],
+    [2,"Quali colori distinguono bene i cani?","Blu e giallo","Solo bianco e nero","Rosso e verde","Tutti come noi"],
+    [3,"Quale parte del corpo contiene più della metà di tutte le ossa?","Mani e piedi","Colonna vertebrale","Testa","Torace"],
+    [3,"Quanto sangue pompa il cuore di un adulto in un giorno?","Circa 7.000 litri","Circa 700 litri","Circa 70 litri","Circa 70.000 litri"],
+    [3,"Quante volte batte il cuore di un adulto in un giorno?","Circa 100.000","Circa 10.000","Circa 30.000","Circa 1.000.000"],
+    [2,"Quanto crescono in media i capelli in un mese?","Circa 1 cm","Circa 3 mm","Circa 4 cm","Circa 10 cm"],
+    [3,"Quanto è grande la superficie della pelle di un adulto?","Circa 2 m²","Circa 0,5 m²","Circa 5 m²","Circa 10 m²"],
+    [2,"Dopo la morte, quale di queste parti del corpo continua a crescere?","Nessuna delle tre","I capelli","Le unghie","La barba"],
+    [1,"Come si chiama l'osso dello stinco?","Tibia","Femore","Omero","Radio"],
+    [1,"Come si chiama l'osso che collega lo sterno alla spalla?","Clavicola","Scapola","Radio","Perone"],
+    [1,"Come si chiama l'osso del braccio, sopra il gomito?","Omero","Radio","Ulna","Perone"],
+    [1,"Come si chiama l'osso della spalla a forma di triangolo?","Scapola","Sterno","Rotula","Bacino"],
+    [1,"A quale parte del piede si attacca il tendine d'Achille?","Al tallone","Alle dita","Alla pianta","All'alluce"],
+    [1,"Quale muscolo, sotto i polmoni, ci fa respirare abbassandosi?","Diaframma","Bicipite","Gluteo","Trapezio"],
+    [1,"Quale senso ci fa sentire se un oggetto è liscio o ruvido?","Tatto","Gusto","Olfatto","Udito"],
+    [1,"Quali denti usi per mordere una mela?","Incisivi","Molari","Premolari","Denti del giudizio"],
+    [1,"Come si chiamano i denti appuntiti accanto agli incisivi?","Canini","Molari","Premolari","Denti da latte"],
+    [1,"Come si chiamano i vasi che portano il sangue dal cuore al resto del corpo?","Arterie","Vene","Bronchi","Tendini"],
+    [1,"Dentro quale struttura passa il midollo spinale?","Nella colonna vertebrale","Nel bacino","Nello sterno","Nelle costole"],
+    [2,"Dolce, salato, amaro: qual è un altro dei gusti di base?","Acido","Piccante","Fritto","Speziato"],
+    [1,"In quale parte del corpo si trova il muscolo bicipite?","Braccio","Schiena","Collo","Polpaccio"],
+    [1,"Dove si raccoglie l'urina prima di essere espulsa?","Vescica","Pancreas","Stomaco","Fegato"],
+    [1,"Che cosa fa la pupilla quando la luce è molto forte?","Si restringe","Si allarga","Cambia colore","Si sdoppia"],
+    [1,"In quale parte del corpo si trovano le tonsille?","Gola","Stomaco","Polmoni","Reni"],
+    [1,"Quale osso del viso si muove quando apriamo la bocca?","Mandibola","Zigomo","Osso nasale","Osso frontale"],
+    [1,"Quali strutture della laringe vibrano quando parliamo?","Corde vocali","Tonsille","Alveoli","Bronchi"],
+    [1,"Quali sono i quattro gruppi sanguigni principali?","A, B, AB e 0","A, B, C e D","1, 2, 3 e 4","X, Y, Z e 0"],
+    [1,"Che cosa produce il corpo per raffreddarsi quando fa caldo?","Sudore","Saliva","Lacrime","Bile"],
+    [1,"Come si chiamano i peli lungo il bordo delle palpebre?","Ciglia","Sopracciglia","Basette","Lanugine"],
+    [2,"Come si chiamano le piccole sacche dei polmoni dove l'ossigeno passa nel sangue?","Alveoli","Bronchi","Pleure","Villi"],
+    [3,"Come si chiama l'osso del tallone?","Calcagno","Astragalo","Cuboide","Perone"],
+    [2,"Quale tratto dell'intestino è più corto del tenue ma più largo?","Intestino crasso","Duodeno","Digiuno","Ileo"],
+    [2,"Qual è la più grande arteria del corpo umano?","Aorta","Carotide","Femorale","Polmonare"],
+    [2,"Che cosa indica il segno + o − dopo il gruppo sanguigno, come in A+?","Il fattore Rh","La quantità di sangue","L'età del donatore","La presenza di ferro"],
+    [2,"Quali unghie crescono più in fretta?","Quelle delle mani","Quelle dei piedi","Allo stesso ritmo","Quelle dell'alluce"],
+    [2,"Quale organo, pur controllando il dolore, non ha recettori del dolore?","Cervello","Pelle","Occhio","Dente"],
+    [3,"Dove si trova il più piccolo muscolo del corpo umano?","Nell'orecchio","Nella mano","Nell'occhio","Nella lingua"],
+    [3,"Quante ossa ha una mano umana, polso compreso?","27","20","24","30"],
+    [3,"Quante ossa ha un piede umano?","26","20","30","33"],
+    [2,"Qual è la parte del corpo con la pelle più sottile?","Le palpebre","I gomiti","Le piante dei piedi","Il collo"],
+    [2,"Qual è la sostanza più dura del corpo umano?","Lo smalto dei denti","Il femore","Il cranio","La cartilagine"],
+    [2,"Quale parte del cuore ha le pareti più spesse?","Ventricolo sinistro","Atrio destro","Ventricolo destro","Atrio sinistro"],
+    [3,"Dove si trova il sartorio, il muscolo più lungo del corpo?","Nella coscia","Nella schiena","Nel braccio","Nel collo"],
+    [2,"Su quale parte del corpo non crescono mai peli?","Palmi delle mani","Gomiti","Ginocchia","Dorso delle mani"],
+    [2,"Di che colore è il sangue dentro le vene?","Rosso scuro","Blu","Rosso vivo","Viola"],
+    [3,"Perché nell'occhio esiste un punto cieco?","Ci passa il nervo ottico","Lì ci sono troppi coni","Lì finisce la cornea","Lì c'è troppa luce"],
+    [2,"Quale sostanza dà il gusto umami, tipico di brodo e parmigiano?","Il glutammato","Il lattosio","La caffeina","Il saccarosio"],
+    [3,"Quanti ossicini hanno in tutto le due orecchie di una persona?","6","2","4","8"],
+    [2,"Quante paia di costole ha di solito una persona?","12","8","10","14"],
+    [3,"Quante falangi ha il pollice?","2","1","3","4"],
+    [2,"Che cosa produce il «tum-tum» del battito del cuore?","La chiusura delle valvole","Il sangue contro i polmoni","Le costole che vibrano","L'aria nei polmoni"],
+    [2,"Quale piccola struttura chiude la trachea quando deglutiamo?","Epiglottide","Ugola","Tonsille","Palato duro"],
+    [2,"Quale organo elimina i globuli rossi vecchi o danneggiati?","Milza","Pancreas","Timo","Tiroide"],
+    [2,"Quale organo può ricrescere dopo che ne è stata tolta una parte?","Fegato","Polmone","Rene","Stomaco"],
+    [3,"Quanti lobi ha il polmone destro?","3","2","4","5"],
+    [1,"In quale parte della cellula si trova quasi tutto il DNA?","Nel nucleo","Nei ribosomi","Nella membrana","Nel citoplasma"],
+    [1,"Qual è il nome scientifico della specie umana?","Homo sapiens","Homo erectus","Homo habilis","Homo neanderthalensis"],
+    [1,"Da quale scienziato prende il nome la pastorizzazione?","Louis Pasteur","Alexander Fleming","Robert Koch","Marie Curie"],
+    [1,"Quale sostanza zuccherina producono i fiori per attirare api e farfalle?","Nettare","Resina","Gomma","Lattice"],
+    [1,"Da quali piccoli fori della pelle esce il sudore?","Dai pori","Dagli alveoli","Dai villi","Dalle papille"],
+    [1,"Come si chiama la scienza che studia le piante?","Botanica","Zoologia","Geologia","Ecologia"],
+    [2,"Chi introdusse in modo sistematico i nomi scientifici in due parole, come Homo sapiens?","Linneo","Darwin","Aristotele","Buffon"],
+    [3,"Quale parte della cellula costruisce le proteine?","I ribosomi","I lisosomi","I mitocondri","Il nucleolo"],
+    [2,"Che cosa significa la sigla REM, la fase del sonno dei sogni più vividi?","Movimenti rapidi degli occhi","Respiro a energia minima","Riposo muscolare massimo","Ritmo elettrico medio"],
+    [2,"Che cos'è il pomo d'Adamo?","Cartilagine della laringe","Osso della gola","Ghiandola del collo","Muscolo della trachea"],
+    [3,"Chi osservò per primo i microbi, che chiamò «animaletti»?","Antonie van Leeuwenhoek","Galileo Galilei","Louis Pasteur","Robert Koch"],
+    [3,"Come si chiama la prima vertebra del collo, che regge il cranio?","Atlante","Asse","Sacro","Coccige"],
+    [2,"Con quale parte della lingua si sente il gusto dolce?","Con tutta la lingua","Solo con la punta","Solo con i lati","Solo con il fondo"],
+    [3,"Perché gli occhi azzurri appaiono azzurri?","L'iride diffonde la luce blu","Hanno un pigmento blu","Il cristallino è colorato","Hanno poco ferro"],
+    [3,"Che cosa produce il suono «hic» del singhiozzo?","La chiusura della glottide","I polmoni che si sgonfiano","Aria che sale dallo stomaco","Le costole che sbattono"],
+    [3,"Quanti vasi sanguigni ha il cordone ombelicale?","3","1","2","4"],
+    [3,"Che cosa fa rizzare i peli quando viene la pelle d'oca?","Minuscoli muscoli alla base","Il sangue che si ritira","L'aria sotto la pelle","I nervi che si irrigidiscono"],
+    [3,"Da quando sbadiglia un essere umano?","Già prima di nascere","Dal primo mese di vita","Dai due anni","Dalla pubertà"],
+    [3,"Da che cosa Miescher estrasse il DNA, nel 1869?","Da bende sporche di pus","Da sangue di cavallo","Da capelli umani","Da foglie di piante"],
+    [3,"A quale gruppo di viventi sono più vicini i funghi?","Agli animali","Alle piante","Ai batteri","Alle alghe"],
+    [3,"Che cosa significa in latino «musculus», da cui «muscolo»?","Topolino","Piccola corda","Piccolo serpente","Piccola foglia"],
+    [3,"Da quale uccello prende il nome il coccige?","Dal cuculo","Dal gufo","Dal corvo","Dal pellicano"],
+    [3,"Quale metallo rende blu il sangue di polpi e calamari?","Rame","Ferro","Zinco","Cobalto"],
+    [3,"Quale di queste cellule umane, da adulta, non ha il nucleo?","Il globulo rosso","Il globulo bianco","Il neurone","La cellula del fegato"],
+    [3,"Quale organello della cellula demolisce rifiuti e batteri?","Il lisosoma","Il mitocondrio","Il nucleolo","Il centrosoma"],
+    [2,"Come sono le impronte digitali di due gemelli identici?","Diverse tra loro","Identiche","Speculari, a specchio","Uguali solo sull'indice"],
+    [3,"Come si chiama l'insieme dei sepali di un fiore?","Calice","Corolla","Pistillo","Peduncolo"],
+    [3,"Perché le foglie ingialliscono in autunno?","Il giallo era già nascosto","Il gelo le brucia","Si seccano per la siccità","Assorbono troppo sole"],
+    [3,"Come si chiama la mezzaluna bianca alla base dell'unghia?","Lunula","Cuticola","Falangetta","Epidermide"],
+    [2,"Come arriva l'immagine sulla retina dell'occhio?","Capovolta","Ingrandita","In bianco e nero","Sdoppiata"],
+    [3,"Che cosa significa in latino «pupilla», da cui la pupilla dell'occhio?","Bambolina","Piccola luce","Piccola finestra","Piccola perla"],
+    [3,"A quale animale deve il nome l'ippocampo, zona del cervello?","Al cavalluccio marino","All'ippopotamo","Al polpo","All'elefante marino"],
+    [2,"Quale animale ricorda la forma della coclea, nell'orecchio?","La chiocciola","Il riccio di mare","La tartaruga","Il polpo"],
+    [2,"Quale livello della classificazione sta subito sopra la specie?","Il genere","La famiglia","L'ordine","La classe"],
+    [2,"Quando si formano le impronte digitali?","Prima della nascita","Verso i due anni","Alla pubertà","Nel primo mese di vita"],
+    [2,"Quale tecnica usò Rosalind Franklin per fotografare il DNA?","I raggi X","Il microscopio elettronico","La risonanza magnetica","Gli ultrasuoni"],
+    [2,"Da quale genitore si eredita il DNA dei mitocondri?","Dalla madre","Dal padre","Metà e metà","Da nessuno dei due"],
+    [3,"Quali colori della luce assorbe di più la clorofilla?","Rosso e blu","Verde e giallo","Giallo e arancione","Solo il verde"],
+    [1,"Che cosa fa fatica a distinguere una persona daltonica?","Alcuni colori","Le forme lontane","I suoni acuti","La luce e il buio"],
+    [1,"Quali denti spuntano per ultimi, di solito intorno ai vent'anni?","Denti del giudizio","Canini","Incisivi","Premolari"],
+    [1,"Come si chiama il processo che rende denso il sangue e ferma un taglio?","Coagulazione","Digestione","Fermentazione","Evaporazione"],
+    [2,"Che cosa collega i muscoli alle ossa?","I tendini","I legamenti","Le cartilagini","I nervi"],
+    [2,"Quale emisfero del cervello controlla la parte destra del corpo?","Il sinistro","Il destro","Tutti e due, a metà","Dipende se sei mancino"],
+    [3,"Quale senso è l'unico che non passa dal talamo prima di arrivare alla corteccia?","L'olfatto","Il gusto","L'udito","Il tatto"],
+    [2,"Che cosa succede ai muscoli del corpo durante il sonno REM?","Restano quasi paralizzati","Si irrigidiscono tutti","Lavorano più del solito","Si scaldano e sudano"],
+    [2,"Quale canale collega l'orecchio alla gola e si «stappa» deglutendo in aereo?","Tromba di Eustachio","Tromba di Falloppio","Canale lacrimale","Canale uditivo"],
+    [2,"Di che cosa è fatta la parte visibile di un capello?","Cellule morte","Cellule vive","Tessuto nervoso","Sangue seccato"],
+    [3,"Di che colore è la pelle sotto il pelo bianco di un orso polare?","Nera","Rosa","Bianca","Grigio chiaro"],
+    [3,"Di che colore è il sangue di certe lucertole della Nuova Guinea, gli scinchi Prasinohaema?","Verde","Blu","Giallo","Incolore"],
+    [3,"Che cosa manca nel sangue dei pesci ghiaccio dell'Antartide, che per questo è incolore?","L'emoglobina","Il plasma","Le piastrine","I globuli bianchi"],
+    [2,"Di che colore è la lingua del cane Chow Chow?","Blu-nera","Rosa","Grigia","Rosso scuro"],
+    [2,"In quale momento della giornata una persona è di solito più alta?","Appena sveglia","A mezzogiorno","Nel pomeriggio","La sera"],
+    [2,"Che cosa succede alla statura di un astronauta dopo un po' in orbita?","Aumenta di qualche centimetro","Diminuisce di qualche centimetro","Resta identica","Aumenta di mezzo metro"]
+  ],
+  natura: [
+    [1,"Qual è l'animale terrestre più veloce?","Ghepardo","Leone","Cavallo","Lupo"],
+    [2,"Qual è l'animale più grande del mondo?","Balenottera azzurra","Elefante africano","Capodoglio","Squalo balena"],
+    [1,"Di cosa si nutre quasi solo il panda gigante?","Bambù","Eucalipto","Canna da zucchero","Erba medica"],
+    [1,"Quale albero produce le ghiande?","Quercia","Faggio","Castagno","Ippocastano"],
+    [1,"Qual è l'oceano più grande?","Pacifico","Atlantico","Indiano","Artico"],
+    [1,"Qual è il fiore simbolo dei Paesi Bassi?","Tulipano","Rosa","Girasole","Orchidea"],
+    [1,"Il barrito è il verso di quale animale?","Elefante","Rinoceronte","Ippopotamo","Giraffa"],
+    [1,"Quale dinosauro aveva tre corna sul muso?","Triceratopo","Stegosauro","Velociraptor","Anchilosauro"],
+    [1,"Come si chiama la luce colorata che si vede nei cieli del Polo Nord?","Aurora boreale","Eclissi lunare","Arcobaleno","Alone solare"],
+    [3,"Quanti cuori ha un polpo?","3","2","4","6"],
+    [3,"Come si chiama il cucciolo del canguro?","Joey","Kit","Pup","Calf"],
+    [2,"Quale uccello è l'animale più veloce al mondo in picchiata?","Falco pellegrino","Aquila reale","Gheppio","Sparviero"],
+    [2,"Quale piccolo uccello sa volare anche all'indietro?","Colibrì","Passero","Rondine","Pettirosso"],
+    [3,"Quale albero è il più alto del mondo?","Sequoia sempreverde","Quercia","Baobab","Abete rosso"],
+    [1,"Quale di questi mammiferi depone le uova?","Ornitorinco","Canguro","Koala","Armadillo"],
+    [3,"Qual è il rettile vivente più grande?","Coccodrillo marino","Anaconda verde","Drago di Komodo","Alligatore americano"],
+    [3,"Qual è il più grande felino vivente?","Tigre","Leone","Giaguaro","Leopardo"],
+    [2,"Qual è il primate più grande vivente?","Gorilla","Orango","Scimpanzé","Bonobo"],
+    [3,"Quale conifera perde gli aghi in autunno?","Larice","Abete","Pino","Cedro"],
+    [1,"Come si chiama la trasformazione di un bruco in farfalla?","Metamorfosi","Mutazione","Evoluzione","Simbiosi"],
+    [2,"Come si chiama il vento caldo che arriva da sud-est verso l'Italia?","Scirocco","Maestrale","Tramontana","Bora"],
+    [2,"Cosa misura la scala Beaufort?","La forza del vento","L'intensità dei terremoti","La temperatura del mare","L'umidità dell'aria"],
+    [1,"Come si chiama il punto più profondo degli oceani?","Fossa delle Marianne","Fossa di Giava","Fossa di Porto Rico","Fossa delle Tonga"],
+    [3,"In quale periodo visse il Tyrannosaurus rex?","Cretaceo","Giurassico","Triassico","Permiano"],
+    [3,"Quale dinosauro aveva una grande vela sul dorso?","Spinosauro","Brachiosauro","Allosauro","Diplodoco"],
+    [2,"Circa quando si estinsero i dinosauri non aviani?","66 milioni di anni fa","6 milioni di anni fa","250 milioni di anni fa","165 milioni di anni fa"],
+    [1,"Come comunicano le api dove trovare i fiori?","Con una danza","Con un canto","Con la luce","Con un fischio"],
+    [2,"Da quale albero si ricava il sughero?","Sughera","Pioppo","Cipresso","Faggio"],
+    [1,"Quale albero ha una foglia sulla bandiera del Canada?","Acero","Betulla","Quercia","Pino"],
+    [2,"Quale mammifero terrestre ha la gestazione più lunga?","Elefante","Rinoceronte","Giraffa","Ippopotamo"],
+    [2,"Oltre ai pipistrelli, quale animale usa l'ecolocazione?","Delfino","Gufo","Rana","Foca"],
+    [2,"Dove tornano a deporre le uova i salmoni?","Nel fiume dove sono nati","In mare aperto","In un lago salato","In una laguna"],
+    [3,"Come si chiama il maschio dell'ape?","Fuco","Operaio","Bruco","Regina"],
+    [2,"Come si chiama lo scheletro esterno degli insetti?","Esoscheletro","Endoscheletro","Epidermide","Endoderma"],
+    [3,"Come si chiama la luce prodotta dalle lucciole?","Bioluminescenza","Fosforescenza","Fluorescenza","Triboluminescenza"],
+    [3,"Qual è la cascata più alta del mondo?","Salto Angel","Niagara","Vittoria","Iguazú"],
+    [2,"Quale mammifero marino ha una lunga zanna a spirale?","Narvalo","Beluga","Tricheco","Orca"],
+    [2,"Che cosa causa principalmente le maree?","La gravità della Luna","Il vento","Le correnti oceaniche","La salinità dell'acqua"],
+    [3,"Quale uccello vivente ha la maggiore apertura alare, oltre 3 metri?","Albatro urlatore","Aquila reale","Fregata maggiore","Cigno reale"],
+    [3,"Se muore la femmina di un gruppo di pesci pagliaccio, cosa accade?","Un maschio diventa femmina","Il gruppo si scioglie","Il gruppo cambia scogliera","Si formano due gruppi"],
+    [3,"Il tardigrado, minuscolo e quasi indistruttibile, è detto anche...","Orso d'acqua","Pulce di mare","Verme di roccia","Ragno d'acqua"],
+    [3,"Quale uccello compie la migrazione più lunga, quasi da polo a polo?","Sterna codalunga","Rondine","Albatro urlatore","Cicogna bianca"],
+    [3,"La Rafflesia arnoldii ha il record di...","Fiore singolo più grande","Fiore più profumato","Fiore più longevo","Fiore più velenoso"],
+    [3,"Qual è lo squalo più veloce, oltre 70 km/h?","Mako","Squalo bianco","Squalo tigre","Squalo martello"],
+    [3,"Cos'è il «fuoco di Sant'Elmo»?","Scarica elettrica luminosa","Un fulmine globulare","Un incendio di gas","Una stella cadente"],
+    [2,"Come si chiama il supercontinente unico di 250 milioni di anni fa?","Pangea","Laurasia","Gondwana","Rodinia"],
+    [3,"Cosa sono gli stomi delle foglie?","Pori per gli scambi di gas","Le nervature","I semi","Peli che trattengono acqua"],
+    [1,"Quante zampe ha un ragno?","8","6","10","4"],
+    [1,"Come si chiama il cucciolo del cavallo?","Puledro","Vitello","Agnello","Capretto"],
+    [1,"Qual è l'uccello più grande del mondo?","Struzzo","Emù","Condor","Casuario"],
+    [1,"Qual è l'unico mammifero capace di volare davvero?","Pipistrello","Scoiattolo volante","Lemure volante","Petauro dello zucchero"],
+    [1,"Quale animale costruisce dighe sui fiumi?","Castoro","Lontra","Nutria","Ondatra"],
+    [1,"Quale animale vive appeso agli alberi e si muove lentissimo?","Bradipo","Koala","Lemure","Opossum"],
+    [3,"Qual è il serpente velenoso più lungo del mondo?","Cobra reale","Mamba nero","Taipan","Serpente a sonagli"],
+    [3,"Quale animale ha una lingua blu scuro lunga circa mezzo metro?","Giraffa","Formichiere","Camaleonte","Cammello"],
+    [2,"Quale pianta carnivora chiude le foglie a scatto sugli insetti?","Dionea","Ortica","Felce","Edera"],
+    [1,"Come si chiama il verso dell'asino?","Raglio","Nitrito","Muggito","Belato"],
+    [2,"Quale animale c'è sullo stemma dell'Australia insieme all'emù?","Canguro","Koala","Ornitorinco","Wombat"],
+    [2,"Quanti anni può vivere una tartaruga gigante delle Galápagos?","Più di 100","Circa 30","Circa 50","Circa 70"],
+    [1,"Quale animale è il simbolo del WWF?","Panda gigante","Tigre","Orso polare","Elefante"],
+    [1,"Quali insetti impollinano i fiori e producono il miele?","Api","Mosche","Zanzare","Formiche"],
+    [1,"Il muggito è il verso di quale animale?","Mucca","Pecora","Cavallo","Maiale"],
+    [1,"Il nitrito è il verso di quale animale?","Cavallo","Asino","Mucca","Cane"],
+    [1,"L'ululato è il verso tipico di quale animale?","Lupo","Orso","Volpe","Cervo"],
+    [1,"Il gracidare è il verso di quale animale?","Rana","Gallina","Cicala","Oca"],
+    [1,"Quale piccolo animale fa «pio pio»?","Pulcino","Gattino","Cagnolino","Agnello"],
+    [1,"In quale paese vivono i canguri allo stato selvatico?","Australia","Brasile","Sudafrica","India"],
+    [1,"Dove vivono i pinguini imperatore?","Antartide","Sahara","Amazzonia","Alaska"],
+    [1,"In quale continente vive la tigre?","Asia","Africa","America","Oceania"],
+    [1,"In quale paese vive il panda gigante?","Cina","India","Giappone","Thailandia"],
+    [1,"Quale pianta mangia quasi solo il koala?","Eucalipto","Bambù","Quercia","Menta"],
+    [1,"Quante zampe ha un insetto?","Sei","Quattro","Otto","Dieci"],
+    [1,"A quale gruppo di animali appartengono i delfini?","Mammiferi","Pesci","Anfibi","Molluschi"],
+    [1,"Che tipo di animale è il pinguino?","Un uccello","Un mammifero","Un pesce","Un rettile"],
+    [1,"Come si chiama il lungo sonno invernale di orsi e marmotte?","Letargo","Estivazione","Migrazione","Muta"],
+    [1,"Come si chiama il viaggio stagionale degli uccelli verso climi più caldi?","Migrazione","Letargo","Muta","Schiusa"],
+    [1,"Come si chiama la casa delle api?","Alveare","Formicaio","Nido","Vespaio"],
+    [1,"Come si chiama un gruppo di lupi?","Branco","Stormo","Gregge","Banco"],
+    [1,"Quale animale è il più alto del mondo?","Giraffa","Elefante","Alce","Cammello"],
+    [1,"Qual è il più grande animale che vive sulla terraferma?","Elefante africano","Rinoceronte","Ippopotamo","Giraffa"],
+    [2,"Quante gobbe ha il dromedario?","Una","Due","Tre","Nessuna"],
+    [1,"Che cosa usano i pesci per respirare sott'acqua?","Branchie","Polmoni","Narici","Pelle"],
+    [1,"Di che cosa si nutre il formichiere?","Formiche e termiti","Miele","Foglie","Pesce"],
+    [1,"Quale uccello è famoso per imitare la voce umana?","Pappagallo","Gabbiano","Piccione","Fagiano"],
+    [1,"Di che colore sono i fenicotteri adulti?","Rosa","Blu","Verde","Giallo"],
+    [2,"Il bramito è il verso di quale animale?","Cervo","Lupo","Orso","Volpe"],
+    [1,"Su quale isola vivono i lemuri?","Madagascar","Sumatra","Borneo","Cuba"],
+    [2,"Quante zampe ha un granchio, comprese le chele?","Dieci","Otto","Sei","Dodici"],
+    [2,"Che tipo di animale è la salamandra?","Un anfibio","Un rettile","Un insetto","Un pesce"],
+    [2,"Come si chiama il cambio di pelle dei serpenti?","Muta","Letargo","Metamorfosi","Migrazione"],
+    [1,"Quale uccello della Nuova Zelanda non vola e ha un lungo becco?","Kiwi","Emù","Struzzo","Casuario"],
+    [1,"Quale animale può rigenerare la coda se la perde?","Lucertola","Serpente","Rana","Topo"],
+    [1,"Quale uccello depone le uova più grandi?","Struzzo","Emù","Aquila","Albatro"],
+    [1,"Quale uccello può ruotare la testa di quasi 270 gradi?","Gufo","Falco","Cigno","Pappagallo"],
+    [2,"In quante camere è diviso lo stomaco dei bovini?","Quattro","Due","Tre","Cinque"],
+    [2,"Quante ali ha un'ape?","Quattro","Due","Sei","Otto"],
+    [2,"Qual è il pesce più grande del mondo?","Squalo balena","Squalo bianco","Pesce spada","Tonno rosso"],
+    [2,"Quale rapace è l'emblema degli Stati Uniti?","Aquila testabianca","Falco pellegrino","Condor","Gufo reale"],
+    [2,"Di che cosa si nutre soprattutto la balenottera azzurra?","Krill","Foche","Pesci grandi","Delfini"],
+    [2,"Che tipo di animale è lo scorpione?","Un aracnide","Un insetto","Un crostaceo","Un miriapode"],
+    [2,"Come si chiama il maschio della pecora?","Montone","Caprone","Manzo","Verro"],
+    [1,"Come si chiama il piccolo del cervo?","Cerbiatto","Capretto","Leprotto","Cinghialino"],
+    [2,"Come si chiama la scienza che studia gli uccelli?","Ornitologia","Entomologia","Etologia","Erpetologia"],
+    [2,"Quale anfibio ha di solito la pelle ruvida e verrucosa?","Rospo","Rana verde","Raganella","Tritone"],
+    [1,"Quale piccolo animale spinoso si appallottola quando ha paura?","Riccio","Istrice","Scoiattolo","Tasso"],
+    [1,"Con che cosa respirano le balene?","Con i polmoni","Con le branchie","Con la pelle","Con i pori"],
+    [1,"In quale continente vive il giaguaro?","America","Africa","Asia","Oceania"],
+    [2,"Quante ali ha una mosca?","Due","Quattro","Sei","Otto"],
+    [2,"L'orca appartiene alla stessa famiglia di quale animale?","Del delfino","Del tonno","Della foca","Dello squalo"],
+    [2,"Come si chiama lo stadio di un insetto tra il bruco e la farfalla?","Crisalide","Larva","Imago","Uovo"],
+    [2,"Quale uccello depone le uova nei nidi di altri uccelli?","Cuculo","Cornacchia","Passero","Rondine"],
+    [2,"In quale paese vive il drago di Komodo?","Indonesia","Australia","Filippine","Thailandia"],
+    [1,"In quale continente vive il serpente a sonagli?","America","Africa","Asia","Europa"],
+    [1,"In quale continente vivono i lama?","Sud America","Africa","Asia","Oceania"],
+    [1,"Quale insetto produce la seta per i tessuti?","Il baco da seta","L'ape","La cicala","La formica"],
+    [1,"Come si chiamano i lunghi denti dell'elefante?","Zanne","Corna","Artigli","Proboscidi"],
+    [2,"Come si chiama il piccolo di un pesce appena nato?","Avannotto","Girino","Larva","Fanello"],
+    [2,"Che cosa mangiano i fenicotteri per diventare rosa?","Piccoli crostacei e alghe","Pesce rosa","Lamponi","Fiori"],
+    [3,"Qual è il più piccolo uccello vivente?","Colibrì ape","Scricciolo","Fringuello","Cinciarella"],
+    [2,"Di che colore è il sangue dei polpi?","Blu","Rosso","Verde","Giallo"],
+    [3,"Quante vertebre cervicali ha la giraffa?","Sette","Quattro","Nove","Dodici"],
+    [2,"Come si chiama la scienza che studia gli insetti?","Entomologia","Etologia","Ornitologia","Erpetologia"],
+    [1,"Quale animale ha il nome scientifico «Panthera leo»?","Leone","Tigre","Leopardo","Giaguaro"],
+    [2,"Come si chiama il maschio del maiale?","Verro","Montone","Caprone","Manzo"],
+    [2,"Nel cavalluccio marino chi porta le uova fino alla nascita?","Il maschio","La femmina","Entrambi","Nessuno"],
+    [2,"Come si chiama un gruppo di pinguini che vivono insieme?","Colonia","Stormo","Mandria","Banco"],
+    [2,"Quale animale ha il nome scientifico «Ursus maritimus»?","Orso polare","Orso bruno","Panda gigante","Orso nero"],
+    [2,"Quale animale ha il nome scientifico «Elephas maximus»?","Elefante asiatico","Elefante africano","Mammut","Rinoceronte indiano"],
+    [3,"Quale ordine di mammiferi comprende i pipistrelli?","Chirotteri","Roditori","Marsupiali","Primati"],
+    [3,"Quale mammifero ha la pelliccia più fitta del regno animale?","Lontra marina","Orso polare","Castoro","Yak"],
+    [3,"Quale animale ha il nome scientifico «Ursus arctos»?","Orso bruno","Orso polare","Orso nero","Orso malese"],
+    [2,"Cosa fa davvero uno struzzo quando si sente in pericolo?","Si appiattisce o scappa","Infila la testa nella sabbia","Si scava una tana","Si arrampica su un albero"],
+    [2,"Cosa contiene la gobba del dromedario?","Grasso","Acqua","Sangue","Muscoli"],
+    [2,"Cosa fa arrabbiare il toro nell'arena?","Il movimento del drappo","Il colore rosso","Il suono della folla","L'odore dei toreri"],
+    [3,"Quante ore al giorno sta immobile, quasi sempre dormendo, un koala?","18-19 ore","8-9 ore","11-12 ore","14-15 ore"],
+    [2,"Quale verbo indica il verso della cicala?","Frinire","Ronzare","Gracchiare","Tubare"],
+    [3,"Quante appendici (braccia e tentacoli) ha una seppia?","10","6","8","12"],
+    [2,"Come dormono i delfini senza affogare?","Metà cervello alla volta","Fermi sul fondo marino","Dormendo solo in acque basse","Pochi secondi al giorno"],
+    [3,"Il bambù, botanicamente, è...","Un'erba","Un albero","Un arbusto","Una palma"],
+    [3,"Quando i girasoli seguono il sole nel cielo?","Solo da boccioli","Solo a fioritura piena","Solo d'estate","Sempre, per tutta la vita"],
+    [2,"Quale di questi felini ha gli artigli solo in parte retrattili?","Il ghepardo","Il leone","La tigre","La lince"],
+    [3,"Perché cambiano colore i camaleonti?","Per comunicare il loro stato","Soprattutto per mimetizzarsi","Per attirare le prede","Per spaventare gli insetti"],
+    [3,"Quante uova può deporre un pesce luna?","Fino a 300 milioni","Fino a 3.000","Fino a 30.000","Fino a 300.000"],
+    [3,"Quanto vive in media un'ape operaia in estate?","30-45 giorni","Circa 1 anno","Circa 3 anni","Circa 5 giorni"],
+    [3,"Quale pianta ha il seme più grande del mondo?","Il cocco di mare","Il cocco comune","Il baobab","La noce del Brasile"],
+    [2,"Cosa sono i coralli?","Animali","Piante marine","Alghe rosse","Rocce vulcaniche"],
+    [3,"Cos'è in realtà il fico che mangiamo?","Tanti piccoli frutti insieme","Un frutto con un seme solo","Un tubero","Un grosso seme"],
+    [3,"Quale di questi grandi felini non sa ruggire?","Il puma","Il leone","La tigre","Il giaguaro"],
+    [2,"Quali zanzare pungono per succhiare il sangue?","Solo le femmine","Solo i maschi","Maschi e femmine","Solo le larve"],
+    [3,"Di che colore sono le zebre, secondo la scienza?","Nere con strisce bianche","Bianche con strisce nere","Grigie con strisce nere","Marroni con strisce bianche"],
+    [2,"Nel branco dei leoni, chi caccia soprattutto?","Le femmine","I maschi","I cuccioli","Il maschio più giovane"],
+    [2,"Di che materiale è fatto il corno del rinoceronte?","Cheratina","Osso","Avorio","Dentina"],
+    [3,"Per quanto tempo circa un ippopotamo adulto trattiene il respiro?","Circa 5 minuti","Circa 30 secondi","Circa 20 minuti","Circa 1 ora"]
+  ],
+  cucina: [
+    [1,"Quale formaggio si usa tradizionalmente sulla pizza Margherita?","Mozzarella","Gorgonzola","Pecorino","Taleggio"],
+    [2,"Quale ingrediente si usa nella carbonara tradizionale?","Guanciale","Panna","Cipolla","Prosciutto cotto"],
+    [1,"Quali semi si usano nel pesto genovese?","Pinoli","Pistacchi","Arachidi","Anacardi"],
+    [1,"Quale biscotto si usa nel tiramisù?","Savoiardi","Amaretti","Cantucci","Frollini"],
+    [1,"Con quale farina si prepara la polenta classica?","Farina di mais","Farina di riso","Farina di orzo","Farina di segale"],
+    [1,"Le orecchiette sono un formato di pasta tipico di quale regione?","Puglia","Sardegna","Veneto","Toscana"],
+    [1,"Il panettone è un dolce natalizio tipico di quale città?","Milano","Torino","Verona","Bologna"],
+    [1,"Di quale paese è il piatto tipico kimchi, cavolo fermentato e piccante?","Corea","Giappone","Cina","Thailandia"],
+    [1,"Il guacamole si prepara con quale frutto?","Avocado","Mango","Papaya","Banana"],
+    [1,"L'hummus è una crema a base di quale legume?","Ceci","Lenticchie","Fagioli","Piselli"],
+    [1,"Il prosciutto di Parma è un prosciutto crudo o cotto?","Crudo","Cotto","Affumicato","Arrosto"],
+    [1,"Quale formaggio ha le tipiche venature di muffa blu-verde?","Gorgonzola","Asiago","Fontina","Provolone"],
+    [1,"Nelle lasagne emiliane, oltre al ragù, quale salsa bianca si usa?","Besciamella","Maionese","Salsa tartara","Salsa verde"],
+    [2,"Quale tipo di riso si usa spesso per fare il risotto?","Carnaroli","Basmati","Jasmine","Patna"],
+    [1,"Quale azienda italiana produce la Nutella?","Ferrero","Barilla","Lavazza","Perugina"],
+    [1,"Il Chianti è un vino rosso di quale regione?","Toscana","Piemonte","Veneto","Lazio"],
+    [1,"Cosa significa cuocere la pasta «al dente»?","Ancora un po' consistente","Molto morbida","Servita molto calda","Cotta in poca acqua"],
+    [1,"La pasta cacio e pepe si prepara con pepe e con quale formaggio?","Pecorino romano","Parmigiano","Mozzarella","Ricotta salata"],
+    [2,"Quale di questi formaggi è a pasta filata?","Caciocavallo","Parmigiano","Gorgonzola","Asiago"],
+    [3,"Quanti mesi di stagionatura minima impone il Parmigiano Reggiano DOP?","12 mesi","6 mesi","24 mesi","18 mesi"],
+    [2,"In quale regione si produce il prosciutto crudo San Daniele?","Friuli-Venezia Giulia","Emilia-Romagna","Toscana","Umbria"],
+    [2,"In quali vasche si stagiona il lardo di Colonnata?","Marmo","Legno","Terracotta","Ceramica"],
+    [2,"Quale sugo romano si fa con guanciale, pomodoro e pecorino?","Amatriciana","Arrabbiata","Puttanesca","Alla Norma"],
+    [2,"Oltre a olive e capperi, quale pesce c'è nella puttanesca?","Acciughe","Salmone","Merluzzo","Sgombro"],
+    [2,"Quale di questi ingredienti si usa nella pizza Marinara?","Aglio","Mozzarella","Basilico","Prosciutto"],
+    [1,"Secondo la tradizione, la pizza Margherita (1889) fu dedicata a quale regina?","Margherita di Savoia","Elena di Montenegro","Maria José","Maria Cristina"],
+    [3,"In che anno l'arte del pizzaiuolo napoletano è entrata nel patrimonio UNESCO?","2017","2007","2012","2015"],
+    [2,"Quale spezia dà il colore giallo al curry?","Curcuma","Cumino","Coriandolo","Paprika"],
+    [3,"Da quale parte del fiore si ricava lo zafferano?","Stigmi","Petali","Stami","Radici"],
+    [2,"Con quale uva si produce il Barolo?","Nebbiolo","Sangiovese","Barbera","Montepulciano"],
+    [1,"In quale regione si produce principalmente il Prosecco?","Veneto","Toscana","Sicilia","Puglia"],
+    [1,"Il Negroni si prepara con gin, vermouth rosso e quale altro ingrediente?","Campari","Aperol","Cynar","Amaro Montenegro"],
+    [1,"Quale pane piatto è tipico della Romagna?","Piadina","Focaccia","Carasau","Pane di Altamura"],
+    [1,"Il pane carasau, sottile e croccante, è tipico di quale regione?","Sardegna","Sicilia","Calabria","Puglia"],
+    [1,"Con quale ripieno si farcisce il cannolo siciliano?","Ricotta","Mascarpone","Crema pasticcera","Marmellata"],
+    [2,"Quale dolce natalizio è tipico di Siena?","Panforte","Pandoro","Torrone","Pangiallo"],
+    [2,"Quale città lombarda è famosa per il torrone?","Cremona","Brescia","Bergamo","Mantova"],
+    [1,"Con quale ortaggio si prepara la pasta alla Norma?","Melanzane","Zucchine","Peperoni","Carciofi"],
+    [2,"Il vitello tonnato è un piatto tipico di quale regione?","Piemonte","Sicilia","Veneto","Puglia"],
+    [2,"I pizzoccheri valtellinesi si fanno con quale farina?","Grano saraceno","Mais","Castagne","Farro"],
+    [2,"Di quale regione spagnola è originaria la paella?","Valencia","Andalusia","Catalogna","Galizia"],
+    [1,"La feta è un formaggio tipico di quale paese?","Grecia","Turchia","Spagna","Libano"],
+    [1,"Con quale ortaggio si prepara la salsa greca tzatziki, insieme allo yogurt?","Cetriolo","Zucchina","Peperone","Cipolla"],
+    [1,"A cosa serve la mezzaluna, utensile da cucina?","Tritare erbe aromatiche","Girare le frittate","Scolare la pasta","Pelare le patate"],
+    [2,"Cosa significa «sfumare» in cucina?","Vino lasciato evaporare","Cottura a fuoco spento","Coprire con un coperchio","Passare al setaccio"],
+    [2,"Come si chiama il taglio delle verdure a bastoncini sottili?","Julienne","Brunoise","Mirepoix","Rondelle"],
+    [2,"Quale regione italiana produce più olio d'oliva?","Puglia","Toscana","Sicilia","Lazio"],
+    [1,"Il pomodoro San Marzano è tipico di quale regione?","Campania","Sicilia","Puglia","Calabria"],
+    [1,"Di quale vino è famosa la città di Montalcino?","Brunello","Barolo","Vino Nobile","Amarone"],
+    [2,"Quale frutto secco si usa nel pesto alla trapanese?","Mandorle","Pinoli","Noci","Nocciole"],
+    [3,"Quale alimento è vietato alle vacche del Parmigiano Reggiano DOP?","Insilati","Fieno","Erba medica","Orzo"],
+    [2,"Oltre alla carne di maiale, cosa contiene il Prosciutto di Parma DOP?","Solo sale","Sale e zucchero","Sale e nitrati","Sale e spezie"],
+    [3,"Quanti mesi di stagionatura minima ha il Grana Padano DOP?","9 mesi","12 mesi","24 mesi","6 mesi"],
+    [3,"Il Montasio DOP è un formaggio tipico di quale regione?","Friuli-Venezia Giulia","Sicilia","Marche","Toscana"],
+    [1,"Il garum, salsa dell'antica Roma, era fatto con cosa?","Pesce fermentato","Latte fermentato","Vino e miele","Olive e aceto"],
+    [1,"Il pregiato jamón ibérico de bellota deriva da maiali nutriti con cosa?","Ghiande","Castagne","Orzo","Olive"],
+    [1,"Il miso giapponese si ottiene fermentando soprattutto cosa?","Semi di soia","Alghe","Funghi","Patate"],
+    [3,"Il dashi giapponese si prepara con alga kombu e con cosa?","Tonnetto essiccato","Pollo","Manzo","Gamberi"],
+    [2,"Cos'è il roux, base di tante salse francesi?","Burro e farina cotti","Uova e zucchero","Panna e limone","Olio e aceto"],
+    [2,"Cosa significa «mantecare» un risotto?","Unire burro e formaggio","Tostare il riso","Aggiungere il brodo","Coprire col coperchio"],
+    [1,"Da quale regione viene il pesto alla genovese?","Liguria","Piemonte","Toscana","Lombardia"],
+    [1,"Che cos'è la 'nduja calabrese?","Un salume piccante spalmabile","Un formaggio stagionato","Un dolce fritto","Una salsa di pesce"],
+    [1,"Quale spezia rende giallo il risotto alla milanese?","Zafferano","Curcuma","Curry","Paprika"],
+    [1,"Da quale Paese viene il döner kebab?","Turchia","Grecia","Libano","Egitto"],
+    [1,"Da quale Paese vengono le tapas?","Spagna","Messico","Grecia","Portogallo"],
+    [1,"Quale pasta ripiena di Bologna si mangia tradizionalmente in brodo?","Tortellini","Ravioli","Agnolotti","Casoncelli"],
+    [2,"Quale paese ligure è famoso per la focaccia col formaggio?","Recco","Portofino","Sanremo","Rapallo"],
+    [1,"Quale città è considerata la patria della pizza?","Napoli","Roma","Palermo","Bari"],
+    [1,"Il Parmigiano Reggiano è tipico di quale regione?","Emilia-Romagna","Sicilia","Puglia","Sardegna"],
+    [1,"Con il latte di quale animale si fa la mozzarella DOP campana?","Bufala","Capra","Pecora","Asina"],
+    [1,"Quali sono gli ingredienti principali della maionese?","Uovo e olio","Panna e limone","Latte e burro","Yogurt e aceto"],
+    [1,"Quale salume è il simbolo di Bologna?","Mortadella","Bresaola","Speck","Nduja"],
+    [1,"Gli arancini sono tipici di quale regione?","Sicilia","Veneto","Piemonte","Liguria"],
+    [1,"La bistecca alla fiorentina è tipica di quale regione?","Toscana","Lombardia","Marche","Abruzzo"],
+    [1,"Di quale carne è fatta la cotoletta alla milanese?","Vitello","Maiale","Pollo","Agnello"],
+    [1,"Quale cereale è alla base del sushi?","Riso","Orzo","Farro","Mais"],
+    [1,"Quale piatto giapponese è una zuppa con tanti noodles?","Ramen","Tempura","Sashimi","Onigiri"],
+    [1,"Quale pane lungo e croccante è il simbolo della Francia?","Baguette","Ciabatta","Michetta","Pane carasau"],
+    [1,"Il fish and chips è un piatto tipico di quale paese?","Regno Unito","Stati Uniti","Australia","Germania"],
+    [1,"I nachos sono tipici di quale cucina?","Messicana","Spagnola","Argentina","Brasiliana"],
+    [1,"Da quale legume si ricava il tofu?","Soia","Ceci","Lenticchie","Piselli"],
+    [1,"Il pecorino sardo è fatto con il latte di quale animale?","Pecora","Capra","Mucca","Bufala"],
+    [1,"Lo yogurt si ottiene fermentando quale alimento?","Latte","Panna","Farina","Uova"],
+    [1,"Quale utensile si usa per stendere la sfoglia della pasta?","Matterello","Mestolo","Schiumarola","Frusta"],
+    [1,"Quale utensile si usa per montare la panna a mano?","Frusta","Mestolo","Schiumarola","Matterello"],
+    [1,"Con quali ingredienti si preparano gli gnocchi classici?","Patate e farina","Ricotta e spinaci","Pane e latte","Riso e uova"],
+    [1,"Cosa significa «lessare» un alimento?","Cuocerlo in acqua bollente","Friggerlo in olio","Arrostirlo nel forno","Affumicarlo"],
+    [1,"Che cosa contiene il gelato alla stracciatella?","Scaglie di cioccolato","Pezzi di nocciola","Caramello","Frutta candita"],
+    [1,"Qual è l'ingrediente principale del pane?","Farina","Zucchero","Latte","Patate"],
+    [1,"Cos'è l'affogato, dolce al cucchiaio?","Gelato con caffè espresso","Torta con liquore","Pesce cotto nel vino","Caffè con panna"],
+    [1,"Di quale regione è tipica la 'nduja, salume spalmabile e piccante?","Calabria","Campania","Toscana","Veneto"],
+    [1,"Quale salume tipico della Valtellina è fatto con carne di manzo?","Bresaola","Speck","Mortadella","Culatello"],
+    [1,"Lo speck è un salume tipico di quale regione?","Alto Adige","Puglia","Sicilia","Campania"],
+    [2,"La bagna cauda è un piatto tipico di quale regione?","Piemonte","Sardegna","Calabria","Puglia"],
+    [1,"I canederli sono un piatto tipico di quale zona?","Trentino-Alto Adige","Puglia","Campania","Sardegna"],
+    [2,"Le trofie sono un formato di pasta tipico di quale regione?","Liguria","Sicilia","Abruzzo","Puglia"],
+    [2,"La ribollita è una zuppa tipica di quale regione?","Toscana","Veneto","Sicilia","Piemonte"],
+    [2,"Il pregiato tartufo bianco è famoso soprattutto in quale città?","Alba","Bolzano","Trapani","Pescara"],
+    [2,"La caponata di verdure è un piatto tipico di quale regione?","Sicilia","Friuli-Venezia Giulia","Piemonte","Trentino"],
+    [2,"L'ossobuco alla milanese si prepara con quale taglio?","Stinco di vitello","Costata di manzo","Guancia di maiale","Coscia di pollo"],
+    [3,"Che cos'è lo stoccafisso?","Merluzzo essiccato all'aria","Tonno salato","Salmone affumicato","Acciuga sott'olio"],
+    [1,"Le vongole sono animali di quale gruppo?","Molluschi","Crostacei","Pesci","Echinodermi"],
+    [2,"Il baccalà mantecato è un piatto tipico di quale città?","Venezia","Bologna","Napoli","Torino"],
+    [2,"Il pandoro è un dolce natalizio tipico di quale città?","Verona","Milano","Torino","Bologna"],
+    [1,"La sachertorte è un dolce al cioccolato tipico di quale città?","Vienna","Berlino","Praga","Budapest"],
+    [1,"Quale dolce napoletano ha una sfoglia a forma di conchiglia?","Sfogliatella","Babà","Pastiera","Zeppola"],
+    [1,"Il babà napoletano è imbevuto di sciroppo e di quale liquore?","Rum","Marsala","Grappa","Vermouth"],
+    [1,"Il gazpacho è una zuppa fredda di quale ortaggio?","Pomodoro","Zucchina","Cipolla","Carota"],
+    [1,"Il Camembert è un formaggio tipico di quale paese?","Francia","Svizzera","Belgio","Olanda"],
+    [2,"La ricotta si ottiene da quale parte del latte?","Dal siero","Dalla panna","Dal burro","Dalla crosta"],
+    [1,"Il burro si ottiene lavorando quale parte del latte?","La panna","Il siero","La caseina","Il lattosio"],
+    [1,"Con quale frutta secca si prepara il marzapane?","Mandorle","Nocciole","Pistacchi","Noci"],
+    [2,"Quale città siciliana è famosa per il suo pistacchio?","Bronte","Noto","Modica","Trapani"],
+    [2,"Quale cioccolatino piemontese ha la forma di una barchetta capovolta?","Gianduiotto","Baci","Cremino","Cubotto"],
+    [2,"Da quale parte della pianta si ricava il cioccolato?","Dai semi","Dalle foglie","Dalle radici","Dalla corteccia"],
+    [2,"Il seitan è un alimento vegetale fatto con cosa?","Glutine di frumento","Soia","Ceci","Riso"],
+    [2,"Il borsch è una zuppa tipica dell'Europa orientale a base di cosa?","Barbabietola","Funghi","Piselli","Lenticchie"],
+    [1,"Il couscous è un alimento base di quale area?","Nord Africa","Scandinavia","Sud America","Giappone"],
+    [2,"Il pho è una zuppa di noodles tipica di quale paese?","Vietnam","Thailandia","Cina","Corea"],
+    [1,"Con quale vino si mangiano tradizionalmente i cantucci toscani?","Vin Santo","Chianti","Lambrusco","Barolo"],
+    [2,"Cos'è il pinzimonio?","Verdure crude con olio","Salsa di tonno","Zuppa fredda","Pane condito"],
+    [3,"I culurgiones sono ravioli tipici di quale regione?","Sardegna","Liguria","Abruzzo","Puglia"],
+    [2,"Oltre a latte, uova e zucchero, cosa si usa nella crema pasticcera?","Farina o amido","Burro e panna","Mascarpone","Cacao"],
+    [2,"Quale cereale cotto si usa nella pastiera napoletana?","Grano","Riso","Farro","Orzo"],
+    [2,"Le crêpe sono originarie di quale regione francese?","Bretagna","Provenza","Alsazia","Borgogna"],
+    [1,"Come si chiamano i ravioli giapponesi cotti alla piastra?","Gyoza","Ramen","Tempura","Onigiri"],
+    [3,"Il lardo di Arnad DOP è tipico di quale regione?","Valle d'Aosta","Sicilia","Puglia","Marche"],
+    [2,"Il Taleggio è un formaggio tipico di quale regione?","Lombardia","Toscana","Sicilia","Puglia"],
+    [1,"Quale sostanza rende piccante il peperoncino?","Capsaicina","Piperina","Allicina","Curcumina"],
+    [3,"Quale sostanza rende piccante il pepe nero?","Piperina","Capsaicina","Allicina","Curcumina"],
+    [2,"Gli gnocchi alla romana sono fatti con quale ingrediente?","Semolino","Patate","Ricotta","Pane"],
+    [3,"I pici sono una pasta fatta a mano tipica di quale zona?","Siena","Cagliari","Trieste","Bari"],
+    [2,"I bigoli, spaghetti spessi e ruvidi, sono tipici di quale regione?","Veneto","Sicilia","Calabria","Umbria"],
+    [2,"Il pane di Altamura DOP è tipico di quale regione?","Puglia","Veneto","Umbria","Liguria"],
+    [2,"Il culatello è un pregiato salume tipico di quale regione?","Emilia-Romagna","Puglia","Marche","Sicilia"],
+    [3,"Da quale prodotto da forno austriaco deriva il croissant?","Il kipferl","Lo strudel","Il krapfen","Il brezel"],
+    [2,"Quale di questi ingredienti arrivò in Europa solo dopo la scoperta dell'America?","Il peperoncino","La melanzana","Il carciofo","La fava"],
+    [2,"Da che cosa prende il nome il cappuccino?","Dal colore del saio","Dalla forma della tazzina","Da un barista, Cappuccio","Dal chicco, simile a un cappuccio"],
+    [3,"Quanto dura la cottura della vera pizza napoletana STG?","60-90 secondi","3-4 minuti","6-7 minuti","10-12 minuti"],
+    [3,"Quale di questi ingredienti NON c'è nell'amatriciana tradizionale?","La cipolla","Il peperoncino","Il vino bianco secco","Il pecorino"],
+    [3,"Quale carne di maiale prevede la ricetta ufficiale del ragù bolognese?","La pancetta","Il guanciale","La salsiccia","Il prosciutto cotto"],
+    [3,"Quanti anni di invecchiamento minimo ha l'aceto balsamico tradizionale di Modena DOP?","12 anni","3 anni","6 anni","18 anni"],
+    [2,"Cosa c'è di solito nel «wasabi» in tubetto dei ristoranti?","Rafano colorato di verde","Radice di wasabi pura","Alghe nori macinate","Peperoncino verde"],
+    [3,"Dove è stata inventata, nel 1924, la Caesar salad?","A Tijuana, in Messico","A Roma","A New York","A Los Angeles"],
+    [3,"In quale Paese è stata inventata la pizza all'ananas?","Canada","Stati Uniti","Australia","Italia"],
+    [2,"Prima degli spagnoli, in America i semi di cacao servivano anche come...","Moneta","Gioielli","Colla","Combustibile"],
+    [3,"Qual era l'ingrediente base del ketchup delle origini, in Cina?","Pesce sotto sale","Pomodoro","Mele cotte","Peperoni dolci"],
+    [1,"Con che cosa viene aromatizzato il tè Earl Grey?","Bergamotto","Limone","Lime","Cedro"],
+    [3,"Cosa sono, botanicamente, i grani di pepe nero?","Frutti essiccati","Boccioli essiccati","Radici essiccate","Foglie arrotolate"],
+    [3,"A quale famiglia di piante appartiene la vaniglia?","Orchidee","Palme","Cactacee","Graminacee"],
+    [2,"Cosa forma i buchi dell'Emmental?","Bolle di gas dei batteri","Larve di piccoli insetti","Aria soffiata dal casaro","Cristalli di sale sciolti"],
+    [2,"In quale regione fu inventata la burrata?","Puglia","Campania","Basilicata","Sicilia"],
+    [3,"Cosa sono i puntini sulla superficie della fragola?","I veri frutti, con un seme","Granelli di polline","Pori della buccia","Resti dei petali"],
+    [2,"Che cosa del cacao c'è nel cioccolato bianco?","Solo il burro di cacao","Solo la polvere di cacao","Solo i gusci","Nessuna parte"],
+    [1,"Da quale parte del mondo arriva originariamente la patata?","Dalle Ande sudamericane","Dall'Irlanda","Dalla Germania","Dalla Russia"],
+    [2,"Da quale parte del latte si ottiene il mascarpone?","Dalla panna","Dal siero","Dalla cagliata di capra","Dal burro fuso"],
+    [2,"Quale Paese produce più caffè al mondo?","Brasile","Colombia","Vietnam","Etiopia"],
+    [3,"Cosa sono i capperi che mettiamo nei piatti?","Boccioli di fiore","Bacche di un arbusto","Semi di senape","Piccole olive verdi"],
+    [2,"Che cosa mangiamo del carciofo?","Un fiore non sbocciato","Un frutto","Una radice","Un germoglio"],
+    [3,"Cos'è in realtà un chicco di caffè?","Il seme di una «ciliegia»","Un fagiolo tostato","Una piccola noce","Un bocciolo secco"],
+    [3,"In quale regione si produce quasi tutto il Pecorino Romano DOP?","Sardegna","Lazio","Toscana","Abruzzo"],
+    [2,"Che cos'è il lievito di birra?","Un fungo unicellulare","Un batterio","Un'alga","Un enzima"]
+  ],
+  italia: [
+    [1,"Quale santo è il patrono di Napoli?","San Gennaro","San Nicola","San Rocco","San Biagio"],
+    [1,"Quale santo è il patrono di Venezia?","San Marco","Sant'Antonio","San Giorgio","Sant'Ambrogio"],
+    [2,"Il Carnevale di quale città è famoso per la battaglia delle arance?","Ivrea","Viareggio","Venezia","Putignano"],
+    [1,"Cosa porta la Befana ai bambini birichini, secondo la tradizione?","Carbone","Sassolini","Cipolle","Foglie secche"],
+    [1,"In quale data si celebra la Festa della Repubblica?","2 giugno","25 aprile","4 novembre","1 maggio"],
+    [2,"Qual è il nome ufficiale dell'inno nazionale italiano?","Il Canto degli Italiani","Va' pensiero","Nessun dorma","La Marcia Reale"],
+    [1,"In Italia la festa del papà si celebra nel giorno di quale santo?","San Giuseppe","Sant'Antonio","San Pietro","San Giovanni"],
+    [1,"Che funzione aveva la Torre pendente di Pisa?","Campanile","Faro","Torre di guardia","Prigione"],
+    [1,"Quale ponte di Firenze è coperto da botteghe di orafi?","Ponte Vecchio","Ponte Santa Trinita","Ponte Milvio","Ponte alle Grazie"],
+    [1,"Quale città ospita un'Arena romana famosa per la lirica estiva?","Verona","Capua","Ravenna","Lecce"],
+    [1,"A quale città appartengono le torri Garisenda e degli Asinelli?","Bologna","Pisa","Modena","Ferrara"],
+    [1,"Pulcinella è la maschera tipica di quale città?","Napoli","Torino","Palermo","Bologna"],
+    [1,"Come si chiama la statua dorata in cima al Duomo di Milano?","La Madonnina","Il Redentore","Sant'Ambrogio","Il Cristo Re"],
+    [1,"In quale palazzo risiede il Presidente della Repubblica?","Quirinale","Montecitorio","Palazzo Chigi","Villa Madama"],
+    [1,"Che cos'è la «pennichella»?","Un riposino dopo pranzo","Una merenda leggera","Un caffè lungo","Una passeggiata serale"],
+    [1,"In quale regione si trovano i trulli di Alberobello?","Puglia","Calabria","Basilicata","Molise"],
+    [1,"Quale festa cade l'8 dicembre?","Immacolata Concezione","Epifania","Santo Stefano","Assunzione"],
+    [2,"Quale età minima serve per essere eletti Presidente della Repubblica?","50 anni","40 anni","45 anni","55 anni"],
+    [1,"Chi scrisse le parole dell'inno d'Italia?","Goffredo Mameli","Giosuè Carducci","Giuseppe Verdi","Alessandro Manzoni"],
+    [3,"Nell'emblema della Repubblica, accanto all'ulivo c'è un ramo di...","Quercia","Alloro","Faggio","Castagno"],
+    [2,"In quale piazza di Roma si tiene il Concertone del Primo Maggio?","San Giovanni in Laterano","Piazza del Popolo","Piazza Navona","Piazza Venezia"],
+    [1,"Santa Rosalia è la patrona di quale città?","Palermo","Catania","Siracusa","Messina"],
+    [2,"Quale santo è il patrono di Torino?","San Giovanni Battista","Sant'Ambrogio","San Petronio","San Francesco"],
+    [2,"La parola «Ferragosto» deriva dalle «feriae» di quale imperatore?","Augusto","Nerone","Tiberio","Traiano"],
+    [2,"Quale piazza italiana ha la forma di una conchiglia?","Piazza del Campo","Piazza della Signoria","Piazza dei Miracoli","Piazza Maggiore"],
+    [2,"Come si chiamava all'origine il Colosseo?","Anfiteatro Flavio","Anfiteatro Traiano","Anfiteatro Neroniano","Anfiteatro Augusteo"],
+    [1,"Il Ponte dei Sospiri di Venezia collega il Palazzo Ducale a cosa?","Le prigioni","La basilica di San Marco","Il teatro La Fenice","L'Arsenale"],
+    [1,"Come si lancia la monetina nella Fontana di Trevi?","Di spalle, sopra la spalla","Di fronte, con due mani","Di fronte, con una mano","Di lato, dal basso"],
+    [2,"Quale città è soprannominata «la Superba»?","Genova","Napoli","Torino","Trieste"],
+    [2,"Arlecchino è la maschera tipica di quale città?","Bergamo","Verona","Firenze","Milano"],
+    [3,"Nella tradizione napoletana, che cos'è la «tammorra»?","Un tamburo","Un ballo","Un dolce","Un vestito"],
+    [2,"In siciliano, che cos'è un «picciotto»?","Un ragazzo","Un anziano","Un pescatore","Un contadino"],
+    [1,"In Italia quale numero porta sfortuna perché XVII, in numeri romani, ricorda «VIXI»?","17","13","15","11"],
+    [2,"Il lunedì dopo Pasqua si chiama ufficialmente...","Lunedì dell'Angelo","Lunedì Santo","Lunedì del Risorto","Lunedì della Pentecoste"],
+    [1,"Chi allestì il primo presepe a Greccio nel 1223?","San Francesco","Sant'Antonio da Padova","Sant'Ignazio","San Domenico"],
+    [2,"L'«estate di San Martino» prende il nome da un santo che si festeggia il...","11 novembre","1 novembre","30 novembre","15 novembre"],
+    [3,"Quale santo è patrono d'Italia insieme a Santa Caterina da Siena?","San Francesco d'Assisi","Sant'Antonio da Padova","San Benedetto","San Gennaro"],
+    [2,"Quali santi si festeggiano a Roma il 29 giugno?","Pietro e Paolo","Pietro e Giovanni","Filippo e Giacomo","Cosma e Damiano"],
+    [2,"In quale palazzo si riunisce il Senato della Repubblica?","Palazzo Madama","Montecitorio","Palazzo Chigi","Palazzo Venezia"],
+    [2,"Quante sono le regioni italiane a statuto speciale?","5","3","7","4"],
+    [2,"In quale città fu fondata la Barilla nel 1877?","Parma","Modena","Piacenza","Reggio Emilia"],
+    [3,"In che anno fu presentata la Vespa Piaggio?","1946","1956","1949","1953"],
+    [1,"Quale tomba si trova all'Altare della Patria a Roma?","Il Milite Ignoto","Giuseppe Garibaldi","Giuseppe Mazzini","Camillo Cavour"],
+    [1,"Quale rubrica pubblicitaria andò in onda in TV dal 1957 al 1977?","Carosello","Rischiatutto","Canzonissima","Domenica In"],
+    [3,"Quante contrade corrono in ogni Palio di Siena?","10","17","12","15"],
+    [3,"In quale città nacque il tricolore italiano nel 1797?","Reggio Emilia","Milano","Bologna","Modena"],
+    [1,"Chi brevettò la moka nel 1933?","Alfonso Bialetti","Achille Gaggia","Luigi Bezzera","Angelo Moriondo"],
+    [3,"Nella smorfia napoletana, a quale numero corrisponde «'a paura»?","90","47","33","13"],
+    [3,"Nel dialetto milanese chi è un «bauscia»?","Uno spaccone","Uno sciocco","Un barbone","Un truffatore"],
+    [2,"Il cavallino rampante della Ferrari era lo stemma di un aviatore: chi?","Francesco Baracca","Italo Balbo","Gabriele D'Annunzio","Umberto Nobile"],
+    [3,"Quanti gradini ha la scalinata di Trinità dei Monti a Roma?","135","99","200","150"],
+    [3,"In quale città toscana si corre la Giostra del Saracino?","Arezzo","Pistoia","Lucca","Grosseto"],
+    [2,"Quante squadre-quartiere partecipano al Calcio Storico Fiorentino?","4","6","5","8"],
+    [2,"In quale regione si trova Matera?","Basilicata","Puglia","Calabria","Campania"],
+    [1,"In quale città c'è la Mole Antonelliana?","Torino","Milano","Genova","Bologna"],
+    [1,"Quale città è famosa per il carnevale coi carri di cartapesta?","Viareggio","Venezia","Ivrea","Sanremo"],
+    [1,"Qual è il vulcano attivo più alto d'Italia?","Etna","Vesuvio","Stromboli","Vulcano"],
+    [2,"Quale città è chiamata «la Dotta»?","Bologna","Padova","Pavia","Siena"],
+    [1,"In quale città c'è il Ponte di Rialto?","Venezia","Verona","Firenze","Padova"],
+    [1,"Quale fiume attraversa Firenze?","Arno","Tevere","Po","Adige"],
+    [2,"In quale città c'è la Cappella Sansevero con il Cristo velato?","Napoli","Roma","Firenze","Torino"],
+    [1,"In quale città c'è la Galleria Vittorio Emanuele II?","Milano","Torino","Roma","Genova"],
+    [1,"Quale mare bagna l'Italia sul lato occidentale?","Tirreno","Adriatico","Ionio","Egeo"],
+    [1,"Quale mare bagna la costa orientale d'Italia, da Venezia a Bari?","Adriatico","Tirreno","Ionio","Ligure"],
+    [1,"Quale catena montuosa attraversa l'Italia da nord a sud?","Gli Appennini","Le Alpi","I Pirenei","I Carpazi"],
+    [1,"In quale regione si trovano le Cinque Terre?","Liguria","Toscana","Campania","Piemonte"],
+    [1,"Quale fiume attraversa Firenze e Pisa?","L'Arno","Il Tevere","Il Po","L'Adige"],
+    [1,"Quale fiume attraversa Torino?","Il Po","L'Arno","Il Tevere","Il Piave"],
+    [1,"Quale vulcano si trova vicino a Napoli?","Il Vesuvio","L'Etna","Lo Stromboli","Il Vulture"],
+    [1,"Quale isola vicino a Napoli è famosa per i suoi Faraglioni?","Capri","Elba","Ischia","Procida"],
+    [1,"Quale isola toscana ospitò Napoleone in esilio?","L'Elba","Il Giglio","Capraia","Giannutri"],
+    [1,"Da quale città viene il ragù alla bolognese?","Bologna","Modena","Ferrara","Rimini"],
+    [1,"Quale spezia dà il colore giallo al risotto alla milanese?","Lo zafferano","La paprika","Il pepe","La noce moscata"],
+    [1,"I tortellini sono tipici di quale regione?","Emilia-Romagna","Veneto","Liguria","Sardegna"],
+    [1,"La mozzarella di bufala è tipica di quale regione?","Campania","Veneto","Lombardia","Marche"],
+    [1,"Il Palio si corre ogni anno in una piazza di quale città?","Siena","Arezzo","Pisa","Lucca"],
+    [1,"In quale città si trova Piazza dei Miracoli con la torre pendente?","Pisa","Lucca","Siena","Livorno"],
+    [1,"Quale città italiana è famosa per i suoi «Sassi»?","Matera","Potenza","Lecce","Taranto"],
+    [1,"Quale celebre teatro lirico si trova a Milano?","La Scala","La Fenice","Il San Carlo","Il Regio"],
+    [2,"In quale regione si trova Cortina d'Ampezzo?","Veneto","Trentino-Alto Adige","Lombardia","Friuli-Venezia Giulia"],
+    [1,"In quale regione si trova Assisi?","Umbria","Marche","Toscana","Lazio"],
+    [2,"In quale regione si trova il massiccio del Gran Sasso?","Abruzzo","Molise","Umbria","Marche"],
+    [1,"In quale regione si trova Bolzano?","Trentino-Alto Adige","Veneto","Friuli-Venezia Giulia","Lombardia"],
+    [2,"In quale regione si trova la città di Urbino?","Marche","Umbria","Toscana","Emilia-Romagna"],
+    [2,"In quale regione si trova la località balneare di Tropea?","Calabria","Puglia","Sicilia","Campania"],
+    [2,"Quale fiume attraversa Verona?","L'Adige","Il Piave","Il Po","Il Mincio"],
+    [1,"In quale mare sfocia il Po?","Adriatico","Tirreno","Ionio","Ligure"],
+    [1,"Quale lago lombardo ha la forma di una «Y» rovesciata e si affaccia su Bellagio?","Il lago di Como","Il lago Maggiore","Il lago d'Iseo","Il lago di Garda"],
+    [1,"Su quale lago si affaccia Sirmione?","Il Garda","Il Maggiore","Il Como","L'Iseo"],
+    [2,"Quale celebre piramide di roccia si trova tra Valle d'Aosta e Svizzera?","Il Cervino","Il Monviso","La Marmolada","Il Gran Paradiso"],
+    [1,"Quale arcipelago siciliano comprende Lipari e Stromboli?","Le isole Eolie","Le isole Egadi","Le isole Pelagie","Le isole Tremiti"],
+    [1,"La cassata è un dolce tipico di quale regione?","Sicilia","Liguria","Sardegna","Puglia"],
+    [1,"Le sfogliatelle sono un dolce tipico di quale città?","Napoli","Palermo","Bari","Roma"],
+    [2,"La focaccia di Recco è tipica di quale regione?","Liguria","Toscana","Puglia","Lombardia"],
+    [1,"Il Barolo è un vino tipico di quale regione?","Piemonte","Toscana","Veneto","Sicilia"],
+    [1,"La carbonara è un piatto tipico di quale regione?","Lazio","Campania","Toscana","Umbria"],
+    [1,"L'amatriciana prende il nome da quale località laziale?","Amatrice","Anagni","Anzio","Tivoli"],
+    [1,"Dove si svolge ogni anno il Calcio Storico in costume?","Firenze","Siena","Pisa","Bologna"],
+    [1,"Dove si svolge la Regata Storica, con le gondole?","Venezia","Chioggia","Genova","Trieste"],
+    [2,"In napoletano che cosa significa «guagliò»?","Ragazzo","Ciao","Amico mio","Signore"],
+    [1,"In siciliano che cosa vuol dire «beddu»?","Bello","Brutto","Buono","Grande"],
+    [2,"In napoletano che cosa significa «jamme»?","Andiamo","Aspetta","Silenzio","Ancora"],
+    [2,"In quale regione si trova Castel del Monte, con la sua pianta ottagonale?","Puglia","Basilicata","Campania","Molise"],
+    [2,"Quale stretto separa la Sardegna dalla Corsica?","Le Bocche di Bonifacio","Il Canale di Piombino","Lo Stretto di Otranto","Il Canale di Sicilia"],
+    [2,"Quanti stati indipendenti sono interamente circondati dal territorio italiano?","2","1","3","0"],
+    [2,"Quante volte all'anno si corre il Palio di Siena, nelle edizioni ordinarie?","2","1","3","4"],
+    [2,"Al Palio di Siena, cosa succede se un cavallo senza fantino arriva primo?","Vince lo stesso","Viene squalificato","La corsa si ripete","Vince il secondo arrivato"],
+    [3,"Quante contrade ha Siena in totale?","17","10","12","21"],
+    [2,"Quale prodotto piemontese sostituì in parte il cacao nel gianduiotto?","Le nocciole","Le mandorle","Le noci","Le castagne"],
+    [1,"Qual è la più grande isola del Mar Mediterraneo?","La Sicilia","La Sardegna","Cipro","Creta"],
+    [2,"Qual è il comune italiano con la superficie più estesa?","Roma","Ravenna","Foggia","Sassari"],
+    [3,"In quale data entrò in vigore la Costituzione italiana?","1° gennaio 1948","2 giugno 1946","25 aprile 1945","4 novembre 1948"],
+    [3,"Quanti rioni ha oggi la città di Roma?","22","14","12","18"],
+    [3,"Secondo l'ipotesi più accreditata, il nome «Italia» ha a che fare con quale animale?","Il vitello","Il cavallo","L'aquila","Il cervo"],
+    [3,"Quante lire valeva un euro al cambio fisso del 1999?","1.936","1.636","2.136","1.536"],
+    [3,"Di quale città umbra è patrono San Valentino, il santo degli innamorati?","Terni","Perugia","Assisi","Spoleto"],
+    [3,"In quale giorno si celebra la Giornata nazionale della Bandiera, il Tricolore?","7 gennaio","17 marzo","2 giugno","4 novembre"],
+    [2,"In quale città umbra si corre la Festa dei Ceri il 15 maggio?","Gubbio","Orvieto","Todi","Spello"],
+    [2,"Cosa esplode a Firenze, davanti al Duomo, la domenica di Pasqua?","Un carro di fuochi d'artificio","Una torre di petardi","Un grande falò","Una botte di polvere"],
+    [3,"Il saluto «ciao» deriva da un'espressione veneziana che significava...","Sono tuo schiavo","Sono tuo amico","Dio ti protegga","Torna presto"],
+    [3,"Per quanti mesi almeno deve stagionare un Parmigiano Reggiano?","12","6","9","18"],
+    [2,"Quale festival del cinema è il più antico del mondo, nato nel 1932?","Mostra di Venezia","Festival di Cannes","Festival di Berlino","Festival di Locarno"],
+    [1,"Nel 2017 l'UNESCO ha riconosciuto come patrimonio immateriale quale tradizione napoletana?","L'arte del pizzaiolo","Il presepe napoletano","La tarantella","Il caffè sospeso"],
+    [3,"Quante «ruote» ha il Lotto, contando anche la Nazionale?","11","8","10","12"],
+    [2,"Dopo il crollo del 1902, il campanile di San Marco fu ricostruito con quale motto?","Dov'era e com'era","Più alto di prima","Meglio di prima","Pietra su pietra"],
+    [3,"In quale città nacque lo Zecchino d'Oro nel 1959?","Milano","Bologna","Roma","Torino"],
+    [3,"Il centro storico di Venezia sorge su circa quante isole?","118","42","76","200"],
+    [3,"Quanti ponti attraversano il Canal Grande di Venezia?","4","2","6","8"],
+    [3,"In quale sestiere di Venezia si trova la Giudecca?","Dorsoduro","Castello","Cannaregio","San Polo"],
+    [2,"Perché la maglia del leader del Giro d'Italia è rosa?","Per il colore della Gazzetta","Per il colore del Colosseo","Per il primo sponsor","Per la bandiera del Giro"],
+    [2,"Secondo la tradizione, in quale giorno fu fondata Roma?","21 aprile","15 marzo","1° gennaio","25 dicembre"]
+  ],
+  tecnologia: [
+    [1,"Quale azienda produce la console PlayStation?","Sony","Nintendo","Sega","Microsoft"],
+    [1,"Che animale è Sonic, la mascotte di Sega?","Un riccio","Uno scoiattolo","Una volpe","Un gatto"],
+    [1,"Come si chiama il protagonista della serie di videogiochi The Legend of Zelda?","Link","Zelda","Ganon","Navi"],
+    [1,"Quale console Nintendo uscì nel 2006 con un telecomando a sensori di movimento?","Wii","GameCube","Switch","Nintendo 64"],
+    [1,"Come si chiama l'assistente vocale di Amazon?","Alexa","Siri","Cortana","Bixby"],
+    [1,"Quale social ha come logo un fantasmino bianco su sfondo giallo?","Snapchat","Instagram","TikTok","Telegram"],
+    [1,"Cosa significa la sigla CPU?","Central Processing Unit","Central Power Unit","Computer Program Unit","Central Program Unit"],
+    [1,"Quanti bit formano un byte?","8","16","4","10"],
+    [1,"Cosa significa la sigla GPS?","Global Positioning System","Global Phone System","General Position Signal","Global Pointing System"],
+    [1,"Chi inventò in Europa la stampa a caratteri mobili intorno al 1450?","Johannes Gutenberg","Leonardo da Vinci","Galileo Galilei","Marco Polo"],
+    [1,"Chi ha fondato Amazon nel 1994?","Jeff Bezos","Elon Musk","Larry Page","Mark Zuckerberg"],
+    [1,"Chi ha fondato l'azienda spaziale SpaceX?","Elon Musk","Jeff Bezos","Richard Branson","Larry Page"],
+    [1,"Di quale Paese è l'azienda Samsung?","Corea del Sud","Giappone","Cina","Taiwan"],
+    [1,"Android è il sistema operativo mobile di quale azienda?","Google","Apple","Microsoft","Samsung"],
+    [1,"Per quale invenzione è famoso Guglielmo Marconi?","La radio","Il telefono","La televisione","Il fonografo"],
+    [1,"Quale azienda produce le auto Model S e Cybertruck?","Tesla","Rivian","Lucid","Fisker"],
+    [1,"Cosa significa la sigla RAM, la memoria dei computer?","Random Access Memory","Read Access Memory","Rapid Active Module","Real Access Memory"],
+    [2,"In che anno uscì il primo iPhone?","2007","2005","2009","2004"],
+    [2,"Chi ha inventato il World Wide Web?","Tim Berners-Lee","Vint Cerf","Bill Gates","Steve Jobs"],
+    [1,"Cosa significa la sigla USB?","Universal Serial Bus","Universal System Bus","Unified Serial Board","Universal Storage Bus"],
+    [3,"In che anno uscì la prima PlayStation in Giappone?","1994","1991","1998","1996"],
+    [2,"In che anno uscì il videogioco Pac-Man?","1980","1975","1978","1983"],
+    [2,"In quale Paese fu ideato Tetris?","Unione Sovietica","Giappone","Stati Uniti","Regno Unito"],
+    [2,"Quale azienda comprò Mojang, creatrice di Minecraft, nel 2014?","Microsoft","Google","Apple","Sony"],
+    [3,"In che anno uscì il Game Boy originale in Giappone?","1989","1993","1985","1991"],
+    [2,"In che anno fu fondata Google?","1998","1994","2002","2000"],
+    [1,"Di quale Paese è l'azienda Nokia?","Finlandia","Svezia","Norvegia","Danimarca"],
+    [2,"Di quale Paese è il servizio di musica Spotify?","Svezia","Norvegia","Danimarca","Finlandia"],
+    [2,"In quale città nacque la Olivetti nel 1908?","Ivrea","Torino","Milano","Biella"],
+    [2,"Quale razzo portò l'Apollo 11 verso la Luna?","Saturn V","Soyuz","Atlas","Delta"],
+    [2,"A quale altezza orbita circa la Stazione Spaziale Internazionale?","Circa 400 km","Circa 4.000 km","Circa 36.000 km","Circa 1.000 km"],
+    [3,"In che anno uscì la Ford Model T?","1908","1920","1895","1914"],
+    [1,"Quale casa automobilistica produce la Prius, auto ibrida del 1997?","Toyota","Honda","Nissan","Hyundai"],
+    [2,"In che anno volò il Flyer dei fratelli Wright?","1903","1912","1896","1909"],
+    [1,"Cosa significa la sigla HTML?","HyperText Markup Language","High Tech Modern Language","Hyper Transfer Markup Link","High Text Markup Language"],
+    [1,"Cosa significa la sigla PDF?","Portable Document Format","Printable Data File","Public Document Form","Personal Data Format"],
+    [1,"Quale sistema operativo libero fu creato da Linus Torvalds nel 1991?","Linux","macOS","Windows","Solaris"],
+    [1,"Chi inventò la pila elettrica nel 1800?","Alessandro Volta","Luigi Galvani","Michael Faraday","Thomas Edison"],
+    [2,"Chi propose nel 1950 un test per capire se una macchina sa pensare?","Alan Turing","John von Neumann","Claude Shannon","Norbert Wiener"],
+    [2,"Chi è considerata la prima programmatrice della storia?","Ada Lovelace","Grace Hopper","Margaret Hamilton","Katherine Johnson"],
+    [2,"Quale azienda lanciò il Walkman nel 1979?","Sony","Panasonic","Philips","Sharp"],
+    [2,"Quale azienda ha creato il videogioco Fortnite?","Epic Games","Valve","Riot Games","Blizzard"],
+    [2,"Come si chiama il rover NASA atterrato su Marte nel 2021?","Perseverance","Curiosity","Opportunity","Spirit"],
+    [3,"In che anno fu fondato YouTube?","2005","2008","2003","2007"],
+    [3,"Chi, insieme a Jobs e Wozniak, fondò la Apple nel 1976?","Ronald Wayne","Paul Allen","Larry Ellison","Steve Ballmer"],
+    [3,"Come si chiama la macchina programmabile da tavolo Olivetti degli anni Sessanta, antenata dei PC?","Programma 101","Elea 9003","Lettera 22","Divisumma 24"],
+    [3,"Come si chiamava il browser del 1993 creato all'NCSA che rese popolare il web?","Mosaic","Netscape Navigator","Opera","Internet Explorer"],
+    [3,"Chi inviò nel 1971 la prima email usando la chiocciola @?","Ray Tomlinson","Tim Berners-Lee","Steve Jobs","Vint Cerf"],
+    [2,"Come si chiamava la rete americana del 1969 antenata di Internet?","ARPANET","Usenet","Ethernet","Fidonet"],
+    [3,"Chi progettò la Macchina Analitica, antenata dei computer?","Charles Babbage","Alan Turing","Blaise Pascal","Joseph Jacquard"],
+    [3,"Qual era il testo del primo SMS della storia, nel 1992?","Merry Christmas","Hello World","Happy New Year","Call me later"],
+    [3,"Quale razzo SpaceX riuscì nel 2015 il primo atterraggio verticale dopo un lancio orbitale?","Falcon 9","Falcon Heavy","Falcon 1","Starship"],
+    [3,"In che anno fu lanciata la sonda Voyager 1?","1977","1981","1973","1979"],
+    [3,"In che anno Marconi inviò il primo segnale radio attraverso l'Atlantico?","1901","1895","1899","1905"],
+    [2,"Quale azienda comprò Instagram nel 2012?","Facebook","Google","Twitter","Microsoft"],
+    [2,"Chi creò Super Mario e The Legend of Zelda?","Shigeru Miyamoto","Hideo Kojima","Satoru Iwata","Hideki Kamiya"],
+    [1,"Chi fondò Microsoft insieme a Paul Allen?","Bill Gates","Steve Jobs","Mark Zuckerberg","Larry Page"],
+    [1,"Che cosa vuol dire «www» negli indirizzi dei siti?","World Wide Web","Web Wide World","World Web Work","World Wire Web"],
+    [1,"Come si chiamava X prima del 2023?","Twitter","Tumblr","Threads","Pinterest"],
+    [2,"Quale inventore italiano il Congresso USA ha riconosciuto per il telefono nel 2002?","Antonio Meucci","Guglielmo Marconi","Galileo Ferraris","Alessandro Volta"],
+    [1,"Chi inventò la dinamite?","Alfred Nobel","Thomas Edison","Nikola Tesla","Werner von Siemens"],
+    [2,"Chi inventò il codice fatto di punti e linee per il telegrafo?","Samuel Morse","Thomas Edison","Alexander Graham Bell","Guglielmo Marconi"],
+    [1,"Quale azienda produce l'iPhone?","Apple","Samsung","Nokia","Sony"],
+    [1,"Quale combinazione di tasti annulla l'ultima azione sul computer?","Ctrl + Z","Ctrl + C","Ctrl + V","Ctrl + X"],
+    [1,"Chi ha fondato Facebook?","Mark Zuckerberg","Jack Dorsey","Evan Spiegel","Kevin Systrom"],
+    [1,"Chi ha fondato Apple insieme a Steve Wozniak?","Steve Jobs","Bill Gates","Tim Cook","Larry Page"],
+    [1,"Quale sistema operativo ha il menu «Start»?","Windows","macOS","Linux","Android"],
+    [1,"Quale di queste unità di memoria è la più grande?","Terabyte","Gigabyte","Megabyte","Kilobyte"],
+    [1,"Come si chiama in italiano il simbolo @?","Chiocciola","Cancelletto","Asterisco","Tilde"],
+    [2,"Di quale azienda è proprietà YouTube?","Google","Meta","Microsoft","Amazon"],
+    [2,"Quale azienda possiede Instagram e WhatsApp?","Meta","Google","Apple","Microsoft"],
+    [1,"Quale animale era il logo storico del social Twitter?","Un uccello azzurro","Un gufo bianco","Un pappagallo verde","Un corvo nero"],
+    [1,"Come si chiama il motore di ricerca di Microsoft?","Bing","Yahoo","DuckDuckGo","Ask"],
+    [1,"Quale azienda produce i processori della serie Core i5?","Intel","AMD","Nvidia","Qualcomm"],
+    [1,"In informatica, cos'è un «bug»?","Un errore nel programma","Un tipo di cavo","Una password","Un file compresso"],
+    [2,"Cosa significa la sigla SMS?","Short Message Service","Simple Mail Service","Send Message System","Small Message Signal"],
+    [1,"Come si chiama il dispositivo che si muove sul tavolo per spostare il cursore?","Mouse","Joystick","Scanner","Monitor"],
+    [1,"Cosa significa la sigla PC?","Personal Computer","Portable Console","Power Control","Public Computer"],
+    [1,"Quale tasto della tastiera fissa la scrittura in maiuscolo?","Blocco maiuscole","Tab","Esc","Invio"],
+    [1,"Quale azienda ha creato il browser Chrome?","Google","Mozilla","Microsoft","Apple"],
+    [1,"Come si chiama l'assistente vocale di Apple?","Siri","Alexa","Cortana","Bixby"],
+    [1,"Cosa significa la sigla IA, o AI in inglese?","Intelligenza artificiale","Interfaccia avanzata","Internet automatico","Immagine analogica"],
+    [1,"Come si chiama il tablet prodotto da Apple?","iPad","iPod","iBook","iWatch"],
+    [1,"Di quale Paese è l'azienda Sony?","Giappone","Corea del Sud","Cina","Taiwan"],
+    [2,"In che anno fu lanciato Facebook?","2004","2002","2006","2008"],
+    [3,"In che anno nacque il social Twitter?","2006","2004","2008","2010"],
+    [2,"Chi ha fondato Google insieme a Larry Page?","Sergey Brin","Eric Schmidt","Jerry Yang","Sundar Pichai"],
+    [2,"Cosa significa la sigla HTTP?","HyperText Transfer Protocol","High Tech Transfer Program","Hyper Text Transit Path","Home Tool Transfer Protocol"],
+    [2,"Cosa significa la sigla URL?","Uniform Resource Locator","Universal Remote Link","United Resource Line","User Route Language"],
+    [2,"Cosa significa la sigla LED?","Light Emitting Diode","Low Energy Display","Light Electric Device","Linear Emission Diode"],
+    [2,"Cosa significa la sigla LCD?","Liquid Crystal Display","Low Color Display","Light Crystal Diode","Liquid Color Device"],
+    [2,"Cosa significa la sigla SIM nelle schede dei telefoni?","Subscriber Identity Module","Secure Internet Memory","Signal Input Module","Small Integrated Memory"],
+    [2,"Cosa significa la sigla ROM?","Read-Only Memory","Random Output Memory","Real Operating Module","Rapid Online Memory"],
+    [2,"Cosa significa la sigla VPN?","Virtual Private Network","Very Personal Node","Visual Protocol Network","Verified Public Network"],
+    [2,"Cosa significa la sigla SSD, tipo di disco dei computer?","Solid State Drive","Super Speed Disk","Standard System Drive","Safe Storage Device"],
+    [2,"Cosa significa la sigla GIF, il formato delle immagini animate?","Graphics Interchange Format","General Image File","Graphic Internet Frame","Global Image Format"],
+    [2,"Cosa significa «QR» nel QR code?","Quick Response","Quality Record","Quantum Reader","Quiet Reply"],
+    [1,"Che cos'è un pixel?","Un punto di un'immagine","Un tipo di cavo","Un programma","Un formato di file"],
+    [2,"Per quale premio Nobel fu premiato Guglielmo Marconi nel 1909?","Fisica","Chimica","Medicina","Pace"],
+    [1,"Quale azienda italiana produsse la macchina da scrivere «Lettera 22»?","Olivetti","Fiat","Pirelli","Necchi"],
+    [2,"Chi inventò il fonografo nel 1877?","Thomas Edison","Guglielmo Marconi","Samuel Morse","Nikola Tesla"],
+    [1,"Quale azienda lanciò il computer Macintosh nel 1984?","Apple","IBM","Microsoft","Commodore"],
+    [1,"Quale animale è la mascotte di Linux, chiamata Tux?","Un pinguino","Un gufo","Un gatto","Un orso"],
+    [2,"Quale linguaggio di programmazione rende interattive le pagine web?","JavaScript","Pascal","Fortran","Cobol"],
+    [2,"Come noleggiava i film Netflix agli inizi?","DVD per posta","Cassette in negozio","Download da CD","Via satellite"],
+    [1,"Chi guidò Apple dopo Steve Jobs, dal 2011?","Tim Cook","Steve Ballmer","Satya Nadella","Sundar Pichai"],
+    [2,"Cosa significa la sigla GPU?","Graphics Processing Unit","Graphic Power Unit","General Processing Unit","Game Performance Unit"],
+    [1,"In quale stato americano si trova la Silicon Valley?","California","Texas","Washington","New York"],
+    [2,"Come si chiamava il primo satellite artificiale, lanciato nel 1957?","Sputnik 1","Explorer 1","Vostok 1","Telstar 1"],
+    [2,"Di quale Paese è l'azienda Huawei?","Cina","Giappone","Corea del Sud","Taiwan"],
+    [1,"Di che colore è la famosa schermata d'errore di Windows?","Blu","Rossa","Verde","Nera"],
+    [3,"Da quale re vichingo prende il nome il Bluetooth?","Harald Dente Azzurro","Erik il Rosso","Canuto il Grande","Ragnar Lothbrok"],
+    [3,"Quale fisico italiano progettò il microprocessore Intel 4004?","Federico Faggin","Enrico Fermi","Antonio Meucci","Ettore Majorana"],
+    [3,"Quale ingegnere Motorola effettuò nel 1973 la prima telefonata da un cellulare portatile?","Martin Cooper","Steve Jobs","Gordon Moore","Jack Kilby"],
+    [3,"Chi creò il linguaggio di programmazione Python?","Guido van Rossum","Dennis Ritchie","Bjarne Stroustrup","James Gosling"],
+    [3,"In che anno nacque Wikipedia?","2001","1998","2004","2006"],
+    [3,"Chi cofondò Intel insieme a Gordon Moore?","Robert Noyce","Gary Kildall","Steve Wozniak","William Shockley"],
+    [3,"In quale istituto lavorava Tim Berners-Lee quando inventò il Web?","CERN","MIT","NASA","Bell Labs"],
+    [3,"Quale scienziata sviluppò il primo compilatore, nei primi anni '50?","Grace Hopper","Ada Lovelace","Margaret Hamilton","Hedy Lamarr"],
+    [3,"Quale attrice brevettò con George Antheil un sistema a salto di frequenza?","Hedy Lamarr","Grace Kelly","Audrey Hepburn","Rita Hayworth"],
+    [3,"Come si chiamava il grande computer elettronico a valvole presentato nel 1946?","ENIAC","UNIVAC","Colossus","Harvard Mark I"],
+    [2,"Che cos'era Minitel, diffuso in Francia negli anni '80?","Un terminale online","Un telefono cellulare","Una console","Un satellite TV"],
+    [3,"Come si scriveva «twitter» nel primo tweet di Jack Dorsey, nel 2006?","twttr","twitr","tweetr","twiter"],
+    [3,"Per tracciare cosa fu inventato il QR code nel 1994?","Pezzi di automobili","Pacchi postali","Biglietti del treno","Medicine in farmacia"],
+    [3,"Quale fu il primo prodotto venduto con un lettore di codice a barre, nel 1974?","Un pacchetto di gomme","Una lattina di tonno","Una bottiglia di latte","Una saponetta"],
+    [2,"Cosa era in origine la colla dei Post-it?","Un adesivo troppo debole","Una colla per ferite","Un residuo di vernice","Un sigillante per navi"],
+    [3,"Come si chiamava all'inizio il motore di ricerca di Larry Page e Sergey Brin?","BackRub","PageRank","SearchBot","WebCrawler"],
+    [2,"Da quale numero gigantesco deriva il nome Google?","Un googol (10 alla 100)","Un milione di miliardi","1 seguito da 1.000 zeri","Un miliardo di miliardi"],
+    [3,"Come si chiamava Amazon quando Bezos la fondò nel 1994?","Cadabra","Bookstream","Megamart","Pagemarket"],
+    [3,"Chi era raffigurato nel primo logo Apple del 1976?","Isaac Newton sotto un melo","Guglielmo Tell con la mela","Adamo ed Eva","Un verme in una mela"],
+    [3,"Chi progettò con Perry King la macchina da scrivere Olivetti Valentine?","Ettore Sottsass","Gio Ponti","Bruno Munari","Achille Castiglioni"],
+    [3,"Di che materiale era l'involucro del primo mouse di Engelbart?","Legno","Metallo","Plastica","Gomma"],
+    [3,"Quanto pesava il primo hard disk IBM del 1956, che teneva circa 5 megabyte?","Oltre una tonnellata","Circa 10 chili","Circa 50 chili","Circa 200 chili"],
+    [3,"Quale azienda creò il sistema di videoregistrazione VHS?","JVC","Philips","Toshiba","Sharp"],
+    [3,"Come si chiama un gruppo di 4 bit, cioè mezzo byte?","Nibble","Snack","Chunk","Pixel"],
+    [3,"Cosa inquadrava la prima webcam della storia, a Cambridge nel 1991?","Una caffettiera","Un acquario","Un'aula","Un semaforo"],
+    [3,"Che lavoro faceva James Ritty, che inventò il registratore di cassa nel 1879?","Gestiva un saloon","Faceva l'orologiaio","Era un farmacista","Lavorava in banca"],
+    [3,"Cosa significa «emoji» in giapponese?","Immagine-carattere","Faccina sorridente","Piccola emozione","Segno di felicità"],
+    [3,"Perché Microsoft mise il Solitario in Windows 3.0?","Per insegnare il mouse","Per provare la grafica","Per giocare in rete","Per imparare a scrivere"],
+    [3,"Per quali dispositivi doveva nascere inizialmente il sistema Android?","Fotocamere digitali","Lettori musicali","Orologi da polso","Televisori"],
+    [3,"Di quali animali parlava il primo video caricato su YouTube, nel 2005?","Elefanti","Giraffe","Pinguini","Scimmie"],
+    [3,"Quale insetto fu incollato nel 1947 sul registro del computer Harvard Mark II, come «primo caso reale di bug»?","Una falena","Uno scarafaggio","Una formica","Una zanzara"],
+    [3,"Cosa significa «Samsung» in coreano?","Tre stelle","Cielo azzurro","Tre onde","Stella del mattino"],
+    [2,"Da quale parola latina nasce in parte il nome «Sony»?","Sonus","Lux","Signum","Sol"],
+    [2,"Quale azienda giapponese lanciò il Tamagotchi nel 1996?","Bandai","Konami","Sega","Capcom"]
+  ],
+  arte: [
+    [1,"Chi dipinse il soffitto della Cappella Sistina?","Michelangelo","Raffaello","Leonardo da Vinci","Donatello"],
+    [1,"Chi dipinse «La nascita di Venere»?","Sandro Botticelli","Raffaello Sanzio","Tiziano","Andrea Mantegna"],
+    [2,"Chi dipinse «Il bacio» dorato esposto a Vienna?","Gustav Klimt","Egon Schiele","Edvard Munch","Marc Chagall"],
+    [1,"Chi dipinse «Impressione, levar del sole»?","Claude Monet","Pierre-Auguste Renoir","Edgar Degas","Camille Pissarro"],
+    [2,"Chi dipinse «L'urlo»?","Edvard Munch","Wassily Kandinskij","Egon Schiele","Gustav Klimt"],
+    [3,"Chi ristrutturò Casa Batlló a Barcellona?","Antoni Gaudí","Santiago Calatrava","Frank Gehry","Oscar Niemeyer"],
+    [3,"In che anno Michelangelo terminò il David?","1504","1527","1495","1512"],
+    [3,"Chi dipinse «Il giuramento degli Orazi»?","Jacques-Louis David","Eugène Delacroix","Jean-Auguste Ingres","Théodore Géricault"],
+    [1,"In quale museo si trova la Gioconda?","Louvre","Uffizi","Prado","Orsay"],
+    [2,"In quale città c'è la Cappella degli Scrovegni affrescata da Giotto?","Padova","Assisi","Firenze","Ravenna"],
+    [1,"Chi ha dipinto «La ragazza con l'orecchino di perla»?","Jan Vermeer","Rembrandt","Jan van Eyck","Frans Hals"],
+    [1,"In quale città si trova il Museo del Prado?","Madrid","Barcellona","Lisbona","Siviglia"],
+    [1,"In quale città si trova la Galleria degli Uffizi?","Firenze","Roma","Venezia","Milano"],
+    [1,"In quale città si trova il Partenone?","Atene","Roma","Istanbul","Il Cairo"],
+    [1,"In quale città si trova Piazza San Marco?","Venezia","Verona","Padova","Trieste"],
+    [1,"Come si chiama la tecnica di dipingere su intonaco fresco?","Affresco","Acquerello","Tempera","Pastello"],
+    [1,"Come si chiama la pittura con colori diluiti in acqua, leggeri e trasparenti?","Acquerello","Affresco","Olio","Encausto"],
+    [1,"Come si chiama un'immagine fatta con tanti piccoli pezzi colorati di pietra o vetro?","Mosaico","Collage","Affresco","Vetrata"],
+    [1,"Come si chiama il ritratto che un artista fa di se stesso?","Autoritratto","Paesaggio","Caricatura","Miniatura"],
+    [1,"Come si chiama un dipinto che raffigura frutta e oggetti?","Natura morta","Paesaggio","Ritratto","Veduta"],
+    [1,"Quale colore si ottiene mescolando il blu e il giallo?","Verde","Arancione","Viola","Marrone"],
+    [1,"Chi disegnò l'Uomo vitruviano?","Leonardo da Vinci","Michelangelo","Raffaello","Vitruvio"],
+    [1,"In quale città si trova la Fontana di Trevi?","Roma","Napoli","Firenze","Torino"],
+    [1,"Come si chiama l'arte giapponese di piegare la carta?","Origami","Ikebana","Bonsai","Kintsugi"],
+    [1,"In quale città si trova il Louvre?","Parigi","Madrid","Vienna","Amsterdam"],
+    [2,"Quale artista dipinse «Le ninfee»?","Claude Monet","Édouard Manet","Pierre-Auguste Renoir","Edgar Degas"],
+    [2,"Chi dipinse «La persistenza della memoria», con gli orologi che si sciolgono?","Salvador Dalí","René Magritte","Joan Miró","Max Ernst"],
+    [2,"Chi scolpì «Il pensatore»?","Auguste Rodin","Antonio Canova","Costantin Brâncuși","Donatello"],
+    [2,"Chi scolpì «Amore e Psiche»?","Antonio Canova","Gian Lorenzo Bernini","Donatello","Benvenuto Cellini"],
+    [2,"In quale città si trova il Museo dell'Ermitage?","San Pietroburgo","Mosca","Kiev","Varsavia"],
+    [2,"In quale città si trova la Pinacoteca di Brera?","Milano","Torino","Bologna","Napoli"],
+    [2,"In quale città si trova la Galleria Borghese?","Roma","Firenze","Milano","Venezia"],
+    [2,"In quale città si trova il Museo Rijksmuseum?","Amsterdam","Bruxelles","Berlino","Copenaghen"],
+    [1,"In quale città si trova il MoMA, Museo d'Arte Moderna?","New York","Chicago","Los Angeles","Boston"],
+    [2,"Chi dipinse «La ronda di notte»?","Rembrandt","Jan Vermeer","Frans Hals","Rubens"],
+    [2,"Chi dipinse «La scuola di Atene»?","Raffaello","Michelangelo","Leonardo da Vinci","Tiziano"],
+    [2,"Quale pittore dipinse la «Canestra di frutta»?","Caravaggio","Raffaello","Tintoretto","Canaletto"],
+    [2,"Quale pittore è famoso per i suoi quadri di ballerine?","Edgar Degas","Claude Monet","Paul Cézanne","Pierre-Auguste Renoir"],
+    [1,"Quale pittrice messicana è famosa per i suoi autoritratti?","Frida Kahlo","Tamara de Lempicka","Georgia O'Keeffe","Artemisia Gentileschi"],
+    [2,"Quale artista è simbolo della Pop Art e ritrasse Marilyn Monroe?","Andy Warhol","Roy Lichtenstein","Keith Haring","Jackson Pollock"],
+    [2,"Quale movimento ha come esponenti Monet e Renoir?","Impressionismo","Cubismo","Surrealismo","Futurismo"],
+    [2,"Quale movimento ha come esponenti Picasso e Braque?","Cubismo","Impressionismo","Surrealismo","Futurismo"],
+    [2,"Quale movimento ha come esponenti Dalí e Magritte?","Surrealismo","Cubismo","Impressionismo","Realismo"],
+    [2,"Quale periodo artistico viene dopo il Rinascimento ed è ricco di movimento e drammaticità?","Barocco","Gotico","Romanico","Neoclassico"],
+    [2,"Quale stile architettonico ha archi a sesto acuto e grandi vetrate?","Gotico","Romanico","Barocco","Neoclassico"],
+    [3,"Quale ordine architettonico greco ha capitelli con foglie di acanto?","Corinzio","Dorico","Ionico","Tuscanico"],
+    [2,"Quale ordine architettonico greco ha capitelli a volute?","Ionico","Dorico","Corinzio","Tuscanico"],
+    [2,"Quale artista del Trecento rinnovò la pittura dando volume alle figure?","Giotto","Cimabue","Masaccio","Duccio"],
+    [2,"In quale museo si trova la Venere di Milo?","Louvre","Uffizi","British Museum","Prado"],
+    [2,"In quale museo fiorentino si trova il David di Michelangelo?","Galleria dell'Accademia","Uffizi","Bargello","Palazzo Pitti"],
+    [1,"In quale città si trova il Cenacolo di Leonardo?","Milano","Firenze","Roma","Venezia"],
+    [2,"In quale museo di Londra si trova la stele di Rosetta?","British Museum","Tate Modern","National Gallery","Victoria & Albert"],
+    [2,"Quale città ospita la Biennale d'Arte?","Venezia","Firenze","Milano","Roma"],
+    [2,"In quale città si trova il celebre Museo Egizio italiano?","Torino","Milano","Roma","Napoli"],
+    [2,"In quale museo si trova «La nascita di Venere» di Botticelli?","Uffizi","Louvre","Prado","Brera"],
+    [2,"Chi dipinse «Questa non è una pipa»?","René Magritte","Salvador Dalí","Joan Miró","Max Ernst"],
+    [2,"Chi scolpì «Apollo e Dafne»?","Gian Lorenzo Bernini","Antonio Canova","Donatello","Michelangelo"],
+    [2,"In quale città si trova il Museo Guggenheim progettato da Frank Gehry?","Bilbao","Madrid","Barcellona","Siviglia"],
+    [3,"Quale architetto progettò il Guggenheim di New York?","Frank Lloyd Wright","Le Corbusier","Frank Gehry","Mies van der Rohe"],
+    [2,"Chi dipinse «Il giardino delle delizie»?","Hieronymus Bosch","Pieter Bruegel","Jan van Eyck","Albrecht Dürer"],
+    [2,"Chi dipinse «Las Meninas»?","Diego Velázquez","Francisco Goya","El Greco","Bartolomé Murillo"],
+    [2,"Chi dipinse «Il bacio» del 1859, simbolo del Romanticismo italiano?","Francesco Hayez","Giovanni Fattori","Giovanni Boldini","Pellizza da Volpedo"],
+    [3,"Chi dipinse la «Venere di Urbino»?","Tiziano","Giorgione","Tintoretto","Veronese"],
+    [3,"Chi fu il maestro di Leonardo da Vinci?","Andrea del Verrocchio","Giotto","Sandro Botticelli","Perugino"],
+    [2,"Michelangelo Merisi è il vero nome di quale pittore?","Caravaggio","Tintoretto","Raffaello","Canaletto"],
+    [2,"Quale pittore americano è famoso per la tecnica del dripping?","Jackson Pollock","Mark Rothko","Andy Warhol","Edward Hopper"],
+    [3,"Come si chiama il museo di Parigi ospitato in un'ex stazione ferroviaria?","Musée d'Orsay","Louvre","Centre Pompidou","Petit Palais"],
+    [3,"Chi progettò la Reggia di Caserta?","Luigi Vanvitelli","Filippo Juvarra","Gian Lorenzo Bernini","Andrea Palladio"],
+    [3,"Chi progettò il Teatro dell'Opera di Sydney?","Jørn Utzon","Frank Gehry","Norman Foster","Oscar Niemeyer"],
+    [3,"Quanto è alta più o meno la Gioconda di Leonardo?","circa 77 cm","circa 1,5 m","circa 2,5 m","circa 40 cm"],
+    [3,"In quale città fu ritrovata la Gioconda rubata al Louvre nel 1911?","Firenze","Roma","Marsiglia","Milano"],
+    [2,"Cosa manca nel volto della Gioconda?","Le sopracciglia","Le labbra","Le pupille","La fronte"],
+    [3,"Secondo Dalí, cosa gli ispirò gli orologi molli?","Un formaggio troppo molle","Una candela consumata","Un gelato al sole","Una frittata"],
+    [3,"Qual è l'unica opera firmata da Michelangelo?","La Pietà vaticana","Il David","Il Mosè","Il Tondo Doni"],
+    [2,"Come si chiamava lo studio di Andy Warhol a New York?","The Factory","The Studio","The Loft","The Warehouse"],
+    [3,"Come era soprannominato il blocco di marmo da cui nacque il David?","Il Gigante","Il Colosso","Il Titano","Il Macigno"],
+    [2,"Quando iniziò a pendere la Torre di Pisa?","Già durante la costruzione","Dopo un terremoto antico","Dopo la seconda guerra","Nel Seicento, per le piogge"],
+    [3,"Il nome «Picasso» di Pablo era il cognome di chi?","Di sua madre","Di suo padre","Di suo nonno","Di sua moglie"],
+    [2,"Come scriveva i suoi appunti Leonardo da Vinci?","A specchio, al contrario","Con un alfabeto inventato","In greco antico","In un codice numerico"],
+    [2,"Chi progettò la struttura di ferro interna della Statua della Libertà?","Gustave Eiffel","Georges Haussmann","Ferdinand de Lesseps","Auguste Perret"],
+    [3,"Di che colore era la Statua della Libertà appena inaugurata?","Color rame","Verde chiaro","Bianca","Grigio pietra"],
+    [3,"Quale tecnica usò Leonardo per il Cenacolo, che lo rovinò presto?","Pittura sul muro asciutto","Vero affresco su intonaco","Mosaico di tessere di vetro","Olio su tavola di legno"],
+    [2,"Quale italiano progettò con Richard Rogers il Centre Pompidou?","Renzo Piano","Gae Aulenti","Aldo Rossi","Carlo Scarpa"],
+    [3,"Per quanto tempo doveva restare in piedi la Torre Eiffel?","20 anni","5 anni","50 anni","100 anni"],
+    [2,"Dove è esposto oggi «Guernica» di Picasso?","Madrid","New York","Parigi","Barcellona"],
+    [2,"Chi fece costruire il Corridoio Vasariano tra Uffizi e Palazzo Pitti?","Cosimo I de' Medici","Lorenzo il Magnifico","Girolamo Savonarola","Napoleone"],
+    [3,"Quante tele compongono la serie delle zuppe in scatola di Warhol?","32","12","50","100"],
+    [3,"Da quale città inglese si ritiene provenga Banksy?","Bristol","Liverpool","Manchester","Leeds"],
+    [2,"Come fu soprannominato chi coprì i nudi del Giudizio Universale?","Il Braghettone","Il Sarto","Il Pittore Pudico","Il Cencioso"],
+    [2,"Di quale ordine cavalleresco diventò cavaliere Caravaggio?","Ordine di Malta","Templari","Cavalieri Teutonici","Santo Sepolcro"],
+    [3,"Quanto fu pagato all'asta nel 2017 il «Salvator Mundi»?","450 milioni di dollari","150 milioni di dollari","1 miliardo di dollari","250 milioni di dollari"],
+    [1,"Quale oggetto espose Duchamp nel 1917 come «Fountain»?","Un orinatoio","Una ruota di bicicletta","Uno scolabottiglie","Una pala da neve"],
+    [3,"A che età morì Raffaello?","37 anni","25 anni","45 anni","52 anni"],
+    [3,"Secondo la leggenda, cosa disegnò Giotto con un solo gesto per mostrare la sua bravura?","Un cerchio perfetto","Un occhio","Un cavallo","Una croce"],
+    [3,"Quanti anni impiegò Michelangelo a dipingere la volta della Sistina?","Circa 4","Circa 2","Circa 7","Circa 10"],
+    [3,"Su quale supporto è dipinta la Gioconda?","Una tavola di pioppo","Una tela di lino","Una lastra di rame","Un muro intonacato"],
+    [2,"In quale paese morì Leonardo da Vinci?","Francia","Italia","Spagna","Svizzera"],
+    [2,"In quale città è esposta «La notte stellata» di Van Gogh?","New York","Amsterdam","Parigi","Londra"],
+    [1,"Quale parte del corpo si tagliò in parte Vincent van Gogh?","L'orecchio","Il naso","Un dito","Il labbro"],
+    [1,"Quanti apostoli siedono a tavola con Gesù nell'«Ultima cena» di Leonardo?","12","10","11","13"],
+    [1,"Come si chiama la tavoletta su cui il pittore mescola i colori?","Tavolozza","Cavalletto","Telaio","Spatola"],
+    [1,"In quale Stato si trova la Cappella Sistina?","Città del Vaticano","Italia","Spagna","San Marino"],
+    [1,"Di quale nazionalità era il pittore Pablo Picasso?","Spagnola","Francese","Italiana","Messicana"],
+    [1,"Da che cosa deriva il «da Vinci» del nome di Leonardo?","Dal paese in cui nacque","Da un titolo di nobiltà","Dal nome del suo maestro","Dal nome di sua madre"],
+    [1,"In quale città italiana nacque il Rinascimento?","Firenze","Roma","Venezia","Milano"],
+    [1,"Quale tecnica dà profondità al quadro rimpicciolendo le cose lontane?","Prospettiva","Sfumato","Chiaroscuro","Tempera"],
+    [1,"Quale locale parigino Toulouse-Lautrec rese famoso con i suoi manifesti?","Moulin Rouge","Il Lido","Il Crazy Horse","Maxim's"],
+    [1,"Quale movimento artistico del 1909 esaltava la velocità e la modernità?","Futurismo","Surrealismo","Impressionismo","Barocco"],
+    [1,"In quale Paese nacque l'Impressionismo?","Francia","Italia","Olanda","Inghilterra"],
+    [1,"Come si chiama l'opera fatta incollando ritagli di carta e altri materiali?","Collage","Graffito","Acquerello","Schizzo"],
+    [1,"Su che cosa arriva a riva la Venere nel quadro di Botticelli?","Su una conchiglia","Su una barca","Su un delfino","Su una nuvola"],
+    [1,"Di quali colori è dipinta la «Guernica» di Picasso?","Bianco, nero e grigio","Rosso, giallo e blu","Solo rosso e nero","Verde, blu e viola"],
+    [1,"Quale animale con le corna compare in «Guernica» accanto al cavallo?","Toro","Cervo","Capra","Rinoceronte"],
+    [1,"Quale materiale prezioso usò Klimt per dorare i suoi quadri?","Foglia d'oro","Argento liquido","Lamine di bronzo","Vernice gialla"],
+    [2,"In quale isola dei mari del Sud andò a vivere e dipingere Gauguin?","Tahiti","Bali","Hawaii","Giava"],
+    [2,"Come si chiama l'uso di forti contrasti tra luce e ombra, caro a Caravaggio?","Chiaroscuro","Sfumato","Prospettiva","Puntinismo"],
+    [2,"Come si chiama la tecnica che «inganna l'occhio» con un effetto tridimensionale?","Trompe-l'oeil","Puntinismo","Sfumato","Collage"],
+    [2,"Quale tecnica usò Warhol per le serie di Marilyn e delle zuppe?","Serigrafia","Affresco","Acquerello","Incisione"],
+    [1,"Come si chiama la tecnica dei piccoli puntini di colore usata da Seurat?","Puntinismo","Sfumato","Affresco","Collage"],
+    [3,"Chi fu il maestro del giovane Raffaello?","Il Perugino","Giotto","Donatello","Andrea Mantegna"],
+    [2,"In quale città nacque Raffaello?","Urbino","Firenze","Roma","Perugia"],
+    [2,"Quale colore dominò il periodo di Picasso dopo il «periodo blu»?","Rosa","Verde","Giallo","Rosso"],
+    [2,"Quale pittore del Cinquecento faceva volti con frutta, verdura e fiori?","Giuseppe Arcimboldo","Paolo Veronese","Tintoretto","Andrea Mantegna"],
+    [2,"Quale artista pop dipingeva grandi vignette di fumetti a puntini?","Roy Lichtenstein","Keith Haring","Jackson Pollock","Jasper Johns"],
+    [2,"Che cosa copre il volto dell'uomo con la bombetta ne «Il figlio dell'uomo»?","Una mela verde","Un fiore","Una colomba","Una nuvola"],
+    [2,"Che cosa mostra «I nottambuli» di Edward Hopper?","Un locale di notte","Un treno in stazione","Un ponte al tramonto","Un mercato di strada"],
+    [3,"Quale evento ricorda «La Libertà che guida il popolo» di Delacroix?","La rivoluzione del 1830","La presa della Bastiglia","Il Terrore del 1793","L'incoronazione di Napoleone"],
+    [2,"Come si chiama la tecnica di Leonardo che ammorbidisce i contorni senza linee nette?","Sfumato","Chiaroscuro","Tenebrismo","Puntinismo"],
+    [3,"Secondo la tradizione, il volto di quale artista ha Platone nella «Scuola di Atene»?","Leonardo da Vinci","Michelangelo","Donato Bramante","Giotto"],
+    [3,"Di chi è considerato il volto sulla pelle scuoiata di san Bartolomeo nel «Giudizio Universale»?","Dello stesso Michelangelo","Di Raffaello","Di Leonardo","Di papa Paolo III"],
+    [3,"Perché la «Ronda di notte» di Rembrandt sembra una scena notturna?","La vernice si è scurita","È ambientata di sera","Fu ridipinta con tinte nere","Fu rovinata da un incendio"],
+    [3,"Che scritta mise Jan van Eyck sopra lo specchio dei «Coniugi Arnolfini»?","«Jan van Eyck fu qui»","«Qui regna l'amore»","«Ricordati che devi morire»","«Dedicato ai miei sposi»"],
+    [3,"Da che cosa deriva il soprannome del pittore Tintoretto?","Dal mestiere di suo padre","Dai suoi quadri molto scuri","Dal suo luogo di nascita","Dal nome di sua moglie"],
+    [2,"Perché il pittore Giovanni Francesco Barbieri è detto «il Guercino»?","Per l'occhio strabico","Per i modi da guerriero","Perché dipingeva battaglie","Per la barba rossa"],
+    [3,"Perché Tommaso di ser Giovanni è detto «Masaccio»?","Era sbadato e disordinato","Era un uomo molto alto","Era nato a Maso","Dipingeva su grandi tavole"],
+    [3,"Quale gruppo di pittori toscani si riuniva al Caffè Michelangiolo di Firenze?","I Macchiaioli","I Divisionisti","Gli Scapigliati","I Futuristi"],
+    [3,"Quale montagna francese dipinse decine di volte Cézanne?","Sainte-Victoire","Mont Blanc","Mont Ventoux","Puy de Dôme"],
+    [3,"Quale cattedrale francese dipinse Monet in una lunga serie, con luci diverse?","Rouen","Chartres","Reims","Amiens"],
+    [3,"Quale soprannome ebbe il pittore Henri Rousseau?","Il Doganiere","Il Postino","Il Ferroviere","Il Cassiere"],
+    [2,"Quali oggetti dipinse per tutta la vita Giorgio Morandi?","Bottiglie, vasi e ciotole","Strumenti musicali","Barche e porti","Maschere e costumi"],
+    [2,"Quale corrente di de Chirico dipinge piazze vuote con ombre lunghe e manichini?","Pittura metafisica","Futurismo","Novecento","Arte povera"],
+    [2,"Come ci appare l'uomo sulla roccia nel «Viandante sul mare di nebbia»?","Di spalle","Di profilo","Di fronte","Seduto"],
+    [3,"Chi dipinse «Quadrato nero su fondo bianco»?","Kazimir Malevič","Vasilij Kandinskij","Piet Mondrian","Marc Chagall"],
+    [2,"Quale ingrediente da cucina legava i colori della pittura a tempera?","Il tuorlo d'uovo","Il burro","Il sale","Lo zucchero"],
+    [2,"Quale animale domina il «soffitto multicolore» della grotta di Altamira?","Il bisonte","Il mammut","L'orso","Il rinoceronte"],
+    [3,"Quale pittore fiammingo dipinse la «Torre di Babele» e i «Giochi di bambini»?","Pieter Bruegel il Vecchio","Peter Paul Rubens","Jan van Eyck","Hans Memling"],
+    [3,"Che cosa significa «Monna» nel titolo «Monna Lisa»?","Mia signora","Bella","Giovane","Sorridente"],
+    [3,"Chi dipinse «Il Quarto Stato», con la folla di lavoratori in marcia?","Giuseppe Pellizza da Volpedo","Umberto Boccioni","Giovanni Fattori","Giacomo Balla"],
+    [1,"In quale città si trova il Tower Bridge, con le due torri?","Londra","Liverpool","Glasgow","Oxford"],
+    [1,"In quale città si trova la cattedrale di Notre-Dame?","Parigi","Lione","Bruxelles","Strasburgo"],
+    [1,"In quale città americana si trova il Golden Gate Bridge?","San Francisco","Los Angeles","Seattle","San Diego"],
+    [1,"In quale Stato si trova il cerchio di pietre di Stonehenge?","Regno Unito","Irlanda","Francia","Danimarca"],
+    [1,"Quanti presidenti americani sono scolpiti nel Monte Rushmore?","4","3","5","6"],
+    [1,"Che cosa manca alla Venere di Milo?","Le braccia","La testa","I piedi","Il naso"],
+    [1,"Da quale città toscana viene il famoso marmo bianco usato dagli scultori?","Carrara","Siena","Pistoia","Livorno"],
+    [1,"In quale Paese si trova il castello di Neuschwanstein, con le torri da favola?","Germania","Austria","Svizzera","Francia"],
+    [1,"Che spettacoli ospitava il Colosseo di Roma?","Combattimenti di gladiatori","Gare di cavalli","Corse di cocchi","Commedie greche"],
+    [1,"In quale Paese si trova la piramide maya di Chichén Itzá?","Messico","Perù","Guatemala","Brasile"],
+    [1,"Per chi fu costruito il Taj Mahal?","Per la moglie","Per il padre","Per un dio indiano","Per il figlio"],
+    [1,"Quale architetto progettò la Sagrada Família di Barcellona?","Antoni Gaudí","Renzo Piano","Le Corbusier","Frank Gehry"],
+    [1,"In quale città si trova il Pantheon, con la sua grande cupola?","Roma","Atene","Firenze","Napoli"],
+    [1,"In quale città si trova la basilica di Santa Sofia?","Istanbul","Atene","Ankara","Il Cairo"],
+    [1,"Quali due zone di New York collega il Ponte di Brooklyn?","Manhattan e Brooklyn","Manhattan e Bronx","Brooklyn e Queens","Manhattan e Queens"],
+    [1,"In quale città si trova il Museo Van Gogh?","Amsterdam","Bruxelles","Parigi","Rotterdam"],
+    [2,"In quale città si trova l'Atomium, la struttura a sfere d'acciaio?","Bruxelles","Amsterdam","Berlino","Vienna"],
+    [1,"In quale città si trova il grattacielo Burj Khalifa?","Dubai","Doha","Abu Dhabi","Riad"],
+    [1,"In quale città si trova la statua della Sirenetta, sulla roccia in riva al mare?","Copenaghen","Oslo","Stoccolma","Amburgo"],
+    [2,"Che cosa faceva alle sue tele l'artista Lucio Fontana?","Le tagliava","Le bruciava","Le cuciva","Le copriva di sabbia"],
+    [2,"Come si chiama la grande vetrata circolare sulla facciata di una chiesa?","Rosone","Bifora","Lunetta","Trifora"],
+    [2,"Quale città dell'Emilia-Romagna è famosa per i suoi mosaici bizantini?","Ravenna","Bologna","Parma","Ferrara"],
+    [2,"Quale artista olandese è famoso per le scale impossibili e i disegni ingannevoli?","M. C. Escher","Piet Mondrian","Vincent van Gogh","Jan Vermeer"],
+    [2,"Di che colore è il Golden Gate Bridge?","Arancione","Blu","Giallo","Grigio"],
+    [2,"Quale data è scritta sulla tavola che la Statua della Libertà tiene nella sinistra?","4 luglio 1776","14 luglio 1789","1° gennaio 1776","25 dicembre 1620"],
+    [2,"Che cosa successe alla «Ragazza con il palloncino» di Banksy appena venduta all'asta?","Si trinciò in parte da sola","Prese fuoco","Sparì nel nulla","Il colore svanì"],
+    [3,"Quale materiale povero usò Alberto Burri nei suoi «Sacchi»?","Tela di juta","Cartone","Lamiera","Plastica"],
+    [2,"Quale colore Yves Klein depositò nel 1960 con il suo nome?","Blu","Rosso","Verde","Nero"],
+    [2,"Da quale pietra si ricavava il blu oltremare originale?","Lapislazzuli","Turchese","Zaffiro","Malachite"],
+    [3,"Che cosa conteneva il pigmento «marrone mummia» usato dai pittori?","Resti di mummie macinate","Fango del Nilo","Corteccia di cedro","Gusci di scarabeo"],
+    [3,"Quale designer francese disegnò per Alessi lo spremiagrumi «Juicy Salif»?","Philippe Starck","Jean Nouvel","Le Corbusier","Pierre Paulin"],
+    [3,"Chi realizzò la prima fotografia della storia, «Vista dalla finestra a Le Gras»?","Nicéphore Niépce","Louis Daguerre","Fratelli Lumière","George Eastman"],
+    [3,"Come si chiama l'apertura circolare al centro della cupola del Pantheon?","Oculo","Lucernario","Lanterna","Pennacchio"],
+    [3,"In quale città veneta Palladio costruì la maggior parte dei suoi palazzi?","Vicenza","Verona","Padova","Treviso"],
+    [3,"Quale architetto barocco, rivale di Bernini, progettò Sant'Ivo alla Sapienza?","Francesco Borromini","Guarino Guarini","Carlo Maderno","Luigi Vanvitelli"],
+    [2,"A che cosa servivano soprattutto i doccioni delle cattedrali gotiche?","A scaricare l'acqua piovana","A far uscire il fumo","A reggere le travi","A sostenere le vetrate"],
+    [3,"Quale scultore svizzero è famoso per le figure umane lunghissime e sottili?","Alberto Giacometti","Henry Moore","Fernando Botero","Constantin Brâncuși"],
+    [2,"Quale edificio di Berlino impacchettarono nel 1995 Christo e Jeanne-Claude?","Il Reichstag","La Porta di Brandeburgo","Il Duomo di Berlino","La Colonna della Vittoria"],
+    [3,"Quanti anni durò il grande restauro del Cenacolo di Leonardo, concluso nel 1999?","21","8","12","35"],
+    [2,"In quale città si trova il MAXXI, progettato da Zaha Hadid?","Roma","Milano","Torino","Venezia"],
+    [3,"Dove si trova l'originale della statua equestre di Marco Aurelio?","Musei Capitolini","Musei Vaticani","Galleria Borghese","Foro Romano"],
+    [2,"Quale re di Baviera fece costruire il castello di Neuschwanstein?","Ludovico II","Ludovico I","Massimiliano II","Ottone I"],
+    [3,"Che cosa rappresenta l'Atomium di Bruxelles?","Un cristallo di ferro","Una molecola d'acqua","Un atomo di idrogeno","Il DNA"],
+    [1,"Che cosa raffigura la «Pietà» di Michelangelo?","Maria con Gesù morto in braccio","Maria con Gesù bambino","Gesù con i dodici apostoli","San Pietro in lacrime"],
+    [1,"Quale artista del Rinascimento dà il nome a una delle Tartarughe Ninja?","Donatello","Giotto","Botticelli","Tiziano"],
+    [3,"Durante quale grande evento fu rubato «L'urlo» di Munch nel 1994?","Le Olimpiadi invernali","I Mondiali di calcio","Un'esposizione universale","Un festival di Oslo"],
+    [3,"Chi fondò nel 1919 a Weimar la scuola Bauhaus?","Walter Gropius","Mies van der Rohe","Le Corbusier","Vasilij Kandinskij"],
+    [3,"Chi scattò «Il bacio dell'Hôtel de Ville», foto in realtà messa in posa?","Robert Doisneau","Henri Cartier-Bresson","Robert Capa","Brassaï"],
+    [3,"Che cos'era l'edificio di Londra che ospita la Tate Modern?","Una centrale elettrica","Una fabbrica di birra","Un magazzino del porto","Una stazione dei treni"],
+    [2,"Quali animali vivono nei sotterranei del museo dell'Ermitage?","Gatti","Cani","Civette","Furetti"],
+    [3,"Quale museo di Boston subì nel 1990 un furto di 13 opere?","Isabella Stewart Gardner Museum","Museum of Fine Arts","Institute of Contemporary Art","Harvard Art Museums"],
+    [3,"Chi doveva raffigurare in origine «Il pensatore» di Rodin?","Dante","Virgilio","Platone","Socrate"],
+    [3,"Che cosa significa «fauves», il nome dato a Matisse e ai suoi compagni?","Belve","Fiamme","Maghi","Ombre"],
+    [3,"Quale soprannome ha Casa Milà, l'edificio di Gaudí a Barcellona?","La Pedrera","La Sirena","La Mola","El Palau"]
+  ],
+  libri: [
+    [1,"Chi scrisse «Il Piccolo Principe»?","Antoine de Saint-Exupéry","Jules Verne","Victor Hugo","Alexandre Dumas"],
+    [1,"Chi scrisse «Pinocchio»?","Carlo Collodi","Edmondo De Amicis","Gianni Rodari","Italo Calvino"],
+    [1,"Chi scrisse «Le avventure di Tom Sawyer»?","Mark Twain","Charles Dickens","Jack London","Herman Melville"],
+    [1,"Chi scrisse la poesia «L'infinito»?","Giacomo Leopardi","Giovanni Pascoli","Giosuè Carducci","Eugenio Montale"],
+    [1,"A chi è tradizionalmente attribuita l'«Iliade»?","Omero","Virgilio","Esiodo","Sofocle"],
+    [1,"Chi scrisse «Il Signore degli Anelli»?","J.R.R. Tolkien","C.S. Lewis","George R.R. Martin","Terry Pratchett"],
+    [1,"Chi scrisse «Il barone rampante»?","Italo Calvino","Dino Buzzati","Elio Vittorini","Carlo Levi"],
+    [2,"Chi scrisse «Se questo è un uomo»?","Primo Levi","Giorgio Bassani","Elsa Morante","Italo Svevo"],
+    [1,"Chi scrisse «Il Principe»?","Niccolò Machiavelli","Francesco Guicciardini","Baldassarre Castiglione","Tommaso Moro"],
+    [1,"Chi scrisse il «Decameron»?","Giovanni Boccaccio","Francesco Petrarca","Dante Alighieri","Torquato Tasso"],
+    [1,"Chi scrisse il romanzo «1984»?","George Orwell","Aldous Huxley","Ray Bradbury","Franz Kafka"],
+    [1,"Chi scrisse «Il fu Mattia Pascal»?","Luigi Pirandello","Italo Svevo","Grazia Deledda","Luigi Capuana"],
+    [2,"Chi scrisse «I Malavoglia»?","Giovanni Verga","Luigi Capuana","Antonio Fogazzaro","Federico De Roberto"],
+    [2,"Chi scrisse «Cent'anni di solitudine»?","Gabriel García Márquez","Jorge Luis Borges","Mario Vargas Llosa","Julio Cortázar"],
+    [2,"Chi disse «Penso dunque sono»?","Cartesio","Immanuel Kant","Baruch Spinoza","John Locke"],
+    [1,"A chi si attribuisce la frase «So di non sapere»?","Socrate","Aristotele","Pitagora","Epicuro"],
+    [1,"Chi scrisse la «Critica della ragion pura»?","Immanuel Kant","Georg Hegel","Friedrich Nietzsche","Arthur Schopenhauer"],
+    [2,"Come si chiama il capitano che dà la caccia a Moby Dick?","Achab","Nemo","Uncino","Barbanera"],
+    [2,"Chi scrisse il «Canzoniere»?","Francesco Petrarca","Dante Alighieri","Giovanni Boccaccio","Guido Cavalcanti"],
+    [2,"Chi scrisse l'«Orlando furioso»?","Ludovico Ariosto","Torquato Tasso","Matteo Maria Boiardo","Giovanni Boccaccio"],
+    [2,"Chi guida Dante nel suo viaggio attraverso l'Inferno?","Virgilio","Beatrice","San Bernardo","Catone"],
+    [1,"Quanti sono i cerchi dell'Inferno di Dante?","9","7","12","10"],
+    [2,"Chi scrisse «Il giovane Holden»?","J.D. Salinger","Jack Kerouac","John Steinbeck","Ernest Hemingway"],
+    [3,"In quale opera di Platone compare il mito della caverna?","La Repubblica","Il Simposio","Il Fedone","Il Fedro"],
+    [3,"Chi scrisse il «Leviatano»?","Thomas Hobbes","John Locke","Montesquieu","Jean-Jacques Rousseau"],
+    [3,"Chi scrisse «Il Maestro e Margherita»?","Michail Bulgakov","Fëdor Dostoevskij","Nikolaj Gogol'","Anton Čechov"],
+    [3,"Chi scrisse «Ulisse», uscito nel 1922?","James Joyce","Samuel Beckett","Virginia Woolf","Marcel Proust"],
+    [3,"Chi scrisse «Il buio oltre la siepe»?","Harper Lee","Toni Morrison","Truman Capote","Margaret Mitchell"],
+    [1,"Chi ha scritto «Romeo e Giulietta»?","William Shakespeare","Charles Dickens","Oscar Wilde","Christopher Marlowe"],
+    [1,"Chi ha scritto il romanzo «Il Gattopardo»?","Giuseppe Tomasi di Lampedusa","Giovanni Verga","Luigi Pirandello","Leonardo Sciascia"],
+    [2,"Chi ha scritto il romanzo «Heidi»?","Johanna Spyri","Astrid Lindgren","Louisa May Alcott","Selma Lagerlöf"],
+    [2,"Chi ha creato il detective Hercule Poirot?","Agatha Christie","Arthur Conan Doyle","Georges Simenon","Dorothy Sayers"],
+    [1,"Chi ha creato il commissario Montalbano?","Andrea Camilleri","Leonardo Sciascia","Carlo Lucarelli","Gianrico Carofiglio"],
+    [2,"Chi ha scritto «Alice nel Paese delle Meraviglie»?","Lewis Carroll","J.M. Barrie","Roald Dahl","Rudyard Kipling"],
+    [2,"Chi ha scritto «Il giro del mondo in 80 giorni»?","Jules Verne","H.G. Wells","Emilio Salgari","Mark Twain"],
+    [1,"Chi è l'inseparabile amico del detective Sherlock Holmes?","Watson","Lestrade","Moriarty","Hudson"],
+    [1,"Quale amica forma il trio con Harry Potter e Ron Weasley?","Hermione","Luna","Ginny","Lavanda"],
+    [1,"Chi è la donna amata da Dante nella «Divina Commedia»?","Beatrice","Laura","Lucia","Francesca"],
+    [1,"Come si chiama il principe danese della tragedia di Shakespeare?","Amleto","Otello","Macbeth","Re Lear"],
+    [1,"In quale città è ambientato «Romeo e Giulietta»?","Verona","Venezia","Padova","Firenze"],
+    [1,"Quale opera comincia con «Nel mezzo del cammin di nostra vita»?","La Divina Commedia","Il Decameron","L'Orlando furioso","Il Canzoniere"],
+    [1,"Quale romanzo comincia con «Quel ramo del lago di Como»?","I promessi sposi","Il Gattopardo","I Malavoglia","Il fu Mattia Pascal"],
+    [1,"Chi ha scritto «Il codice da Vinci»?","Dan Brown","Ken Follett","John Grisham","Stephen King"],
+    [1,"Chi ha scritto il romanzo horror «Shining»?","Stephen King","Dean Koontz","Anne Rice","Clive Barker"],
+    [1,"Quale eroe di Omero torna a Itaca dopo dieci anni?","Ulisse","Achille","Ettore","Enea"],
+    [1,"Chi porta l'Anello fino al Monte Fato?","Frodo","Bilbo","Gandalf","Aragorn"],
+    [1,"Quanti sono i libri della saga principale di Harry Potter?","Sette","Cinque","Otto","Dieci"],
+    [1,"Come si chiama il bambino cresciuto dai lupi nel «Libro della giungla»?","Mowgli","Tarzan","Peter Pan","Pollicino"],
+    [1,"Quale libro comincia con «C'era una volta un pezzo di legno»?","Pinocchio","Cuore","Il Piccolo Principe","Pollicino"],
+    [1,"Come si chiama la bambina che cade nella tana del Bianconiglio?","Alice","Dorothy","Wendy","Heidi"],
+    [1,"Come si chiama la bambina portata a Oz da un ciclone?","Dorothy","Alice","Wendy","Heidi"],
+    [1,"Chi ha scritto «Il conte di Montecristo»?","Alexandre Dumas","Victor Hugo","Honoré de Balzac","Stendhal"],
+    [1,"Chi ha scritto «I miserabili»?","Victor Hugo","Alexandre Dumas","Honoré de Balzac","Gustave Flaubert"],
+    [2,"Chi ha scritto «Orgoglio e pregiudizio»?","Jane Austen","Charlotte Brontë","Emily Brontë","George Eliot"],
+    [2,"Chi ha scritto «Frankenstein»?","Mary Shelley","Bram Stoker","Jane Austen","Edgar Allan Poe"],
+    [1,"Chi ha scritto «Dracula»?","Bram Stoker","Mary Shelley","Oscar Wilde","Edgar Allan Poe"],
+    [2,"Chi ha scritto «Il ritratto di Dorian Gray»?","Oscar Wilde","Charles Dickens","Thomas Hardy","George Orwell"],
+    [2,"Chi ha scritto «L'isola del tesoro»?","Robert Louis Stevenson","Daniel Defoe","Jules Verne","Rudyard Kipling"],
+    [1,"Chi ha scritto «Sandokan»?","Emilio Salgari","Jules Verne","Italo Calvino","Carlo Collodi"],
+    [2,"Chi ha scritto «Cuore»?","Edmondo De Amicis","Carlo Collodi","Gianni Rodari","Luigi Pirandello"],
+    [2,"Chi ha scritto «Pippi Calzelunghe»?","Astrid Lindgren","Roald Dahl","Tove Jansson","Selma Lagerlöf"],
+    [1,"Chi ha scritto «La fabbrica di cioccolato»?","Roald Dahl","Enid Blyton","Lewis Carroll","J.M. Barrie"],
+    [2,"Chi ha scritto «Il vecchio e il mare»?","Ernest Hemingway","John Steinbeck","William Faulkner","Scott Fitzgerald"],
+    [2,"Chi ha scritto «Il grande Gatsby»?","Scott Fitzgerald","Ernest Hemingway","John Steinbeck","Jack Kerouac"],
+    [2,"Chi ha scritto «Delitto e castigo»?","Fëdor Dostoevskij","Lev Tolstoj","Anton Čechov","Nikolaj Gogol'"],
+    [2,"Chi ha scritto «Guerra e pace»?","Lev Tolstoj","Fëdor Dostoevskij","Anton Čechov","Boris Pasternak"],
+    [2,"Chi ha scritto «Il processo»?","Franz Kafka","Thomas Mann","Hermann Hesse","Robert Musil"],
+    [2,"Chi ha scritto «La coscienza di Zeno»?","Italo Svevo","Luigi Pirandello","Alberto Moravia","Cesare Pavese"],
+    [2,"Chi ha scritto «Va' dove ti porta il cuore»?","Susanna Tamaro","Margaret Mazzantini","Elsa Morante","Natalia Ginzburg"],
+    [3,"Chi ha scritto «Il deserto dei Tartari»?","Dino Buzzati","Italo Calvino","Alberto Moravia","Cesare Pavese"],
+    [2,"Chi ha scritto «Don Chisciotte della Mancia»?","Miguel de Cervantes","Lope de Vega","Federico García Lorca","Luis de Góngora"],
+    [2,"Come si chiama il Moro di Venezia nella tragedia di Shakespeare?","Otello","Amleto","Macbeth","Iago"],
+    [1,"Chi è la donna cantata da Petrarca nel «Canzoniere»?","Laura","Beatrice","Fiammetta","Lucia"],
+    [2,"Chi scrisse la poesia «Mattina», con il verso «M'illumino d'immenso»?","Giuseppe Ungaretti","Eugenio Montale","Salvatore Quasimodo","Umberto Saba"],
+    [2,"Quale premio letterario italiano prende il nome da un liquore?","Premio Strega","Premio Campiello","Premio Viareggio","Premio Bancarella"],
+    [2,"Chi ha scritto i racconti di Don Camillo e Peppone?","Giovannino Guareschi","Dino Buzzati","Indro Montanelli","Cesare Zavattini"],
+    [2,"Chi ha scritto «Io, robot»?","Isaac Asimov","Philip K. Dick","Arthur C. Clarke","Ray Bradbury"],
+    [2,"Chi ha scritto «Fahrenheit 451»?","Ray Bradbury","Isaac Asimov","Philip K. Dick","Aldous Huxley"],
+    [2,"Chi ha scritto «Il trono di spade»?","George R.R. Martin","J.R.R. Tolkien","Terry Pratchett","Brandon Sanderson"],
+    [1,"Come si chiama lo scudiero di Don Chisciotte?","Sancho Panza","Passepartout","Sam Gamgee","Watson"],
+    [2,"In quale via di Londra abita Sherlock Holmes?","Baker Street","Downing Street","Abbey Road","Oxford Street"],
+    [1,"Come si chiama il protagonista de «Lo Hobbit»?","Bilbo Baggins","Frodo Baggins","Gandalf","Aragorn"],
+    [3,"Chi ha scritto «Jane Eyre»?","Charlotte Brontë","Emily Brontë","Jane Austen","Mary Shelley"],
+    [3,"Chi ha scritto «I viaggi di Gulliver»?","Jonathan Swift","Daniel Defoe","Henry Fielding","Charles Dickens"],
+    [2,"Chi ha scritto «La guerra dei mondi»?","H.G. Wells","Jules Verne","Isaac Asimov","Ray Bradbury"],
+    [3,"Chi ha scritto «Il sentiero dei nidi di ragno»?","Italo Calvino","Cesare Pavese","Beppe Fenoglio","Elio Vittorini"],
+    [3,"Chi ha scritto «La luna e i falò»?","Cesare Pavese","Elio Vittorini","Primo Levi","Giorgio Bassani"],
+    [3,"Chi ha scritto «Il giardino dei Finzi-Contini»?","Giorgio Bassani","Carlo Levi","Natalia Ginzburg","Alberto Moravia"],
+    [2,"Chi ha scritto la poesia «La pioggia nel pineto»?","Gabriele D'Annunzio","Giovanni Pascoli","Giosuè Carducci","Giuseppe Ungaretti"],
+    [2,"Chi ha scritto «Ed è subito sera»?","Salvatore Quasimodo","Eugenio Montale","Giuseppe Ungaretti","Umberto Saba"],
+    [2,"Quale romanzo comincia con «Tutte le famiglie felici si assomigliano»?","Anna Karenina","Guerra e pace","Delitto e castigo","I fratelli Karamazov"],
+    [2,"Come si chiama il cavallo di Don Chisciotte?","Ronzinante","Bucefalo","Furia","Varenne"],
+    [2,"Come si chiama il servitore di Phileas Fogg nel «Giro del mondo in 80 giorni»?","Passepartout","Sancho Panza","Jeeves","Alfred"],
+    [2,"Quale scrittrice italiana vinse il Nobel per la Letteratura nel 1926?","Grazia Deledda","Elsa Morante","Natalia Ginzburg","Oriana Fallaci"],
+    [3,"Chi ha scritto «Il Signore delle mosche»?","William Golding","Aldous Huxley","George Orwell","Graham Greene"],
+    [3,"Da cosa prende il nome lo pseudonimo «Collodi» dell'autore di Pinocchio?","Dal paese di sua madre","Dal paese dove nacque","Dal nome di un suo maestro","Da un suo personaggio"],
+    [3,"Con quale titolo uscì a puntate nel 1881 la prima versione di Pinocchio?","Storia di un burattino","Le avventure di un burattino","Il burattino di legno","La favola di Pinocchio"],
+    [3,"Qual era il vero nome dello scrittore francese che si firmava Stendhal?","Henri Beyle","Jean-Henri Stendal","Henri Beaumont","Henri Bertrand"],
+    [2,"Qual era il vero nome di Lewis Carroll, l'autore di «Alice»?","Charles Dodgson","Edward Lear","Charles Lamb","Thomas Carlyle"],
+    [2,"Qual era il vero nome di Mark Twain?","Samuel Clemens","Samuel Langley","William Sydney Porter","Henry Clemmons"],
+    [2,"Qual era il vero nome di George Orwell?","Eric Blair","Eric Bradley","George Blake","Edward Black"],
+    [3,"Qual era il vero cognome dello scrittore triestino Italo Svevo?","Schmitz","Svoboda","Stuparich","Saba"],
+    [2,"Con quale pseudonimo J.K. Rowling firma i suoi romanzi gialli?","Robert Galbraith","Richard Gallagher","Robert Gilbert","Ruth Rendell"],
+    [3,"Dove le venne l'idea di Harry Potter, secondo J.K. Rowling?","Su un treno","In un caffè di Edimburgo","In una biblioteca","In sogno, una notte"],
+    [3,"In quale sede della polizia parigina lavora il commissario Maigret?","Quai des Orfèvres","Quai d'Orsay","Place Vendôme","Rue de Rivoli"],
+    [3,"Da quale scrittore spagnolo Camilleri prese il cognome di Montalbano?","Vázquez Montalbán","Camilo José Cela","Carlos Ruiz Zafón","Pérez-Reverte"],
+    [2,"Cosa non si deve fare a un drago, secondo il motto latino di Hogwarts?","Solleticarlo mentre dorme","Svegliarlo di notte","Guardarlo negli occhi","Dargli da mangiare"],
+    [3,"Di quale nazionalità è Yanez, il fedele amico di Sandokan?","Portoghese","Spagnola","Inglese","Olandese"],
+    [2,"Chi nel 1906 fu il primo italiano a vincere il Nobel per la Letteratura?","Giosuè Carducci","Giovanni Pascoli","Gabriele D'Annunzio","Giovanni Verga"],
+    [2,"Quale poeta nato a Genova vinse il Nobel per la Letteratura nel 1975?","Eugenio Montale","Giuseppe Ungaretti","Umberto Saba","Camillo Sbarbaro"],
+    [3,"Chi per primo chiamò «Divina» la Commedia di Dante?","Giovanni Boccaccio","Francesco Petrarca","Ludovico Ariosto","Niccolò Machiavelli"],
+    [3,"Come si chiamava la contrada vicino ad Agrigento dove nacque Pirandello?","Caos","Babele","Tempesta","Vortice"],
+    [2,"In quale Paese nacque lo scrittore italiano Italo Calvino?","Cuba","Argentina","Spagna","Messico"],
+    [3,"Di cosa parla il libro proibito nella biblioteca del «Nome della rosa»?","Della commedia e del riso","Di alchimia e magia","Di amore e passione","Di viaggi e mostri"],
+    [3,"Cosa indicano le «ventimila leghe» del titolo del romanzo di Verne?","La strada fatta dal Nautilus","La profondità raggiunta","La lunghezza del Nautilus","Il fondale dell'oceano"],
+    [2,"Come si chiama il vecchio pescatore del romanzo di Hemingway?","Santiago","Manolin","Esteban","Rodrigo"],
+    [2,"Come si chiama il narratore di «Moby Dick», che si presenta con «Chiamatemi…»?","Ismaele","Achab","Queequeg","Starbuck"],
+    [2,"Come si chiama l'asteroide d'origine del Piccolo Principe?","B 612","A 325","B 216","C 1.612"],
+    [2,"Che numero ha la stanza delle torture nel romanzo «1984»?","101","13","404","666"],
+    [2,"Come si chiama la scimmietta di Pippi Calzelunghe?","Signor Nilsson","Signor Bobo","Piccolo Tommy","Signor Cip"],
+    [2,"Quale frase famosa non compare mai nei libri di Conan Doyle su Holmes?","Elementare, mio caro Watson","Il gioco è iniziato","Voi vedete, ma non osservate","Eliminato l'impossibile…"],
+    [3,"A che età Dante vide per la prima volta Beatrice, secondo la «Vita nova»?","Nove anni","Quattordici anni","Diciotto anni","Sette anni"],
+    [2,"Quale dei quattro amici non è uno dei «tre moschettieri» del titolo di Dumas?","D'Artagnan","Athos","Porthos","Aramis"]
+  ],
+  videogiochi: [
+    [1,"Come si chiama il fratello di Mario, l'idraulico baffuto di Nintendo?","Luigi","Wario","Toad","Yoshi"],
+    [1,"Chi è la principessa che Mario deve salvare nel Regno dei Funghi?","Peach","Zelda","Samus","Lara Croft"],
+    [1,"Quale videogioco ha come protagonista l'archeologa Lara Croft?","Tomb Raider","Uncharted","Resident Evil","Prince of Persia"],
+    [1,"Come si chiama il celebre gioco dei blocchi che cadono creato da Aleksej Pažitnov?","Tetris","Columns","Puyo Puyo","Bejeweled"],
+    [1,"Come si chiama il re dei Koopa, nemico storico di Mario?","Bowser","Wario","King Boo","Donkey Kong"],
+    [1,"In Minecraft, quale mostro verde esplode quando si avvicina al giocatore?","Creeper","Enderman","Ghast","Zombie"],
+    [1,"Quale console ha un controller con croce, cerchio, quadrato e triangolo?","PlayStation","Xbox","Nintendo Switch","Sega Saturn"],
+    [1,"Come si chiama il dinosauro verde amico di Mario?","Yoshi","Toad","Wario","Luigi"],
+    [1,"In quale paese è nata l'azienda Nintendo?","Giappone","Stati Uniti","Corea del Sud","Germania"],
+    [1,"Di che tipo è il Pokémon Pikachu?","Elettro","Fuoco","Acqua","Erba"],
+    [1,"Di che colore è il celebre porcospino Sonic?","Blu","Rosso","Verde","Giallo"],
+    [1,"Qual è il numero 25 del Pokédex, il Pokémon giallo con la coda a saetta?","Pikachu","Raichu","Meowth","Jigglypuff"],
+    [3,"In quale anno uscì in Giappone il primo Super Mario Bros.?","1985","1983","1987","1989"],
+    [2,"Come si chiama l'amico volpe con due code di Sonic?","Tails","Knuckles","Shadow","Amy"],
+    [2,"Quale Pokémon è il numero 1 del Pokédex?","Bulbasaur","Charmander","Squirtle","Pikachu"],
+    [2,"In quale città è ambientato Grand Theft Auto III?","Liberty City","Vice City","San Andreas","Los Santos"],
+    [2,"In Pac-Man, come si chiama il fantasma rosso?","Blinky","Pinky","Inky","Clyde"],
+    [2,"Quale console Sega uscì in Giappone nel 1998?","Dreamcast","Saturn","Mega Drive","Game Gear"],
+    [1,"Come si chiama la cacciatrice di taglie protagonista della serie Metroid?","Samus Aran","Lara Croft","Ellen Ripley","Jill Valentine"],
+    [2,"Quale studio polacco ha sviluppato The Witcher 3?","CD Projekt Red","BioWare","Bethesda","Ubisoft"],
+    [2,"In quale anno uscirono in Giappone i primi giochi Pokémon (Rosso e Verde)?","1996","1993","1999","2001"],
+    [1,"Quale azienda ha creato la piattaforma di vendita di videogiochi Steam?","Valve","Epic Games","Ubisoft","Blizzard"],
+    [2,"In Animal Crossing, come si chiama il procione che ti vende la casa?","Tom Nook","Isabelle","Blathers","K.K. Slider"],
+    [1,"Quale guerriero di Mortal Kombat veste di azzurro e controlla il ghiaccio?","Sub-Zero","Scorpion","Raiden","Liu Kang"],
+    [1,"Come si chiama il soldato con la spada enorme protagonista di Final Fantasy VII?","Cloud Strife","Squall","Tidus","Zidane"],
+    [3,"Quale azienda giapponese ha creato Pac-Man?","Namco","Taito","Sega","Konami"],
+    [3,"Quale azienda ha creato Space Invaders?","Taito","Namco","Atari","Nintendo"],
+    [2,"Quale azienda giapponese ha creato Street Fighter?","Capcom","Konami","Namco","SNK"],
+    [1,"Come si chiamano i pezzi del Tetris, formati da quattro quadratini?","Tetramini","Pentamini","Domino","Poliedri"],
+    [2,"Quale console Nintendo uscì in Giappone con il nome Famicom?","NES","Super Nintendo","Game Boy","Nintendo 64"],
+    [1,"Quale azienda ha creato Sonic the Hedgehog?","Sega","Nintendo","Sony","Atari"],
+    [1,"Quanti sono i Pokémon della prima generazione?","151","100","251","190"],
+    [3,"Chi progettò la console portatile Game Boy?","Gunpei Yokoi","Shigeru Miyamoto","Satoru Iwata","Masayuki Uemura"],
+    [2,"In quale gioco debuttò Mario con il nome Jumpman?","Donkey Kong","Mario Bros.","Pac-Man","Popeye"],
+    [3,"Come si chiamava Pac-Man nella versione originale giapponese?","Puck-Man","Pac-Land","Packy","Mr. Pac"],
+    [3,"In quale anno uscì in Giappone la console Famicom?","1983","1981","1985","1987"],
+    [2,"Hideo Kojima ha diretto per anni quale serie di videogiochi?","Metal Gear","Resident Evil","Silent Hill","Final Fantasy"],
+    [2,"Come si chiama il cavallo di Link in The Legend of Zelda?","Epona","Roach","Shadowfax","Spirit"],
+    [1,"Pokémon è l'abbreviazione di quali due parole inglesi?","Pocket Monsters","Portable Monsters","Power Monsters","Pika Monsters"],
+    [2,"Chi è il creatore di Minecraft?","Markus Persson","Gabe Newell","John Carmack","Hideo Kojima"],
+    [3,"Quale studio giapponese ha sviluppato i giochi Pokémon?","Game Freak","HAL Laboratory","Intelligent Systems","Rare"],
+    [1,"Cosa mangia Pac-Man mentre scappa dai fantasmi?","Puntini","Mele","Monete","Funghi"],
+    [1,"Quale console Nintendo ha due schermi e si usa con un pennino?","Nintendo DS","Wii","GameCube","Game Boy"],
+    [1,"Quale oggetto rende Mario invincibile per pochi secondi?","La stella","Il fungo","La moneta","Il tubo"],
+    [1,"Quale Pokémon di Kanto è una lucertola con la fiamma sulla coda?","Charmander","Squirtle","Bulbasaur","Pidgey"],
+    [1,"Quale animale lancia barili in Donkey Kong?","Un gorilla","Un orso","Un leone","Un rinoceronte"],
+    [1,"Come si chiama la principessa che dà il nome alla serie con Link?","Zelda","Peach","Daisy","Samus"],
+    [1,"Di che forma sono i blocchi con cui si costruisce in Minecraft?","Cubi","Sfere","Piramidi","Cilindri"],
+    [1,"Come si chiamava per anni il videogioco di calcio di EA Sports, prima di EA FC?","FIFA","PES","Kick Off","Calcio Live"],
+    [1,"Di che colore è il personaggio Kirby?","Rosa","Blu","Giallo","Verde"],
+    [1,"Quale lettera c'è sul cappello rosso di Mario?","M","L","W","S"],
+    [1,"Cosa raccoglie Mario nei livelli per fare punti?","Monete","Diamanti","Chiavi","Bulloni"],
+    [1,"In Among Us, come si chiamano i membri dell'equipaggio che sabotano?","Impostori","Traditori","Spie","Fantasmi"],
+    [1,"Quale azienda produce la console Xbox?","Microsoft","Sony","Nintendo","Sega"],
+    [1,"Quale console Nintendo si usa con i controller Joy-Con?","Nintendo Switch","Wii U","Nintendo DS","GameCube"],
+    [1,"Cosa si lancia per catturare un Pokémon?","Una Poké Ball","Una rete","Un lazo","Una gabbia"],
+    [1,"Quali oggetti verdi si lanciano in Mario Kart?","Gusci di tartaruga","Banane","Palloni","Bombe"],
+    [1,"Nel gioco di simulazione di vita di EA, come si chiamano gli omini?","Sim","Avatar","Nano","Pixel"],
+    [1,"Contro chi lottano gli uccelli di Angry Birds?","Maiali verdi","Lupi grigi","Serpenti","Topi neri"],
+    [1,"Quali sono gli elementi che si abbinano in Candy Crush?","Caramelle","Gemme","Bolle","Stelle"],
+    [1,"Quale gioco per telefono si gioca tagliando la frutta con il dito?","Fruit Ninja","Candy Crush","Flappy Bird","Temple Run"],
+    [1,"In Super Mario, di che colore è la divisa di Luigi?","Verde","Rossa","Gialla","Viola"],
+    [1,"Quale personaggio esclama «It's-a me!» nei videogiochi?","Mario","Sonic","Link","Pac-Man"],
+    [1,"Cosa raccoglie Sonic per proteggersi dai nemici?","Anelli","Gemme","Stelle","Monete"],
+    [1,"Quale gioco di calcio di Konami era il rivale di FIFA?","Pro Evolution Soccer","Football Manager","Sensible Soccer","Kick Off"],
+    [2,"Quale azienda ha creato la serie Grand Theft Auto?","Rockstar Games","Ubisoft","Electronic Arts","Capcom"],
+    [2,"Come si chiama il malvagio dottore che è il nemico di Sonic?","Dr. Eggman","Dr. Wily","Dr. Mario","Dr. Octopus"],
+    [2,"Quale Pokémon si evolve da Charmander?","Charmeleon","Charizard","Vulpix","Growlithe"],
+    [1,"Quanti quadratini formano ogni pezzo del Tetris?","Quattro","Tre","Cinque","Sei"],
+    [2,"Quali sono i due personaggi base di Minecraft?","Steve e Alex","Mario e Luigi","Link e Zelda","Sam e Max"],
+    [1,"Quale gioco ha come protagonista Kratos?","God of War","Uncharted","Devil May Cry","Bayonetta"],
+    [2,"Come si chiama il protagonista di Uncharted?","Nathan Drake","Nathan Hale","Indiana Jones","Rick O'Connell"],
+    [2,"Come si chiama il super soldato in armatura verde di Halo?","Master Chief","Marcus Fenix","Doomguy","Gordon Freeman"],
+    [2,"Come si chiama il protagonista italiano di Assassin's Creed II?","Ezio Auditore","Altaïr","Desmond Miles","Connor Kenway"],
+    [1,"Quale azienda ha creato World of Warcraft?","Blizzard","Valve","Riot Games","Bethesda"],
+    [2,"Quale gioco di Blizzard ha tra i personaggi Tracer e Mercy?","Overwatch","Fortnite","Apex Legends","Valorant"],
+    [2,"Chi ha creato il personaggio di Mario?","Shigeru Miyamoto","Hideo Kojima","Satoru Iwata","Yuji Naka"],
+    [3,"In che anno uscì la versione completa di Minecraft?","2011","2008","2014","2016"],
+    [2,"Come si chiama la console a 16 bit di Sega con Sonic come mascotte?","Mega Drive","Master System","Saturn","Dreamcast"],
+    [1,"Come si chiama la console a 16 bit di Nintendo uscita nel 1990-91?","Super Nintendo","NES","Nintendo 64","GameCube"],
+    [2,"Come si chiama la console portatile di Sony uscita nel 2004?","PSP","PS Vita","Game Gear","N-Gage"],
+    [2,"Come si chiama il lottatore di Street Fighter con il karategi bianco e la fascia rossa?","Ryu","Guile","Blanka","Zangief"],
+    [2,"Come si chiama il potente oggetto a tre triangoli della serie Zelda?","Triforza","Pietra Spirituale","Ocarina","Spada Suprema"],
+    [2,"Quale gioco di Valve ha come protagonista Gordon Freeman?","Half-Life","Portal","Left 4 Dead","Counter-Strike"],
+    [1,"In quale gioco di Valve si usa una pistola che apre varchi tra due punti?","Portal","Half-Life","Team Fortress","Dota 2"],
+    [2,"Come si chiama il protagonista di Red Dead Redemption 2?","Arthur Morgan","John Marston","Dutch van der Linde","Franklin Clinton"],
+    [2,"In GTA, quale città è ispirata a Miami?","Vice City","Liberty City","San Fierro","Las Venturas"],
+    [1,"Cosa fa il protagonista di Stardew Valley?","Il contadino","Il cavaliere","Il pirata","Il mago"],
+    [1,"Cosa spruzzano i personaggi di Splatoon?","Inchiostro","Acqua","Vernice spray","Schiuma"],
+    [1,"Quale Pokémon è famoso per dormire e bloccare le strade?","Snorlax","Slowpoke","Psyduck","Lapras"],
+    [2,"Quale Pokémon rosa e rotondo canta per far addormentare gli altri?","Jigglypuff","Clefairy","Chansey","Togepi"],
+    [2,"Come si chiama l'antagonista principale della serie Zelda?","Ganondorf","Bowser","Dark Link","Zant"],
+    [1,"Quale console Sony è uscita nel 2020 con il numero 5?","PlayStation 5","PlayStation 3","PlayStation 4","PS Vita"],
+    [1,"Quale gioco di Nintendo sul kart vede Mario, Luigi e Peach correre in pista?","Mario Kart","Super Smash Bros.","Mario Party","Wii Sports"],
+    [2,"In Tetris, come si chiama il pezzo a forma di linea di quattro quadrati?","Tetramino I","Tetramino L","Tetramino T","Tetramino O"],
+    [1,"In Duck Hunt, cosa si spara con la pistola ottica?","Anatre","Piccioni","Fagiani","Oche"],
+    [3,"In Pokémon Rosso e Blu, in quale città vive il protagonista?","Biancavilla","Smeraldopoli","Celestopoli","Aranciopoli"],
+    [1,"Come si chiama il rivale di Mario con la W sul cappello?","Wario","Waluigi","Bowser","Toad"],
+    [3,"Chi è il creatore della serie Pokémon?","Satoshi Tajiri","Shigeru Miyamoto","Hideo Kojima","Masahiro Sakurai"],
+    [3,"In che anno uscì il primo The Legend of Zelda in Giappone?","1986","1981","1990","1984"],
+    [2,"Come si chiama il mondo in cui è ambientato World of Warcraft?","Azeroth","Tamriel","Hyrule","Nirn"],
+    [2,"Come si chiama il protagonista del primo Metal Gear Solid?","Solid Snake","Raiden","Big Boss","Ocelot"],
+    [3,"Quale studio ha sviluppato la serie di corse Gran Turismo?","Polyphony Digital","Codemasters","Turn 10","Criterion"],
+    [3,"Di quale Paese è l'azienda Rovio, creatrice di Angry Birds?","Finlandia","Svezia","Danimarca","Norvegia"],
+    [3,"Chi ha fondato Atari, l'azienda di Pong?","Nolan Bushnell","Ralph Baer","Steve Jobs","Trip Hawkins"],
+    [2,"Quale gioco di Blizzard ha come razze Zerg e Protoss?","StarCraft","Warcraft","Diablo","Overwatch"],
+    [3,"Quale azienda giapponese ha creato Metal Gear e Castlevania?","Konami","Capcom","Sega","Atari"],
+    [2,"Come si chiama il fungo parlante amico di Mario che serve la principessa?","Toad","Yoshi","Boo","Goomba"],
+    [1,"Come si chiamano i nemici marroni a forma di fungo che Mario schiaccia?","Goomba","Koopa","Boo","Bob-omba"],
+    [2,"In quale serie di giochi di ruolo si cavalcano i grandi uccelli chiamati chocobo?","Final Fantasy","Dragon Quest","Zelda","Pokémon"],
+    [3,"Che mestiere faceva Mario nel suo primo gioco, Donkey Kong del 1981?","Il carpentiere","L'idraulico","Il muratore","Il meccanico"],
+    [3,"Come si chiama il fantasma arancione di Pac-Man?","Clyde","Inky","Pinky","Blinky"],
+    [2,"Oltre al tipo Fuoco, di quale secondo tipo è Charizard?","Volante","Drago","Lotta","Roccia"],
+    [1,"Quale Pokémon del Team Rocket parla il linguaggio umano nell'anime?","Meowth","Ekans","Koffing","Persian"],
+    [3,"Il nome Mario fu scelto in onore di chi?","Il padrone del magazzino","Un cuoco italiano","Il nonno di Miyamoto","Un calciatore italiano"],
+    [3,"Il nome Atari viene da un termine di quale gioco da tavolo giapponese?","Go","Shogi","Mahjong","Renju"],
+    [3,"Il nome Tetris unisce «tetra» (quattro) e quale sport preferito dal creatore?","Tennis","Pallavolo","Nuoto","Biliardo"],
+    [3,"Con quale azienda Sony iniziò a sviluppare il progetto che diventò la PlayStation?","Nintendo","Sega","Atari","Microsoft"],
+    [2,"Quale gioco veniva regalato insieme al Game Boy negli Stati Uniti nel 1989?","Tetris","Super Mario Land","Pokémon Rosso","Kirby's Dream Land"],
+    [2,"Come si chiama il protagonista di GTA San Andreas?","Carl Johnson","Tommy Vercetti","Niko Bellic","Claude"],
+    [3,"Quale attore dà la voce a Tommy Vercetti in GTA Vice City?","Ray Liotta","Al Pacino","Robert De Niro","Joe Pesci"],
+    [3,"Il Creeper di Minecraft nacque da un errore mentre l'autore creava quale animale?","Un maiale","Una pecora","Una mucca","Una gallina"],
+    [3,"Quanto pagò Microsoft per comprare Mojang, la casa di Minecraft, nel 2014?","2,5 miliardi di dollari","250 milioni di dollari","1 miliardo di dollari","10 miliardi di dollari"],
+    [2,"Quale celebre motore grafico per videogiochi ha creato Epic Games, la casa di Fortnite?","Unreal Engine","Unity","CryEngine","Frostbite"],
+    [3,"Il successo di quale gioco spinse Epic a creare Fortnite Battle Royale?","PUBG","Counter-Strike","Overwatch","Rocket League"],
+    [2,"Qual è il vero nome di Tails, l'amico volpe di Sonic?","Miles Prower","Miles Morales","Miles Davis","Miles Edgeworth"],
+    [3,"Quale fu il primo Pokémon mai disegnato dai creatori del gioco?","Rhydon","Charizard","Snorlax","Mewtwo"],
+    [2,"Che animale è K.K. Slider, il musicista di Animal Crossing?","Un cane","Un gatto","Una volpe","Un orso"],
+    [2,"Quale studio creò Crash Bandicoot per la prima PlayStation?","Naughty Dog","Insomniac Games","Rare","Sucker Punch"],
+    [2,"Secondo l'ideatore, quale oggetto ispirò la forma di Pac-Man?","Una pizza senza una fetta","Una mela morsicata","Un biscotto mangiato","Un formaggio bucato"],
+    [2,"In Mario Kart, di che colore è il guscio che insegue e colpisce chi è primo?","Blu","Rosso","Verde","Giallo"],
+    [3,"Con quale nome uscì in Giappone il primo Resident Evil?","Biohazard","Bio Terror","Zombie Alert","Grave Mansion"],
+    [3,"Di quale Paese è l'autore di Flappy Bird?","Vietnam","Giappone","Corea del Sud","Finlandia"],
+    [3,"Quale gioco precedente di Niantic ha preparato la strada a Pokémon GO?","Ingress","Geocaching","Foursquare","Pokéwalker"],
+    [1,"Come si chiama la lingua inventata parlata dai Sim?","Simlish","Simmish","Simese","Simnese"],
+    [3,"Da chi prese il nome la principessa Zelda?","Una scrittrice americana","Una regina medievale","La moglie di Miyamoto","Una dea greca"],
+    [2,"Come si chiamava il Mega Drive di Sega negli Stati Uniti?","Genesis","Saturn","Master System","Dreamcast"],
+    [2,"Cosa produceva Nintendo quando fu fondata, nel 1889?","Carte da gioco","Giocattoli di legno","Biciclette","Orologi"]
+  ],
+  cartoni: [
+    [1,"In quale film Disney Elsa canta «Let It Go»?","Frozen","Oceania","Rapunzel","La Sirenetta"],
+    [1,"Che pesce è il protagonista del film Pixar «Alla ricerca di Nemo»?","Pesce pagliaccio","Pesce palla","Pesce angelo","Pesce leone"],
+    [1,"Quale uccellino cerca di catturare il gatto Silvestro?","Titti","Beep Beep","Duffy","Calimero"],
+    [2,"In che anno uscì il primo «Toy Story»?","1995","1999","1991","1997"],
+    [1,"Quale fu il primo lungometraggio animato Disney, uscito nel 1937?","Biancaneve e i sette nani","Pinocchio","Fantasia","Dumbo"],
+    [2,"Come si chiama la scimmietta di Aladdin?","Abu","Rafiki","Re Luigi","Kerchak"],
+    [2,"Chi ha diretto il film d'animazione «La città incantata»?","Hayao Miyazaki","Isao Takahata","Makoto Shinkai","Mamoru Hosoda"],
+    [3,"Chi è il creatore della serie animata «I Simpson»?","Matt Groening","Seth MacFarlane","Mike Judge","Trey Parker"],
+    [1,"Quale robot esclama «Alabarda spaziale!»?","Goldrake","Mazinga Z","Jeeg Robot","Daitarn 3"],
+    [1,"Come si chiama il leoncino protagonista del «Re Leone»?","Simba","Mufasa","Nala","Scar"],
+    [3,"Quale film vinse il primo Oscar per il film d'animazione, nel 2002?","Shrek","Monsters & Co.","Toy Story","L'era glaciale"],
+    [1,"Come si chiama il cowboy giocattolo di «Toy Story»?","Woody","Buzz","Jessie","Slinky"],
+    [1,"Come si chiama il gatto robot blu che arriva dal futuro in un famoso anime?","Doraemon","Mazinga","Jeeg","Capitan Harlock"],
+    [1,"Come si chiama il protagonista saiyan di Dragon Ball?","Goku","Vegeta","Crilin","Junior"],
+    [1,"Come si chiama la spugna gialla che vive a Bikini Bottom?","SpongeBob","Patrick","Squiddi","Mr. Krab"],
+    [1,"Come si chiama il cagnolino di Charlie Brown nei Peanuts?","Snoopy","Pluto","Odie","Scooby-Doo"],
+    [1,"Come si chiama il ragazzino con il cappellino che gira il mondo con Pikachu nell'anime Pokémon?","Ash","Gary","Brock","Misty"],
+    [1,"Come si chiama il padre della famiglia dei Simpson?","Homer","Ned","Moe","Barney"],
+    [1,"Come si chiama il gatto arancione pigro che adora le lasagne?","Garfield","Tom","Silvestro","Felix"],
+    [1,"Come si chiama il topo che combatte con il gatto Tom?","Jerry","Speedy Gonzales","Pixie","Fievel"],
+    [1,"Che animale è Patrick, il migliore amico di SpongeBob?","Una stella marina","Un granchio","Un polpo","Una lumaca"],
+    [1,"Quante sono le Sfere del Drago da riunire in Dragon Ball?","Sette","Sei","Otto","Nove"],
+    [2,"Come si chiama l'orsetto amico di Yoghi nel cartone di Hanna-Barbera?","Bubu","Baloo","Paddington","Winnie"],
+    [2,"Come si chiama il principe dei Saiyan in Dragon Ball?","Vegeta","Nappa","Raditz","Paragus"],
+    [3,"Chi è il creatore del robot Mazinga Z?","Go Nagai","Osamu Tezuka","Leiji Matsumoto","Hayao Miyazaki"],
+    [3,"Chi creò Kimba, il leone bianco?","Osamu Tezuka","Go Nagai","Leiji Matsumoto","Hayao Miyazaki"],
+    [2,"Di quale paese è originario il cartone Masha e Orso?","Russia","Ucraina","Bielorussia","Polonia"],
+    [2,"Come si chiama il protagonista dell'anime L'attacco dei Giganti?","Eren Jaeger","Levi","Armin","Reiner"],
+    [2,"Quale costellazione protegge Seiya nei Cavalieri dello Zodiaco?","Pegaso","Cigno","Dragone","Andromeda"],
+    [1,"Come si chiama il protagonista pirata dell'anime One Piece, con il cappello di paglia?","Rufy","Zoro","Sanji","Ace"],
+    [3,"Chi ha diretto l'anime Akira del 1988?","Katsuhiro Otomo","Hayao Miyazaki","Mamoru Oshii","Satoshi Kon"],
+    [3,"Chi è l'autore del manga Lupin III?","Monkey Punch","Osamu Tezuka","Leiji Matsumoto","Go Nagai"],
+    [3,"Chi ha creato il manga Capitan Tsubasa (Holly e Benji)?","Yoichi Takahashi","Masami Kurumada","Tite Kubo","Eiichiro Oda"],
+    [1,"Come si chiama l'orco verde protagonista di un famoso film d'animazione?","Shrek","Gru","Hulk","Mike"],
+    [1,"Quale personaggio dice «Verso l'infinito e oltre!»?","Buzz Lightyear","Woody","Mr. Incredibile","Wall-E"],
+    [1,"Come si chiama il robot protagonista del film Pixar innamorato di Eve?","WALL-E","R2-D2","C-3PO","Baymax"],
+    [1,"Come si chiama la principessa di Aladdin?","Jasmine","Ariel","Belle","Aurora"],
+    [2,"Qual è il nome del topo cuoco di «Ratatouille»?","Remy","Mickey","Stuart","Speedy"],
+    [1,"Come si chiama il cane di Topolino?","Pluto","Rex","Bolt","Lilli"],
+    [1,"In quale paese è ambientato il film Pixar «Coco»?","Messico","Spagna","Argentina","Brasile"],
+    [1,"Come si chiamano i piccoli esserini gialli di «Cattivissimo me»?","Minion","Gremlins","Sims","Oompa Loompa"],
+    [2,"Quale film di Miyazaki ha per protagonista una giovane strega che consegna pacchi?","Kiki consegne a domicilio","Si alza il vento","La città incantata","Il castello errante di Howl"],
+    [1,"Come si chiama la città dei «Simpson»?","Springfield","Quahog","South Park","Bedrock"],
+    [1,"Quale dolce adora Homer Simpson?","Ciambelle","Cheesecake","Tiramisù","Brownie"],
+    [1,"Come si chiama il padre di famiglia ne «I Griffin»?","Peter","Homer","Stan","Bob"],
+    [3,"Come si chiama la città del Rhode Island dei «Griffin»?","Quahog","Springfield","Langley Falls","Bedrock"],
+    [1,"Quanti nani vivono con Biancaneve nella casetta nel bosco?","Sette","Cinque","Nove","Dodici"],
+    [1,"Come si chiama il ragazzo che non vuole mai crescere nel cartone Disney?","Peter Pan","Pinocchio","Mowgli","Tarzan"],
+    [1,"Come si chiama l'orso pigro amico di Mowgli nel «Libro della giungla»?","Baloo","Kaa","Bagheera","Re Luigi"],
+    [1,"Come si chiama la principessa dai capelli rossi de «La sirenetta»?","Ariel","Aurora","Belle","Jasmine"],
+    [1,"Come si chiama il pupazzo di neve parlante di «Frozen»?","Olaf","Sven","Kristoff","Hans"],
+    [1,"Come si chiama il figlio maschio della famiglia Simpson?","Bart","Milhouse","Nelson","Ralph"],
+    [2,"Come si chiama il barista della taverna dei Simpson?","Moe","Lenny","Carl","Apu"],
+    [1,"Quale ortaggio mangia di solito Bugs Bunny?","La carota","Il cavolo","La lattuga","Il sedano"],
+    [1,"Come si chiama il pulcino nero dei vecchi caroselli?","Calimero","Titti","Woodstock","Gedeone"],
+    [1,"Quale cantante è la regina delle sigle dei cartoni italiani?","Cristina D'Avena","Loredana Bertè","Gigliola Cinquetti","Iva Zanicchi"],
+    [1,"In che cosa si trasforma la zucca di Cenerentola?","In una carrozza","In un cavallo","In un palazzo","In una scarpa"],
+    [1,"Quale cibo adorano le Tartarughe Ninja?","La pizza","Il sushi","L'hamburger","Il gelato"],
+    [1,"Come si chiama l'amico alto e distratto di Topolino?","Pippo","Pluto","Gambadilegno","Basettoni"],
+    [2,"Come si chiama la cattiva che vuole una pelliccia di dalmata?","Crudelia De Mon","Lady Tremaine","Madame Medusa","Grimilde"],
+    [1,"Come si chiama la principessa che sposa Shrek?","Fiona","Aurora","Giselle","Belle"],
+    [2,"Quale principessa Disney si punge con un fuso?","Aurora","Cenerentola","Belle","Jasmine"],
+    [1,"In «Il re leone», cosa significa «Hakuna Matata»?","Nessun problema","Il cerchio della vita","Io sono il re","Vai via"],
+    [1,"Come si chiama il pesce smemorato amico di Marlin in «Alla ricerca di Nemo»?","Dory","Gill","Bruce","Crush"],
+    [2,"Come si chiama il papero nero e scatenato dei Looney Tunes?","Daffy Duck","Paperino","Paperoga","Gastone"],
+    [1,"Come si chiama il mostro verde con un occhio solo di «Monsters & Co.»?","Mike Wazowski","Sulley","Randall","Boo"],
+    [2,"Come si chiama il leone di «Madagascar»?","Alex","Marty","Melman","Gloria"],
+    [2,"In quale arcipelago è ambientato «Lilo & Stitch»?","Hawaii","Samoa","Polinesia Francese","Isole Cook"],
+    [2,"Come si chiama il semidio tatuato che aiuta Vaiana?","Maui","Ercole","Mowgli","Aladdin"],
+    [1,"Che strumento suona Miguel in «Coco»?","La chitarra","Il violino","La tromba","Il flauto"],
+    [2,"Come si chiama il drago nero amico di Hiccup?","Sdentato","Stormfly","Hookfang","Meatlug"],
+    [1,"Che animale è Mushu, il compagno di Mulan?","Un drago","Un grillo","Un serpente","Un cavallo"],
+    [1,"Come si chiama il panda protagonista di «Kung Fu Panda»?","Po","Shifu","Tai Lung","Oogway"],
+    [1,"Chi è il pirata nemico di Peter Pan?","Capitan Uncino","Long John Silver","Barbanera","Capitan Nemo"],
+    [2,"Che animale è Boots, il compagno di Dora l'esploratrice?","Una scimmia","Una volpe","Un cane","Un coniglio"],
+    [2,"Come si chiama il cattivo di «Frozen» che inganna Anna?","Hans","Kristoff","Gaston","Jafar"],
+    [2,"Che razza di cane è Scooby-Doo?","Alano","Dobermann","Pastore tedesco","Labrador"],
+    [2,"Chi è il padrone di Scooby-Doo?","Shaggy","Fred","Velma","Daphne"],
+    [1,"Come si chiama il capofamiglia del cartone «Gli Antenati»?","Fred Flintstone","Barney Rubble","George Jetson","Peter Griffin"],
+    [2,"In che anno uscì «Il re leone» della Disney?","1994","1989","1991","1999"],
+    [2,"In che anno uscì «Frozen» della Disney?","2013","2010","2015","2017"],
+    [2,"Quale studio ha prodotto «Shrek» e «Kung Fu Panda»?","DreamWorks","Pixar","Illumination","Blue Sky"],
+    [2,"Chi è l'autore del manga «One Piece»?","Eiichiro Oda","Akira Toriyama","Masashi Kishimoto","Hirohiko Araki"],
+    [1,"Come si chiama lo studio di animazione fondato da Miyazaki e Takahata?","Studio Ghibli","Toei","Madhouse","Gainax"],
+    [2,"Che animale è Taz dei Looney Tunes?","Un diavolo della Tasmania","Un orso","Un wombat","Un canguro"],
+    [2,"Come si chiama il bambino pasticcione amico di Doraemon?","Nobita","Suneo","Dekisugi","Gian"],
+    [3,"Chi pilota il robot Mazinga Z?","Koji Kabuto","Actarus","Hiroshi Shiba","Amuro Ray"],
+    [1,"Chi è il pilota del robot Goldrake?","Actarus","Koji Kabuto","Hiroshi Shiba","Kamille Bidan"],
+    [1,"Che animale è Luna, la consigliera di Sailor Moon?","Una gatta","Una coniglia","Una cagnolina","Una civetta"],
+    [2,"Chi ha creato Tom e Jerry?","Hanna e Barbera","Disney e Iwerks","Fleischer e Terry","Warner e Jones"],
+    [3,"Che animale è Zazu, il consigliere di Mufasa?","Un calao","Un pappagallo","Un gufo","Un falco"],
+    [3,"Come si chiama il cavallo che aiuta Rapunzel e Flynn nel film Disney?","Maximus","Pascal","Sven","Epona"],
+    [3,"In che anno uscì «La sirenetta» della Disney?","1989","1986","1991","1993"],
+    [2,"Chi è l'autore del manga «Naruto»?","Masashi Kishimoto","Eiichiro Oda","Tite Kubo","Hajime Isayama"],
+    [3,"Chi ha creato i Puffi?","Peyo","Hergé","Franquin","Goscinny"],
+    [3,"Chi inventò Calimero, il pulcino nero?","Nino e Toni Pagot","Bruno Bozzetto","Emanuele Luzzati","Guido Manuli"],
+    [3,"Chi ha diretto il primo «Toy Story»?","John Lasseter","Pete Docter","Brad Bird","Andrew Stanton"],
+    [3,"Come si chiama il vicino che tortura i giocattoli nel primo «Toy Story»?","Sid","Andy","Bonnie","Al"],
+    [3,"In che anno uscì «Steamboat Willie», con Topolino?","1928","1923","1932","1937"],
+    [3,"Chi ha creato i Barbapapà?","Annette Tison e Talus Taylor","Peyo e Franquin","Hergé e Jacobs","Goscinny e Uderzo"],
+    [3,"Come si chiama l'uccello colorato che Russell protegge in «Up»?","Kevin","Dug","Muntz","Alpha"],
+    [2,"Che animale è Iago, il compagno di Jafar in «Aladdin»?","Un pappagallo","Un corvo","Un avvoltoio","Un falco"],
+    [1,"Quale dei sette nani di Biancaneve non parla mai?","Cucciolo","Brontolo","Dotto","Mammolo"],
+    [2,"Quale marchio fittizio è stampato sulle trappole di Wile E. Coyote?","Acme","Umbrella","Globex","Cyberdyne"],
+    [2,"Come si chiama il vicino di casa e migliore amico di Fred negli «Antenati»?","Barney Rubble","Mr. Slate","Bamm-Bamm","Dino"],
+    [1,"Quale Puffo porta gli occhiali?","Quattrocchi","Brontolone","Vanitoso","Forzuto"],
+    [2,"Come si chiama il gatto di Gargamella nei Puffi?","Birba","Pallina","Tigrotto","Gattaccio"],
+    [2,"Che animale è Squiddi Tentacolo, il vicino di SpongeBob?","Un polpo","Un calamaro","Una seppia","Una medusa"],
+    [3,"Qual è il vero nome del clown Krusty nei Simpson?","Herschel Krustofsky","Rainier Wolfcastle","Cletus Spuckler","Waylon Smithers"],
+    [2,"Che lavoro faceva Fry in «Futurama» prima di essere congelato?","Il fattorino di pizze","Il cameriere","Il postino","Il tassista"],
+    [2,"Quale numero è dipinto sulla macchina di Saetta McQueen in «Cars»?","95","51","43","22"],
+    [3,"Quale film musicale guarda WALL-E sulla sua videocassetta?","Hello, Dolly!","Grease","West Side Story","Cantando sotto la pioggia"],
+    [3,"Che animale è Maestro Shifu in «Kung Fu Panda»?","Un panda rosso","Un procione","Una volpe","Una scimmia"],
+    [3,"Come voleva chiamare Topolino Walt Disney, prima che la moglie suggerisse Mickey?","Mortimer","Maurice","Montgomery","Maxwell"],
+    [2,"Come si chiama il topolino amico di Dumbo?","Timoteo","Gedeone","Basil","Bernie"],
+    [3,"Come si chiama il gatto della matrigna di Cenerentola?","Lucifero","Figaro","Duchessa","Berlioz"],
+    [2,"In quale parco vive l'orso Yoghi?","Jellystone","Yellowstone","Yosemite","Glacier"],
+    [2,"Come si chiama il bulldog nemico di Tom in «Tom & Jerry»?","Spike","Rocky","Droopy","Tuffy"],
+    [1,"Chi ha dato la voce originale al Genio di «Aladdin»?","Robin Williams","Eddie Murphy","Jim Carrey","Jack Black"],
+    [2,"Quale armatura indossa Hyoga nei «Cavalieri dello Zodiaco»?","Cigno","Dragone","Fenice","Andromeda"],
+    [2,"Nel cartone del 1987, quale Tartaruga Ninja porta la bandana rossa?","Raffaello","Leonardo","Donatello","Michelangelo"],
+    [2,"Nella versione originale giapponese, come si chiama Bunny di «Sailor Moon»?","Usagi","Ami","Rei","Makoto"],
+    [1,"Che animale è Pumbaa ne «Il re leone»?","Un facocero","Un tapiro","Un ippopotamo","Un tasso"],
+    [3,"Quale conduttore tv italiano dà la voce a Woody nel primo «Toy Story»?","Fabrizio Frizzi","Carlo Conti","Paolo Bonolis","Pippo Baudo"],
+    [2,"In quale città australiana finisce Nemo nello studio del dentista?","Sydney","Melbourne","Perth","Brisbane"],
+    [2,"Che animale è Meeko, l'amico di Pocahontas?","Un procione","Uno scoiattolo","Un opossum","Un tasso"],
+    [2,"Quale giocattolo ha sempre con sé George, il fratellino di Peppa Pig?","Un dinosauro","Un orsacchiotto","Un trenino","Un trattore"]
+  ],
+  anni80: [
+    [1,"Quale apparecchio portatile permetteva di ascoltare cassette con le cuffiette negli anni 80?","Walkman","Discman","iPod","Game Boy"],
+    [1,"Quale animaletto virtuale a pile andava accudito negli anni 90?","Tamagotchi","Furby","Polly Pocket","Game Boy"],
+    [1,"Su quale supporto si guardavano i film in cassetta con il videoregistratore?","VHS","DVD","Blu-ray","CD-ROM"],
+    [1,"Come si chiamava la moneta italiana prima dell'euro?","Lira","Franco","Marco","Peseta"],
+    [2,"In quale anno entrarono in circolazione le monete e banconote in euro?","2002","1999","2000","2004"],
+    [2,"Quale gruppo cantò «Sarà perché ti amo» nel 1981?","Ricchi e Poveri","Pooh","Matia Bazar","Cugini di Campagna"],
+    [1,"Quale azienda produceva il celebre cellulare 3310?","Nokia","Motorola","Ericsson","Siemens"],
+    [2,"Quale programma di Canale 5 assegna ogni anno i Tapiri d'oro?","Striscia la notizia","Le Iene","Paperissima","Zelig"],
+    [1,"Quale gruppo britannico cantava «Wannabe» nel 1996?","Spice Girls","All Saints","Atomic Kitten","Bananarama"],
+    [1,"Chi cantava «Like a Virgin» nel 1984?","Madonna","Cyndi Lauper","Tina Turner","Whitney Houston"],
+    [1,"Quale artista pubblicò nel 1982 l'album Thriller?","Michael Jackson","Prince","Elton John","Freddie Mercury"],
+    [1,"Quale telefilm americano degli anni 90 ha come protagonisti i bagnini della California?","Baywatch","Beverly Hills 90210","Miami Vice","Streghe"],
+    [1,"Chi interpretava Will nella serie «Willy, il principe di Bel-Air»?","Will Smith","Eddie Murphy","Martin Lawrence","Jamie Foxx"],
+    [2,"Come si chiama la serie italiana iniziata nel 1998 con il nonno Libero e il dottor Lele?","Un medico in famiglia","I Cesaroni","Don Matteo","Incantesimo"],
+    [2,"Quale famosa chat Microsoft usavano molto gli adolescenti negli anni 2000?","MSN Messenger","Yahoo Messenger","ICQ","Google Talk"],
+    [2,"Chi cantava «...Baby One More Time» nel 1998?","Britney Spears","Christina Aguilera","Jessica Simpson","Mandy Moore"],
+    [1,"Quale supporto ottico sostituì la musicassetta negli anni 90?","CD","Floppy disk","Laserdisc","Cartuccia"],
+    [1,"Quale film del 1985 ha come protagonista Marty McFly con la DeLorean?","Ritorno al futuro","Ghostbusters","Gremlins","I Goonies"],
+    [1,"Chi lanciò Facebook nel 2004?","Mark Zuckerberg","Jack Dorsey","Larry Page","Kevin Systrom"],
+    [2,"Chi cantava «Hips Don't Lie» nel 2006?","Shakira","Beyoncé","Nelly Furtado","Rihanna"],
+    [2,"Chi cantava «Livin' la vida loca» nel 1999?","Ricky Martin","Enrique Iglesias","Marc Anthony","Chayanne"],
+    [2,"Quale gruppo pavese cantava «Hanno ucciso l'Uomo Ragno»?","883","Pooh","Lùnapop","Timoria"],
+    [2,"Quale peluche robot che parla era il giocattolo più desiderato del Natale 1998?","Furby","Teletubbies","Beanie Baby","Bratz"],
+    [1,"Chi è il cattivo che vuole catturare i Puffi?","Gargamella","Crudelia","Jafar","Skeletor"],
+    [2,"Chi cantò «Felicità» a Sanremo nel 1982?","Al Bano e Romina Power","Cugini di Campagna","Righeira","Pooh"],
+    [2,"Quale robot spaziale giapponese arrivò in TV in Italia nel 1978?","UFO Robot Goldrake","Mazinga Z","Jeeg Robot","Daitarn 3"],
+    [2,"Quale servizio nato nel 1999 permetteva di scambiare file MP3?","Napster","Spotify","Deezer","Shazam"],
+    [2,"Come si chiamava la mascotte dei Mondiali di calcio di Italia '90?","Ciao","Footix","Pique","Gauchito"],
+    [3,"Chi vinse il Pallone d'oro nel 1993?","Roberto Baggio","Dennis Bergkamp","Marco van Basten","Hristo Stoichkov"],
+    [2,"Chi sconfisse l'Italia nella finale dei Mondiali di calcio del 1970?","Il Brasile","La Germania Ovest","L'Argentina","L'Uruguay"],
+    [2,"Chi fu battuto dall'Italia nella finale dei Mondiali del 1982?","Germania Ovest","Francia","Polonia","Brasile"],
+    [2,"Su quale rete debuttò il Grande Fratello italiano nel 2000?","Canale 5","Rai 1","Italia 1","Rete 4"],
+    [2,"Quale gruppo cantò «50 Special» nel 1999?","Lùnapop","883","Pooh","Stadio"],
+    [2,"Quale gruppo norvegese cantava «Take On Me»?","a-ha","Duran Duran","Depeche Mode","Europe"],
+    [3,"Chi ideò il programma televisivo Drive In?","Antonio Ricci","Maurizio Costanzo","Pippo Baudo","Gianni Boncompagni"],
+    [3,"Chi condusse Il pranzo è servito dal 1982?","Corrado","Mike Bongiorno","Raimondo Vianello","Pippo Baudo"],
+    [3,"Chi cantò con Raf «Gente di mare» nel 1987?","Umberto Tozzi","Eros Ramazzotti","Toto Cutugno","Gianni Morandi"],
+    [1,"Quale lettore musicale lanciò Apple nel 2001?","iPod","Zune","Discman","MiniDisc"],
+    [2,"Chi vinse i Mondiali di calcio del 1990, giocati in Italia?","Germania Ovest","Argentina","Inghilterra","Italia"],
+    [2,"Quale nazionale batté l'Italia nella finale degli Europei del 2000?","Francia","Olanda","Germania","Portogallo"],
+    [1,"Chi segnò il gol della «mano de Dios» ai Mondiali del 1986?","Diego Armando Maradona","Pelé","Zico","Michel Platini"],
+    [1,"Quale gruppo cantava «Smells Like Teen Spirit»?","Nirvana","Pearl Jam","Soundgarden","Metallica"],
+    [2,"Chi cantò il tormentone «L'amour toujours»?","Gigi D'Agostino","Benny Benassi","Prezioso","Gabry Ponte"],
+    [2,"Quale gruppo italiano cantò «Blue (Da Ba Dee)» nel 1998?","Eiffel 65","Datura","Gazosa","Prezioso"],
+    [2,"Quale serie di Canale 5, iniziata nel 2006, racconta una famiglia della Garbatella?","I Cesaroni","Distretto di polizia","Romanzo criminale","Un medico in famiglia"],
+    [2,"Quale serie italiana del 2007 prende in giro il dietro le quinte delle fiction?","Boris","Camera Café","I Cesaroni","Distretto di polizia"],
+    [1,"Come si chiama il nemico principale di He-Man?","Skeletor","Mumm-Ra","Megatron","Shredder"],
+    [1,"Quale squadra vinse lo scudetto 1986-87 con Maradona?","Napoli","Juventus","Milan","Roma"],
+    [2,"Chi vinse i Mondiali di calcio del 1994?","Brasile","Italia","Germania","Svezia"],
+    [3,"In quale anno iniziò le trasmissioni MTV negli Stati Uniti?","1981","1977","1985","1990"],
+    [3,"In quale anno uscì il gioco di carte Magic: The Gathering?","1993","1989","1996","1999"],
+    [3,"Quale squadra vinse la prima Champions League, nel 1992-93?","Olympique Marsiglia","Milan","Barcellona","Juventus"],
+    [3,"Quando nacque Canale 5?","1980","1976","1984","1987"],
+    [3,"Chi vinse il Pallone d'oro nel 1992?","Marco van Basten","Dennis Bergkamp","Roberto Baggio","Paolo Maldini"],
+    [2,"Quale squadra vinse lo scudetto nel 1984-85?","Verona","Napoli","Inter","Sampdoria"],
+    [1,"In quale anno uscì Windows 95?","1995","1993","1997","1999"],
+    [2,"Chi vinse i Mondiali di calcio del 1986?","Argentina","Germania Ovest","Francia","Brasile"],
+    [1,"Quale gioco colorato fu inventato nel 1974 da Ernő Rubik?","Il cubo di Rubik","Il cubo di Soma","Il tangram","Il gioco del 15"],
+    [3,"In quale anno debuttò Le Iene su Italia 1?","1997","1993","2000","2003"],
+    [1,"Quale film del 1982 di Spielberg ha come protagonista un alieno amico di un bambino?","E.T. l'extra-terrestre","Incontri ravvicinati","Alien","Starman"],
+    [3,"In quanti Paesi circolò l'euro in contanti dal 1° gennaio 2002?","Dodici","Undici","Quindici","Dieci"],
+    [2,"Di quale nazionalità è Aleksej Pažitnov, il creatore di Tetris?","Russa","Giapponese","Americana","Polacca"],
+    [2,"Quale giovanissima presentatrice di «Non è la Rai» riceveva le battute da un auricolare?","Ambra Angiolini","Lorella Cuccarini","Antonella Elia","Heather Parisi"],
+    [3,"Quale celebre disc jockey e talent scout cantò «Gioca Jouer»?","Claudio Cecchetto","Jovanotti","Fiorello","Amadeus"],
+    [3,"Di quale nazionalità è Lou Bega, il cantante di «Mambo No. 5»?","Tedesca","Cubana","Messicana","Americana"],
+    [3,"Come si chiama in Giappone il protagonista del manga che in Italia è «Holly»?","Tsubasa Ozora","Genzo Wakabayashi","Kojiro Hyuga","Taro Misaki"],
+    [2,"In quale anno uscì al cinema il primo Jurassic Park di Spielberg?","1993","1991","1995","1997"],
+    [2,"Quale attrice del film «Ghost - Fantasma» vinse un Oscar nel 1991?","Whoopi Goldberg","Demi Moore","Julia Roberts","Sigourney Weaver"],
+    [2,"Chi condusse «La ruota della fortuna» su Canale 5 a partire dal 1989?","Mike Bongiorno","Pippo Baudo","Corrado","Raimondo Vianello"],
+    [2,"In quale Paese fu clonata la pecora Dolly, nel 1996?","Scozia","Stati Uniti","Giappone","Australia"],
+    [2,"Chi cantò con Edoardo Bennato «Un'estate italiana», la canzone di Italia '90?","Gianna Nannini","Giorgia","Fiorella Mannoia","Loredana Bertè"],
+    [2,"Quale duo cantava «L'estate sta finendo»?","Righeira","Jalisse","Paola e Chiara","Zero Assoluto"],
+    [2,"Chi vinse la prima edizione del Grande Fratello italiano, nel 2000?","Cristina Plevani","Pietro Taricone","Marina La Rosa","Salvo Veneziano"],
+    [3,"Quale animale compare nel primo video caricato su YouTube, nel 2005?","Gli elefanti","Le giraffe","I leoni","Le scimmie"],
+    [3,"In che anno uscì nel Regno Unito il primo libro di Harry Potter?","1997","1995","1999","2001"],
+    [2,"Quale fu il primo lungometraggio d'animazione interamente in computer grafica?","Toy Story","Shrek","A Bug's Life","Alla ricerca di Nemo"],
+    [2,"Chi condusse «Karaoke» su Italia 1 a partire dal 1992?","Fiorello","Gerry Scotti","Jovanotti","Amadeus"],
+    [1,"Quale boy band cantava «I Want It That Way»?","Backstreet Boys","'N Sync","Take That","Westlife"],
+    [1,"Chi cantò «Vita spericolata» a Sanremo nel 1983?","Vasco Rossi","Ligabue","Zucchero","Luca Carboni"],
+    [1,"Quale gruppo irlandese cantava «With or Without You»?","U2","The Cranberries","Simple Minds","Thin Lizzy"],
+    [1,"Di che colore è il dinosauro Barney, amico dei bambini in TV?","Viola","Verde","Blu","Arancione"],
+    [1,"Quale telefilm americano ha per protagoniste quattro amiche di New York e una rubrica di Carrie?","Sex and the City","Beverly Hills 90210","Ally McBeal","Desperate Housewives"],
+    [1,"Chi cantava «Livin' on a Prayer»?","Bon Jovi","Guns N' Roses","Aerosmith","Def Leppard"],
+    [2,"Quale gruppo cantava «Don't Speak» nel 1996?","No Doubt","Garbage","Hole","Bush"],
+    [2,"Quale boy band cantava «Back for Good» nel 1995?","Take That","Boyzone","East 17","Westlife"],
+    [2,"In quale città americana è ambientato il telefilm «E.R. - Medici in prima linea»?","Chicago","Boston","Seattle","Los Angeles"],
+    [2,"Chi cantava il tormentone estivo del 2001 «Tre parole»?","Valeria Rossi","Elisa","Giorgia","Paola Turci"],
+    [2,"Quale gruppo americano cantava «Losing My Religion»?","R.E.M.","Pearl Jam","Red Hot Chili Peppers","Green Day"],
+    [1,"Come si chiama il personaggio di Matthew Perry in «Friends»?","Chandler Bing","Ross Geller","Joey Tribbiani","Gunther"],
+    [2,"Quale gruppo irlandese cantava «Zombie» nel 1994?","The Cranberries","Corrs","Boyzone","Hothouse Flowers"],
+    [2,"Chi condusse «Carramba che sorpresa» su Rai 1 dal 1995?","Raffaella Carrà","Pippo Baudo","Fabrizio Frizzi","Mara Venier"],
+    [3,"Quale fu il primo videoclip trasmesso da MTV, il 1° agosto 1981?","«Video Killed the Radio Star»","«Take On Me»","«Billie Jean»","«Girls Just Want to Have Fun»"],
+    [1,"Quale strumento suona il celebre assolo di «Careless Whisper» di George Michael?","Il sassofono","La tromba","Il clarinetto","Il violino"],
+    [2,"Di quale Paese è il gruppo degli Ace of Base, autori di «All That She Wants»?","Svezia","Danimarca","Norvegia","Finlandia"],
+    [3,"Su quale rete andarono in onda per la prima volta in Italia «I Simpson», nel 1991?","Canale 5","Italia 1","Rai 2","Rai 3"],
+    [2,"Chi vinse il Festival di Sanremo del 1986 con «Adesso tu»?","Eros Ramazzotti","Zucchero","Luca Barbarossa","Biagio Antonacci"],
+    [2,"Quale duo vinse Sanremo nel 1997 con «Fiumi di parole»?","Jalisse","Paola e Chiara","Neri per Caso","Aleandro e Giorgia"],
+    [3,"Chi vinse Sanremo nel 1981 con la canzone «Per Elisa»?","Alice","Loretta Goggi","Fiorella Mannoia","Marcella Bella"],
+    [2,"Quale gruppo britannico cantava «Wake Me Up Before You Go-Go»?","Wham!","Duran Duran","Spandau Ballet","Culture Club"],
+    [2,"In quale gruppo cantava Justin Timberlake prima di darsi alla carriera da solista?","'N Sync","Backstreet Boys","98 Degrees","New Kids on the Block"],
+    [1,"Su quale rete andava in onda «Mai dire Gol» della Gialappa's Band?","Italia 1","Canale 5","Rai 2","Rai 3"],
+    [2,"Chi cantava «Boys (Summertime Love)» nel 1987?","Sabrina Salerno","Samantha Fox","Sandra","Alexia"],
+    [3,"Chi cantava «Tarzan Boy» nel 1985?","Baltimora","Gazebo","Spagna","Righeira"],
+    [2,"Quale rapper cantava «Ice Ice Baby» nel 1990?","Vanilla Ice","MC Hammer","Coolio","Will Smith"],
+    [3,"Di quale Paese è Darude, l'autore di «Sandstorm»?","Finlandia","Svezia","Germania","Paesi Bassi"],
+    [2,"Con quale soprano spagnola cantò Freddie Mercury «Barcelona»?","Montserrat Caballé","Maria Callas","Renata Tebaldi","Kiri Te Kanawa"],
+    [2,"Con chi cantò Anna Oxa «Ti lascerò», vincendo Sanremo 1989?","Fausto Leali","Gianni Morandi","Al Bano","Toto Cutugno"],
+    [1,"Quale marca era famosa per le fotocamere a sviluppo istantaneo?","Polaroid","Canon","Nikon","Olympus"],
+    [1,"Quale mostro gigante semina il panico a New York nel finale di «Ghostbusters»?","L'omino di marshmallow","Un T-Rex gigante","Un gorilla gigante","Un robot di metallo"],
+    [1,"Quando non bisogna mai dare da mangiare al Mogwai di «Gremlins»?","Dopo mezzanotte","Prima di mezzogiorno","Di domenica","Al tramonto"],
+    [1,"Che cosa raffigura l'icona «Salva» di molti programmi?","Un floppy disk","Una cassetta","Un CD","Una chiavetta USB"],
+    [1,"Come si chiamava il lettore portatile di CD di Sony, erede del Walkman?","Discman","Mangiadischi","Soundman","Cd-Boy"],
+    [1,"Quale programma permetteva videochiamate gratis dal computer negli anni 2000?","Skype","Zoom","WhatsApp","TikTok"],
+    [1,"Che cosa cercano i ragazzi del film «I Goonies»?","Il tesoro di un pirata","L'oro dei Maya","Un cane scomparso","Il diamante di un re"],
+    [1,"Quale gioco da tavolo usa piccoli calciatori da muovere con un dito?","Subbuteo","Calcio balilla","Risiko","Cluedo"],
+    [1,"Quale attore si traveste da tata nel film «Mrs. Doubtfire»?","Robin Williams","Jim Carrey","Eddie Murphy","Tom Hanks"],
+    [1,"Come si chiama il bambino lasciato a casa da solo in «Mamma, ho perso l'aereo»?","Kevin","Marty","Elliott","Peter"],
+    [1,"Quale sport pratica Mila nel cartone «Mila e Shiro»?","Pallavolo","Tennis","Basket","Pattinaggio"],
+    [1,"Quale animale ride di te quando sbagli il colpo in «Duck Hunt»?","Un cane","Una volpe","Una scimmia","Un gatto"],
+    [1,"Come si chiama il capo degli Autobot nei «Transformers»?","Optimus Prime","Megatron","Bumblebee","Starscream"],
+    [1,"A quale sport gioca Michael Jordan in «Space Jam» insieme a Bugs Bunny?","Basket","Baseball","Calcio","Football americano"],
+    [1,"Secondo la mamma di Forrest Gump, la vita è come una scatola di che cosa?","Cioccolatini","Caramelle","Biscotti","Sorprese"],
+    [2,"Quale social network del 2003 metteva «Tom» come primo amico di tutti?","MySpace","Friendster","Hi5","Badoo"],
+    [2,"Quale mossa, ispirata a un animale, usa Daniel nel finale di «Karate Kid»?","Il calcio della gru","Il calcio della tigre","Il pugno del serpente","Il salto della scimmia"],
+    [2,"Quale computer britannico a 8 bit aveva la tastiera con i tasti di gomma?","ZX Spectrum","Commodore 64","Amstrad CPC","Atari 800"],
+    [2,"Quanti caratteri al massimo poteva contenere un SMS?","160","100","140","200"],
+    [2,"Con il «bug del millennio», quale anno si temeva che i computer leggessero al posto del 2000?","Il 1900","Il 1000","Il 1980","Il 2100"],
+    [2,"A quante miglia orarie deve correre la DeLorean di «Ritorno al futuro» per viaggiare nel tempo?","88","66","99","120"],
+    [1,"Che oggetto era Clippy, l'assistente animato di Microsoft Office?","Una graffetta","Una matita","Una gomma","Un paio di forbici"],
+    [2,"Quale piccola auto italiana gialla guida Lupin III nel «Castello di Cagliostro»?","Fiat 500","Lancia Fulvia","Alfa Romeo Spider","Fiat Panda"],
+    [3,"Da quale città si trasferiscono Brandon e Brenda in «Beverly Hills 90210»?","Minneapolis","Chicago","Detroit","Boston"],
+    [3,"Chi compose il suono di avvio di Windows 95?","Brian Eno","Mike Oldfield","Vangelis","Jean-Michel Jarre"],
+    [3,"Su quale telefonino Nokia comparve per la prima volta il gioco Snake?","Nokia 6110","Nokia 3310","Nokia 8210","Nokia 1100"],
+    [3,"Qual è stato il primo oggetto venduto su eBay, nel 1995?","Un puntatore laser rotto","Una console usata","Una chitarra","Un orologio da tasca"],
+    [3,"In quale Stato americano furono sepolte nel 1983 cartucce Atari invendute, anche di «E.T.»?","Nuovo Messico","Texas","Nevada","Arizona"],
+    [3,"Con quale nome fu venduto all'inizio il Walkman negli Stati Uniti?","Soundabout","Strollman","Pocketone","Hearmate"],
+    [3,"Da chi prende il nome Mario, l'idraulico di Nintendo?","Dal padrone di un magazzino","Da un idraulico italiano","Da un cuoco di Napoli","Dal fondatore di Nintendo"],
+    [3,"Quale marca di caramelle rifiutò di comparire nel film «E.T.»?","M&M's","Smarties","Skittles","Tic Tac"],
+    [3,"Quale attore interpretò Marty McFly all'inizio, prima di Michael J. Fox?","Eric Stoltz","Tom Cruise","Rob Lowe","Matthew Broderick"],
+    [2,"Quante canzoni prometteva di portare in tasca il primo iPod, nel 2001?","1.000","100","500","10.000"],
+    [3,"Che cosa significa «tamago» nel nome Tamagotchi?","Uovo","Piccolo","Gioco","Animale"],
+    [3,"Che cosa produceva la fabbrica fondata nel 1865 da cui nacque Nokia?","Carta","Telefoni","Vetro","Sapone"],
+    [3,"Che cosa significa «Shrek» in tedesco e in yiddish?","Paura","Palude","Verde","Gigante"],
+    [2,"Chi diresse il video di «Thriller» di Michael Jackson?","John Landis","Steven Spielberg","Tim Burton","Martin Scorsese"],
+    [3,"Su quale canzone Michael Jackson fece il primo moonwalk in TV, nel 1983?","«Billie Jean»","«Thriller»","«Beat It»","«Bad»"],
+    [3,"Come si chiamava all'inizio Lara Croft, nelle prime idee di «Tomb Raider»?","Laura Cruz","Lola Croft","Laura Cross","Lana Craft"],
+    [3,"Chi diresse lo spot «1984» di Apple per il Macintosh?","Ridley Scott","James Cameron","George Lucas","Tony Scott"],
+    [3,"Per quale programma Microsoft fu creato il carattere Comic Sans?","Microsoft Bob","Paint","Word","PowerPoint"],
+    [3,"Quale canzone dei Rolling Stones accompagnò il lancio di Windows 95?","«Start Me Up»","«Satisfaction»","«Paint It Black»","«Angie»"],
+    [3,"Con quale nome in codice fu sviluppata la console Nintendo Wii?","Revolution","Dolphin","Project Reality","Fusion"],
+    [3,"In quale giorno festivo americano fu lanciato Hotmail, nel 1996?","Il 4 luglio","Il Ringraziamento","Il 1° gennaio","Halloween"],
+    [1,"Quale attore interpreta il poliziotto John McClane in «Die Hard»?","Bruce Willis","Mel Gibson","Kurt Russell","Kevin Costner"],
+    [1,"Quale attore interpreta l'agente J in «Men in Black» (1997)?","Will Smith","Eddie Murphy","Jamie Foxx","Denzel Washington"],
+    [1,"Quale attore ha la faccia verde nel film «The Mask» del 1994?","Jim Carrey","Mike Myers","Eddie Murphy","Adam Sandler"],
+    [1,"Quale attore interpreta il reduce John Rambo nei film anni 80?","Sylvester Stallone","Arnold Schwarzenegger","Chuck Norris","Dolph Lundgren"],
+    [1,"Come si chiama il pallone «amico» di Tom Hanks in «Cast Away»?","Wilson","Spalding","Mikasa","Molten"],
+    [1,"In quale sport vinse l'oro olimpico Alberto Tomba a Calgary 1988?","Sci alpino","Snowboard","Pattinaggio","Bob"],
+    [1,"Con quale attore Massimo Boldi formò la coppia dei film di Natale?","Christian De Sica","Enrico Montesano","Carlo Verdone","Diego Abatantuono"],
+    [1,"Quale trio comico è protagonista di «Tre uomini e una gamba» (1997)?","Aldo, Giovanni e Giacomo","Marchesini, Lopez e Solenghi","I Fichi d'India","La Gialappa's Band"],
+    [1,"Vicino a quale città europea aprì Euro Disney nel 1992?","Parigi","Londra","Madrid","Amsterdam"],
+    [1,"In quale film con Tom Hanks si dice «Houston, abbiamo un problema»?","Apollo 13","Cast Away","Forrest Gump","Il miglio verde"],
+    [1,"In quale film si dice «Il mio nome è Massimo Decimo Meridio»?","Il gladiatore","Ben-Hur","Troy","Alexander"],
+    [1,"Quale attore dice «Say hello to my little friend» in «Scarface» (1983)?","Al Pacino","Robert De Niro","Joe Pesci","Marlon Brando"],
+    [1,"In quale film un bambino dice «Vedo la gente morta»?","Il sesto senso","The Others","Sleepy Hollow","Poltergeist"],
+    [1,"Come si chiama il mostro blu e peloso protagonista di «Monsters & Co.»?","Sulley","Mike","Boo","Randall"],
+    [1,"Quale attore interpreta Austin Powers, la spia con i denti storti?","Mike Myers","Jim Carrey","Rowan Atkinson","Ben Stiller"],
+    [1,"Quale attrice interpreta Lara Croft nel film «Tomb Raider» del 2001?","Angelina Jolie","Jennifer Lopez","Cameron Diaz","Julia Roberts"],
+    [1,"Quale attore interpreta Spider-Man nel film del 2002 di Sam Raimi?","Tobey Maguire","Andrew Garfield","Tom Holland","Matt Damon"],
+    [1,"Come si intitola il film horror del 1996 con l'assassino «Ghostface»?","Scream","Halloween","Venerdì 13","Hellraiser"],
+    [1,"Quale attore vinse l'Oscar come protagonista per «Rain Man»?","Dustin Hoffman","Robert De Niro","Al Pacino","Jack Nicholson"],
+    [1,"Quale coppia di attori è protagonista di «Non ci resta che piangere»?","Troisi e Benigni","Verdone e Troisi","Sordi e Tognazzi","Pozzetto e Villaggio"],
+    [1,"Qual è la prima regola del «Fight Club»?","Non parlare del Fight Club","Mai colpire alla testa","Si combatte solo di notte","Si entra solo su invito"],
+    [1,"Con quale cantante recita Kevin Costner in «Guardia del corpo»?","Whitney Houston","Mariah Carey","Madonna","Tina Turner"],
+    [1,"Quale attore dirige e interpreta William Wallace in «Braveheart»?","Mel Gibson","Kevin Costner","Russell Crowe","Liam Neeson"],
+    [1,"Che animale è Willy nel film «Free Willy - Un amico da salvare»?","Un'orca","Un delfino","Un beluga","Una foca"],
+    [1,"Quale console Sony del 2000 prese il posto della prima PlayStation?","PlayStation 2","PlayStation 3","PSP","Dreamcast"],
+    [1,"Quale famiglia di supereroi è protagonista del film Pixar del 2004?","Gli Incredibili","I Fantastici Quattro","Gli X-Men","I Robinson"],
+    [1,"Quale film del 1993 di Spielberg è girato quasi tutto in bianco e nero?","Schindler's List","Jurassic Park","Il colore viola","Salvate il soldato Ryan"],
+    [2,"In quale città americana si tennero le Olimpiadi estive del 1996?","Atlanta","Los Angeles","New York","Miami"],
+    [3,"Quale squadra africana batté la Francia campione all'esordio nei Mondiali 2002?","Senegal","Camerun","Nigeria","Ghana"],
+    [1,"Chi fu il capocannoniere dei Mondiali di Italia '90, con 6 gol?","Salvatore Schillaci","Roberto Baggio","Gianluca Vialli","Lothar Matthäus"],
+    [2,"Quale attrice interpreta «Il diario di Bridget Jones» (2001)?","Renée Zellweger","Julia Roberts","Meg Ryan","Kate Winslet"],
+    [2,"Quale attore interpreta Gandalf nei film del «Signore degli Anelli»?","Ian McKellen","Ian Holm","Christopher Lee","Patrick Stewart"],
+    [2,"Quale pilota francese di F1 era soprannominato «il Professore»?","Alain Prost","Jacques Laffite","Jean Alesi","René Arnoux"],
+    [2,"Quale attore australiano è il protagonista di «Mr. Crocodile Dundee»?","Paul Hogan","Mel Gibson","Hugh Jackman","Russell Crowe"],
+    [2,"Che animale è Cobi, la mascotte delle Olimpiadi di Barcellona 1992?","Un cane","Un gatto","Un toro","Un orso"],
+    [2,"Quale finale dei Mondiali fu la prima decisa ai calci di rigore?","Brasile-Italia del 1994","Italia-Francia del 2006","Argentina-Germania del 1990","Italia-Germania Ovest 1982"],
+    [3,"Quale attore, impegnato in una serie TV, dovette rinunciare a «Indiana Jones»?","Tom Selleck","Mel Gibson","Kevin Costner","Richard Gere"],
+    [3,"Contro quale squadra il Milan vinse 4-0 la finale di Coppa Campioni 1989?","Steaua Bucarest","Benfica","Real Madrid","Stella Rossa"],
+    [3,"Quale azzurro vinse la maratona olimpica di Seul 1988?","Gelindo Bordin","Stefano Baldini","Alberto Cova","Orlando Pizzolato"],
+    [3,"Quale film d'animazione fu il primo candidato all'Oscar come miglior film?","La bella e la bestia","Il re leone","Aladdin","Toy Story"],
+    [2,"Quale film vinse la Palma d'oro al Festival di Cannes del 1994?","Pulp Fiction","Forrest Gump","Schindler's List","Il postino"],
+    [2,"Quale Paese ospitò i Mondiali del 1986 dopo la rinuncia della Colombia?","Messico","Argentina","Brasile","Stati Uniti"],
+    [1,"Quale velocista canadese perse l'oro dei 100 metri a Seul 1988 per doping?","Ben Johnson","Carl Lewis","Linford Christie","Donovan Bailey"],
+    [2,"Quale nazionale vinse gli Europei del 1988 con il gol al volo di Van Basten?","Olanda","Unione Sovietica","Germania Ovest","Italia"],
+    [3,"Quali due Paesi ospitarono insieme gli Europei di calcio del 2000?","Belgio e Paesi Bassi","Austria e Svizzera","Svezia e Norvegia","Portogallo e Spagna"],
+    [3,"Chi progettò la piramide di vetro del Louvre, inaugurata nel 1989?","Ieoh Ming Pei","Renzo Piano","Norman Foster","Jean Nouvel"],
+    [3,"Quale di questi sport fece il suo debutto alle Olimpiadi di Sydney 2000?","Il triathlon","Il rugby a 7","Il golf","Lo skateboard"],
+    [1,"Quale sport praticava «Eddie l'Aquila», famoso a Calgary 1988?","Salto con gli sci","Bob","Pattinaggio","Sci di fondo"],
+    [2,"Che cosa raffigurano le banconote in euro, per non favorire nessun Paese?","Finestre, porte e ponti","Monumenti reali dei Paesi","Ritratti di grandi europei","Animali simbolo d'Europa"],
+    [2,"Quale città era la capitale della Germania Ovest?","Bonn","Francoforte","Amburgo","Monaco"],
+    [2,"In quale città olandese fu firmato nel 1992 il trattato che portò all'euro?","Maastricht","Amsterdam","L'Aia","Rotterdam"],
+    [2,"Quale città norvegese ospitò le Olimpiadi invernali del 1994?","Lillehammer","Oslo","Bergen","Trondheim"],
+    [2,"Come si chiama l'effetto di «Matrix» in cui la scena si ferma e la camera gira intorno?","Bullet time","Slow motion","Effetto zoom","Motion capture"],
+    [3,"Come si chiamava il pallone ufficiale dei Mondiali di Italia '90?","Etrusco Unico","Tango Italia","Azteca","Questra"],
+    [3,"Quale città spagnola ospitò l'Expo universale del 1992?","Siviglia","Barcellona","Madrid","Valencia"],
+    [3,"Come si chiamava il gruppo delle future Spice Girls prima del cambio di nome?","Touch","Sugar","Girl Power","Spicy"],
+    [2,"Da quale prodotto di uso quotidiano prende il nome «Teen Spirit» di Nirvana?","Un deodorante","Un dentifricio","Una gomma da masticare","Un profumo da uomo"],
+    [3,"Da quale brano per chitarra di un compositore spagnolo deriva la suoneria Nokia?","Gran Vals di Tárrega","Asturias di Albéniz","Capricho árabe di Tárrega","Recuerdos de la Alhambra"],
+    [3,"Quale titolo provvisorio aveva la sitcom «Friends» durante lo sviluppo?","Insomnia Cafe","Central Perk","Six of Us","Manhattan Friends"],
+    [3,"Il nome «Sega» è l'abbreviazione di quale nome di azienda?","Service Games","Sound Entertainment Games","Secret Games","Super Electronic Games"],
+    [3,"Come si chiamava all'inizio il progetto che poi diventò «Pokémon»?","Capsule Monsters","Pocket Creatures","Poké Ball Heroes","Little Monsters"],
+    [3,"Da quale luogo prendono il nome i Backstreet Boys?","Un mercato di Orlando","Un pub di Londra","Una strada di New York","Un locale di Los Angeles"],
+    [3,"Come si chiamava il gruppo di Chris Martin poco prima di diventare Coldplay?","Starfish","Blue Moon","Rocket Science","Paper Planes"],
+    [3,"Quale attore interpretava il Paninaro nel programma «Drive In»?","Enzo Braschi","Teo Teocoli","Giorgio Faletti","Ezio Greggio"],
+    [3,"Come venivano chiamate le ragazze in abiti succinti che servivano i clienti nel «Drive In»?","Ragazze fast food","Ragazze cin cin","Ragazze del bar","Ragazze jeans"],
+    [3,"Con quale canzone Elio e le Storie Tese arrivarono secondi a Sanremo 1996?","La terra dei cachi","Servi della gleba","Tapparella","Born to Be Abramo"],
+    [3,"Chi vinse Sanremo nel 1994 con «Passerà»?","Aleandro Baldi","Laura Pausini","Jovanotti","Eros Ramazzotti"],
+    [3,"Quale cantante italiano rappresentò l'Italia all'Eurovision 1991 con una canzone in napoletano?","Peppino di Capri","Pino Daniele","Nino D'Angelo","Massimo Ranieri"],
+    [3,"Come si chiamava il cane mascotte dei Mondiali di calcio del 1994?","Striker","Footix","Naranjito","Gauchito"],
+    [2,"In quale stadio si giocò la partita inaugurale dei Mondiali di Italia '90?","San Siro di Milano","Olimpico di Roma","San Paolo di Napoli","Delle Alpi di Torino"],
+    [3,"In quale stadio si giocò la finale dei Mondiali del 1994 tra Brasile e Italia?","Rose Bowl","Giants Stadium","Soldier Field","Stanford Stadium"]
+  ],
+  famosi: [
+    [1,"Chi dipinse la Gioconda?","Leonardo da Vinci","Michelangelo","Raffaello Sanzio","Sandro Botticelli"],
+    [1,"Quale campione brasiliano è detto «O Rei»?","Pelé","Diego Maradona","Ronaldo","Zico"],
+    [1,"Chi scrisse la Divina Commedia?","Dante Alighieri","Francesco Petrarca","Giovanni Boccaccio","Ludovico Ariosto"],
+    [1,"Chi sbarcò nelle Americhe nel 1492 per conto dei sovrani di Spagna?","Cristoforo Colombo","Amerigo Vespucci","Vasco da Gama","Giovanni Caboto"],
+    [2,"Chi scoprì le quattro lune maggiori di Giove?","Galileo Galilei","Christiaan Huygens","Johannes Kepler","Giovanni Cassini"],
+    [2,"Chi vinse il Nobel per la fisica nel 1909 per la telegrafia senza fili?","Guglielmo Marconi","Enrico Fermi","Nikola Tesla","Antonio Meucci"],
+    [1,"Chi dipinse «La notte stellata»?","Vincent van Gogh","Paul Cézanne","Edvard Munch","Paul Gauguin"],
+    [1,"Quale cantante è detto «il Re del Pop»?","Michael Jackson","Prince","Elvis Presley","George Michael"],
+    [1,"Quale cantante è detto «il Re del Rock and Roll»?","Elvis Presley","Chuck Berry","Buddy Holly","Jerry Lee Lewis"],
+    [1,"Quale calciatore argentino era soprannominato «El Pibe de Oro»?","Diego Maradona","Lionel Messi","Gabriel Batistuta","Mario Kempes"],
+    [2,"Di quale paese è il velocista Usain Bolt?","Giamaica","Stati Uniti","Trinidad e Tobago","Barbados"],
+    [1,"Chi scrisse «I promessi sposi»?","Alessandro Manzoni","Giovanni Verga","Giacomo Leopardi","Ugo Foscolo"],
+    [2,"Chi diresse il film «Titanic» del 1997?","James Cameron","Steven Spielberg","Ridley Scott","Robert Zemeckis"],
+    [1,"Chi interpreta Jack Sparrow in «Pirati dei Caraibi»?","Johnny Depp","Orlando Bloom","Brad Pitt","Geoffrey Rush"],
+    [1,"Chi ha scritto i libri di Harry Potter?","J. K. Rowling","J. R. R. Tolkien","Roald Dahl","C. S. Lewis"],
+    [1,"Chi dipinse «Guernica»?","Pablo Picasso","Salvador Dalí","Joan Miró","Francisco Goya"],
+    [2,"Quale fisico britannico scrisse «Dal big bang ai buchi neri»?","Stephen Hawking","Brian Cox","Roger Penrose","Paul Davies"],
+    [2,"Chi diresse la costruzione della prima pila atomica a Chicago, nel 1942?","Enrico Fermi","Emilio Segrè","Carlo Rubbia","Bruno Pontecorvo"],
+    [2,"Chi compose «Le quattro stagioni»?","Antonio Vivaldi","Tomaso Albinoni","Arcangelo Corelli","Giuseppe Tartini"],
+    [2,"Chi compose il «Bolero»?","Maurice Ravel","Claude Debussy","Erik Satie","Georges Bizet"],
+    [2,"Chi creò il detective Sherlock Holmes?","Arthur Conan Doyle","Agatha Christie","G. K. Chesterton","Wilkie Collins"],
+    [3,"Qual è il vero cognome di Carlo Collodi, il papà di Pinocchio?","Lorenzini","Bianchini","Marchetti","Rossetti"],
+    [2,"Quale italiano vinse il Nobel per la letteratura nel 1997?","Dario Fo","Eugenio Montale","Salvatore Quasimodo","Umberto Eco"],
+    [1,"Chi vinse l'Oscar come miglior attore per «La vita è bella»?","Roberto Benigni","Marcello Mastroianni","Carlo Verdone","Massimo Troisi"],
+    [2,"Chi diresse «C'era una volta il West»?","Sergio Leone","Sergio Corbucci","Sergio Sollima","Dario Argento"],
+    [2,"Chi compose la colonna sonora di «Il buono, il brutto, il cattivo»?","Ennio Morricone","Nino Rota","Riz Ortolani","Piero Piccioni"],
+    [1,"Quale calciatore italiano era detto «il Divin Codino»?","Roberto Baggio","Francesco Totti","Alessandro Del Piero","Roberto Mancini"],
+    [1,"Quale ciclista era detto «il Pirata»?","Marco Pantani","Felice Gimondi","Fausto Coppi","Francesco Moser"],
+    [2,"Quale ciclista era detto «Ginettaccio»?","Gino Bartali","Fausto Coppi","Felice Gimondi","Francesco Moser"],
+    [1,"Quale pilota di moto è detto «il Dottore»?","Valentino Rossi","Max Biaggi","Loris Capirossi","Andrea Dovizioso"],
+    [2,"Quale nuotatore ha vinto 23 medaglie d'oro olimpiche?","Michael Phelps","Mark Spitz","Ian Thorpe","Ryan Lochte"],
+    [2,"Quale ginnasta ottenne il primo 10 perfetto alle Olimpiadi del 1976?","Nadia Comăneci","Olga Korbut","Simone Biles","Larisa Latynina"],
+    [2,"Chi scoprì la penicillina?","Alexander Fleming","Louis Pasteur","Robert Koch","Joseph Lister"],
+    [2,"Chi scrisse «L'origine delle specie»?","Charles Darwin","Alfred Wallace","Jean-Baptiste Lamarck","Thomas Huxley"],
+    [2,"Quale scienziata scoprì il radio e il polonio?","Marie Curie","Irène Curie","Lise Meitner","Rosalind Franklin"],
+    [1,"Quale scienziata italiana vinse il Nobel per la medicina nel 1986?","Rita Levi-Montalcini","Margherita Hack","Fabiola Gianotti","Elena Cattaneo"],
+    [2,"Quale astrofisica italiana diresse l'Osservatorio astronomico di Trieste?","Margherita Hack","Rita Levi-Montalcini","Fabiola Gianotti","Samantha Cristoforetti"],
+    [2,"Chi scrisse «Il nome della rosa»?","Umberto Eco","Primo Levi","Italo Calvino","Leonardo Sciascia"],
+    [2,"Chi è l'autore di «La canzone di Marinella»?","Fabrizio De André","Francesco Guccini","Luigi Tenco","Gino Paoli"],
+    [2,"Da quale paese del Modenese viene Vasco Rossi?","Zocca","Sassuolo","Pavullo nel Frignano","Maranello"],
+    [2,"Chi dettò il libro «Il Milione»?","Marco Polo","Giovanni Caboto","Amerigo Vespucci","Antonio Pigafetta"],
+    [2,"Chi fu il primo uomo a raggiungere il Polo Sud, nel 1911?","Roald Amundsen","Robert Scott","Ernest Shackleton","Fridtjof Nansen"],
+    [2,"Chi fu il primo alpinista a scalare tutti i 14 ottomila?","Reinhold Messner","Walter Bonatti","Achille Compagnoni","Edmund Hillary"],
+    [2,"Chi vinse l'Oscar come miglior attrice per «La ciociara»?","Sophia Loren","Gina Lollobrigida","Claudia Cardinale","Anna Magnani"],
+    [2,"Quale fisico italiano scomparve nel nulla nel 1938?","Ettore Majorana","Bruno Pontecorvo","Franco Rasetti","Edoardo Amaldi"],
+    [3,"Chi dipinse il misterioso quadro «La tempesta», del primo Cinquecento?","Giorgione","Tiziano","Tintoretto","Paolo Veronese"],
+    [2,"Chi progettò la cupola di Santa Maria del Fiore a Firenze?","Filippo Brunelleschi","Leon Battista Alberti","Donatello","Giotto"],
+    [2,"Chi progettò il colonnato di piazza San Pietro a Roma?","Gian Lorenzo Bernini","Francesco Borromini","Donato Bramante","Carlo Maderno"],
+    [3,"Chi dipinse «Colazione sull'erba» nel 1863?","Édouard Manet","Claude Monet","Pierre-Auguste Renoir","Edgar Degas"],
+    [2,"Quale tenore napoletano, nato nel 1873, è considerato tra i più grandi di sempre?","Enrico Caruso","Beniamino Gigli","Tito Schipa","Luciano Pavarotti"],
+    [3,"Chi salì per primo sul K2, nel 1954, insieme a Lino Lacedelli?","Achille Compagnoni","Walter Bonatti","Ardito Desio","Cesare Maestri"],
+    [2,"Chi ideò le Olimpiadi moderne, la cui prima edizione fu nel 1896?","Pierre de Coubertin","Avery Brundage","Juan Antonio Samaranch","Carl Diem"],
+    [2,"Quale fisico italiano vinse il Nobel nel 1984 per la scoperta dei bosoni W e Z?","Carlo Rubbia","Enrico Fermi","Emilio Segrè","Riccardo Giacconi"],
+    [2,"Quale compositore era detto «il Cigno di Pesaro»?","Gioachino Rossini","Giuseppe Verdi","Gaetano Donizetti","Giacomo Puccini"],
+    [2,"Quale monaco scoprì le leggi dell'ereditarietà incrociando piselli?","Gregor Mendel","Charles Darwin","Hugo de Vries","Thomas Morgan"],
+    [2,"Quale matematico pisano ha dato il nome a una celebre successione di numeri?","Leonardo Fibonacci","Gerolamo Cardano","Luca Pacioli","Niccolò Tartaglia"],
+    [2,"Che lavoro faceva Harrison Ford prima di diventare un attore famoso?","Il falegname","L'idraulico","Il muratore","L'elettricista"],
+    [2,"Qual è il vero nome di Elton John, quello di nascita?","Reginald Dwight","Richard Davies","Robert Dwight","Reginald Hamilton"],
+    [3,"Qual è il vero cognome di Lady Gaga?","Germanotta","Gagliotti","Giannotta","Gerbasi"],
+    [2,"Quanti Oscar come miglior regista ha vinto Alfred Hitchcock?","Nessuno","Uno","Due","Tre"],
+    [2,"In quale città è nato il conduttore Mike Bongiorno?","New York","Torino","Milano","Roma"],
+    [3,"Qual era il vero cognome di Raffaella Carrà?","Pelloni","Pellegrini","Pelizzari","Pellini"],
+    [3,"Quale incarico ebbe Isaac Newton alla Zecca di Londra dal 1699?","Direttore","Guardia notturna","Contabile","Incisore delle monete"],
+    [3,"Quanto era alto circa Napoleone Bonaparte?","1,69 m","1,57 m","1,50 m","1,82 m"],
+    [3,"Che titolo nobiliare diede Napoleone ad Alessandro Volta?","Conte","Barone","Duca","Marchese"],
+    [2,"Che titolo di studio ha ottenuto Brian May, il chitarrista dei Queen?","Dottorato in astrofisica","Laurea in medicina","Laurea in ingegneria","Dottorato in chimica"],
+    [2,"Che lavoro faceva Quentin Tarantino prima di fare il regista?","Commesso in videonoleggio","Il benzinaio","Il cameriere","Il postino"],
+    [3,"Che lavoro fece Garibaldi a New York nel 1850?","Fabbricò candele","Il tipografo","Il sarto","Il fabbro"],
+    [3,"Di quale origine era la dinastia di Cleopatra?","Greco-macedone","Egiziana","Nubiana","Persiana"],
+    [2,"In quale città è nato Lionel Messi?","Rosario","Buenos Aires","Córdoba","Mendoza"],
+    [2,"Qual è il vero nome di battesimo di Pelé?","Edson","Edvaldo","Eduardo","Edmilson"],
+    [3,"Qual è il vero cognome di Bob Dylan?","Zimmerman","Dillon","Ginsberg","Kaminski"],
+    [3,"Qual è il vero cognome di David Bowie?","Jones","Jenkins","Brown","Hunter"],
+    [3,"Quale strumento suonava in gruppi jazz il giovane Piero Angela?","Il pianoforte","La tromba","Il clarinetto","Il contrabbasso"],
+    [2,"Che lavoro faceva Adriano Celentano prima del successo?","L'orologiaio","Il meccanico","Il tipografo","Il gelataio"],
+    [3,"Che lavoro faceva Luciano Pavarotti prima di fare il tenore?","Il maestro elementare","Il fornaio","L'impiegato di banca","Il geometra"],
+    [1,"Per quale film Leonardo DiCaprio ha vinto il suo primo Oscar?","Revenant - Redivivo","Titanic","The Aviator","The Wolf of Wall Street"],
+    [3,"In quale città è nato Freddie Mercury?","Stone Town, a Zanzibar","Londra","Bombay","Il Cairo"],
+    [2,"In quale città è nato Bruce Lee?","San Francisco","Hong Kong","Shanghai","Pechino"],
+    [3,"In quale città è nata Audrey Hepburn?","Bruxelles","Londra","Amsterdam","Parigi"],
+    [3,"In quale paese di oggi è nato lo scienziato Nikola Tesla?","Croazia","Serbia","Bosnia","Ungheria"],
+    [1,"Chi scolpì il David di marmo alto oltre 5 metri, a Firenze?","Michelangelo","Donatello","Bernini","Raffaello"],
+    [1,"Quale mese dell'anno porta il nome di Giulio Cesare?","Luglio","Giugno","Agosto","Marzo"],
+    [2,"Quale scienziato russo studiò i riflessi condizionati con i cani?","Ivan Pavlov","Dmitrij Mendeleev","Andrej Sacharov","Pëtr Kapica"],
+    [2,"Quale medico inglese ideò il vaccino contro il vaiolo?","Edward Jenner","Joseph Lister","William Harvey","Alexander Fleming"],
+    [2,"Chi arrivò secondo al Polo Sud, nel 1912, dopo Amundsen?","Robert Falcon Scott","Ernest Shackleton","Fridtjof Nansen","Edmund Hillary"],
+    [2,"Quale inventore era detto «il Mago di Menlo Park»?","Thomas Edison","Nikola Tesla","Alexander Graham Bell","Henry Ford"],
+    [3,"In quale città Marco Polo, prigioniero, dettò «Il Milione» a Rustichello?","Genova","Venezia","Pisa","Costantinopoli"],
+    [2,"In quale città nacque Giuseppe Garibaldi?","Nizza","Genova","Torino","Roma"],
+    [2,"Quale pratica, oggi screditata, studiò a lungo Isaac Newton?","L'alchimia","La frenologia","La numerologia","L'omeopatia"],
+    [3,"Dove trascorse gli ultimi anni Galileo, confinato nella sua villa?","Arcetri","Pisa","Padova","Pavia"],
+    [1,"In quale città nacque Galileo Galilei?","Pisa","Firenze","Padova","Roma"],
+    [3,"Come si chiamava la nave di Shackleton rimasta bloccata nei ghiacci nel 1915?","Endurance","Discovery","Nimrod","Fram"],
+    [3,"Come si chiamava la nave della spedizione di Scott al Polo Sud, nel 1910?","Terra Nova","Endurance","Fram","Beagle"],
+    [3,"Quale esploratore britannico raggiunse le Hawaii nel 1778?","James Cook","Ferdinando Magellano","Vasco da Gama","Francis Drake"],
+    [3,"Con quale nome nacque Gengis Khan?","Temüjin","Kublai","Ögödei","Tamerlano"],
+    [3,"Che mestiere facevano i fratelli Wright prima di costruire aerei?","Costruivano biciclette","Costruivano automobili","Riparavano orologi","Gestivano una ferrovia"],
+    [3,"Come si chiamava la navicella con cui Gagarin volò nello spazio nel 1961?","Vostok 1","Sojuz 1","Sputnik 2","Apollo 1"],
+    [3,"Come si chiamava l'aereo di Lindbergh nella trasvolata atlantica del 1927?","Spirit of St. Louis","Spirit of America","Winged Victory","Spirit of New York"],
+    [2,"Con quale animale Luigi Galvani studiò l'elettricità nei muscoli?","Con le rane","Con i topi","Con i piccioni","Con i cavalli"],
+    [3,"Che mestiere faceva Edmund Hillary, il primo con Tenzing sull'Everest?","L'apicoltore","Il maestro","Il pescatore","Il falegname"],
+    [3,"Che lavoretto faceva sui treni, da ragazzo, Thomas Edison?","Vendeva giornali e dolciumi","Faceva il bigliettaio","Puliva i vagoni","Suonava il violino"],
+    [1,"Quale attore e regista interpretò Charlot, il vagabondo con bombetta e bastoncino?","Charlie Chaplin","Buster Keaton","Harold Lloyd","Stan Laurel"],
+    [1,"Quale attore australiano ha interpretato Wolverine nei film degli X-Men?","Hugh Jackman","Ryan Reynolds","Henry Cavill","Chris Evans"],
+    [1,"Quale attore napoletano è detto «il principe della risata»?","Totò","Peppino De Filippo","Massimo Troisi","Nino Taranto"],
+    [1,"Quale regista ha creato la saga di «Star Wars»?","George Lucas","Steven Spielberg","James Cameron","Ridley Scott"],
+    [2,"Su quale sito fu notato da giovanissimo il cantante Justin Bieber?","YouTube","MySpace","Facebook","Instagram"],
+    [1,"Chi interpreta il pilota Maverick nel film «Top Gun» del 1986?","Tom Cruise","Brad Pitt","Kevin Costner","Mel Gibson"],
+    [1,"Quale ex wrestler è noto con il soprannome «The Rock»?","Dwayne Johnson","John Cena","Vin Diesel","Dave Bautista"],
+    [1,"Come si chiamano nei Paesi di lingua inglese i comici Stanlio e Ollio?","Laurel e Hardy","Abbott e Costello","Martin e Lewis","Hope e Crosby"],
+    [1,"Quale cantante italiano è detto «il Molleggiato»?","Adriano Celentano","Gianni Morandi","Little Tony","Renato Zero"],
+    [1,"Aldo, Giovanni e… come si chiama il terzo del trio comico?","Giacomo","Piero","Marco","Franco"],
+    [1,"Quale attore interpreta Ace Ventura, l'investigatore di animali?","Jim Carrey","Mike Myers","Adam Sandler","Ben Stiller"],
+    [1,"Quale gruppo ha fondato Dave Grohl dopo la fine dei Nirvana?","Foo Fighters","Pearl Jam","Green Day","Soundgarden"],
+    [1,"Quale attore interpreta James Bond in «Casino Royale» del 2006?","Daniel Craig","Pierce Brosnan","Roger Moore","Timothy Dalton"],
+    [1,"Quale attore balla con il completo bianco ne «La febbre del sabato sera»?","John Travolta","Patrick Swayze","Richard Gere","Sylvester Stallone"],
+    [1,"Quale conduttrice porta in TV «C'è posta per te» dal 2000?","Maria De Filippi","Simona Ventura","Barbara d'Urso","Antonella Clerici"],
+    [1,"Quale cantante è detta «Material Girl», dal titolo di una sua canzone?","Madonna","Cher","Kylie Minogue","Cyndi Lauper"],
+    [1,"Chi interpreta Johnny Castle nel film «Dirty Dancing»?","Patrick Swayze","John Travolta","Tom Cruise","Kevin Bacon"],
+    [2,"Quale comico siciliano formava coppia con Ciccio Ingrassia?","Franco Franchi","Lando Buzzanca","Pippo Franco","Renato Pozzetto"],
+    [2,"Quale personaggio per bambini, un clown, interpretava Sandra Mondaini?","Sbirulino","Pinocchio","Bozo","Fofò"],
+    [3,"Quale strumento suona lo showman Renzo Arbore?","Il clarinetto","Il sassofono","La tromba","Il violino"],
+    [3,"In quale città ligure è nato il conduttore Fabio Fazio?","Savona","Genova","La Spezia","Imperia"],
+    [2,"Quale attrice svedese di Hollywood era detta «la Divina»?","Greta Garbo","Marlene Dietrich","Rita Hayworth","Veronica Lake"],
+    [2,"Di quale isola dei Caraibi è originaria la cantante Rihanna?","Barbados","Giamaica","Cuba","Trinidad"],
+    [3,"Quale teatro elisabettiano di Villa Borghese a Roma diresse Gigi Proietti?","Il Globe Theatre","Il Teatro Sistina","Il Teatro Argentina","Il Teatro Eliseo"],
+    [2,"Con quale ballerina Fred Astaire girò il film «Cappello a cilindro»?","Ginger Rogers","Rita Hayworth","Cyd Charisse","Judy Garland"],
+    [3,"Quale di questi fu un lavoro di Sean Connery da giovane?","Il lattaio","Il pompiere","Il cuoco","Il postino"],
+    [3,"Che materia insegnò Hugh Jackman in una scuola inglese prima di fare l'attore?","Educazione fisica","Musica","Storia","Matematica"],
+    [3,"In quale città è nato l'attore Keanu Reeves?","Beirut","Honolulu","Toronto","Los Angeles"],
+    [3,"Per quale film Charlie Chaplin vinse il suo unico Oscar non onorario, nel 1973?","Luci della ribalta","Il grande dittatore","Tempi moderni","Il monello"],
+    [3,"In quale quartiere di Napoli è nato Totò?","La Sanità","Il Vomero","Posillipo","Chiaia"],
+    [3,"Quale film girò George Lucas nel 1973, prima di «Star Wars»?","American Graffiti","Tucker","Willow","Jaws"],
+    [3,"Quale personaggio creò Walt Disney prima di Topolino, perdendone i diritti?","Oswald il coniglio","Pluto il cane","Paperino","Clarabella la mucca"],
+    [3,"Qual era il titolo provvisorio di «Yesterday» dei Beatles, secondo McCartney?","Scrambled Eggs","Tomorrow Morning","Blue Sunday","Dream Tune"],
+    [3,"Quale strumento studiò al conservatorio il compositore Ennio Morricone?","La tromba","Il violino","Il pianoforte","Il clarinetto"],
+    [3,"In quale materia si laureò il cantautore Enzo Jannacci?","Medicina","Ingegneria","Giurisprudenza","Architettura"],
+    [3,"Che cosa ricordava il soprannome «Satchmo» di Louis Armstrong?","La sua bocca grande","La sua tromba d'ottone","La sua città natale","Il suo cappello"],
+    [3,"Da che cosa Jim Henson ricavò il primo pupazzo di Kermit?","Dal cappotto di sua madre","Da un vecchio tappeto","Da una tenda del teatro","Da un peluche della figlia"],
+    [3,"Da che cosa deriva il nome «Foo Fighters»?","Dagli UFO visti dai piloti","Da una marca di birra","Da un film horror","Dal soprannome di Grohl"],
+    [3,"In quale città è nata Mina, detta «la Tigre di Cremona»?","Busto Arsizio","Cremona","Varese","Lodi"],
+    [2,"In quale città americana è nato Elvis Presley?","Tupelo","Memphis","Nashville","New Orleans"],
+    [3,"Quale università londinese frequentò Mick Jagger prima dei Rolling Stones?","London School of Economics","Imperial College","King's College","Oxford"],
+    [3,"Che costume indossava Brad Pitt davanti a un ristorante, prima della fama?","Un costume da pollo","Un costume da orso","Un costume da hot dog","Un costume da pirata"],
+    [2,"Quale attore del cinema muto era detto «faccia di pietra»?","Buster Keaton","Charlie Chaplin","Harold Lloyd","Stan Laurel"],
+    [2,"Quale sport praticava Dwayne Johnson all'università prima del wrestling?","Football americano","Basket","Pugilato","Rugby"],
+    [2,"In quale città è nato l'attore Jackie Chan?","Hong Kong","Pechino","Shanghai","Taipei"],
+    [2,"Con quale nome di battesimo nacque Marilyn Monroe?","Norma Jeane","Mary Jane","Margaret Ann","Marilyn Jean"],
+    [1,"Di quale Paese è il tennista Novak Djokovic?","Serbia","Croazia","Svizzera","Russia"],
+    [1,"In quale sport si è affermata la statunitense Simone Biles?","Ginnastica artistica","Nuoto","Atletica leggera","Pattinaggio"],
+    [2,"Chi scrisse «Moby Dick», la storia della balena bianca?","Herman Melville","Jack London","Mark Twain","Ernest Hemingway"],
+    [1,"Chi ha scritto il romanzo «Oliver Twist»?","Charles Dickens","Oscar Wilde","Rudyard Kipling","Thomas Hardy"],
+    [1,"Quale scrittore danese ha scritto «La sirenetta» e «Il brutto anatroccolo»?","Hans Christian Andersen","Charles Perrault","Carlo Collodi","Astrid Lindgren"],
+    [2,"Chi ha scritto il romanzo «Piccole donne»?","Louisa May Alcott","Jane Austen","Emily Brontë","Johanna Spyri"],
+    [2,"Chi ha scritto «Robinson Crusoe»?","Daniel Defoe","Jonathan Swift","Jules Verne","Robert Louis Stevenson"],
+    [1,"Quale commediografo veneziano ha scritto «La locandiera»?","Carlo Goldoni","Luigi Pirandello","Dario Fo","Eduardo De Filippo"],
+    [1,"Chi ha scritto la commedia «Natale in casa Cupiello»?","Eduardo De Filippo","Totò","Dario Fo","Carlo Goldoni"],
+    [2,"Quale aviatrice statunitense fu la prima donna a volare da sola sull'Atlantico, nel 1932?","Amelia Earhart","Bessie Coleman","Jacqueline Cochran","Anne Morrow Lindbergh"],
+    [1,"Quale illusionista era famoso per le evasioni da catene, manette e bauli?","Harry Houdini","David Copperfield","Silvan","Harry Blackstone"],
+    [1,"Quale esploratore francese del mare viaggiava a bordo della nave «Calypso»?","Jacques Cousteau","Thor Heyerdahl","Folco Quilici","Jacques Mayol"],
+    [1,"Quale chef britannico, noto per il carattere esplosivo, ha condotto «Hell's Kitchen»?","Gordon Ramsay","Heston Blumenthal","Bruno Barbieri","Joe Bastianich"],
+    [2,"Quale cuoco britannico ha lanciato nel 1999 il programma «The Naked Chef»?","Jamie Oliver","Heston Blumenthal","Antonino Cannavacciuolo","Gordon Ramsay"],
+    [1,"Come si chiama l'avaro protagonista del «Canto di Natale» di Dickens?","Ebenezer Scrooge","Bob Cratchit","Jacob Marley","Oliver Twist"],
+    [1,"Quale pugile era famoso per la frase «vola come una farfalla, pungi come un'ape»?","Muhammad Ali","Mike Tyson","Joe Frazier","Rocky Marciano"],
+    [1,"Chi ha scritto il romanzo «Tre metri sopra il cielo»?","Federico Moccia","Fabio Volo","Alessandro Baricco","Niccolò Ammaniti"],
+    [1,"Chi ha scritto il romanzo «L'alchimista»?","Paulo Coelho","Gabriel García Márquez","Isabel Allende","Jorge Amado"],
+    [2,"Chi ha scritto la saga di «Twilight»?","Stephenie Meyer","Suzanne Collins","J. K. Rowling","Veronica Roth"],
+    [2,"Chi ha scritto la trilogia di «Hunger Games»?","Suzanne Collins","Veronica Roth","Stephenie Meyer","Lauren Oliver"],
+    [1,"In quale sport ha fatto la storia lo statunitense Tiger Woods?","Golf","Tennis","Basket","Baseball"],
+    [1,"In quale sport ha vinto medaglie olimpiche l'italiana Tania Cagnotto?","Tuffi","Nuoto sincronizzato","Pallanuoto","Canottaggio"],
+    [2,"Quale cuoca marchigiana ha condotto in TV «Fatto in casa per voi»?","Benedetta Rossi","Csaba dalla Zorza","Anna Moroni","Luisanna Messeri"],
+    [1,"Quale pittore olandese dipinse la celebre serie dei «Girasoli»?","Vincent van Gogh","Claude Monet","Rembrandt","Paul Cézanne"],
+    [1,"Chi ha scritto il libro «Gomorra», uscito nel 2006?","Roberto Saviano","Andrea Camilleri","Oriana Fallaci","Niccolò Ammaniti"],
+    [1,"In quale sport si è affermata la sciatrice Federica Brignone?","Sci alpino","Sci di fondo","Biathlon","Snowboard"],
+    [2,"Chi ha scritto «Le cronache di Narnia»?","C. S. Lewis","J. R. R. Tolkien","Roald Dahl","Lewis Carroll"],
+    [2,"Quale pittore olandese è famoso per le composizioni di linee nere e rettangoli rossi, blu e gialli?","Piet Mondrian","Vincent van Gogh","Jan Vermeer","M. C. Escher"],
+    [2,"Quale artista giapponese creò la stampa «La grande onda di Kanagawa»?","Hokusai","Hiroshige","Utamaro","Yayoi Kusama"],
+    [2,"Chi ha scritto «Le avventure di Cipollino»?","Gianni Rodari","Carlo Collodi","Italo Calvino","Emilio Salgari"],
+    [2,"Quale esploratore norvegese attraversò il Pacifico su una zattera, la «Kon-Tiki», nel 1947?","Thor Heyerdahl","Roald Amundsen","Fridtjof Nansen","Jacques Cousteau"],
+    [2,"Secondo la leggenda, quale soldato corse da Maratona ad Atene per annunciare la vittoria sui Persiani?","Fidippide","Leonida","Milziade","Temistocle"],
+    [2,"Quale pioniere francese attraversò in aereo la Manica nel 1909?","Louis Blériot","Charles Lindbergh","Alberto Santos-Dumont","Henri Farman"],
+    [3,"In quale cittadina romagnola nacque Pellegrino Artusi, autore de «La scienza in cucina»?","Forlimpopoli","Cesenatico","Predappio","Bagnacavallo"],
+    [2,"Da quale pittore veneziano prende il nome il piatto di carne cruda chiamato carpaccio?","Vittore Carpaccio","Giorgione","Canaletto","Tintoretto"],
+    [3,"Per quale cantante lirica lo chef Escoffier inventò la pesca Melba?","Nellie Melba","Maria Callas","Adelina Patti","Jenny Lind"],
+    [2,"Da quale pittore veneziano prende il nome il cocktail Bellini, nato all'Harry's Bar?","Giovanni Bellini","Tiziano","Giorgione","Tintoretto"],
+    [1,"A quale sport si dedicò Michael Jordan dopo il primo ritiro dal basket, nel 1993?","Baseball","Football americano","Golf","Hockey su ghiaccio"],
+    [3,"Quale di questi sport praticava da ragazzo Usain Bolt, prima di dedicarsi alla corsa?","Cricket","Hockey su ghiaccio","Pallanuoto","Golf"],
+    [3,"Qual era il nome di battesimo di Dante Alighieri?","Durante","Dantino","Alighiero","Durando"],
+    [3,"Qual è il vero cognome dello scrittore che si faceva chiamare Alberto Moravia?","Pincherle","Moravi","Morante","Piovene"],
+    [3,"Qual era il vero cognome di Molière, il commediografo francese?","Poquelin","Corneille","Racine","Marivaux"],
+    [3,"Qual era il vero cognome del pittore Sandro Botticelli?","Filipepi","Botticini","Lippi","Ghirlandaio"],
+    [2,"In quale isola nacque il pittore El Greco, detto «il Greco»?","Creta","Rodi","Corfù","Cipro"],
+    [2,"In quale Paese di oggi è nato J. R. R. Tolkien, l'autore del «Signore degli Anelli»?","Sudafrica","Inghilterra","Irlanda","Nuova Zelanda"],
+    [2,"In quale Paese fu ferito Hemingway, giovane autista di ambulanze nella Prima guerra mondiale?","Italia","Francia","Belgio","Austria"],
+    [3,"In quale città dell'India è nato Rudyard Kipling, l'autore de «Il libro della giungla»?","Bombay","Calcutta","Nuova Delhi","Madras"],
+    [3,"Quale lavoro faceva Paul Gauguin a Parigi prima di dedicarsi all'arte?","In una società di Borsa","Il fornaio","Il medico di campagna","Il maestro elementare"],
+    [3,"Quale di questi fu un lavoro di Vincent van Gogh prima di fare il pittore?","Mercante d'arte","Fornaio","Notaio","Marinaio"],
+    [2,"Quale pilota era detto «il Mantovano volante»?","Tazio Nuvolari","Achille Varzi","Alberto Ascari","Giuseppe Campari"],
+    [3,"Quale chef fu il primo in Italia a ottenere tre stelle Michelin?","Gualtiero Marchesi","Carlo Cracco","Gianfranco Vissani","Massimo Bottura"],
+    [1,"Quale politico è stato il primo presidente afroamericano degli Stati Uniti?","Barack Obama","Bill Clinton","George W. Bush","Jimmy Carter"],
+    [1,"Quale leader fu liberato nel 1990 dopo 27 anni di carcere e poi divenne presidente del Sudafrica?","Nelson Mandela","Desmond Tutu","Kofi Annan","Martin Luther King"],
+    [1,"In quale città indiana lavorò per gran parte della vita Madre Teresa?","Calcutta","Nuova Delhi","Mumbai","Madras"],
+    [1,"Di quale Paese è il calciatore Cristiano Ronaldo?","Portogallo","Spagna","Brasile","Argentina"],
+    [1,"Con la Nazionale di quale Paese ha giocato l'attaccante Zlatan Ibrahimović?","Svezia","Norvegia","Danimarca","Croazia"],
+    [1,"In quale Paese è nato papa Giovanni Paolo II?","Polonia","Germania","Argentina","Ungheria"],
+    [1,"Quale sport ha reso famoso il campione statunitense LeBron James?","Basket","Football americano","Baseball","Pallavolo"],
+    [1,"In quale Paese è nato l'attore Arnold Schwarzenegger?","Austria","Germania","Svizzera","Stati Uniti"],
+    [1,"Di quale Paese era il pilota di Formula 1 Ayrton Senna?","Brasile","Argentina","Portogallo","Colombia"],
+    [1,"Quale sciatore italiano era detto «la Bomba»?","Alberto Tomba","Gustav Thöni","Kristian Ghedina","Deborah Compagnoni"],
+    [1,"Quale strumento ad arco suonava fin da ragazzo Albert Einstein?","Il violino","Il violoncello","La viola","Il contrabbasso"],
+    [3,"In quale sport Abraham Lincoln si guadagnò da giovane fama di forzuto, con una sfida famosa?","La lotta","Il pugilato","La scherma","Il tiro con l'arco"],
+    [2,"In quale materia si laureò Ernesto «Che» Guevara?","Medicina","Giurisprudenza","Agraria","Architettura"],
+    [2,"Che lavoro faceva J. R. R. Tolkien a Oxford, oltre a scrivere?","Professore universitario","Bibliotecario","Archeologo","Giornalista"]
+  ],
+  motori: [
+    [1,"Quale marchio italiano ha come simbolo il cavallino rampante?","Ferrari","Maserati","Alfa Romeo","Lancia"],
+    [1,"Quale animale c'è nel logo della Lamborghini?","Un toro","Un cavallo","Un leone","Un giaguaro"],
+    [1,"In quale città nacque la Fiat nel 1899?","Torino","Milano","Genova","Modena"],
+    [1,"Quale casa tedesca produsse il «Maggiolino»?","Volkswagen","BMW","Opel","Mercedes-Benz"],
+    [1,"Quale casa giapponese produce la Corolla?","Toyota","Honda","Nissan","Mazda"],
+    [1,"Quale circuito lombardo è detto «il Tempio della velocità»?","Monza","Imola","Mugello","Misano"],
+    [1,"In quale principato si corre un GP di F1 tra le strade cittadine?","Monaco","Andorra","Liechtenstein","Lussemburgo"],
+    [1,"Quale pilota Ferrari vinse cinque titoli di F1 di fila dal 2000 al 2004?","Michael Schumacher","Sebastian Vettel","Mika Häkkinen","Rubens Barrichello"],
+    [2,"In quale città emiliana ha sede la Ferrari?","Maranello","Modena","Bologna","Parma"],
+    [1,"Come si chiamava la storica compagnia aerea di bandiera italiana, fino al 2021?","Alitalia","Air Italy","Meridiana","Volotea"],
+    [1,"Quale aereo di linea supersonico fu costruito da Francia e Regno Unito?","Concorde","Boeing 747","Airbus A380","Boeing 707"],
+    [1,"Quale transatlantico affondò nel 1912 dopo aver urtato un iceberg?","Titanic","Lusitania","Britannic","Queen Mary"],
+    [1,"Quale celebre treno di lusso collegava Parigi a Costantinopoli?","Orient Express","Glacier Express","Transiberiana","Blue Train"],
+    [1,"Come si chiama la ferrovia più lunga del mondo, che attraversa la Russia?","Transiberiana","Transandina","Transcaspica","Transaustraliana"],
+    [1,"Quale monumento di New York fu un dono della Francia?","La Statua della Libertà","L'Empire State Building","Il Ponte di Brooklyn","Il Chrysler Building"],
+    [1,"Quale canale collega l'oceano Atlantico al Pacifico?","Il Canale di Panama","Il Canale di Suez","Il Canale di Kiel","Il Canale di Corinto"],
+    [1,"Come si chiama il treno che collega Londra e Parigi sotto la Manica?","Eurostar","TGV","Thalys","Frecciarossa"],
+    [1,"Come si chiama il celebre treno giapponese ad alta velocità?","Shinkansen","TGV","ICE","AVE"],
+    [2,"Quale casa di moto ha sede a Milwaukee, negli Stati Uniti?","Harley-Davidson","Triumph","Yamaha","BMW"],
+    [1,"Quale auto Ford ha un cavallo al galoppo come simbolo?","Ford Mustang","Ford Focus","Ford Fiesta","Ford Thunderbird"],
+    [1,"Chi lanciò la Ford T con la catena di montaggio?","Henry Ford","Walter Chrysler","Louis Chevrolet","Ransom Olds"],
+    [1,"Quale canale collega il Mediterraneo al Mar Rosso?","Il Canale di Suez","Il Canale di Panama","Il Canale di Kiel","Il Canale di Corinto"],
+    [2,"Quale casa motociclistica ha sede a Borgo Panigale, a Bologna?","Ducati","Aprilia","Moto Guzzi","MV Agusta"],
+    [1,"Quale marca britannica produsse la DB5 guidata da James Bond?","Aston Martin","Jaguar","Bentley","Lotus"],
+    [2,"Chi brevettò nel 1886 la prima automobile a benzina?","Karl Benz","Henry Ford","Rudolf Diesel","Ferdinand Porsche"],
+    [2,"Quale aereo di linea è detto «Jumbo Jet»?","Boeing 747","Airbus A380","Concorde","Boeing 737"],
+    [3,"In quale città indiana si trova il Taj Mahal?","Agra","Nuova Delhi","Mumbai","Jaipur"],
+    [2,"In quale città partiva e arrivava la Mille Miglia?","Brescia","Roma","Milano","Modena"],
+    [2,"In quale isola si correva la Targa Florio?","Sicilia","Sardegna","Corsica","Malta"],
+    [1,"In quale paese si corre la 24 Ore di Le Mans?","Francia","Belgio","Germania","Regno Unito"],
+    [1,"Quale pilota vinse cinque titoli mondiali di F1 negli anni Cinquanta?","Juan Manuel Fangio","Alberto Ascari","Stirling Moss","Nino Farina"],
+    [3,"Quale pilota italiano vinse i titoli di F1 del 1952 e del 1953?","Alberto Ascari","Nino Farina","Luigi Villoresi","Piero Taruffi"],
+    [2,"Quale scuderia di F1 ha sede a Woking, in Inghilterra?","McLaren","Williams","Lotus","Red Bull"],
+    [1,"In quale paese si trova il circuito del Nürburgring?","Germania","Austria","Belgio","Svizzera"],
+    [2,"Quale pilota italiano ha vinto 15 titoli mondiali di motociclismo?","Giacomo Agostini","Valentino Rossi","Max Biaggi","Loris Capirossi"],
+    [3,"Quale treno panoramico svizzero è detto «il treno rapido più lento del mondo»?","Glacier Express","Bernina Express","Orient Express","Gotthard Express"],
+    [2,"Su quale nave viaggiò Charles Darwin nel suo giro del mondo?","HMS Beagle","HMS Bounty","HMS Victory","HMS Endeavour"],
+    [2,"Quale era la nave ammiraglia di Colombo nel 1492?","La Santa Maria","La Pinta","La Niña","La Victoria"],
+    [1,"Chi attraversò l'Atlantico in solitaria e senza scalo nel 1927?","Charles Lindbergh","Amelia Earhart","Italo Balbo","Wiley Post"],
+    [2,"In quale parco americano si trova il geyser Old Faithful?","Yellowstone","Yosemite","Grand Canyon","Zion"],
+    [1,"In quale città si trova la Cattedrale di San Basilio?","Mosca","San Pietroburgo","Kiev","Minsk"],
+    [1,"In quale città brasiliana si trova il Cristo Redentore?","Rio de Janeiro","San Paolo","Brasilia","Salvador"],
+    [2,"In quale paese si trova la città rosa di Petra?","Giordania","Egitto","Siria","Israele"],
+    [2,"In quale paese si trova il tempio di Angkor Wat?","Cambogia","Thailandia","Vietnam","Laos"],
+    [2,"In quale città spagnola si trova l'Alhambra?","Granada","Siviglia","Cordova","Toledo"],
+    [1,"In quale isola si trovano le grandi statue dei Moai?","Isola di Pasqua","Tahiti","Hawaii","Galápagos"],
+    [2,"In quale stato americano si trova il Grand Canyon?","Arizona","Nevada","Utah","Colorado"],
+    [1,"Quale celebre strada americana collega Chicago a Los Angeles?","La Route 66","La Pacific Coast Highway","L'Interstate 95","La Blue Ridge Parkway"],
+    [3,"Chi vinse il primo campionato mondiale di F1, nel 1950?","Nino Farina","Juan Manuel Fangio","Alberto Ascari","Luigi Fagioli"],
+    [2,"Con quali macchine fece fortuna Ferruccio Lamborghini prima delle auto?","Trattori","Biciclette","Motoscafi","Locomotive"],
+    [2,"Quale simbolo di Milano c'è nello stemma dell'Alfa Romeo, accanto alla croce rossa?","Il biscione","La Madonnina","Il Duomo","Il leone alato"],
+    [2,"Da quale fontana di Bologna deriva il tridente della Maserati?","Fontana del Nettuno","Fontana Maggiore","Fontana di Trevi","Fontana Pretoria"],
+    [3,"Quale circuito ospitò il primo GP del mondiale di F1, nel 1950?","Silverstone","Monte Carlo","Spa-Francorchamps","Monza"],
+    [3,"In quale città fu costruito il Titanic?","Belfast","Southampton","Liverpool","Glasgow"],
+    [3,"Chi progettò la Fiat 500 del 1957?","Dante Giacosa","Giorgetto Giugiaro","Sergio Pininfarina","Nuccio Bertone"],
+    [3,"Chi diede alla Ferrari la prima vittoria in un GP del mondiale di F1, nel 1951?","José Froilán González","Alberto Ascari","Juan Manuel Fangio","Nino Farina"],
+    [3,"Quale aereo di linea supersonico sovietico fu soprannominato «Concordski»?","Tupolev Tu-144","Ilyushin Il-62","Antonov An-225","Sukhoi Su-27"],
+    [3,"In quale paese si trova il Salar de Uyuni, la più grande distesa di sale?","Bolivia","Cile","Argentina","Perù"],
+    [2,"Quale città è il capolinea orientale della ferrovia Transiberiana?","Vladivostok","Irkutsk","Chabarovsk","Novosibirsk"],
+    [3,"Chi disegnò la Lamborghini Countach?","Marcello Gandini","Giorgetto Giugiaro","Sergio Pininfarina","Franco Scaglione"],
+    [3,"In quale città nacque Enzo Ferrari?","Modena","Maranello","Bologna","Reggio Emilia"],
+    [1,"Quale casa automobilistica ha come simbolo una stella a tre punte in un cerchio?","Mercedes-Benz","Audi","Opel","Lancia"],
+    [1,"Quale casa automobilistica ha come logo quattro anelli intrecciati?","Audi","Volkswagen","Mazda","Skoda"],
+    [1,"Quale casa produce la Golf?","Volkswagen","Opel","Renault","Seat"],
+    [1,"Quale casa produce la Panda e la Punto?","Fiat","Lancia","Alfa Romeo","Seat"],
+    [1,"Quale casa produce la Clio?","Renault","Peugeot","Citroën","Dacia"],
+    [1,"Quale casa produce la sportiva 911?","Porsche","Ferrari","Lotus","Aston Martin"],
+    [2,"Di quale Paese è la casa automobilistica Volvo?","Svezia","Norvegia","Finlandia","Danimarca"],
+    [1,"Di quale Paese è la casa Rolls-Royce?","Regno Unito","Stati Uniti","Germania","Francia"],
+    [1,"Di quale Paese è la casa Hyundai?","Corea del Sud","Giappone","Cina","India"],
+    [1,"Di quale Paese è la casa Renault?","Francia","Italia","Spagna","Belgio"],
+    [1,"Quale marca produce lo scooter Vespa?","Piaggio","Honda","Yamaha","Suzuki"],
+    [1,"Chi fondò la Ferrari?","Enzo Ferrari","Ferruccio Lamborghini","Vincenzo Lancia","Ettore Bugatti"],
+    [1,"Quale bandiera segna la fine di una gara di F1?","A scacchi","Gialla","Verde","Blu"],
+    [1,"A cosa serve il radiatore di un'auto?","A raffreddare il motore","A scaldare l'abitacolo","A caricare la batteria","A pulire l'aria"],
+    [1,"Quale carburante usa un motore diesel?","Gasolio","Benzina","Metano","Idrogeno"],
+    [1,"Quale dispositivo di sicurezza si gonfia in caso di urto?","L'airbag","La cintura","Il paraurti","Il poggiatesta"],
+    [1,"Quale auto di Hollywood diventa famosa con il numero 53 e il nome Herbie?","Un Maggiolino","Una Mini","Una Fiat 500","Una Jeep"],
+    [1,"Come si chiama il protagonista del film d'animazione «Cars»?","Saetta McQueen","Cricchetto","Doc Hudson","Sally"],
+    [1,"Che forma hanno i cartelli di pericolo?","Triangolare con bordo rosso","Circolare blu","Quadrata verde","Ottagonale rossa"],
+    [1,"Che forma ha il cartello di Stop?","Ottagonale","Circolare","Triangolare","Quadrata"],
+    [1,"Che forma hanno i cartelli di divieto?","Circolare con bordo rosso","Triangolare gialla","Quadrata blu","Rettangolare verde"],
+    [1,"Da che parte della strada si guida in Italia?","A destra","A sinistra","Al centro","Dipende dalla città"],
+    [1,"In quale Paese si guida a sinistra?","Regno Unito","Francia","Germania","Spagna"],
+    [2,"Quale casa automobilistica ha come simbolo un ovale blu?","Ford","Toyota","Chevrolet","Opel"],
+    [1,"Quale casa ha sede a Monaco di Baviera?","BMW","Opel","Porsche","Volkswagen"],
+    [2,"Quale casa ha come simbolo un leone che si alza sulle zampe posteriori?","Peugeot","Renault","Citroën","Jaguar"],
+    [1,"Quale casa ha come logo un rombo?","Renault","Peugeot","Citroën","Opel"],
+    [2,"Quale casa ha come logo due «V» rovesciate, i chevron?","Citroën","Peugeot","Mitsubishi","Kia"],
+    [1,"Quale casa italiana ha come simbolo un tridente?","Maserati","Alfa Romeo","Lancia","Lamborghini"],
+    [2,"Dove nacque l'Alfa Romeo?","Milano","Torino","Modena","Bologna"],
+    [2,"In quale città italiana nacque la Lancia?","Torino","Milano","Genova","Firenze"],
+    [3,"Dove ha sede la casa che produce la Vespa?","Pontedera","Maranello","Mandello del Lario","Noale"],
+    [2,"Di quale Paese è la casa Skoda?","Repubblica Ceca","Polonia","Slovacchia","Ungheria"],
+    [1,"Di quale Paese è la casa Seat?","Spagna","Portogallo","Italia","Francia"],
+    [2,"Di quale Paese è la casa Dacia?","Romania","Bulgaria","Polonia","Serbia"],
+    [2,"In quale città tedesca ha sede la Porsche?","Stoccarda","Monaco","Amburgo","Colonia"],
+    [1,"Chi fondò la Lamborghini?","Ferruccio Lamborghini","Enzo Ferrari","Alfieri Maserati","Vincenzo Lancia"],
+    [1,"Chi fondò la casa automobilistica Porsche?","Ferdinand Porsche","Karl Benz","Gottlieb Daimler","Wilhelm Maybach"],
+    [1,"Chi ideò il motore diesel?","Rudolf Diesel","Karl Benz","Nikolaus Otto","Henry Ford"],
+    [1,"Quale auto guida Mr. Bean nella serie TV?","Una Mini","Una Fiat 500","Un Maggiolino","Una Citroën 2CV"],
+    [1,"Quale casa produce la Testarossa?","Ferrari","Lamborghini","Maserati","De Tomaso"],
+    [2,"Quale casa produce la Micra?","Nissan","Toyota","Honda","Mazda"],
+    [1,"Come si chiama la Fiat 500 del 1936 soprannominata dagli italiani?","Topolino","Cinquino","Pulcino","Gattino"],
+    [1,"Quale scuderia ha vinto più titoli mondiali costruttori in F1?","Ferrari","McLaren","Williams","Mercedes"],
+    [1,"Quanti titoli mondiali di F1 ha vinto Michael Schumacher?","Sette","Cinque","Sei","Otto"],
+    [1,"Quale pilota brasiliano con il casco giallo vinse tre titoli di F1?","Ayrton Senna","Felipe Massa","Emerson Fittipaldi","Rubens Barrichello"],
+    [1,"Quale pilota austriaco vinse tre titoli di F1 e corse con la Ferrari?","Niki Lauda","Gerhard Berger","Jochen Rindt","Jochen Mass"],
+    [2,"Chi vinse quattro titoli di F1 di fila con la Red Bull dal 2010 al 2013?","Sebastian Vettel","Fernando Alonso","Mark Webber","Jenson Button"],
+    [2,"Su quale circuito inglese si corre il GP di Gran Bretagna?","Silverstone","Brands Hatch","Donington","Goodwood"],
+    [1,"Quale bandiera in F1 indica pericolo in pista?","Gialla","Verde","Blu","Bianca"],
+    [1,"Cosa fa la candela in un motore a benzina?","Produce la scintilla","Raffredda il motore","Pulisce l'olio","Muove il cambio"],
+    [1,"Quanti tempi ha il ciclo del motore a scoppio classico?","Quattro","Due","Tre","Sei"],
+    [2,"A cosa serve la frizione?","Separa motore e cambio","Frena l'auto","Raffredda il motore","Accende i fari"],
+    [1,"Cosa fa il sistema ABS dell'auto?","Evita il blocco delle ruote","Aumenta la velocità","Accende i fari","Raffredda i freni"],
+    [1,"Cosa significa «CV» riferito a un motore?","Cavalli vapore","Carico vettura","Cilindrata variabile","Corsa veloce"],
+    [1,"Di che colore sono i cartelli che indicano le autostrade in Italia?","Verdi","Blu","Gialli","Bianchi"],
+    [1,"Di che colore sono i cartelli di obbligo, come la direzione obbligatoria?","Blu","Rossi","Gialli","Verdi"],
+    [2,"Dove ha sede la Lamborghini?","Sant'Agata Bolognese","Maranello","Modena","Cento"],
+    [3,"In quale città tedesca ha sede la Volkswagen?","Wolfsburg","Stoccarda","Monaco","Colonia"],
+    [3,"In quale città nacque la casa Maserati?","Bologna","Modena","Torino","Milano"],
+    [3,"Dove ha sede la casa motociclistica Moto Guzzi?","Mandello del Lario","Pesaro","Noale","Varese"],
+    [2,"Su quale circuito belga si trova la curva Eau Rouge?","Spa-Francorchamps","Zolder","Zandvoort","Nivelles"],
+    [2,"Quanti titoli mondiali in tutte le classi ha vinto Valentino Rossi?","Nove","Sette","Dieci","Cinque"],
+    [2,"Chi fondò la casa giapponese Honda?","Soichiro Honda","Kiichiro Toyoda","Jujiro Matsuda","Shoichiro Toyoda"],
+    [2,"Quale albero trasforma il moto dei pistoni in rotazione?","L'albero motore","L'albero a camme","La biella","Il semiasse"],
+    [2,"Quale auto è diventata Bumblebee nel primo film dei Transformers?","Una Chevrolet Camaro","Una Ford Mustang","Una Dodge Charger","Una Pontiac Firebird"],
+    [2,"Su quale circuito emiliano si correva il GP di San Marino di F1?","Imola","Monza","Mugello","Misano"],
+    [3,"Nella sigla A.L.F.A. (Anonima ___ Fabbrica Automobili), cosa sta per la L?","Lombarda","Ligure","Laziale","Lucana"],
+    [3,"Cosa significa «Audi» in latino?","Ascolta","Guarda","Corri","Vola"],
+    [3,"Cosa significa «Subaru» in giapponese?","Le Pleiadi","La Via Lattea","La stella polare","L'Orsa Maggiore"],
+    [3,"Quanto durava circa un volo di linea del Concorde da Londra a New York?","Circa 3 ore e mezza","Circa 5 ore","Circa 2 ore","Circa 4 ore e mezza"],
+    [3,"Il Titanic aveva 4 camini: quanti erano finti, cioè senza fumo?","Uno","Due","Nessuno","Tre"],
+    [3,"Di quale Paese è l'auto con la sigla internazionale «H» sulla targa?","Ungheria","Olanda","Islanda","Grecia"],
+    [3,"Cosa vuol dire «CH», la sigla delle targhe svizzere?","Confoederatio Helvetica","Civitas Helvetiorum","Cantones Helveticae","Corpus Helveticum"],
+    [2,"Qual è il limite generale di velocità sulle strade extraurbane principali in Italia?","110 km/h","90 km/h","100 km/h","130 km/h"],
+    [3,"Quanti chilometri misurava circa il percorso della Mille Miglia?","Circa 1.600 km","Circa 1.000 km","Circa 2.000 km","Circa 1.200 km"],
+    [3,"Chi disegnò la carrozzeria della DeLorean di «Ritorno al futuro»?","Giorgetto Giugiaro","Marcello Gandini","Sergio Pininfarina","Nuccio Bertone"],
+    [3,"Quale carrozzeria disegnò la Lancia Stratos da rally?","Bertone","Pininfarina","Zagato","Italdesign"],
+    [3,"Quale compagnia fece volare per prima il Boeing 747 di linea, nel 1970?","Pan Am","TWA","Lufthansa","Air France"],
+    [3,"A chi è intitolato l'aeroporto di Milano Linate?","Enrico Forlanini","Umberto Nobile","Italo Balbo","Gianni Caproni"],
+    [2,"Quale transatlantico italiano affondò nel 1956 dopo uno scontro nella nebbia?","Andrea Doria","Cristoforo Colombo","Rex","Michelangelo"],
+    [3,"Quanto è lunga circa la ferrovia Transiberiana?","Circa 9.300 km","Circa 5.000 km","Circa 7.000 km","Circa 12.000 km"],
+    [3,"Quale auto a reazione superò per la prima volta il muro del suono su terra, nel 1997?","ThrustSSC","Bluebird K7","Spirit of America","Thrust2"],
+    [3,"Dove comprò il carburante Bertha Benz nel suo primo lungo viaggio in auto, nel 1888?","In una farmacia","In un'officina","Da un fabbro","In una stazione di posta"],
+    [3,"A quale parola francese assomiglia la pronuncia di «DS», la Citroën?","Déesse, la dea","Dame, la signora","Diamant, il diamante","Duchesse, la duchessa"],
+    [3,"Di che colore erano le auto da corsa francesi nelle prime gare internazionali?","Blu","Verde","Giallo","Bianco"],
+    [3,"Quale Paese passò alla guida a destra il 3 settembre 1967?","Svezia","Norvegia","Danimarca","Finlandia"],
+    [2,"Quale città aprì la prima metropolitana del mondo?","Londra","New York","Parigi","Boston"],
+    [3,"Quale città serve l'aeroporto con la sigla IATA «ORD»?","Chicago","Orlando","Oslo","Ottawa"],
+    [3,"Di che materiale era fatto soprattutto l'enorme aereo H-4 Hercules di Howard Hughes?","Legno","Alluminio","Acciaio","Tela rinforzata"],
+    [3,"Quale lettera NON si usa nelle targhe italiane attuali?","La U","La K","La W","La Y"],
+    [2,"Cosa significa «GTO» nel nome della Ferrari 250 GTO?","Gran Turismo Omologata","Grande Telaio Ottimizzato","Gara Turistica Originale","Gran Turbo Ottimizzato"],
+    [3,"Chi era la «Mercedes» che diede il nome alla casa automobilistica?","La figlia di un imprenditore","La moglie di Daimler","La sorella di Benz","Un'attrice di Stoccarda"],
+    [3,"Perché la Porsche 901 fu ribattezzata 911?","Per l'opposizione di Peugeot","Per scaramanzia","Per un errore di stampa","Per volere del fondatore"]
+  ],
+  diritto: [
+    [2,"In che anno è entrata in vigore la Costituzione italiana?","1948","1946","1951","1953"],
+    [3,"Quanti articoli ha la Costituzione italiana nella sua versione originale?","139","99","120","158"],
+    [1,"L'art. 1 dice: «L'Italia è una Repubblica democratica fondata su…»?","Il lavoro","La libertà","Il merito","La famiglia"],
+    [1,"Quale organo giudica se una legge è conforme alla Costituzione?","Corte costituzionale","Corte di Cassazione","Consiglio di Stato","Corte dei conti"],
+    [2,"L'habeas corpus tutela la persona da quale rischio?","Arresti arbitrari","Plagi d'autore","Evasione fiscale","Frodi alimentari"],
+    [2,"Come si chiama l'acquisto di un bene dopo averlo posseduto a lungo?","Usucapione","Enfiteusi","Surroga","Prelazione"],
+    [2,"Cosa significa in latino «alibi»?","Altrove","Innocente","Testimone","Prova"],
+    [2,"Da quanti punti parte la patente italiana?","20","10","15","30"],
+    [2,"Quale giudice si occupa delle cause civili di piccolo valore?","Giudice di pace","Corte d'appello","Corte d'assise","Tribunale dei minori"],
+    [2,"Quale corte giudica i reati più gravi, con giudici popolari?","Corte d'assise","Giudice di pace","Corte dei conti","TAR"],
+    [3,"In che anno fu firmata la Magna Carta?","1215","1066","1315","1415"],
+    [1,"Quale antico popolo si diede il codice di Hammurabi?","I Babilonesi","Gli Egizi","I Fenici","I Persiani"],
+    [1,"Come si chiama il principio «occhio per occhio, dente per dente»?","Legge del taglione","Legge salica","Legge di Lynch","Legge marziale"],
+    [3,"In che anno fu promulgato il Codice civile napoleonico?","1804","1789","1799","1815"],
+    [2,"Quale imperatore fece compilare il Corpus iuris civilis?","Giustiniano","Augusto","Costantino","Diocleziano"],
+    [2,"Qual è la più antica raccolta di leggi scritte di Roma?","Le XII tavole","Editto di Milano","Codice teodosiano","Digesto di Giustiniano"],
+    [1,"Cosa vuol dire essere colti «in flagranza di reato»?","Mentre si commette","Dopo la confessione","Prima del processo","Con prove false"],
+    [2,"Come si chiama l'atto con cui la vittima chiede di punire l'autore di certi reati?","Querela","Rogatoria","Arringa","Rinvio"],
+    [2,"Quale somma data alla firma di un preliminare si perde se chi la dà non rispetta il contratto?","Caparra confirmatoria","Fideiussione","Ipoteca","Usufrutto"],
+    [2,"Entro quanti giorni si può recedere da un acquisto online, di norma?","14","3","7","30"],
+    [2,"Quanti anni dura la garanzia legale sui beni di consumo acquistati in Italia?","2","1","3","5"],
+    [1,"Qual è il limite massimo generale di velocità in autostrada in Italia?","130 km/h","110 km/h","120 km/h","150 km/h"],
+    [1,"Qual è il limite di velocità generale nei centri abitati in Italia?","50 km/h","30 km/h","40 km/h","60 km/h"],
+    [1,"In quale città furono processati i capi nazisti dopo la guerra?","Norimberga","Berlino","Monaco","Francoforte"],
+    [1,"In quale città fu processato Socrate?","Atene","Sparta","Roma","Corinto"],
+    [3,"In che anno Galileo fu processato dall'Inquisizione e costretto ad abiurare?","1633","1543","1609","1687"],
+    [2,"Chi scrisse «J'accuse» in difesa di Dreyfus?","Émile Zola","Victor Hugo","Honoré de Balzac","Gustave Flaubert"],
+    [1,"Di quale accusa erano imputate le persone nei processi di Salem del 1692?","Stregoneria","Pirateria","Tradimento","Contrabbando"],
+    [2,"Come si chiama il giudice di ultimo grado che controlla solo l'applicazione della legge?","Corte di Cassazione","Corte d'appello","Tribunale","TAR"],
+    [2,"Quanti anni dura il mandato del Presidente della Repubblica italiana?","7","5","6","9"],
+    [3,"Da quanti giudici è composta la Corte costituzionale italiana?","15","9","12","21"],
+    [3,"Quale articolo della Costituzione sancisce l'uguaglianza davanti alla legge?","Articolo 3","Articolo 9","Articolo 21","Articolo 52"],
+    [3,"Quale articolo della Costituzione descrive la bandiera italiana?","Articolo 12","Articolo 2","Articolo 9","Articolo 21"],
+    [2,"Come si chiamava la costituzione concessa nel 1848 dal re di Sardegna?","Statuto Albertino","Carta del Carnaro","Statuto dei lavoratori","Carta del Lavoro"],
+    [3,"In che anno fu approvato lo Statuto dei lavoratori?","1970","1948","1960","1978"],
+    [3,"In che anno l'ONU approvò la Dichiarazione universale dei diritti umani?","1948","1945","1951","1960"],
+    [2,"In che anno fu proclamata la Dichiarazione dei diritti dell'uomo e del cittadino?","1789","1776","1799","1804"],
+    [1,"Cosa significa «in dubio pro reo»?","Nel dubbio, si assolve","Nel dubbio, si condanna","Nel dubbio, si rinvia","Nel dubbio, si arresta"],
+    [1,"Cosa significa «pacta sunt servanda»?","I patti vanno rispettati","I patti si possono rompere","I contratti sono nulli","I testimoni vanno ascoltati"],
+    [1,"Cosa significa «dura lex, sed lex»?","La legge è dura, ma è legge","La legge è uguale per tutti","La legge non ammette ignoranza","La legge è cieca ma giusta"],
+    [2,"Quale organo italiano controlla i conti dello Stato?","Corte dei conti","Corte di Cassazione","Consiglio di Stato","Corte costituzionale"],
+    [2,"In quale città ha sede la Corte penale internazionale?","L'Aia","Ginevra","Bruxelles","Strasburgo"],
+    [3,"In quale città ha sede la Corte europea dei diritti dell'uomo?","Strasburgo","Lussemburgo","Bruxelles","L'Aia"],
+    [1,"Quale professionista deve redigere l'atto per vendere una casa?","Il notaio","Il geometra","L'avvocato","Il perito"],
+    [2,"Come si chiama il testamento scritto interamente a mano dal testatore?","Olografo","Notarile","Telematico","Verbale"],
+    [1,"Come si chiama l'estinzione di un reato per il troppo tempo trascorso?","Prescrizione","Amnistia","Indulto","Grazia"],
+    [2,"Chi può concedere la grazia a un condannato in Italia?","Il Capo dello Stato","Il Presidente del Consiglio","Il ministro della Giustizia","Il presidente della Cassazione"],
+    [2,"Quanti sono i gradi di giudizio ordinari in Italia?","3","2","4","5"],
+    [3,"Quale magistrato romano amministrava la giustizia?","Il pretore","Il censore","Il questore","L'augure"],
+    [3,"Quale imperatore estese la cittadinanza romana a quasi tutti nel 212?","Caracalla","Nerone","Traiano","Adriano"],
+    [1,"Per quale reato fu condannato Al Capone nel 1931?","Evasione fiscale","Omicidio","Rapina a mano armata","Sequestro di persona"],
+    [2,"Quale paese ha un diritto basato soprattutto sui precedenti dei giudici?","Regno Unito","Italia","Francia","Germania"],
+    [3,"Con quale nome è noto il codice penale italiano del 1930?","Codice Rocco","Codice Zanardelli","Codice Pisanelli","Codice Napoleone"],
+    [1,"Chi sostiene l'accusa nel processo penale?","Pubblico ministero","Cancelliere","Perito","Giurato"],
+    [1,"Qual è la legge più importante dello Stato italiano?","La Costituzione","Il Codice civile","Il Codice della strada","Lo Statuto dei lavoratori"],
+    [1,"Da quali due Camere è formato il Parlamento italiano?","Camera dei deputati e Senato","Camera e Consiglio di Stato","Senato e Corte dei conti","Camera e Governo"],
+    [1,"Chi esercita in Italia il potere legislativo?","Il Parlamento","Il Governo","La Magistratura","Il Capo dello Stato"],
+    [1,"Chi esercita in Italia il potere esecutivo?","Il Governo","Il Parlamento","La Corte costituzionale","La Cassazione"],
+    [1,"A che età si diventa maggiorenni in Italia?","18 anni","16 anni","21 anni","14 anni"],
+    [1,"Come si chiama chi è accusato in un processo penale?","Imputato","Testimone","Perito","Querelante"],
+    [1,"Chi difende l'imputato in un processo?","L'avvocato difensore","Il pubblico ministero","Il cancelliere","Il perito"],
+    [1,"Chi pronuncia la sentenza in un processo?","Il giudice","L'avvocato","Il cancelliere","Il testimone"],
+    [1,"Come si chiama la sentenza che dichiara l'imputato non colpevole?","Assoluzione","Condanna","Rinvio","Archiviazione"],
+    [1,"Quale oggetto tiene in mano la statua della Giustizia?","Una bilancia","Un libro","Una chiave","Una lanterna"],
+    [1,"Quale frase è scritta nelle aule dei tribunali italiani?","La legge è uguale per tutti","Giustizia e libertà","Giustizia è fatta","Chi la fa l'aspetti"],
+    [2,"Di che colore è la toga dei giudici italiani?","Nera","Rossa","Bianca","Blu"],
+    [1,"Come si chiama chi riceve i beni di una persona defunta?","Erede","Locatore","Testatore","Tutore"],
+    [1,"Come si chiama il prestito concesso dalla banca per comprare una casa?","Mutuo","Caparra","Affitto","Rogito"],
+    [2,"Che cosa limitava la Magna Carta del 1215?","I poteri del re","I poteri del papa","I commerci del regno","I confini del regno"],
+    [1,"Come si chiama il secondo grado di giudizio?","Appello","Cassazione","Ricorso straordinario","Udienza preliminare"],
+    [2,"Come si chiama chi dà una casa in affitto?","Locatore","Conduttore","Comodatario","Mutuatario"],
+    [1,"Come si chiama il diritto di difendersi da un'aggressione ingiusta?","Legittima difesa","Stato di necessità","Concorso di colpa","Immunità"],
+    [2,"Chi nomina il Presidente del Consiglio dei ministri?","Il Capo dello Stato","Il Presidente della Camera","La Corte costituzionale","Il Presidente del Senato"],
+    [1,"Come si chiama l'assemblea che scrisse la Costituzione italiana?","Assemblea Costituente","Consulta","Consiglio dei ministri","Comitato di Liberazione"],
+    [2,"Chi firma e promulga le leggi in Italia?","Il Capo dello Stato","Il Presidente del Consiglio","Il Presidente della Camera","Il ministro della Giustizia"],
+    [1,"In quale palazzo ha sede la Camera dei deputati?","Montecitorio","Palazzo Madama","Quirinale","Palazzo Chigi"],
+    [1,"In quale palazzo ha sede la presidenza del Consiglio dei ministri?","Palazzo Chigi","Montecitorio","Palazzo Madama","Quirinale"],
+    [3,"Quale economista fu Presidente della Repubblica dal 1948 al 1955?","Luigi Einaudi","Enrico De Nicola","Giovanni Gronchi","Antonio Segni"],
+    [1,"Quanti anni dura una legislatura in Italia?","5","4","6","7"],
+    [3,"Quale articolo della Costituzione dice che l'Italia ripudia la guerra?","L'articolo 11","L'articolo 1","L'articolo 7","L'articolo 21"],
+    [2,"A che età si può votare per la Camera dei deputati?","18 anni","16 anni","21 anni","25 anni"],
+    [3,"Quale articolo della Costituzione tutela il paesaggio e il patrimonio artistico?","L'articolo 9","L'articolo 2","L'articolo 5","L'articolo 15"],
+    [3,"Quale diritto protegge l'articolo 21 della Costituzione?","La libertà di espressione","Il diritto di voto","Il diritto allo studio","La libertà di culto"],
+    [2,"Quale giudice decide i ricorsi contro la pubblica amministrazione?","Il TAR","La Corte d'Assise","Il giudice di pace","Il Tribunale per i minorenni"],
+    [1,"Che cosa significa «latitante»?","Chi si sottrae alla cattura","Chi è stato assolto","Chi giudica il processo","Chi fa da testimone"],
+    [1,"Che cosa significa «recidivo»?","Chi ripete un reato","Chi è innocente","Chi difende l'accusato","Chi fa ricorso"],
+    [1,"Che cosa significa «ipoteca»?","Garanzia su un immobile","Multa stradale","Atto di nascita","Sentenza definitiva"],
+    [2,"Che cos'è l'estradizione?","Consegna di un ricercato","L'aumento di una pena","Lo stop di un processo","L'espulsione dall'avvocatura"],
+    [1,"Come si chiama in gergo il contratto preliminare di vendita di una casa?","Compromesso","Rogito","Mutuo","Perizia"],
+    [1,"Che cosa era il «pater familias» nell'antica Roma?","Il capo della famiglia","Il giudice supremo","Il sacerdote del tempio","Il comandante dell'esercito"],
+    [1,"Quale celebre avvocato romano pronunciò le «Catilinarie»?","Cicerone","Seneca","Cesare","Catone"],
+    [3,"Chi presiede il Consiglio superiore della magistratura?","Il Capo dello Stato","Il ministro della Giustizia","Il Presidente di Cassazione","Il Presidente del Senato"],
+    [2,"Dove ha sede la Corte costituzionale?","Palazzo della Consulta","Palazzo Madama","Palazzaccio","Palazzo Chigi"],
+    [2,"Che cos'è un contratto «nullo»?","Privo di effetti per legge","Concluso solo a voce","Firmato da una sola parte","Scaduto dopo un anno"],
+    [2,"Chi scrisse «Dei delitti e delle pene», contro tortura e pena di morte?","Cesare Beccaria","Niccolò Machiavelli","Giambattista Vico","Pietro Verri"],
+    [2,"Quale celebre pensatore francese teorizzò la divisione dei poteri?","Montesquieu","Voltaire","Rousseau","Diderot"],
+    [3,"Quale Paese ha emanato il Bill of Rights nel 1689?","Inghilterra","Francia","Stati Uniti","Spagna"],
+    [1,"Che cosa studia il diritto penale?","I reati e le pene","I contratti","Le imposte","Le famiglie"],
+    [3,"Come si chiama il prestito gratuito di una cosa da restituire?","Comodato","Locazione","Mutuo","Permuta"],
+    [2,"Chi sono i giudici popolari della Corte d'Assise?","Un cittadino scelto a sorte","Un avvocato dell'albo","Un ex ministro","Un poliziotto"],
+    [3,"Dove ha sede la Corte di giustizia dell'Unione europea?","Lussemburgo","Bruxelles","Strasburgo","L'Aia"],
+    [1,"Dove ha sede la Corte di Cassazione italiana?","Roma","Milano","Napoli","Torino"],
+    [3,"Quale articolo della Costituzione tutela la salute?","L'articolo 32","L'articolo 4","L'articolo 12","L'articolo 87"],
+    [3,"Quale articolo della Costituzione dice che la scuola è aperta a tutti?","L'articolo 34","L'articolo 1","L'articolo 29","L'articolo 52"],
+    [3,"Chi era il Capo provvisorio dello Stato quando fu promulgata la Costituzione?","Enrico De Nicola","Luigi Einaudi","Alcide De Gasperi","Sandro Pertini"],
+    [3,"Quanti giudici popolari ci sono nella Corte d'Assise?","6","2","4","8"],
+    [2,"Che cosa fa l'indulto?","Riduce o cancella la pena","Cancella il reato","Sospende il processo","Aumenta la pena"],
+    [2,"Che cosa significa «ne bis in idem»?","No a due processi uguali","Nel dubbio, si assolve","La legge è uguale per tutti","Chi tace acconsente"],
+    [2,"Che cosa significa «ius sanguinis»?","Cittadinanza per discendenza","Cittadinanza per nascita","Diritto di voto","Diritto di proprietà"],
+    [2,"Che cos'è l'usufrutto?","Godere di un bene altrui","La proprietà di una casa","Una tassa sugli immobili","Un debito garantito"],
+    [2,"Che cos'è la fideiussione?","Garanzia di un terzo","Una sentenza di condanna","Un contratto di lavoro","Un atto di nascita"],
+    [3,"Quale raccolta di scritti dei giuristi romani fu compilata sotto Giustiniano?","Digesto","Codex vetus","Leggi delle XII tavole","Decretali"],
+    [2,"Che cos'è l'arringa?","Il discorso dell'avvocato","La sentenza finale","L'atto d'accusa","L'interrogatorio del teste"],
+    [2,"Chi scrisse «Il contratto sociale» nel 1762?","Jean-Jacques Rousseau","Thomas Hobbes","John Locke","Voltaire"],
+    [2,"Dove è conservata oggi la stele con il codice di Hammurabi?","Museo del Louvre","British Museum","Museo del Cairo","Museo di Berlino"],
+    [1,"Come si chiama il documento in cui si scrive cosa fare dei propri beni dopo la morte?","Testamento","Rogito","Procura","Querela"],
+    [3,"Nel processo civile, come si chiama chi promuove la causa?","Attore","Imputato","Querelante","Teste"],
+    [1,"Come si chiama il reato di prendere di nascosto una cosa altrui?","Furto","Rapina","Truffa","Estorsione"],
+    [3,"Quanti senatori a vita nominati dal Presidente possono esserci in carica insieme, al massimo?","Cinque","Tre","Sette","Dieci"],
+    [3,"Chi elegge il Presidente della Repubblica italiana?","Camere e delegati regionali","Tutti i cittadini","Il Consiglio dei ministri","Solo il Senato"],
+    [3,"Da che età si può essere eletti deputati in Italia?","25 anni","18 anni","21 anni","30 anni"],
+    [2,"Quanti sono i deputati dopo la riforma costituzionale del 2020?","400","630","315","500"],
+    [2,"Quante firme servono per chiedere un referendum abrogativo?","500.000","50.000","100.000","1.000.000"],
+    [3,"Quanta partecipazione serve perché un referendum abrogativo sia valido?","Metà più uno degli elettori","Un terzo degli elettori","Due terzi degli elettori","Un quarto degli elettori"],
+    [3,"Quanti anni dura l'incarico di un giudice della Corte costituzionale?","9 anni","7 anni","10 anni","12 anni"],
+    [3,"Quanti dei 15 giudici costituzionali nomina il Presidente della Repubblica?","Cinque","Tre","Sette","Dieci"],
+    [3,"Quante donne c'erano tra i 556 membri dell'Assemblea Costituente?","21","5","60","112"],
+    [2,"Cosa significa la locuzione latina «cui prodest?»","A chi giova?","A chi nuoce?","Chi ha visto?","Chi paga?"],
+    [2,"Nel linguaggio legale, cosa vuol dire lavorare «pro bono»?","Senza compenso","Con onorario doppio","Solo per lo Stato","In buona fede"],
+    [2,"A che età minima si può guidare un motorino 50 con la patente AM?","14 anni","12 anni","15 anni","16 anni"],
+    [3,"Da che età ci si può sposare in Italia con l'autorizzazione del tribunale?","16 anni","14 anni","15 anni","17 anni"],
+    [2,"Da che età si è imputabili penalmente in Italia?","14 anni","12 anni","16 anni","18 anni"],
+    [2,"Quanti testimoni servono per un matrimonio civile in Italia?","Due","Uno","Tre","Quattro"],
+    [3,"Quanta parte dell'eredità è riservata a un figlio unico, se non c'è il coniuge?","La metà","Un terzo","Due terzi","Tutta"],
+    [3,"Qual è la sede ufficiale del Parlamento europeo?","Strasburgo","Bruxelles","Lussemburgo","Francoforte"],
+    [3,"Quanti membri ha il Consiglio di Sicurezza dell'ONU?","15","10","12","20"],
+    [3,"Quante sono le lingue ufficiali dell'ONU?","Sei","Quattro","Cinque","Otto"],
+    [3,"Per cosa fu processato il maestro John Scopes nel 1925, negli USA?","Insegnava l'evoluzione","Aveva bruciato dei libri","Rifiutò il giuramento","Dirigeva una scuola abusiva"],
+    [2,"Quale governatore della Sicilia fu accusato da Cicerone per le sue ruberie?","Verre","Clodio","Pisone","Crasso"],
+    [1,"Quale prodotto è vietato vendere a Singapore, in generale, dal 1992?","Il chewing gum","Il gelato","Le caramelle","Il caffè"],
+    [3,"Quale Stato italiano abolì la pena di morte già nel 1786?","Granducato di Toscana","Regno di Sardegna","Repubblica di Venezia","Stato Pontificio"],
+    [2,"Qual è il limite di alcol nel sangue per guidare in Italia, per i conducenti comuni?","0,5 g/l","0,2 g/l","0,8 g/l","1,0 g/l"],
+    [3,"Per quanti anni durò il Proibizionismo negli Stati Uniti?","13 anni","5 anni","8 anni","20 anni"],
+    [2,"Cosa significa nei film americani «mi appello al Quinto emendamento»?","Tacere per non autoaccusarsi","Chiedere un avvocato","Chiedere un altro giudice","Rifiutare di giurare"],
+    [2,"Come si chiama l'avviso «hai il diritto di restare in silenzio» della polizia USA?","Avviso Miranda","Avviso Gideon","Avviso Brown","Avviso Roe"],
+    [2,"In che anno fu approvata in Italia la legge sul divorzio?","1970","1948","1960","1978"],
+    [2,"Quale Paese fu il primo a concedere il voto a tutte le donne adulte, nel 1893?","Nuova Zelanda","Stati Uniti","Svezia","Regno Unito"],
+    [3,"Quante firme servono per presentare una proposta di legge di iniziativa popolare?","50.000","5.000","100.000","500.000"]
+  ],
+  spazio: [
+    [1,"Quale pianeta è chiamato il pianeta rosso?","Marte","Giove","Mercurio","Saturno"],
+    [1,"Chi pubblicò nel 1543 la teoria con il Sole al centro?","Niccolò Copernico","Tolomeo","Giordano Bruno","Tycho Brahe"],
+    [1,"Galileo scoprì con il telescopio quattro lune di quale pianeta?","Giove","Saturno","Marte","Urano"],
+    [1,"Chi fu il primo essere umano nello spazio, nel 1961?","Jurij Gagarin","Alan Shepard","Neil Armstrong","John Glenn"],
+    [1,"Durante un'eclissi di Sole, dove si trova la Luna?","Tra la Terra e il Sole","Dietro la Terra","Dietro il Sole","Accanto alla Terra"],
+    [1,"Qual è l'ottavo e ultimo pianeta del Sistema Solare?","Nettuno","Urano","Saturno","Giove"],
+    [3,"Qual è la più grande luna del Sistema Solare?","Ganimede","Europa","Io","Callisto"],
+    [2,"Quale luna di Saturno ha una densa atmosfera?","Titano","Encelado","Mimas","Giapeto"],
+    [2,"Quale pianeta ruota quasi sdraiato su un fianco?","Urano","Nettuno","Saturno","Giove"],
+    [2,"Quante lune ha Marte?","2","0","1","3"],
+    [1,"Qual è il pianeta più grande del Sistema solare?","Giove","Saturno","Nettuno","Urano"],
+    [1,"Quale pianeta ha gli anelli più grandi e luminosi?","Saturno","Marte","Venere","Mercurio"],
+    [1,"Qual è la stella più vicina alla Terra?","Il Sole","Sirio","Betelgeuse","Stella Polare"],
+    [1,"Chi fu il primo uomo a camminare sulla Luna?","Neil Armstrong","Buzz Aldrin","Yuri Gagarin","Alan Shepard"],
+    [1,"In che anno l'uomo mise piede sulla Luna per la prima volta?","1969","1961","1965","1972"],
+    [3,"In che anno l'URSS lanciò lo Sputnik, il primo satellite artificiale?","1957","1953","1961","1965"],
+    [1,"Quale di questi astronauti è una donna italiana?","Samantha Cristoforetti","Luca Parmitano","Paolo Nespoli","Umberto Guidoni"],
+    [3,"Chi fu il primo astronauta italiano nello spazio?","Franco Malerba","Umberto Guidoni","Paolo Nespoli","Maurizio Cheli"],
+    [2,"Quante grandi lune di Giove scoprì Galileo nel 1610?","4","2","6","8"],
+    [2,"Che forma hanno le orbite dei pianeti secondo Keplero?","Ellittica","Circolare","Parabolica","A spirale"],
+    [1,"Quale astronomo scoprì nel 1929 che l'universo si espande?","Edwin Hubble","Albert Einstein","Stephen Hawking","Carl Sagan"],
+    [1,"Nell'eclissi di Sole, quale corpo sta tra il Sole e la Terra?","La Luna","Giove","Marte","Saturno"],
+    [1,"Che cosa proietta la sua ombra sulla Luna in un'eclissi lunare?","La Terra","Venere","Marte","Mercurio"],
+    [3,"Ogni quanti anni circa passa la cometa di Halley?","76","12","33","200"],
+    [3,"Quale missione portò per la prima volta degli uomini in orbita attorno alla Luna?","Apollo 8","Apollo 7","Apollo 9","Gemini 12"],
+    [1,"Come si chiama la galassia in cui si trova il Sistema solare?","Via Lattea","Andromeda","Triangolo","Sombrero"],
+    [2,"In quale costellazione si trova la Stella Polare?","Orsa Minore","Orsa Maggiore","Orione","Cassiopea"],
+    [2,"In quale costellazione c'è la «cintura» di tre stelle allineate?","Orione","Scorpione","Cigno","Leone"],
+    [2,"Qual è la stella più luminosa del cielo notturno?","Sirio","Vega","Betelgeuse","Altair"],
+    [1,"Quanto ci mette la luce del Sole ad arrivare sulla Terra?","Circa 8 minuti","Circa 8 secondi","Circa 8 ore","Circa 8 giorni"],
+    [1,"L'anno luce è un'unità di misura di cosa?","Distanza","Tempo","Velocità","Luminosità"],
+    [1,"Qual è il pianeta più vicino al Sole?","Mercurio","Venere","Marte","Terra"],
+    [3,"Qual è il pianeta più caldo del Sistema solare?","Venere","Mercurio","Marte","Giove"],
+    [1,"Nel 2006 Plutone è stato riclassificato come…?","Pianeta nano","Asteroide","Cometa","Luna"],
+    [2,"Tra quali due pianeti si trova la fascia principale degli asteroidi?","Marte e Giove","Terra e Marte","Giove e Saturno","Saturno e Urano"],
+    [1,"Su quale pianeta si trova il vulcano Olympus Mons?","Marte","Venere","Terra","Mercurio"],
+    [1,"Su quale pianeta c'è la Grande Macchia Rossa?","Giove","Marte","Venere","Saturno"],
+    [2,"Quanto dura circa un ciclo completo delle fasi lunari?","Circa 29 giorni","Circa 7 giorni","Circa 15 giorni","Circa 60 giorni"],
+    [1,"Quale missione lunare fu interrotta nel 1970 da un'esplosione a bordo?","Apollo 13","Apollo 11","Apollo 8","Apollo 17"],
+    [1,"Quale pianeta esplorano i rover Curiosity e Perseverance?","Marte","Venere","Mercurio","Giove"],
+    [1,"Quale strumento perfezionò Galileo per osservare il cielo?","Il telescopio","Il microscopio","Il sestante","La bussola"],
+    [1,"Chi formulò la legge di gravitazione universale?","Isaac Newton","Galileo Galilei","Albert Einstein","Keplero"],
+    [2,"Cosa sono in realtà le «stelle cadenti»?","Meteore","Comete","Satelliti","Pianeti"],
+    [2,"Come si chiama lo sciame di stelle cadenti visibile ad agosto?","Perseidi","Leonidi","Geminidi","Quadrantidi"],
+    [3,"Quante sono le costellazioni ufficiali riconosciute?","88","12","48","108"],
+    [2,"Quanto vale circa la velocità della luce nel vuoto?","300.000 km/s","30.000 km/s","3.000.000 km/s","300.000 km/h"],
+    [2,"Cosa causa le stagioni sulla Terra?","L'inclinazione dell'asse","La distanza dal Sole","Le fasi della Luna","I venti solari"],
+    [1,"Quanti sono i pianeti del Sistema solare?","8","7","9","10"],
+    [1,"Come si chiama l'esplosione finale di una stella molto massiccia?","Supernova","Pulsar","Quasar","Nebulosa"],
+    [1,"Come si chiama la teoria che fa nascere l'universo da uno stato densissimo?","Big Bang","Big Crunch","Stato stazionario","Big Rip"],
+    [2,"Quanto è vecchio circa l'universo?","13,8 miliardi di anni","4,6 miliardi di anni","1 miliardo di anni","100 miliardi di anni"],
+    [3,"Quanto dista circa la Luna dalla Terra?","Circa 384.000 km","Circa 38.000 km","Circa 3.800.000 km","Circa 150 milioni di km"],
+    [2,"Come si chiamava il modulo lunare dell'Apollo 11?","Eagle","Falcon","Orion","Intrepid"],
+    [2,"Chi fu il secondo uomo a camminare sulla Luna?","Buzz Aldrin","Michael Collins","Pete Conrad","Alan Shepard"],
+    [2,"Chi fu la prima donna nello spazio, nel 1963?","Valentina Tereshkova","Sally Ride","Svetlana Savickaja","Mae Jemison"],
+    [2,"Quale sistema stellare è il più vicino al Sole?","Alfa Centauri","Sirio","Vega","Betelgeuse"],
+    [3,"Come si chiama l'involucro luminoso intorno al nucleo di una cometa?","Chioma","Cintura","Cratere","Calotta"],
+    [2,"Come si chiamano le due lune di Marte?","Fobos e Deimos","Io e Europa","Tritone e Nereide","Oberon e Titania"],
+    [3,"Quale sonda fu la prima a entrare nello spazio interstellare?","Voyager 1","Pioneer 10","Cassini","New Horizons"],
+    [2,"Quale telescopio spaziale fu lanciato nel 1990?","Hubble","James Webb","Kepler","Spitzer"],
+    [1,"Quale pianeta è il terzo a partire dal Sole?","Terra","Venere","Marte","Mercurio"],
+    [1,"Che cosa orbita attorno alla Terra come suo satellite naturale?","La Luna","Venere","Marte","Il Sole"],
+    [1,"Come si chiama il nostro sistema planetario?","Sistema solare","Via Lattea","Andromeda","Cintura di Orione"],
+    [1,"Quale pianeta è il più lontano dal Sole?","Nettuno","Urano","Saturno","Giove"],
+    [2,"Quale pianeta è chiamato «stella del mattino» o «della sera»?","Venere","Marte","Giove","Mercurio"],
+    [1,"Come si chiama l'astronave che portò l'uomo sulla Luna nel 1969?","Apollo 11","Gemini 4","Sputnik 1","Voyager 2"],
+    [1,"Quale famosa frase pronunciò Neil Armstrong sulla Luna?","Un piccolo passo per un uomo","Houston, abbiamo un problema","Ce l'abbiamo fatta","Siamo arrivati"],
+    [1,"Quale agenzia spaziale statunitense ha lanciato le missioni Apollo?","NASA","ESA","ASI","Roscosmos"],
+    [1,"Quale cagnetta sovietica fu il primo animale a orbitare attorno alla Terra?","Laika","Belka","Strelka","Bianca"],
+    [1,"Come si chiama la forma della Terra, più o meno?","Sfera","Cubo","Disco piatto","Cilindro"],
+    [1,"Quanto dura circa un giorno terrestre?","24 ore","12 ore","48 ore","36 ore"],
+    [1,"Quanto dura circa un anno terrestre?","365 giorni","300 giorni","400 giorni","180 giorni"],
+    [1,"Quale pianeta si trova tra la Terra e Giove?","Marte","Venere","Saturno","Mercurio"],
+    [1,"Come si chiama la forma luminosa che segue una cometa?","Coda","Anello","Corona","Alone"],
+    [1,"Come si chiama la scienza che studia le stelle e i pianeti?","Astronomia","Astrologia","Geologia","Meteorologia"],
+    [2,"Quale pianeta ha un anno di circa 88 giorni terrestri?","Mercurio","Venere","Marte","Nettuno"],
+    [3,"Quale pianeta ruota in senso contrario rispetto agli altri?","Venere","Mercurio","Marte","Giove"],
+    [3,"Quale pianeta fu scoperto da William Herschel nel 1781?","Urano","Nettuno","Plutone","Saturno"],
+    [3,"Chi fu il pilota del modulo di comando durante l'allunaggio dell'Apollo 11?","Michael Collins","Buzz Aldrin","Neil Armstrong","Pete Conrad"],
+    [3,"Quale missione fu l'ultima a portare uomini sulla Luna?","Apollo 17","Apollo 13","Apollo 15","Apollo 11"],
+    [3,"Chi fu il primo americano a orbitare attorno alla Terra, nel 1962?","John Glenn","Alan Shepard","Neil Armstrong","Buzz Aldrin"],
+    [3,"Chi fu il primo americano nello spazio, nel 1961?","Alan Shepard","John Glenn","Gus Grissom","Neil Armstrong"],
+    [1,"Come si chiama la navetta riutilizzabile della NASA?","Space Shuttle","Soyuz","Dragon","Orion"],
+    [1,"Quale telescopio spaziale ha osservato l'universo a infrarossi, lanciato nel 2021?","James Webb","Hubble","Kepler","Spitzer"],
+    [2,"Quale sonda europea atterrò su una cometa con il lander Philae?","Rosetta","Giotto","Huygens","Ulysses"],
+    [2,"Come si chiama la sonda che ha esplorato Saturno dal 2004 al 2017?","Cassini","Juno","Galileo","Voyager"],
+    [3,"Quale missione ha fotografato Plutone da vicino, nel 2015?","New Horizons","Cassini","Voyager 1","Pioneer 10"],
+    [1,"Dove si trova la base di lancio della NASA a Cape Canaveral?","Florida","Texas","California","Nevada"],
+    [3,"In quale paese si trova la base spaziale di Baikonur?","Kazakistan","Russia","Ucraina","Mongolia"],
+    [3,"Quale pianeta nano è nella fascia degli asteroidi, tra Marte e Giove?","Cerere","Plutone","Eris","Haumea"],
+    [2,"Quale luna di Giove ha un oceano nascosto sotto una crosta di ghiaccio?","Europa","Io","Ganimede","Callisto"],
+    [3,"Quale luna di Giove è famosa per i suoi tanti vulcani attivi?","Io","Europa","Callisto","Ganimede"],
+    [2,"Come si chiama la più grande luna di Plutone?","Caronte","Tritone","Titano","Fobos"],
+    [2,"Come si chiama l'area scura della Luna dove atterrò l'Apollo 11?","Mare della Tranquillità","Mare della Serenità","Mare delle Piogge","Oceano delle Tempeste"],
+    [1,"Che cosa provoca le maree sulla Terra?","L'attrazione della Luna","Il vento solare","L'inclinazione dell'asse","Le correnti marine"],
+    [3,"In quale costellazione si trova la stella Betelgeuse?","Orione","Orsa Maggiore","Cigno","Scorpione"],
+    [2,"Quale costellazione è chiamata anche «Grande Carro»?","Orsa Maggiore","Orsa Minore","Cassiopea","Cigno"],
+    [2,"Quale costellazione ha la forma di una «W»?","Cassiopea","Orione","Leone","Cigno"],
+    [1,"Quanti sono i segni zodiacali?","12","10","16","8"],
+    [2,"Quale galassia è la più vicina alla Via Lattea tra le grandi spirali?","Andromeda","Triangolo","Sombrero","Whirlpool"],
+    [2,"Quale elemento forma gran parte del Sole?","Idrogeno","Ossigeno","Ferro","Carbonio"],
+    [2,"Quale tipo di stella è il Sole?","Nana gialla","Gigante rossa","Nana bianca","Supergigante blu"],
+    [2,"Quale scienziato studiò il moto dei pianeti scoprendo tre leggi, nel Seicento?","Johannes Kepler","Galileo Galilei","Tycho Brahe","Isaac Newton"],
+    [3,"Chi scoprì Plutone nel 1930?","Clyde Tombaugh","Percival Lowell","William Herschel","Edwin Hubble"],
+    [3,"Quale navetta compì il primo volo orbitale nel 1981?","Columbia","Discovery","Atlantis","Endeavour"],
+    [3,"Chi fu il primo astronauta italiano a camminare nello spazio?","Luca Parmitano","Paolo Nespoli","Roberto Vittori","Maurizio Cheli"],
+    [2,"Quale pianeta ha una densità inferiore a quella dell'acqua?","Saturno","Giove","Nettuno","Marte"],
+    [3,"Quale pianeta impiega più a ruotare su sé stesso che a girare attorno al Sole?","Venere","Marte","Giove","Urano"],
+    [3,"Come si chiama la stella più luminosa della costellazione della Lira?","Vega","Sirio","Altair","Deneb"],
+    [2,"Quale cometa fu visitata nel 1986 dalla sonda europea Giotto?","Halley","Hale-Bopp","Shoemaker-Levy","Tempel 1"],
+    [1,"Quale pianeta prende il nome dal dio romano del mare?","Nettuno","Urano","Giove","Saturno"],
+    [1,"Quale pianeta prende il nome dal dio romano della guerra?","Marte","Mercurio","Venere","Giove"],
+    [1,"Da quale pianeta arrivano gli alieni ne «La guerra dei mondi»?","Marte","Venere","Giove","Mercurio"],
+    [2,"Quale pianeta prende il nome dal messaggero degli dei?","Mercurio","Venere","Marte","Urano"],
+    [2,"Come si chiama la navicella russa che porta gli astronauti sulla Stazione Spaziale?","Sojuz","Dragon","Orion","Columbia"],
+    [2,"Quale pianeta è detto «gemello della Terra» per le dimensioni simili?","Venere","Marte","Mercurio","Nettuno"],
+    [1,"Quale paese lanciò Gagarin nello spazio nel 1961?","Unione Sovietica","Stati Uniti","Cina","Francia"],
+    [3,"Quale enorme canyon si trova su Marte?","Valles Marineris","Grand Canyon","Olympus Mons","Tharsis"],
+    [3,"Quale cometa si spezzò e colpì Giove nel 1994?","Shoemaker-Levy 9","Halley","Hale-Bopp","Tempel 1"],
+    [3,"Quante missioni Apollo atterrarono sulla Luna?","6","4","7","9"],
+    [1,"Quante lune ha la Terra?","1","2","0","4"],
+    [1,"Quale pianeta è detto «il pianeta azzurro» per i suoi oceani?","Terra","Marte","Mercurio","Venere"],
+    [1,"Come si chiamano Marte, Giove e Saturno?","Pianeti","Stelle","Comete","Satelliti"],
+    [3,"Intorno a quale pianeta orbitano le lune Oberon e Titania?","Urano","Nettuno","Saturno","Giove"],
+    [3,"Quale luna di Saturno ha geyser di ghiaccio?","Encelado","Titano","Mimas","Rea"],
+    [2,"Quale astronomo italiano descrisse i «canali» di Marte nel 1877?","Giovanni Schiaparelli","Galileo Galilei","Angelo Secchi","Giuseppe Piazzi"]
+  ],
+  miti: [
+    [1,"Chi è il dio del mare nella mitologia greca?","Poseidone","Zeus","Ade","Apollo"],
+    [1,"Quale dea greca corrisponde alla Venere dei Romani?","Afrodite","Atena","Era","Artemide"],
+    [2,"Quale titano reggeva il cielo sulle spalle?","Atlante","Prometeo","Crono","Epimeteo"],
+    [1,"Quale dea romana corrisponde alla greca Atena?","Minerva","Giunone","Diana","Venere"],
+    [1,"Quale dea greca era la dea della saggezza?","Atena","Era","Afrodite","Artemide"],
+    [1,"Come si chiamava il re degli dei per i Romani?","Giove","Marte","Nettuno","Saturno"],
+    [1,"Quante furono le fatiche di Ercole?","Dodici","Sette","Dieci","Quindici"],
+    [2,"Quale eroe greco uccise la Medusa?","Perseo","Teseo","Achille","Giasone"],
+    [1,"Quale animale allattò Romolo e Remo?","Una lupa","Un'orsa","Una capra","Una leonessa"],
+    [1,"Come si chiama la spada di Re Artù?","Excalibur","Durlindana","Gram","Joyeuse"],
+    [1,"Quale dio nordico è il dio del tuono?","Thor","Odino","Loki","Freyr"],
+    [2,"Quale dio egizio ha la testa di sciacallo?","Anubi","Horus","Thot","Sobek"],
+    [2,"Quale eroe greco uccise il Minotauro?","Teseo","Perseo","Ercole","Giasone"],
+    [1,"Quale eroe greco aveva il tallone come unico punto debole?","Achille","Ettore","Ulisse","Aiace"],
+    [1,"A chi è attribuita l'Odissea?","Omero","Esiodo","Virgilio","Sofocle"],
+    [1,"Di quale nazionalità erano i fratelli Grimm?","Tedeschi","Danesi","Francesi","Austriaci"],
+    [1,"In quale foresta viveva Robin Hood?","Sherwood","Epping","Foresta Nera","Dean"],
+    [1,"Chi accecò il ciclope Polifemo?","Ulisse","Teseo","Giasone","Ercole"],
+    [1,"Come si chiama il mago consigliere di Re Artù?","Merlino","Lancillotto","Galvano","Parsifal"],
+    [1,"Chi fu il primo re di Roma secondo la leggenda?","Romolo","Numa Pompilio","Tullo Ostilio","Anco Marzio"],
+    [1,"Chi scrisse l'Eneide?","Virgilio","Omero","Ovidio","Orazio"],
+    [2,"Chi rapì Elena, causando la guerra di Troia?","Paride","Ettore","Enea","Achille"],
+    [1,"Cosa diede Arianna a Teseo per uscire dal labirinto?","Un filo","Una chiave","Una mappa","Una torcia"],
+    [2,"Chi ebbe l'idea del cavallo di Troia?","Ulisse","Achille","Agamennone","Menelao"],
+    [2,"Chi traghettava le anime dei morti verso gli Inferi?","Caronte","Cerbero","Tantalo","Minosse"],
+    [2,"Come si chiama la dimora degli dei nella mitologia nordica?","Asgard","Midgard","Helheim","Jotunheim"],
+    [1,"Quale mitico re trasformava in oro ciò che toccava?","Mida","Creso","Priamo","Minosse"],
+    [3,"Quale scrittore francese pubblicò nel 1697 i Racconti di Mamma Oca?","Charles Perrault","Jean de La Fontaine","Victor Hugo","Alexandre Dumas"],
+    [2,"Chi descrisse per primo l'isola di Atlantide?","Platone","Aristotele","Omero","Erodoto"],
+    [1,"Cosa mise Ulisse nelle orecchie dei compagni per non farli cedere alle sirene?","Cera","Lana","Pece","Argilla"],
+    [1,"Cosa cercavano gli Argonauti guidati da Giasone?","Il vello d'oro","Il pomo d'oro","La lira di Orfeo","Il tridente di Poseidone"],
+    [2,"Quale mostro con teste che ricrescevano uccise Ercole?","L'Idra di Lerna","La Chimera","Scilla","Il Cerbero"],
+    [2,"Quali due animali compongono il grifone?","Aquila e leone","Aquila e toro","Cavallo e aquila","Leone e drago"],
+    [2,"Quale dio romano dà il nome al mese di gennaio?","Giano","Giove","Marte","Giunone"],
+    [2,"Cosa sacrificò Odino per ottenere la saggezza?","Un occhio","Una mano","Un orecchio","Una gamba"],
+    [2,"Come si chiama il martello di Thor?","Mjöllnir","Gungnir","Gram","Draupnir"],
+    [1,"Dove vanno i guerrieri caduti scelti da Odino?","Nel Valhalla","A Midgard","A Jotunheim","A Niflheim"],
+    [2,"Di quale regina si innamorò il cavaliere Lancillotto?","Ginevra","Isotta","Morgana","Viviana"],
+    [2,"In quale anno si fa risalire la fondazione di Roma?","753 a.C.","509 a.C.","264 a.C.","146 a.C."],
+    [1,"Da quale città fuggì Enea dopo la sua caduta?","Troia","Atene","Micene","Corinto"],
+    [2,"Quale poeta romano scrisse le Metamorfosi?","Ovidio","Virgilio","Orazio","Lucrezio"],
+    [2,"Quale dea è sposa di Ade e regina degli Inferi?","Persefone","Demetra","Estia","Artemide"],
+    [2,"A quale dea Paride assegnò la mela d'oro?","Afrodite","Atena","Era","Artemide"],
+    [2,"In quali animali Circe trasformò i compagni di Ulisse?","In porci","In cavalli","In uccelli","In serpenti"],
+    [2,"Chi costruì il labirinto del Minotauro?","Dedalo","Icaro","Teseo","Efesto"],
+    [2,"Come si chiama il dio egizio con la testa di falco?","Horus","Anubi","Thot","Sobek"],
+    [3,"Chi guidò i Greci nella guerra di Troia?","Agamennone","Menelao","Priamo","Nestore"],
+    [1,"Da quale parte del corpo di Zeus nacque Atena?","Dalla testa","Dalla coscia","Dal braccio","Dal cuore"],
+    [2,"Quale belva doveva uccidere Ercole nella prima fatica?","Il leone di Nemea","L'Idra di Lerna","Il toro di Creta","Il cinghiale di Erimanto"],
+    [3,"Quali tre animali formano la Chimera?","Leone, capra e serpente","Leone, aquila e toro","Leone, cavallo e drago","Capra, lupo e serpente"],
+    [3,"Chi uccise Osiride nel mito egizio?","Seth","Anubi","Horus","Thot"],
+    [2,"Quale titano divorava i propri figli?","Crono","Atlante","Iperione","Oceano"],
+    [2,"Quale lupo gigante uccide Odino nel Ragnarök?","Fenrir","Jörmungandr","Sleipnir","Hel"],
+    [3,"Quale eroe nordico uccise il drago Fafnir?","Sigurd","Beowulf","Thor","Sigmund"],
+    [2,"Come si chiama il cavallo a otto zampe di Odino?","Sleipnir","Fenrir","Hugin","Jörmungandr"],
+    [3,"Quale fiume degli Inferi greci faceva dimenticare ai morti il passato?","Lete","Stige","Acheronte","Cocito"],
+    [2,"Chi era il re di Troia durante la guerra?","Priamo","Agamennone","Menelao","Anchise"],
+    [3,"Come si chiama la madre di Achille?","Teti","Leto","Era","Demetra"],
+    [1,"Come si chiama il dio greco del sole e della musica?","Apollo","Ermes","Dioniso","Efesto"],
+    [1,"Come si chiama il dio romano della guerra?","Marte","Mercurio","Vulcano","Saturno"],
+    [1,"Come si chiama a Roma il dio greco Poseidone?","Nettuno","Plutone","Giove","Bacco"],
+    [1,"Come si chiama a Roma la dea greca Artemide, dea della caccia?","Diana","Vesta","Cerere","Venere"],
+    [1,"Come si chiama a Roma il dio greco Ermes, il messaggero degli dei?","Mercurio","Marte","Saturno","Giano"],
+    [1,"Quale dio greco ha come arma il fulmine?","Zeus","Poseidone","Apollo","Ares"],
+    [1,"Qual è l'arma di Poseidone?","Il tridente","Il fulmine","L'arco","La lancia"],
+    [2,"Come si chiama la moglie di Zeus?","Era","Atena","Demetra","Artemide"],
+    [2,"Quale dio greco è il dio del vino?","Dioniso","Apollo","Ares","Ade"],
+    [1,"Come si chiama il dio greco dei morti?","Ade","Ares","Ermes","Efesto"],
+    [1,"Quale monte era la dimora degli dei greci?","L'Olimpo","L'Etna","Il Parnaso","L'Atlante"],
+    [1,"Come si chiama il cane a tre teste che custodisce gli Inferi?","Cerbero","Argo","Fenrir","Lupo"],
+    [1,"Come si chiama il cavallo alato della mitologia greca?","Pegaso","Bucefalo","Rocinante","Sleipnir"],
+    [1,"Quale creatura ha serpenti al posto dei capelli e pietrifica con lo sguardo?","Medusa","Sirena","Arpia","Chimera"],
+    [1,"Come si chiama la creatura metà uomo e metà cavallo?","Centauro","Satiro","Minotauro","Tritone"],
+    [1,"Quanti occhi aveva il ciclope Polifemo?","Uno","Due","Tre","Quattro"],
+    [1,"Come si chiamava l'isola di cui era re Ulisse?","Itaca","Creta","Rodi","Cipro"],
+    [1,"Come si chiama la fedele moglie di Ulisse?","Penelope","Elena","Circe","Calipso"],
+    [1,"Cosa rubò Prometeo agli dei per donarlo agli uomini?","Il fuoco","L'oro","Il vino","La saggezza"],
+    [1,"Perché Icaro precipitò in mare?","Il sole sciolse la cera","Finì la forza","Il vento lo spinse","Una freccia lo colpì"],
+    [1,"Di chi si innamorò Narciso?","Della propria immagine","Di una ninfa","Di una dea","Di una statua"],
+    [1,"Che forma aveva la tavola dei cavalieri di Re Artù?","Rotonda","Quadrata","Ovale","Triangolare"],
+    [1,"Chi estrasse la spada dalla roccia nella leggenda?","Artù","Lancillotto","Merlino","Parsifal"],
+    [1,"Cosa nascondeva il grande cavallo di legno di Troia?","Soldati greci","Un tesoro","Armi e cibo","Una nave"],
+    [1,"Da quale dio romano prende il nome il giovedì?","Giove","Marte","Mercurio","Saturno"],
+    [1,"Da quale dio romano prende il nome il martedì?","Marte","Giove","Venere","Mercurio"],
+    [1,"Quale uccello mitico rinasce dalle proprie ceneri?","La fenice","Il grifone","L'arpia","Il pegaso"],
+    [1,"Quale creatura con testa umana e corpo di leone propone un enigma?","La sfinge","La chimera","L'idra","Il grifone"],
+    [2,"Come si chiama a Roma il dio greco Ade?","Plutone","Saturno","Nettuno","Vulcano"],
+    [2,"Come si chiama a Roma la dea greca Era?","Giunone","Venere","Cerere","Vesta"],
+    [1,"Come si chiama a Roma il dio greco Dioniso?","Bacco","Marte","Apollo","Giano"],
+    [1,"Come si chiama a Roma il dio greco del fuoco e delle fucine, Efesto?","Vulcano","Saturno","Mercurio","Plutone"],
+    [1,"Come si chiama il dio greco dell'amore, figlio di Afrodite?","Eros","Ares","Ermes","Pan"],
+    [2,"Come si chiama il figlio di Ulisse e Penelope?","Telemaco","Ettore","Enea","Paride"],
+    [1,"Quanti anni durò la guerra di Troia?","Dieci","Sette","Cinque","Venti"],
+    [1,"Chi uccise Ettore sotto le mura di Troia?","Achille","Ulisse","Aiace","Agamennone"],
+    [2,"Cosa aprì Pandora, liberando i mali nel mondo?","Un vaso","Un cesto","Una porta","Un sacco"],
+    [2,"Chi scese negli Inferi per riportare in vita Euridice?","Orfeo","Teseo","Ercole","Perseo"],
+    [1,"Cosa doveva spingere in cima al monte Sisifo, senza mai riuscirci?","Un masso","Un carro","Una botte","Un tronco"],
+    [2,"Come si chiamava la nave di Giasone?","Argo","Argonauta","Pegaso","Calipso"],
+    [2,"Quante sono le Muse nella mitologia greca?","Nove","Sette","Dodici","Cinque"],
+    [2,"Come si chiamano le guerriere che nella mitologia nordica portano i caduti nel Valhalla?","Valchirie","Norne","Amazzoni","Furie"],
+    [2,"Come si chiama il dio nordico dell'inganno?","Loki","Thor","Baldr","Heimdall"],
+    [2,"Come si chiama il dio del Sole nell'antico Egitto?","Ra","Anubi","Seth","Osiride"],
+    [1,"Come si chiama la dea egizia sposa di Osiride?","Iside","Nefti","Hathor","Bastet"],
+    [2,"Come si chiama la dea egizia con la testa di gatto?","Bastet","Iside","Sekhmet","Nut"],
+    [1,"Su quale colle Romolo fondò Roma, secondo la leggenda?","Il Palatino","Il Campidoglio","L'Aventino","Il Quirinale"],
+    [1,"Come si chiama il castello di Re Artù?","Camelot","Avalon","Tintagel","Carbonek"],
+    [1,"Cosa cercavano i cavalieri della Tavola Rotonda?","Il Santo Graal","La spada Excalibur","Il tesoro di Merlino","La corona di Artù"],
+    [2,"Come si chiama la dea romana della casa e del focolare?","Vesta","Cerere","Diana","Giunone"],
+    [1,"Da quale dea romana prendono il nome i cereali?","Cerere","Vesta","Flora","Pomona"],
+    [2,"Quale dio romano aveva due facce?","Giano","Giove","Saturno","Plutone"],
+    [2,"Come si chiamava la maga che nell'Odissea trattenne Ulisse sulla sua isola per un anno?","Circe","Calipso","Penelope","Nausicaa"],
+    [3,"Quale mostro marino con sei teste minacciava Ulisse nello stretto?","Scilla","Cariddi","Idra","Chimera"],
+    [2,"Quale vortice marino era di fronte a Scilla?","Cariddi","Idra","Cerbero","Sirena"],
+    [3,"Come si chiama l'albero cosmico della mitologia nordica?","Yggdrasil","Bifrost","Mjöllnir","Ragnarök"],
+    [3,"Quali gemelli mitologici danno il nome alla costellazione dei Gemelli?","Castore e Polluce","Romolo e Remo","Apollo e Artemide","Ettore e Paride"],
+    [2,"Quale pianeta prende il nome dal padre di Giove?","Saturno","Nettuno","Urano","Marte"],
+    [2,"Chi era la madre di Enea?","Venere","Giunone","Minerva","Diana"],
+    [2,"Chi è il re dei venti che donò a Ulisse un otre nell'Odissea?","Eolo","Zefiro","Borea","Nettuno"],
+    [2,"Come si chiamano le tre dee del destino nella mitologia romana?","Parche","Muse","Furie","Grazie"],
+    [2,"Come si chiama l'animale che Ercole catturò vivo sul monte Erimanto?","Un cinghiale","Un cervo","Un toro","Un leone"],
+    [2,"Da quale parte del corpo di Zeus nacque Dioniso?","Dalla coscia","Dalla testa","Dal braccio","Dal petto"],
+    [2,"Quale dea romana corrisponde alla greca Persefone?","Proserpina","Cerere","Giunone","Diana"],
+    [3,"Quale eroe romano difese da solo un ponte sul Tevere contro l'esercito etrusco?","Orazio Coclite","Muzio Scevola","Lucio Bruto","Furio Camillo"],
+    [2,"Cosa stava facendo Cincinnato quando i senatori lo chiamarono a salvare Roma?","Arava il suo campo","Pascolava le pecore","Pescava nel Tevere","Forgiava delle spade"],
+    [1,"Quali animali diedero l'allarme ai Romani durante l'assalto notturno dei Galli al Campidoglio?","Le oche","I cani","I cavalli","Le civette"],
+    [3,"Quanti occhi aveva il gigante Argo Panoptes, secondo la versione più nota?","Cento","Cinquanta","Mille","Sette"],
+    [2,"Quale personaggio mitico era condannato a fame e sete eterne, pur immerso in un lago?","Tantalo","Sisifo","Issione","Prometeo"],
+    [3,"Quale città greca fu fondata, secondo il mito, da Cadmo?","Tebe","Atene","Micene","Corinto"],
+    [3,"Come si chiama il serpente gigante che avvolge il mondo nella mitologia nordica?","Jörmungandr","Nidhogg","Fafnir","Ladon"],
+    [3,"In inglese «Wednesday» deriva dal nome di quale dio?","Odino","Thor","Tyr","Loki"],
+    [3,"Quale dio nordico perse la mano nelle fauci del lupo Fenrir?","Tyr","Thor","Heimdall","Bragi"],
+    [3,"Quale dio nordico, il più amato, fu ucciso da un dardo di vischio?","Baldr","Thor","Heimdall","Bragi"],
+    [2,"Quale animale rappresentava il dio egizio Khepri, il sole che sorge?","Lo scarabeo","L'ibis","Il gatto","Lo sciacallo"],
+    [2,"Quale uccello sacro rappresentava Thot, dio egizio della scrittura?","L'ibis","Il falco","L'oca","L'avvoltoio"],
+    [3,"Cosa porta in testa la dea egizia Maat, simbolo di verità e giustizia?","Una piuma","Un disco solare","Un cobra","Un fiore di loto"],
+    [2,"Chi ferì mortalmente Re Artù nell'ultima battaglia di Camlann?","Mordred","Lancillotto","Galvano","Merlino"],
+    [2,"Dove si trovava l'isola di Atlantide, secondo Platone?","Oltre le Colonne d'Ercole","Nel Mar Egeo","Vicino a Creta","Nel Mar Rosso"],
+    [3,"Quale mostro leggendario nasce da un uovo di gallo covato da un rospo e uccide con lo sguardo?","Il basilisco","La viverna","La chimera","Il grifone"],
+    [2,"Quale creatura del folklore irlandese annuncia con un lamento una morte vicina?","La banshee","Il leprecauno","Il kelpie","Il puca"],
+    [2,"Come si chiamava la madre di Romolo e Remo, sacerdotessa di Vesta?","Rea Silvia","Lavinia","Creusa","Ersilia"],
+    [3,"Quale re di Alba Longa fece gettare nel Tevere i gemelli Romolo e Remo?","Amulio","Numitore","Tarquinio","Evandro"],
+    [2,"Quale padre di Teseo si gettò in mare credendolo morto, dando il nome a un mare greco?","Egeo","Minosse","Cecrope","Laerte"],
+    [2,"In quale pianta si trasformò Dafne per sfuggire ad Apollo?","Alloro","Ulivo","Mirto","Cipresso"],
+    [2,"Quale dio greco inventò la lira con un guscio di tartaruga il giorno stesso della nascita?","Ermes","Apollo","Pan","Dioniso"],
+    [1,"Quale principessa troiana aveva il dono della profezia, ma nessuno le credeva?","Cassandra","Andromaca","Ecuba","Polissena"]
+  ],
+  fumetti: [
+    [1,"Nei fumetti Disney, di chi sono nipoti Qui, Quo e Qua?","Paperino","Topolino","Pippo","Gastone"],
+    [2,"Chi ha creato il fumetto «Dylan Dog»?","Tiziano Sclavi","Gianluigi Bonelli","Guido Crepax","Magnus"],
+    [1,"Qual è l'identità segreta di Superman?","Clark Kent","Bruce Wayne","Peter Parker","Tony Stark"],
+    [1,"Qual è l'identità segreta di Batman?","Bruce Wayne","Clark Kent","Peter Parker","Steve Rogers"],
+    [1,"In quale città agisce Batman?","Gotham City","Metropolis","Central City","Star City"],
+    [1,"Come si chiama il pianeta d'origine di Superman?","Krypton","Marte","Thanagar","Apokolips"],
+    [1,"Chi è il nemico più celebre di Batman, dal sorriso inquietante?","Joker","Lex Luthor","Dottor Destino","Green Goblin"],
+    [2,"Come si chiama il grande nemico calvo di Superman?","Lex Luthor","Kingpin","Joker","Mister Freeze"],
+    [1,"Qual è l'identità segreta di Iron Man?","Tony Stark","Steve Rogers","Bruce Banner","Stephen Strange"],
+    [1,"Chi si trasforma in Hulk?","Bruce Banner","Reed Richards","Hank Pym","Peter Parker"],
+    [2,"Qual è il vero nome di Capitan America?","Steve Rogers","Tony Stark","Bruce Banner","Clint Barton"],
+    [1,"Cosa indebolisce Superman?","La kryptonite","Il vibranio","L'adamantio","Il mithril"],
+    [1,"Come si chiama la fidanzata di Topolino?","Minni","Paperina","Clarabella","Nonna Papera"],
+    [1,"Come si chiama lo zio ricchissimo di Paperino?","Paperon de' Paperoni","Archimede Pitagorico","Gastone","Rockerduck"],
+    [1,"Cosa trasporta sempre Obelix?","Un menhir","Un'anfora","Uno scudo","Una botte"],
+    [2,"Come si chiama il padrone di Snoopy?","Charlie Brown","Linus","Schroeder","Pig-Pen"],
+    [2,"Qual è il cibo preferito di Garfield?","Le lasagne","Gli spaghetti","I ravioli","I cannelloni"],
+    [2,"Cosa sogna di diventare Rufy di One Piece?","Re dei pirati","Grande spadaccino","Ammiraglio","Cuoco supremo"],
+    [1,"Come si chiama il membro fatto di roccia dei Fantastici Quattro?","La Cosa","Hulk","Colosso","Torcia Umana"],
+    [2,"Chi è il fratello adottivo di Thor nei fumetti Marvel?","Loki","Odino","Heimdall","Sif"],
+    [2,"Come si chiama la compagna di Diabolik?","Eva Kant","Selina Kyle","Lois Lane","Valentina"],
+    [2,"Qual è il nome da civile di Wonder Woman?","Diana Prince","Lois Lane","Selina Kyle","Barbara Gordon"],
+    [2,"Chi fondò gli X-Men?","Charles Xavier","Magneto","Ciclope","Wolverine"],
+    [2,"Di quale metallo immaginario sono rivestiti gli artigli di Wolverine?","Adamantio","Vibranio","Mithril","Kryptonite"],
+    [2,"Come si chiama la zia di Peter Parker?","May","Martha","Lois","Betty"],
+    [2,"Quale regno sottomarino governa Aquaman?","Atlantide","Latveria","Themyscira","Wakanda"],
+    [2,"Chi creò Spider-Man insieme al disegnatore Steve Ditko?","Stan Lee","Jack Kirby","Bob Kane","Jerry Siegel"],
+    [3,"Quale disegnatore è accreditato come creatore di Batman nel 1939?","Bob Kane","Jerry Siegel","Stan Lee","Jack Kirby"],
+    [3,"A quale tribù appartiene Tex Willer, detto Aquila della Notte?","Navajo","Apache","Sioux","Cheyenne"],
+    [2,"Come si chiama il figlio di Tex Willer?","Kit Willer","Kit Carson","Tiger Jack","Jim Brandon"],
+    [2,"Come si chiama l'assistente di Dylan Dog che somiglia a un celebre comico?","Groucho","Harpo","Chico","Zeppo"],
+    [3,"In quale via di Londra abita Dylan Dog?","Craven Road","Baker Street","Abbey Road","Portobello Road"],
+    [2,"Come si chiama l'ispettore che dà la caccia a Diabolik?","Ginko","Gordon","Maigret","Montalbano"],
+    [3,"Chi creò Lupo Alberto?","Silver","Bonvi","Altan","Bruno Bozzetto"],
+    [2,"Quale autore creò Corto Maltese?","Hugo Pratt","Milo Manara","Guido Crepax","Sergio Toppi"],
+    [2,"Quali due autori crearono Asterix?","Goscinny e Uderzo","Hergé e Peyo","Franquin e Morris","Pratt e Manara"],
+    [2,"Come si chiama il druido del villaggio di Asterix?","Panoramix","Abraracourcix","Idefix","Cacofonix"],
+    [2,"Di quale nazionalità è il giornalista Tintin?","Belga","Francese","Svizzera","Olandese"],
+    [2,"Chi creò i Peanuts?","Charles M. Schulz","Jim Davis","Bill Watterson","Walt Disney"],
+    [2,"Chi creò Dragon Ball?","Akira Toriyama","Eiichiro Oda","Masashi Kishimoto","Osamu Tezuka"],
+    [2,"Da quale villaggio ninja viene Naruto?","Konoha","Suna","Kiri","Kumo"],
+    [2,"A quale razza appartiene Goku di Dragon Ball?","Saiyan","Namecciano","Majin","Kaioshin"],
+    [2,"Di quale razza è Snoopy?","Beagle","Bassotto","Bulldog","Pastore tedesco"],
+    [2,"Contro quale famoso pilota combatte Snoopy nella sua fantasia?","Il Barone Rosso","Charles Lindbergh","Icaro","Capitan Uncino"],
+    [1,"Quale nemica di Batman è Selina Kyle?","Catwoman","Poison Ivy","Harley Quinn","Talia al Ghul"],
+    [2,"Come si chiama il primo Robin, compagno di Batman?","Dick Grayson","Jason Todd","Tim Drake","Damian Wayne"],
+    [3,"Quali due ragazzi di Cleveland crearono Superman?","Siegel e Shuster","Lee e Ditko","Kane e Finger","Simon e Kirby"],
+    [3,"In che anno apparve Superman per la prima volta?","1938","1929","1945","1955"],
+    [3,"Chi è considerato il padre dei manga moderni e creò Astro Boy?","Osamu Tezuka","Akira Toriyama","Go Nagai","Leiji Matsumoto"],
+    [3,"In che anno uscì in edicola il primo albo di Tex?","1948","1938","1958","1968"],
+    [3,"Chi creò Paperon de' Paperoni?","Carl Barks","Floyd Gottfredson","Romano Scarpa","Don Rosa"],
+    [3,"Come si chiama la foresta dove vive Zagor?","Darkwood","Sherwood","Epping","Yellowwood"],
+    [3,"Qual è l'alter ego di Capitan Marvel (Shazam)?","Billy Batson","Barry Allen","Hal Jordan","Oliver Queen"],
+    [3,"Hal Jordan è l'alter ego di quale supereroe?","Lanterna Verde","Flash","Aquaman","Freccia Verde"],
+    [2,"Quale personaggio dei Peanuts suona il pianoforte?","Schroeder","Linus","Lucy","Pig-Pen"],
+    [3,"Chi creò Diabolik nel 1962?","Angela e Luciana Giussani","Magnus e Bunker","Bonelli e Galleppini","Sclavi e Villa"],
+    [3,"Nel nome completo di Paperino, qual è il suo secondo nome? Donald ___ Duck","Fauntleroy","Fitzgerald","Ferdinand","Franklin"],
+    [3,"In che anno nasce Paperinik, l'alter ego mascherato di Paperino, su Topolino?","1969","1952","1961","1976"],
+    [2,"Quale cibo detesta Mafalda?","La minestra","Il pesce","Le uova","La verdura"],
+    [3,"A quale colore era vulnerabile l'anello di Hal Jordan, il Lanterna Verde?","Giallo","Rosso","Blu","Bianco"],
+    [3,"Qual è il vero nome di nascita di Wolverine, prima di farsi chiamare Logan?","James Howlett","Jack Logan","James Hudson","Victor Creed"],
+    [3,"In quale tipo di negozio ha la sede segreta il Gruppo T.N.T. di Alan Ford?","Un negozio di fiori","Una panetteria","Una lavanderia","Una libreria"],
+    [3,"Come si chiama il cane da guardia della fattoria di Lupo Alberto?","Mosè","Alcide","Enrico","Cesira"],
+    [3,"Come si chiama la città immaginaria in cui agisce Diabolik?","Clerville","Valmont","Rosenthal","Dunwich"],
+    [2,"Che auto guida Diabolik?","Jaguar E-Type","Aston Martin DB5","Alfa Romeo Spider","Ferrari 250 GT"],
+    [2,"Quale attore inglese ha ispirato il volto di Dylan Dog?","Rupert Everett","Hugh Grant","Colin Firth","Jude Law"],
+    [2,"Come si chiama il fedele amico navajo di Tex Willer?","Tiger Jack","Cavallo Pazzo","Geronimo","Toro Seduto"],
+    [3,"Quanto costa un consulto dallo «psichiatra» Lucy nei Peanuts?","5 centesimi","10 centesimi","25 centesimi","1 dollaro"],
+    [2,"Chi aspetta ogni Halloween l'arrivo del Grande Cocomero nei Peanuts?","Linus","Schroeder","Pig-Pen","Charlie Brown"],
+    [3,"Come si chiama l'orsacchiotto di peluche di Garfield?","Pooky","Fuzzy","Teddo","Bubo"],
+    [3,"Da cosa deriva lo pseudonimo Hergé, autore di Tintin?","Dalle sue iniziali invertite","Dal nome di sua madre","Da un villaggio belga","Dal cane Milou"],
+    [3,"Chi è Java, l'inseparabile compagno di Martin Mystère?","Un uomo di Neanderthal","Un robot","Un indio amazzonico","Uno yeti"],
+    [3,"Come si intitola la prima avventura di Corto Maltese, uscita nel 1967?","La ballata del mare salato","Le Celtiche","Favola di Venezia","Corte Sconta detta Arcana"],
+    [2,"Come si chiama il goffo e mangione compagno messicano di Zagor?","Cico","Pancho","Paco","Tonto"],
+    [3,"Come si chiama, nelle edizioni italiane, il bardo del villaggio di Asterix?","Assurancetourix","Abraracourcix","Cetautomatix","Ordinalfabetix"],
+    [2,"Qual è l'unica cosa di cui hanno paura i Galli di Asterix?","Che il cielo gli crolli","Dei Romani","Di restare senza pozione","Del mare in tempesta"],
+    [3,"Chi creò con la magia Puffetta, l'unica Puffo femmina dei primi tempi?","Gargamella","Il Grande Puffo","Il Puffo Inventore","Il Puffo Pasticcione"],
+    [3,"In quale albo debuttò Spider-Man nel 1962?","Amazing Fantasy","Tales of Suspense","Strange Tales","Journey into Mystery"],
+    [1,"Qual è l'identità segreta di Daredevil, l'avvocato cieco di Hell's Kitchen?","Matt Murdock","Frank Castle","Scott Lang","Danny Rand"],
+    [1,"Come si chiama il maggiordomo di Bruce Wayne?","Alfred","Jarvis","Edwin","Gordon"],
+    [1,"In quale città vive Superman?","Metropolis","Gotham City","Central City","Star City"],
+    [1,"Come si chiama la giornalista di cui Superman è innamorato?","Lois Lane","Betty Ross","Vicki Vale","Mary Jane Watson"],
+    [1,"Che cosa morde Peter Parker e gli dà i superpoteri?","Un ragno radioattivo","Un pipistrello","Una vespa mutante","Un serpente"],
+    [1,"In quale città americana vive Spider-Man?","New York","Chicago","Los Angeles","Boston"],
+    [1,"Quale villain cerca le Gemme dell'Infinito per cancellare metà dell'universo?","Thanos","Ultron","Galactus","Loki"],
+    [2,"Come si chiama il grande nemico dei Fantastici Quattro con la maschera di metallo?","Dottor Destino","Dottor Octopus","Dottor Strange","Dottor Fate"],
+    [1,"Quale membro dei Fantastici Quattro può allungare il corpo come gomma?","Mister Fantastic","La Torcia Umana","La Cosa","La Donna Invisibile"],
+    [1,"Come si chiama il nemico degli X-Men che controlla il magnetismo?","Magneto","Sabretooth","Mystica","Apocalisse"],
+    [1,"Di quale popolo di guerriere è principessa Wonder Woman?","Le Amazzoni","Le Valchirie","Le Sirene","Le Spartane"],
+    [1,"Che cos'è Groot, il personaggio dei Guardiani della Galassia?","Un albero","Un robot","Un roditore","Un dinosauro"],
+    [1,"Qual è il paese africano governato da Pantera Nera?","Wakanda","Latveria","Genosha","Madripoor"],
+    [2,"Qual è il vero nome di Occhio di Falco, l'arciere dei Vendicatori?","Clint Barton","Oliver Queen","Scott Lang","Sam Wilson"],
+    [2,"Qual è il vero nome di Vedova Nera?","Natasha Romanoff","Wanda Maximoff","Carol Danvers","Jean Grey"],
+    [2,"Quale supereroe DC è l'arciere miliardario Oliver Queen?","Freccia Verde","Occhio di Falco","Lanterna Verde","Arrow Man"],
+    [2,"Come si chiama l'ex psichiatra innamorata del Joker?","Harley Quinn","Poison Ivy","Talia al Ghul","Hela"],
+    [2,"Qual è il vero nome di Superman sul pianeta Krypton?","Kal-El","Jor-El","Zod-El","Kor-El"],
+    [3,"In quale città vive Barry Allen, il supereroe Flash?","Central City","Coast City","Metropolis","Keystone City"],
+    [2,"Qual è il nome da civile di Ciclope degli X-Men?","Scott Summers","Warren Worthington","Hank McCoy","Bobby Drake"],
+    [2,"Come si chiama il direttore del Daily Bugle che odia Spider-Man?","J. Jonah Jameson","Perry White","Wilson Fisk","Norman Osborn"],
+    [3,"Che mestiere fa Donald Blake, l'alter ego di Thor?","Medico","Fabbro","Professore di storia","Archeologo"],
+    [2,"In quale stato americano cresce Clark Kent, a Smallville?","Kansas","Nebraska","Ohio","Iowa"],
+    [3,"Su quale rivista debuttò Batman nel 1939?","Detective Comics","Action Comics","Batman Adventures","World's Finest"],
+    [3,"Di che colore era Hulk nel primo numero del 1962?","Grigio","Verde","Rosso","Blu"],
+    [3,"Chi prendeva a pugni Capitan America sulla copertina del primo numero?","Hitler","Teschio Rosso","Mussolini","Stalin"],
+    [3,"Quale strumento contribuì a inventare William Marston, il creatore di Wonder Woman?","La macchina della verità","Il telefono","La penna biro","Il cardiofrequenzimetro"],
+    [3,"Qual è il vero cognome di Stan Lee, alla nascita?","Lieber","Lee","Kirby","Liebermann"],
+    [2,"Di quale paese è originario Wolverine nei fumetti?","Canada","Stati Uniti","Russia","Regno Unito"],
+    [2,"Che mestiere faceva Stephen Strange prima di diventare Doctor Strange?","Neurochirurgo","Cardiologo","Avvocato","Archeologo"],
+    [3,"In quale palazzo di New York hanno la sede i Fantastici Quattro?","Baxter Building","Stark Tower","Empire Plaza","Avengers Mansion"],
+    [2,"Come si chiama il cane superpotente di Superman?","Krypto","Argo","Ace","Titan"],
+    [3,"Nei fumetti, quale dei fondatori dei Vendicatori creò il robot Ultron?","Hank Pym","Tony Stark","Bruce Banner","Thor"],
+    [1,"Come si chiama la città in cui vivono Topolino e Pippo?","Topolinia","Paperopoli","Pippolandia","Disneyville"],
+    [1,"Come si chiama la città in cui vivono Paperino e zio Paperone?","Paperopoli","Topolinia","Quackburgo","Anatropoli"],
+    [2,"Come si chiama l'inventore geniale che aiuta Paperino con i suoi aggeggi?","Archimede Pitagorico","Pico de Paperis","Gastone","Ciccio"],
+    [1,"Qual è il nemico storico di Topolino, un grosso gatto con la gamba di legno?","Gambadilegno","Topesio","Basettoni","Orazio"],
+    [2,"Come si chiama il capo della polizia di Topolinia, amico di Topolino?","Basettoni","Ginko","Gastone","Eta Beta"],
+    [2,"Quale arma lancia con precisione quasi infallibile Diabolik?","Coltelli","Boomerang","Dardi","Frecce"],
+    [1,"Quale animale è la coscienza che parla a Zerocalcare nei suoi fumetti?","L'armadillo","Il riccio","La tartaruga","Il pangolino"],
+    [2,"Come si chiamano i due nipotini gemelli di Topolino?","Tip e Tap","Cip e Ciop","Gip e Gop","Bim e Bum"],
+    [1,"Come si chiama la fidanzata di Paperino?","Paperina","Brigitta","Nonna Papera","Minni"],
+    [2,"Come si chiama la gallina di cui è innamorato Lupo Alberto?","Marta","Carlotta","Eleonora","Ofelia"],
+    [3,"Quale strumento musicale suona Dylan Dog nel tempo libero?","Il clarinetto","Il sassofono","Il violino","L'armonica"],
+    [2,"Che mestiere fa Cattivik, il furfante dei fumetti italiani?","Il ladro","Il pirata","Il cuoco","Il banchiere"],
+    [2,"Di che colore è la camicia di Tex Willer?","Gialla","Rossa","Blu","Verde"],
+    [2,"Come si chiama la strega napoletana che vuole rubare la Numero Uno a Paperone?","Amelia","Morgana","Circe","Strega Nocciola"],
+    [1,"Di che colore è la camicia che Dylan Dog indossa sempre?","Rossa","Blu","Bianca","Verde"],
+    [2,"Come si chiama la mucca amica di Minni?","Clarabella","Ortensia","Margherita","Camilla"],
+    [3,"Che auto guida Dylan Dog?","Un Maggiolino","Una Mini","Una Cinquecento","Una 2CV"],
+    [3,"Chi creò le Sturmtruppen, i soldati tedeschi più buffi del fumetto?","Bonvi","Silver","Altan","Andrea Pazienza"],
+    [2,"Chi ha creato il fumetto Rat-Man?","Leo Ortolani","Sergio Staino","Vauro","Giorgio Cavazzano"],
+    [3,"Che mestiere fa Julia Kendall, protagonista dell'omonimo fumetto Bonelli?","Criminologa","Giornalista","Medico legale","Avvocata"],
+    [3,"Qual è il soprannome di Zagor?","Lo Spirito con la Scure","Il Fantasma del Darkwood","Lo Spirito con la Lancia","Il Signore del Fiume"],
+    [2,"Quale quartiere di Roma è lo sfondo dei fumetti di Zerocalcare?","Rebibbia","Garbatella","Testaccio","Trastevere"],
+    [3,"Come si chiama l'ispettore di Scotland Yard, capo e amico di Dylan Dog?","Bloch","Lestrade","Gordon","Wilson"],
+    [3,"Quale soprannome ha Martin Mystère?","Detective dell'Impossibile","L'Indagatore dell'Incubo","Il Cacciatore dell'Ignoto","L'Archeologo del Mistero"],
+    [3,"Quanto vince alla fine di ogni avventura il Signor Bonaventura?","Un milione","Centomila lire","Mille lire","Un biglietto della lotteria"],
+    [3,"Nel «Corriere dei Piccoli» delle origini i dialoghi non erano nei balloon. Dove stavano?","In rima sotto le vignette","Solo nei disegni","In una pagina a parte","In fondo al giornale"],
+    [3,"Quale attrice del cinema muto ha ispirato il volto di Valentina di Crepax?","Louise Brooks","Greta Garbo","Mary Pickford","Clara Bow"],
+    [3,"Quale attrice ha ispirato l'aspetto di Julia Kendall?","Audrey Hepburn","Grace Kelly","Sophia Loren","Marilyn Monroe"],
+    [3,"Quale personaggio letterario francese ha ispirato Angela Giussani nel creare Diabolik?","Fantômas","Maigret","Rocambole","Rouletabille"],
+    [3,"Quale attrice ha ispirato il volto di Eva Kant?","Grace Kelly","Ingrid Bergman","Rita Hayworth","Lauren Bacall"],
+    [3,"Come si chiama il mago illusionista, storico nemico di Tex?","Mefisto","Cagliostro","Zoltan","Rasputin"],
+    [3,"Come si chiamano le tre nipotine di Paperina?","Emy, Ely ed Evy","Lilli, Lulù e Lalla","Ada, Bea e Cleo","Zoe, Zia e Zeta"],
+    [3,"Quale film di fantascienza ha ispirato il personaggio di Nathan Never?","Blade Runner","Terminator","RoboCop","Matrix"],
+    [3,"Con quale pseudonimo Sergio Bonelli scriveva le storie di Zagor?","Guido Nolitta","Guido Martina","Max Bunker","Tito Faraci"],
+    [3,"Come si chiama il ladro gentiluomo di cui Paperinik eredita costume e gadget?","Fantomius","Lord Papérin","Il Duca Nero","Mister X"],
+    [3,"Facendo quale lavoretto da ragazzo Paperone guadagnò la sua prima monetina?","Lucidando scarpe","Vendendo fiammiferi","Portando bagagli","Spalando carbone"],
+    [3,"In quale città è nato Corto Maltese?","La Valletta","Venezia","Palermo","Tangeri"],
+    [1,"Come si chiama l'uccellino giallo amico di Snoopy?","Woodstock","Titti","Calimero","Gedeone"],
+    [1,"Come si chiama il cane sciocco e goloso amico di Garfield?","Odie","Pongo","Rex","Bobby"],
+    [1,"Come si chiama il cagnolino bianco di Tintin?","Milù","Pluto","Lassie","Rex"],
+    [2,"Come si chiama il burbero capitano amico di Tintin?","Haddock","Nemo","Uncino","Achab"],
+    [1,"Che cosa mangia Braccio di Ferro per diventare fortissimo?","Spinaci","Broccoli","Fagioli","Cavolo"],
+    [1,"Come si chiama la fidanzata di Braccio di Ferro?","Olivia","Daisy","Betty","Margherita"],
+    [1,"Come si chiama il cavallo di Lucky Luke?","Jolly Jumper","Furia","Trigger","Silver"],
+    [1,"Come si chiamano i fratelli banditi nemici di Lucky Luke?","I Dalton","I Cartwright","I Cassidy","I Barker"],
+    [1,"Quale piatto mangia in quantità enormi Obelix?","Cinghiali arrosto","Cervi arrosto","Polli arrosto","Pesci fritti"],
+    [1,"Come si chiama il cagnolino di Obelix?","Idefix","Milù","Pluto","Rantanplan"],
+    [1,"Quale oggetto non lascia mai Linus nei Peanuts?","La coperta","Il ciuccio","L'orsacchiotto","Il pallone"],
+    [2,"Che animale è Hobbes, l'amico di Calvin?","Una tigre","Un orso","Un leone","Un gatto"],
+    [1,"In quale direzione si leggono i manga giapponesi?","Da destra a sinistra","Da sinistra a destra","Dal basso verso l'alto","A zig zag"],
+    [1,"Come si chiamano le parole come «BOOM» o «CRASH» nei fumetti?","Onomatopee","Didascalie","Vignette","Citazioni"],
+    [2,"Come si chiama la nuvoletta con le parole dei personaggi?","Balloon","Vignetta","Didascalia","Tavola"],
+    [1,"Come si chiama ogni singolo riquadro disegnato di un fumetto?","Vignetta","Balloon","Didascalia","Copertina"],
+    [1,"In quale regione si tiene Lucca Comics & Games?","Toscana","Emilia-Romagna","Liguria","Lombardia"],
+    [1,"Da quale Paese arrivano i manga?","Giappone","Cina","Corea del Sud","Thailandia"],
+    [1,"Come si chiamano i cartoni animati giapponesi tratti dai manga?","Anime","Cosplay","Otaku","Kawaii"],
+    [1,"Come si chiama il travestimento da personaggio dei fumetti nelle fiere?","Cosplay","Anime","Otaku","Karaoke"],
+    [2,"Che cosa diventa Shinichi Kudo dopo aver preso il veleno in Detective Conan?","Un bambino","Un anziano","Un neonato","Invisibile"],
+    [1,"Che cosa succede a chi viene scritto sul Death Note?","Muore","Perde la memoria","Diventa invisibile","Si addormenta"],
+    [1,"Come si chiama la tecnica più celebre di Goku, con le mani giunte?","Kamehameha","Chidori","Bankai","Hadouken"],
+    [2,"Come si chiama la ciurma pirata guidata da Rufy?","Cappello di Paglia","Barbabianca","Dei Sette Mari","Del Drago Rosso"],
+    [2,"Qual è il grande sogno di Naruto Uzumaki?","Diventare Hokage","Diventare Re dei pirati","Diventare un samurai","Diventare il più ricco"],
+    [2,"Quale creatura è sigillata dentro Naruto?","Una volpe a nove code","Un drago a sette teste","Un lupo a tre code","Una tigre bianca"],
+    [1,"Quale giorno della settimana odia Garfield?","Il lunedì","La domenica","Il venerdì","Il sabato"],
+    [2,"Di quale Paese è Mafalda, la bambina del fumetto di Quino?","Argentina","Spagna","Messico","Cile"],
+    [2,"Come si chiama il primo figlio di Goku?","Gohan","Trunks","Piccolo","Crilin"],
+    [3,"Come si chiama l'ispettore che dà la caccia a Lupin III?","Zenigata","Ginko","Kogoro Mouri","Nakamori"],
+    [2,"Che mestiere fa Dick Tracy?","Poliziotto","Giornalista","Avvocato","Medico"],
+    [3,"Come si chiamano i manga pensati per un pubblico di ragazze?","Shōjo","Shōnen","Seinen","Kodomo"],
+    [2,"Come si chiama il principale amico rivale di Naruto?","Sasuke","Kakashi","Jiraiya","Itachi"],
+    [3,"Quale personaggio dei Peanuts è sempre avvolto da una nuvola di polvere?","Pig-Pen","Schroeder","Franklin","Rerun"],
+    [3,"Quale organizzazione premiò nel 1988 il disegnatore di Lucky Luke per aver tolto la sigaretta?","L'OMS","La Croce Rossa","L'UNESCO","L'UNICEF"],
+    [2,"Come si chiama l'amico di Braccio di Ferro sempre in cerca di hamburger?","Poldo","Bruto","Pisellino","Eugenio"],
+    [3,"Per quale pubblicità nacque all'inizio il personaggio di Mafalda?","Elettrodomestici","Giocattoli","Dentifricio","Latte in polvere"],
+    [3,"Qual è il titolo della prima avventura di Tintin, uscita nel 1929?","Tintin nel paese dei Soviet","Tintin in Congo","Tintin in America","Il loto blu"],
+    [3,"Che gadget portava al polso Dick Tracy dal 1946?","Una radio ricetrasmittente","Un telefono con schermo","Una macchina fotografica","Un registratore"],
+    [3,"Che cosa non può più fare chi mangia un Frutto del Diavolo in One Piece?","Nuotare","Correre","Dormire","Mangiare carne"],
+    [3,"In quale città ligure si tenne il primo Salone internazionale dei comics, poi passato a Lucca?","Bordighera","Sanremo","Imperia","La Spezia"],
+    [3,"Quale classico cinese ha ispirato Dragon Ball?","Il viaggio in Occidente","I tre regni","Il sogno della camera rossa","Il libro dei mutamenti"],
+    [3,"Di quale frutto è ghiotto lo shinigami Ryuk di Death Note?","Mele","Arance","Banane","Pesche"],
+    [3,"Su quale rivista debuttò Asterix nel 1959?","Pilote","Spirou","Mickey","Le Monde"],
+    [3,"In quale anno debuttò Garfield sui giornali americani?","1978","1969","1985","1992"],
+    [1,"Quale lettera è disegnata sul petto del costume di Superman?","S","M","K","A"],
+    [1,"Come si chiama il covo segreto di Batman sotto Villa Wayne?","Batcaverna","Batbunker","Batcasa","Batrifugio"],
+    [1,"Come si chiama l'auto di Batman?","Batmobile","Batcar","Batjet","Batrover"],
+    [1,"Di che colore è la pelle di Hulk?","Verde","Rosso","Blu","Giallo"],
+    [1,"Quale supereroe DC è famoso per la sua velocità sovrumana?","Flash","Aquaman","Lanterna Verde","Freccia Verde"],
+    [2,"Come si chiama l'arma magica di Wonder Woman che costringe a dire la verità?","Lazo","Scudo","Bumerang","Frusta"],
+    [2,"Quale nemico di Spider-Man vola su un aliante a forma di pipistrello?","Green Goblin","Sandman","Lizard","Electro"],
+    [1,"Di che colore è la pelle dei Puffi?","Blu","Verde","Rosa","Gialla"],
+    [1,"Di che colore sono i pantaloncini di Topolino?","Rossi","Blu","Gialli","Verdi"],
+    [1,"Che tipo di abito porta sempre Paperino?","Da marinaio","Da cowboy","Da cuoco","Da pilota"],
+    [1,"Di che colore è il costume che Diabolik indossa nelle sue rapine?","Nero","Rosso","Blu","Grigio"],
+    [1,"Come si definisce Dylan Dog, il personaggio dei fumetti Bonelli?","Indagatore dell'incubo","Cacciatore di vampiri","Detective del crimine","Medico dei mostri"],
+    [1,"Come si chiama la squadra di supereroi di Iron Man, Thor, Hulk e Capitan America?","I Vendicatori","I Difensori","La Lega della Giustizia","I Guardiani"],
+    [1,"In quale ambientazione si svolgono le avventure del fumetto di Tex?","Il Far West","La Londra vittoriana","L'antica Roma","La Parigi del Settecento"],
+    [1,"Che cosa spara Spider-Man dai polsi per spostarsi in città?","Ragnatele","Fulmini","Raggi laser","Fiamme"],
+    [1,"Quale dei Fantastici Quattro può prendere fuoco e volare?","La Torcia Umana","La Donna Invisibile","La Cosa","Mister Fantastic"]
+  ],
+  moda: [
+    [1,"Chi fondò la maison di moda Chanel?","Coco Chanel","Elsa Schiaparelli","Madeleine Vionnet","Jeanne Lanvin"],
+    [1,"In quale città ha sede la casa di moda Giorgio Armani?","Milano","Roma","Firenze","Torino"],
+    [2,"Quale figura mitologica è il simbolo di Versace?","Medusa","Idra","Sirena","Sfinge"],
+    [1,"Quale colore è il simbolo dello stilista Valentino Garavani?","Rosso","Blu","Verde","Viola"],
+    [1,"Quale animale è il simbolo del marchio Lacoste?","Coccodrillo","Leone","Aquila","Squalo"],
+    [2,"Quale città ospita una delle quattro grandi settimane della moda?","Parigi","Berlino","Tokyo","Madrid"],
+    [1,"Come si chiama la gonna scozzese a pieghe in tartan?","Kilt","Sporran","Dirndl","Pareo"],
+    [1,"Di quale paese è il costume tradizionale chiamato kimono?","Giappone","Cina","Corea","Thailandia"],
+    [1,"Di quale paese è tipico il sari, il lungo drappo avvolto sul corpo?","India","Indonesia","Vietnam","Turchia"],
+    [2,"Da quale animale si ottiene il pregiato cachemire?","Dalla capra","Dalla pecora","Dal coniglio","Dal lama"],
+    [1,"Da quale animale si ricava la seta?","Baco da seta","Pecora merino","Capra d'Angora","Alpaca"],
+    [2,"Come si chiama il quadrato di seta che si annoda al collo?","Foulard","Bolero","Gilet","Bustier"],
+    [1,"Come si chiama il tacco altissimo e sottilissimo?","Tacco a spillo","Zeppa","Tacco a blocco","Tacco a rocchetto"],
+    [1,"Quali lettere intrecciate formano il logo di Chanel?","Due C","Due G","Due F","Una Y e una S"],
+    [2,"Cosa significa in francese «prêt-à-porter»?","Pronto da indossare","Fatto su misura","Da portare in viaggio","Pronto da stirare"],
+    [2,"Come si chiama la sorella dello stilista Gianni Versace?","Donatella","Allegra","Miuccia","Alessandra"],
+    [2,"Di quale paese è il marchio di abbigliamento Zara?","Spagna","Portogallo","Francia","Svezia"],
+    [1,"Di quale paese è tipico il tessuto a quadri tartan?","Scozia","Spagna","Svizzera","Danimarca"],
+    [2,"In quale città italiana nacque Gucci nel 1921?","Firenze","Milano","Roma","Venezia"],
+    [3,"Di quale città italiana era originario Gianni Versace?","Reggio Calabria","Palermo","Napoli","Bari"],
+    [3,"In che anno Christian Dior lanciò il celebre «New Look»?","1947","1937","1957","1967"],
+    [2,"Da cosa prende il nome il bikini?","Un atollo del Pacifico","Una spiaggia di Saint-Tropez","Un'isola dei Caraibi","Un villaggio della Normandia"],
+    [3,"Quale stilista britannica rese famosa la minigonna negli anni Sessanta?","Mary Quant","Vivienne Westwood","Laura Ashley","Zandra Rhodes"],
+    [2,"Il trench deve il nome alle trincee di quale guerra?","Prima guerra mondiale","Guerra di Crimea","Guerra dei Trent'anni","Guerra civile americana"],
+    [3,"Da quale città italiana prende il nome il tessuto dei «jeans»?","Genova","Livorno","Napoli","Venezia"],
+    [2,"A quale animale richiama il nome del tessuto pied-de-poule?","Alla gallina","Al pavone","Alla zebra","Al leopardo"],
+    [2,"In quale città nacque la casa di moda Fendi nel 1925?","Roma","Milano","Firenze","Napoli"],
+    [2,"Da quale popolo deriva il nome «cravatta»?","I croati","I polacchi","Gli svizzeri","Gli ungheresi"],
+    [2,"In quale città piemontese nacquero i cappelli Borsalino?","Alessandria","Cuneo","Novara","Asti"],
+    [1,"A quale movimento musicale è legata la stilista Vivienne Westwood?","Punk","Heavy metal","Grunge","Reggae"],
+    [2,"In quale regione è nata la Benetton?","Veneto","Lombardia","Piemonte","Toscana"],
+    [2,"Con quali prodotti iniziò Louis Vuitton nel 1854?","Bauli da viaggio","Scarpe da donna","Cappelli","Profumi"],
+    [2,"Quale colore lanciò Elsa Schiaparelli, detto «shocking»?","Rosa","Verde","Arancione","Giallo"],
+    [2,"Quale via di Milano è il cuore del Quadrilatero della moda?","Via Montenapoleone","Corso Buenos Aires","Via Dante","Corso Vittorio Emanuele"],
+    [2,"In quale città americana iniziò la sua attività Levi Strauss?","San Francisco","New York","Chicago","Los Angeles"],
+    [2,"Quale città toscana è famosa per i tessuti e la lana?","Prato","Siena","Pisa","Grosseto"],
+    [2,"Come si chiama la giacca con due file di bottoni sul davanti?","Doppiopetto","Monopetto","Bolero","Parka"],
+    [2,"In quale decennio fu fondata la casa di moda Armani?","Anni Settanta","Anni Cinquanta","Anni Sessanta","Anni Ottanta"],
+    [2,"Quale motivo è la firma della maglieria Missoni?","Lo zigzag colorato","I pois","Il tartan","Il pied-de-poule"],
+    [2,"In quale città si tiene la fiera di moda maschile Pitti Uomo?","Firenze","Milano","Bologna","Torino"],
+    [2,"Da quale paese ha origine la seta?","Cina","India","Giappone","Persia"],
+    [2,"Quale città lombarda è famosa nel mondo per la seta?","Como","Bergamo","Lecco","Varese"],
+    [2,"Di quale paese è il marchio di abbigliamento H&M?","Svezia","Danimarca","Norvegia","Finlandia"],
+    [2,"Da quale città francese prende il nome il tessuto denim?","Nîmes","Lione","Marsiglia","Tolosa"],
+    [3,"Chi fondò Prada nel 1913?","Mario Prada","Guccio Gucci","Salvatore Ferragamo","Ermenegildo Zegna"],
+    [3,"Quale stilista lanciò «Le Smoking» per donna nel 1966?","Yves Saint Laurent","Pierre Cardin","Christian Dior","Hubert de Givenchy"],
+    [2,"In quale paese si producono i veri cappelli «Panama»?","Ecuador","Panama","Cuba","Messico"],
+    [3,"In quale paese nacque lo stilista francese Pierre Cardin?","Italia","Francia","Belgio","Svizzera"],
+    [3,"In quale città nacque la casa di moda Max Mara?","Reggio Emilia","Parma","Modena","Bologna"],
+    [3,"Che mestiere faceva Thierry Hermès, fondatore della maison?","Sellaio","Orologiaio","Profumiere","Sarto"],
+    [3,"Da quale località francese prende il nome Moncler?","Monestier-de-Clermont","Chamonix","Courchevel","Val d'Isère"],
+    [3,"In quale città lombarda nacque Valentino Garavani?","Voghera","Pavia","Cremona","Lodi"],
+    [3,"Quali studi iniziò Giorgio Armani prima della moda?","Medicina","Architettura","Ingegneria","Giurisprudenza"],
+    [3,"Quale laurea aveva lo stilista Gianfranco Ferré?","Architettura","Ingegneria","Medicina","Giurisprudenza"],
+    [3,"Dove Jane Birkin incontrò il capo di Hermès, da cui nacque la borsa Birkin?","Su un volo Parigi-Londra","A una sfilata a Milano","In un ristorante di Parigi","In un taxi a New York"],
+    [3,"Quale profumiere creò per Coco Chanel il profumo N°5 nel 1921?","Ernest Beaux","Jacques Guerlain","Jean Patou","Edmond Roudnitska"],
+    [3,"Come nacque la suola rossa delle scarpe di Christian Louboutin?","Con uno smalto per unghie","Da un errore di fabbrica","Per omaggio a Valentino","Dal colore di una scatola"],
+    [2,"Cosa aggiunsero ai jeans Levi Strauss e Jacob Davis col brevetto del 1873?","Rivetti di metallo","Una cerniera lampo","Bottoni a pressione","Una fodera di flanella"],
+    [3,"Quale guerra ha dato il nome a capi come il cardigan e il passamontagna «balaclava»?","La guerra di Crimea","La guerra dei Cent'anni","Le guerre napoleoniche","La guerra dei Boeri"],
+    [3,"Per quale attrice Repetto creò nel 1956 le ballerine «Cendrillon»?","Brigitte Bardot","Audrey Hepburn","Sophia Loren","Grace Kelly"],
+    [2,"Come si chiamavano i fratelli tedeschi che fondarono Adidas e Puma?","Adolf e Rudolf Dassler","Adolf e Rudolf Bauer","Hugo e Karl Weber","Ernst e Franz Reimann"],
+    [3,"In quale città nel 1943 nacque la prima settimana della moda?","New York","Parigi","Londra","Milano"],
+    [3,"Di quale nazionalità era Charles Worth, padre dell'alta moda parigina?","Inglese","Francese","Italiana","Austriaca"],
+    [3,"Che lavoro faceva Christian Dior prima di fare lo stilista?","Gestiva una galleria d'arte","Faceva il fotografo","Faceva il giornalista","Faceva il cappellaio"],
+    [3,"Quale laurea ha preso Miuccia Prada, nipote del fondatore?","Scienze politiche","Lettere moderne","Economia","Giurisprudenza"],
+    [2,"Quale tessuto impermeabile inventò Thomas Burberry?","Gabardine","Loden","Tweed","Flanella"],
+    [3,"Perché Hermès adottò l'arancione per le sue scatole?","Per la penuria di guerra","Per un omaggio al fondatore","Su idea di una cliente","Per il tramonto di Parigi"],
+    [2,"Quale pianta è il simbolo del marchio Fred Perry?","L'alloro","L'ulivo","La quercia","L'edera"],
+    [2,"Chi disegnò il celebre logo con le due F di Fendi?","Karl Lagerfeld","Gianni Versace","Pierre Cardin","Valentino Garavani"],
+    [3,"A quale auto Vogue paragonò nel 1926 il tubino nero di Chanel?","Alla Ford","Alla Rolls-Royce","Alla Bugatti","Alla Cadillac"],
+    [3,"Che colore aveva il primo colorante sintetico della storia, scoperto nel 1856?","Malva","Rosso carminio","Blu indaco","Verde smeraldo"],
+    [3,"Che mestiere faceva Emilio Pucci in guerra, prima di diventare stilista?","Pilota dell'aeronautica","Ufficiale di marina","Medico da campo","Autista di carri"],
+    [2,"Di quale regione è originario Domenico Dolce, della coppia Dolce & Gabbana?","Sicilia","Campania","Puglia","Calabria"],
+    [3,"Per quale mondo lavorò Salvatore Ferragamo in California prima di tornare in Italia?","Per il cinema","Per il circo","Per l'esercito","Per i ballerini"],
+    [3,"Qual era il cognome originale dello stilista americano Ralph Lauren?","Lifshitz","Lawrence","Lowenstein","Laufer"],
+    [3,"In quale paese nacque lo stilista di scarpe Manolo Blahnik?","Spagna","Repubblica Ceca","Portogallo","Messico"],
+    [2,"Perché la celebre borsa di Chanel si chiama «2.55»?","Dalla data di creazione","Dal suo prezzo originale","Dal numero di tasche","Dalla misura in centimetri"],
+    [3,"Quale scena ritrae il logo di Hermès?","Una carrozza con cavallo","Un cavaliere in sella","Un cavallo alato","Una pariglia di cavalli"],
+    [3,"In quale paese nacque lo stilista di scarpe Jimmy Choo?","Malesia","Cina","Singapore","Hong Kong"],
+    [1,"Quali lettere formano il logo di Gucci?","Due G","Due C","Due F","G e V"],
+    [1,"Quale sportivo è disegnato nel logo di Ralph Lauren?","Un giocatore di polo","Un tennista","Un golfista","Un fantino"],
+    [1,"Quale stilista tedesco dal codino bianco e dagli occhiali scuri ha guidato Chanel per decenni?","Karl Lagerfeld","Hugo Boss","Jil Sander","Wolfgang Joop"],
+    [1,"Quale marchio veneto di maglieria ha il motto «United Colors»?","Benetton","Diesel","Stefanel","Geox"],
+    [1,"Quale marchio sportivo ha come simbolo le tre strisce?","Adidas","Puma","Fila","Reebok"],
+    [1,"Quale marchio di jeans è famoso per la piccola etichetta rossa sulla tasca?","Levi's","Wrangler","Lee","Diesel"],
+    [2,"Quale stilista italiano è famoso per le stampe animalier, come leopardo e zebra?","Roberto Cavalli","Ennio Capasa","Franco Moschino","Elio Fiorucci"],
+    [1,"Quale città italiana è considerata la capitale della moda?","Milano","Roma","Firenze","Torino"],
+    [1,"Quale marchio sportivo ha come simbolo il «baffo»?","Nike","Umbro","Kappa","Diadora"],
+    [1,"Di che colore è la famosa scatola dei gioielli Tiffany?","Azzurro turchese","Rosso","Verde smeraldo","Nero"],
+    [2,"Di quale marchio è la borsa «Speedy»?","Louis Vuitton","Hermès","Prada","Fendi"],
+    [2,"Di quale marchio sono le sneakers «All Star» con la stella sul lato?","Converse","Vans","Superga","Lacoste"],
+    [3,"In quale città italiana è nato Giorgio Armani?","Piacenza","Milano","Parma","Bergamo"],
+    [3,"Che cosa significa «Hennes» nel nome H&M, in svedese?","«Di lei»","«Moda»","«Casa»","«Grande»"],
+    [3,"In quale città italiana nacque lo stilista Emilio Pucci?","Napoli","Firenze","Roma","Palermo"],
+    [2,"Quale stilista francese fondò la sua maison insieme a Pierre Bergé?","Yves Saint Laurent","Pierre Cardin","Hubert de Givenchy","Jean Paul Gaultier"],
+    [1,"Come si chiama il marchio più giovane e giocoso del gruppo Prada?","Miu Miu","Marni","Moschino","Max Mara"],
+    [2,"Di quale paese è lo stilista Paul Smith, noto per le righe colorate?","Regno Unito","Stati Uniti","Irlanda","Australia"],
+    [2,"A quale attrice e principessa è intitolata la borsa «Kelly» di Hermès?","Grace Kelly","Audrey Hepburn","Jackie Kennedy","Marilyn Monroe"],
+    [3,"Quale stilista lanciò negli anni Settanta l'abito a portafoglio in jersey?","Diane von Furstenberg","Donna Karan","Betsey Johnson","Vera Wang"],
+    [2,"Di quale paese era lo stilista Cristóbal Balenciaga?","Spagna","Francia","Portogallo","Argentina"],
+    [3,"Quale soprannome ebbe a Hollywood lo stilista Salvatore Ferragamo?","Calzolaio delle stelle","Re del tacco","Sarto dei divi","Principe delle scarpe"],
+    [3,"Quale lavoro fece Armani alla Rinascente di Milano, prima di diventare stilista?","Vetrinista","Magazziniere","Cassiere","Fattorino"],
+    [3,"Con quale materiale Ferragamo realizzò la sua celebre zeppa?","Sughero","Legno di faggio","Gomma","Alluminio"],
+    [3,"Quale tessuto, prima usato per la biancheria maschile, rese chic Coco Chanel?","Jersey","Velluto","Popeline","Organza"],
+    [3,"Di quale casa reale Prada diventò fornitore ufficiale nel 1919?","Casa Savoia","Casa d'Asburgo","Casa Windsor","Casa Borbone"],
+    [3,"In quale città dalmata nacque lo stilista Ottavio Missoni?","Dubrovnik","Zara","Spalato","Sebenico"],
+    [3,"Per quale imperatrice lavorò Louis Vuitton come impacchettatore prima di aprire il suo negozio?","Eugenia","Giuseppina","Sissi","Maria Luisa"],
+    [3,"Di quale paese era Elsa Schiaparelli, la rivale parigina di Coco Chanel?","Italia","Francia","Austria","Grecia"],
+    [3,"Quale impresa del 1954 vestì con i suoi piumini la marca Moncler?","La scalata del K2","La traversata dell'Atlantico","La spedizione al Polo Nord","La scalata dell'Everest"],
+    [3,"Che mestiere faceva Vivienne Westwood prima di darsi alla moda?","Maestra elementare","Parrucchiera","Cantante","Commessa"],
+    [3,"Con quale capo iniziò nel 1967 la carriera di Ralph Lauren?","Cravatte larghe","Camicie bianche","Jeans","Maglioni"],
+    [3,"Chi lavorava come sarta nell'atelier di casa del giovane Gianni Versace?","Sua madre","Sua nonna","Sua zia","Sua sorella"],
+    [2,"Quale tessuto ha reso famosa la stilista Laura Biagiotti, detta «regina» di quel tessuto?","Cachemire","Seta","Lino","Mohair"],
+    [1,"Come si chiama la cravatta a forma di farfalla, portata con lo smoking?","Papillon","Foulard","Gilet","Plastron"],
+    [1,"Come si chiama la maglietta a maniche corte con colletto e due o tre bottoni?","Polo","Dolcevita","Canottiera","Cardigan"],
+    [1,"Come si chiama il cappello tondo e rigido che portava Charlie Chaplin?","Bombetta","Cilindro","Coppola","Fedora"],
+    [1,"Quale tessuto fresco, tipico dell'estate, si spiegazza facilmente?","Lino","Flanella","Velluto","Lana"],
+    [1,"Come si chiamano i pantaloni corti al ginocchio che hanno il nome di un arcipelago?","Bermuda","Pinocchietti","Cargo","Zuavi"],
+    [1,"Come si chiama la fantasia fatta di tanti pallini su fondo di colore diverso?","Pois","Righe","Scacchi","Fiori"],
+    [1,"Come si chiamano le ciabatte estive con un laccetto tra l'alluce e il secondo dito?","Infradito","Zoccoli","Mocassini","Pantofole"],
+    [1,"Come si chiama l'indumento in nylon che copre le gambe, dai piedi alla vita?","Collant","Gambaletto","Guanto","Fuseaux"],
+    [1,"Come si chiama il cappello messicano a tesa larghissima?","Sombrero","Panama","Basco","Colbacco"],
+    [1,"Come si chiama il mantello senza maniche, con un foro per la testa, tipico del Sud America?","Poncho","Kilt","Burqa","Stola"],
+    [1,"Come si chiama la maglia a collo alto che si arrotola intorno al collo?","Dolcevita","Girocollo","Scollo a V","Canotta"],
+    [1,"Come si chiama l'abito maschile nero da cerimonia serale, con risvolti di raso?","Smoking","Doppiopetto","Tight","Gilet"],
+    [1,"Come si chiama la maglia di cotone pesante con il cappuccio?","Felpa","Camicia","Cardigan","Golfino"],
+    [1,"Come si chiama il capo senza maniche che si mette sopra la camicia, sotto la giacca?","Gilet","Bolero","Cardigan","Sciarpa"],
+    [1,"Come si chiamano gli abiti di una moda del passato, comprati usati?","Vintage","Outlet","Casual","Griffati"],
+    [1,"Come si dice in italiano «haute couture»?","Alta moda","Moda pronta","Moda povera","Moda sportiva"],
+    [1,"Che cosa significa la sigla «XL» sull'etichetta di un capo?","Extra large","Extra light","Extra low","Extra loose"],
+    [1,"Come si chiama la gonnellina di tulle rigida indossata dalle ballerine classiche?","Tutù","Pareo","Kilt","Sottoveste"],
+    [2,"Perché la maglietta a maniche corte si chiama «T-shirt»?","Per la sua forma a T","Per il tessuto","Per il tipo di cucitura","Per il suo inventore"],
+    [1,"Come si chiama il colletto aperto davanti a forma di triangolo, su maglioni e magliette?","Scollo a V","Scollo a barca","Collo alto","Collo coreano"],
+    [3,"Di quale materiale vegetale è fatta la suola tradizionale delle espadrillas?","Corda di sparto","Sughero","Gomma","Cuoio"],
+    [3,"Da quale animale si ottiene il mohair?","Capra d'Angora","Coniglio d'Angora","Alpaca","Lama"],
+    [3,"Il disegno «paisley» prende il nome da una cittadina di quale paese?","Scozia","India","Iran","Turchia"],
+    [2,"Quali popoli inventarono i mocassini?","Nativi americani","Vichinghi","Mongoli","Berberi"],
+    [3,"Il «duffle coat» prende il nome da una cittadina di quale paese?","Belgio","Olanda","Danimarca","Inghilterra"],
+    [2,"Con quale colorante naturale si tingevano tradizionalmente di blu i jeans?","Indaco","Cobalto","Lapislazzuli","Oltremare"],
+    [3,"Quale azienda di gomma rese popolare nel 1923 il nome «zipper» per la cerniera lampo?","B. F. Goodrich","Goodyear","Firestone","Michelin"],
+    [3,"Da che cosa prende il nome il cappello «fedora»?","Da un dramma teatrale","Da un cantante lirico","Da una citta russa","Da un pittore francese"],
+    [3,"Perché le scarpe da ginnastica si chiamano «sneakers» in inglese?","Suole di gomma silenziose","Si infilano senza lacci","Sono fatte per correre","Sono leggere come una piuma"],
+    [3,"Che cosa significa in francese «cloche», il nome del cappello a calotta anni Venti?","Campana","Cupola","Cesto","Berretto"],
+    [3,"Da quale lingua viene la parola «anorak»?","Groenlandese","Norvegese","Islandese","Russo"],
+    [3,"Perché il duffle coat ha grossi alamari di legno e cordoncini al posto dei bottoni?","Per aprirlo con i guanti","Per tenerlo piu caldo","Per distinguere gli ufficiali","Per non perdere i bottoni"],
+    [3,"Di quale materiale erano fatti in origine gli stivali Wellington?","Pelle di vitello","Gomma","Tela cerata","Feltro"],
+    [3,"Che cosa significa «mocassino» nella lingua dei nativi americani da cui deriva?","Scarpa","Passo silenzioso","Pelle di daino","Sentiero"],
+    [1,"Di che colore è l'abito che si solleva sulla grata della metropolitana in «Quando la moglie è in vacanza»?","Bianco","Rosso","Nero","Rosa"],
+    [1,"Di che colore è la giacca di James Dean nel film «Gioventù bruciata»?","Rossa","Nera","Blu","Verde"],
+    [1,"Come si chiama il lungo drappo di lana avvolto sul corpo dai cittadini dell'antica Roma?","Toga","Stola","Peplo","Chitone"],
+    [2,"Come si chiama la struttura a gabbia che gonfiava le gonne delle donne nell'Ottocento?","Crinolina","Gorgiera","Panciotto","Mantellina"],
+    [1,"Quale regina di Francia è famosa per le acconciature altissime con parrucche decorate?","Maria Antonietta","Caterina de' Medici","Anna di Bretagna","Eugenia di Montijo"],
+    [1,"Da quale animale si ricavano le perle naturali?","Ostrica","Granchio","Riccio di mare","Stella marina"],
+    [1,"Quale pietra preziosa è famosa per il suo colore blu intenso?","Zaffiro","Smeraldo","Rubino","Ametista"],
+    [1,"Che cosa indica «24 carati» per un gioiello d'oro?","Oro puro","Oro rosa","Oro placcato","Oro bianco"],
+    [1,"Quale gruppo inglese anni Sessanta fece scalpore con i capelli a caschetto?","I Beatles","I Rolling Stones","Gli Who","I Kinks"],
+    [2,"Di quale paese sono tipici gli zoccoli di legno chiamati «klompen»?","Paesi Bassi","Egitto","Messico","Brasile"],
+    [1,"Come si chiamavano i pantaloni svasati in fondo, simbolo dei figli dei fiori anni Settanta?","A zampa d'elefante","A sigaretta","Alla zuava","A palloncino"],
+    [2,"Quale antico popolo si truccava gli occhi con una riga nera, detta kohl?","Gli Egizi","Gli Inca","I Mongoli","I Galli"],
+    [1,"In quale città si tiene il Met Gala, l'evento di moda al Metropolitan Museum?","New York","Los Angeles","Londra","Parigi"],
+    [1,"Come si chiama il cappello morbido, tondo e piatto, tipico dei pittori e dei francesi?","Basco","Fez","Coppola","Panama"],
+    [1,"Quale cappello alto e rigido portava il presidente americano Abraham Lincoln?","Il cilindro","La bombetta","Il borsalino","Il basco"],
+    [2,"Come si chiama la collana di fiori che si offre in segno di benvenuto alle Hawaii?","Lei","Kimono","Paréo","Ukulele"],
+    [1,"Come si chiama la crocchia di capelli raccolta in alto o sulla nuca?","Chignon","Caschetto","Frangetta","Mèche"],
+    [1,"Come si chiama l'acconciatura punk con la striscia di capelli rizzati al centro della testa?","Cresta","Chignon","Caschetto","Frangetta"],
+    [1,"Come si chiama l'anello con una sola pietra, tradizionale regalo di fidanzamento?","Solitario","Veretta","Fede","Chevalier"],
+    [2,"Come si chiama il cappello a due punte che portava Napoleone?","Bicorno","Tricorno","Cilindro","Bombetta"],
+    [1,"Quale cantante è famoso per il guanto bianco brillante su una mano sola?","Michael Jackson","Prince","Elton John","Freddie Mercury"],
+    [1,"Di che colore sono le trecce di Pippi Calzelunghe?","Rosse","Bionde","Nere","Castane"],
+    [1,"In Italia, su quale dito della mano sinistra si porta la fede nuziale?","L'anulare","Il mignolo","L'indice","Il medio"],
+    [1,"Come si chiama il gioiello a semicerchio che le principesse portano sul capo nelle occasioni di gala?","Tiara","Collier","Spilla","Cavigliera"],
+    [1,"Quale cantante rock and roll era noto per il ciuffo e le basette?","Elvis Presley","Bob Dylan","Ray Charles","Buddy Holly"],
+    [3,"Quale diva scandalizzò Hollywood nel 1930 indossando lo smoking nel film «Marocco»?","Marlene Dietrich","Greta Garbo","Mae West","Joan Crawford"],
+    [2,"Quale attore, nel film «Il selvaggio» del 1953, rese di moda il giubbotto di pelle nero?","Marlon Brando","James Dean","Paul Newman","Steve McQueen"],
+    [2,"Quale stilista francese vestì Audrey Hepburn in molti film, fin dagli anni Cinquanta?","Hubert de Givenchy","Pierre Balmain","Yves Saint Laurent","Christian Lacroix"],
+    [2,"Come si chiama il taglio più celebre dei diamanti, con tante faccette per farli brillare?","Brillante","Smeraldo","Cabochon","A tavola"],
+    [3,"Come venivano chiamate le ragazze emancipate degli anni Venti dai capelli corti e dal vestito a vita bassa?","Flapper","Pin-up","Hippy","Teddy girl"],
+    [2,"Quale isola della laguna veneta è famosa per i suoi merletti?","Burano","Murano","Torcello","Lido"],
+    [2,"Come si chiama la larga cintura che chiude il kimono giapponese?","Obi","Tabi","Geta","Haori"],
+    [2,"Quale stilista francese disegnò il reggiseno a cono di Madonna?","Jean Paul Gaultier","Thierry Mugler","Christian Lacroix","Pierre Cardin"],
+    [3,"Come si chiama l'alto cappello bianco e pieghettato dei cuochi?","Toque","Bombetta","Basco","Fedora"],
+    [3,"Come si chiama il grande collare plissettato, a forma di ruota, di moda tra Cinque e Seicento?","Gorgiera","Crinolina","Mantiglia","Pellegrina"],
+    [3,"In quale paese nacque la rivista Vogue nel 1892?","Stati Uniti","Francia","Regno Unito","Italia"],
+    [1,"Quale cantante si presentò agli MTV Awards 2010 con un abito di carne cruda?","Lady Gaga","Madonna","Rihanna","Katy Perry"],
+    [2,"Quale simbolo si disegnò sul viso David Bowie per l'album «Aladdin Sane»?","Un fulmine","Una stella","Un cuore","Una lacrima"],
+    [2,"Quale città NON fa parte delle quattro grandi settimane della moda?","Berlino","Londra","Milano","New York"],
+    [3,"Come si chiama il cappellino cilindrico senza tesa reso celebre da Jacqueline Kennedy?","Pillbox","Cloche","Fedora","Beret"],
+    [3,"Da quale popolo arrivò in Europa il tacco alto, nato per tenere il piede fermo nelle staffe?","Dai Persiani","Dagli Egizi","Dai Vichinghi","Dai Mongoli"],
+    [2,"Quale diamante famoso è conservato alla Torre di Londra tra i Gioielli della Corona?","Il Koh-i-Noor","L'Hope","Il Regent","L'Orlov"],
+    [3,"Quale metallo velenoso conteneva il trucco bianco di moda a corte nel Cinquecento?","Il piombo","Il cadmio","Il cromo","Il rame"],
+    [3,"Quale re di Francia lanciò la moda delle parrucche nel Seicento, anche per nascondere la calvizia?","Luigi XIII","Luigi XV","Enrico III","Carlo X"],
+    [2,"Da quale animale si ricavava la porpora, il colorante più prezioso dell'antica Roma?","Un mollusco marino","Un insetto","Un baco","Un crostaceo"],
+    [2,"Quale regina d'Inghilterra rese di moda l'abito da sposa bianco nel 1840?","La regina Vittoria","Elisabetta I","Maria Tudor","Anna Bolena"],
+    [3,"Quale elegante inglese dell'Ottocento è considerato il modello del «dandy»?","Beau Brummell","Lord Byron","Oscar Wilde","Sir Walter Raleigh"],
+    [3,"Che cosa significa in inglese «twig», da cui deriva il soprannome della modella Twiggy?","Ramoscello","Fiammifero","Spillo","Ago"],
+    [1,"Come si chiama il giubbotto di pelle dei motociclisti, simbolo del rock?","Chiodo","Bomber","Piumino","Gilet"],
+    [2,"Come si chiama la maglia a righe orizzontali bianche e blu dei marinai francesi?","Marinière","Dolcevita","Polo","Cardigan"],
+    [1,"Come si chiama la pedana lungo cui sfilano le modelle?","Passerella","Corsia","Banchina","Rampa"],
+    [1,"Che cos'è un outlet di moda?","Marche a prezzi ribassati","Un negozio su misura","Una sfilata per la stampa","Una fiera di abiti usati"],
+    [1,"Come si chiama il completo femminile formato da giacca e gonna?","Tailleur","Smoking","Kimono","Tuta"],
+    [1,"Come si chiama la piccola borsa elegante da tenere in mano?","Pochette","Zaino","Marsupio","Borsone"],
+    [2,"Come si chiama l'abito maschile da sera nero con le code dietro?","Frac","Doppiopetto","Gilet","Mantello"],
+    [2,"Come si chiama il giaccone imbottito con cappuccio, di origine inuit?","Parka","Blazer","Poncho","Trench"],
+    [2,"Quale marchio è diventato sinonimo di cappello da cowboy?","Stetson","Borsalino","Kangol","Lock"],
+    [3,"Come si chiamano le scarpe da donna col tallone scoperto e un cinturino dietro?","Slingback","Mocassini","Ballerine","Stringate"],
+    [3,"Come si chiama la fantasia a rombi colorati tipica di maglioni e calzini?","Argyle","Pois","Tartan","Gessato"]
+  ],
+  numeri: [
+    [1,"Come si chiama un poligono con 8 lati?","Ottagono","Esagono","Ettagono","Pentagono"],
+    [1,"Quanto vale il numero romano XL?","40","60","140","14"],
+    [1,"Quale numero romano vale 1.000?","M","D","C","L"],
+    [1,"Quanti lati ha un esagono?","6","5","7","8"],
+    [1,"Quali sono le prime cifre di pi greco?","3,14","3,41","3,12","3,16"],
+    [1,"Quanto fa 12 × 12?","144","124","122","154"],
+    [1,"Quanto fa il 25% di 80?","20","25","40","16"],
+    [1,"Quanti zeri ha il numero un milione?","6","5","7","9"],
+    [1,"Quante carte ha un mazzo francese, jolly esclusi?","52","48","50","56"],
+    [1,"Da quanti quadratini è fatta una griglia di Sudoku?","81","64","72","100"],
+    [1,"Quanti gradi misura un angolo piatto?","180","90","270","360"],
+    [1,"Quale matematico greco dà il nome al teorema sui triangoli rettangoli?","Pitagora","Euclide","Talete","Archimede"],
+    [1,"Come si chiama il segmento che passa per il centro del cerchio?","Diametro","Apotema","Secante","Tangente"],
+    [1,"Quanti gradi misura la somma degli angoli di un triangolo?","180°","90°","270°","360°"],
+    [1,"Qual è l'unico numero primo pari?","2","0","4","1"],
+    [1,"Se 3 mele costano 6 €, quanto costano 5 mele?","10 €","9 €","12 €","15 €"],
+    [1,"Un treno percorre 120 km in 2 ore: a quanti km/h va in media?","60","40","80","240"],
+    [1,"Quanti giorni ha un anno bisestile?","366","364","365","367"],
+    [2,"Quanti tasti ha un pianoforte standard?","88","72","76","96"],
+    [1,"Quanti zeri ha un miliardo?","9","6","8","12"],
+    [1,"Quanto fa il 15% di 200?","30","15","20","45"],
+    [2,"Quanto fa metà di un quarto?","Un ottavo","Un sesto","Un sedicesimo","Un quinto"],
+    [2,"Quale di questi è un numero primo?","29","39","51","57"],
+    [2,"Quanti gradi misura la somma degli angoli di un quadrilatero?","360°","180°","540°","720°"],
+    [1,"Un triangolo rettangolo ha cateti 3 e 4: quanto misura l'ipotenusa?","5","6","7","8"],
+    [2,"Quale matematico greco scrisse gli «Elementi»?","Euclide","Archimede","Pitagora","Eratostene"],
+    [1,"Quale numero segue nella sequenza 1, 1, 2, 3, 5, 8, 13?","21","20","24","26"],
+    [2,"Di quale città italiana era il matematico Leonardo Fibonacci?","Pisa","Firenze","Genova","Venezia"],
+    [2,"In quale città visse e morì il matematico Archimede?","Siracusa","Atene","Corinto","Roma"],
+    [2,"Quanti quadratini colorati ci sono sul cubo di Rubik 3×3?","54","36","56","63"],
+    [1,"Quanti spigoli ha un cubo?","12","8","10","14"],
+    [1,"Quante facce ha un tetraedro?","4","3","5","6"],
+    [1,"Come si scrive 2026 in numeri romani?","MMXXVI","MMXXIV","MMXVI","MMXXVII"],
+    [1,"Quanti grammi ci sono in un ettogrammo?","100","10","1.000","50"],
+    [1,"Quanto fa 1.000 meno 357?","643","653","633","743"],
+    [1,"Quanti gradi formano le lancette dell'orologio alle 3 in punto?","90°","60°","45°","120°"],
+    [2,"Quante ore ci sono in una settimana?","168","148","144","188"],
+    [2,"Quanti anni dura un lustro?","5","4","10","6"],
+    [2,"Quanti mesi dell'anno hanno 31 giorni?","7","6","8","5"],
+    [2,"Quanti punti ci sono in tutto sulle sei facce di un dado?","21","18","24","36"],
+    [2,"Quanti numeri ha la roulette europea, zero compreso?","37","36","38","40"],
+    [1,"Che cosa misura l'anno luce?","Una distanza","Un tempo","Una velocità","Una massa"],
+    [1,"Quanto è lunga una maratona?","42,195 km","21,097 km","50 km","38,5 km"],
+    [3,"Su quale isola greca nacque il matematico Pitagora?","Samo","Creta","Rodi","Lesbo"],
+    [2,"Quale anno indica il numero romano MCMXCIX?","1999","1989","1899","1991"],
+    [2,"Dove nacquero le cifre da 0 a 9 che usiamo oggi?","In India","In Cina","In Grecia","In Egitto"],
+    [2,"Qual è il valore approssimato della sezione aurea?","1,618","1,414","1,732","2,718"],
+    [2,"Quanto fa 2 elevato alla 10?","1.024","1.000","1.240","512"],
+    [2,"Quanti zeri ha un googol?","100","10","1.000","50"],
+    [3,"Quale di questi è un numero perfetto?","28","18","20","24"],
+    [2,"Quanto vale 5! (cinque fattoriale)?","120","24","60","720"],
+    [2,"Quanto fa 7 al cubo?","343","243","294","49"],
+    [2,"Quanti chilometri è lungo circa un miglio terrestre?","1,6","1,0","2,2","0,9"],
+    [2,"Quanti secondi ha un giorno?","86.400","84.600","72.000","96.400"],
+    [1,"Completa la serie: 2, 4, 6, 8, ?","10","12","9","11"],
+    [1,"Completa la serie: 5, 10, 15, 20, ?","25","30","24","22"],
+    [1,"Completa la serie: 1, 3, 5, 7, ?","9","8","10","11"],
+    [1,"Quanto fa 7 × 8?","56","54","63","48"],
+    [1,"Quanto fa 9 × 6?","54","56","63","45"],
+    [1,"Quanto fa 15 + 27?","42","32","52","43"],
+    [1,"Quanto fa 100 meno 37?","63","67","73","57"],
+    [1,"Quanto è il doppio di 35?","70","65","75","60"],
+    [1,"Quanto fa 3 × 3 × 3?","27","9","18","81"],
+    [1,"Quanto fa il 20% di 50?","10","20","5","25"],
+    [1,"Quanto fa 25 × 4?","100","75","125","90"],
+    [1,"Quanto fa 11 × 11?","121","111","131","101"],
+    [1,"Quale di queste frazioni è la più grande?","1/2","1/3","1/4","1/5"],
+    [1,"Cosa ha un occhio ma non può vedere?","Un ago","Una sedia","Un bicchiere","Una moneta"],
+    [1,"Cosa ha le mani ma non può applaudire?","Un orologio","Un cuscino","Una lampada","Un bicchiere"],
+    [1,"Cosa cade sempre in piedi, secondo il detto?","Il gatto","Il cane","Il cavallo","Il topo"],
+    [1,"Quale parola è un anagramma di MARE?","RAME","MARI","REMI","MERO"],
+    [1,"Quale animale si ottiene mischiando le lettere di ARCO?","ORCA","RANA","TORO","CORVO"],
+    [1,"Quale di queste parole si legge uguale al contrario?","OSSO","CASA","LUNA","PANE"],
+    [1,"Quale di questi nomi si legge uguale al contrario?","ANNA","MARCO","PAOLA","ELENA"],
+    [1,"Se oggi è venerdì, che giorno sarà dopodomani?","Domenica","Sabato","Lunedì","Giovedì"],
+    [1,"Se ieri era martedì, che giorno sarà domani?","Giovedì","Mercoledì","Venerdì","Martedì"],
+    [1,"Quanti minuti ci sono in tre ore e mezza?","210","190","200","180"],
+    [1,"Completa la serie: 3, 6, 12, 24, ?","48","30","36","42"],
+    [1,"Completa la serie: 1, 4, 9, 16, ?","25","20","24","32"],
+    [1,"Completa la serie di numeri primi: 2, 3, 5, 7, 11, ?","13","12","15","14"],
+    [1,"Completa la serie: 100, 91, 82, 73, ?","64","65","63","67"],
+    [1,"Completa la serie: 2, 6, 18, 54, ?","162","108","72","148"],
+    [1,"Completa la serie di lettere: A, C, E, G, ?","I","H","L","M"],
+    [1,"Completa le iniziali dei mesi: G, F, M, A, M, G, L, A, ?","S","O","N","D"],
+    [1,"Quanto fa 15 × 12?","180","150","170","190"],
+    [1,"Quanto fa 45 + 38?","83","73","93","82"],
+    [1,"Quanto fa 200 meno 78?","122","132","128","112"],
+    [1,"Quanto fa 6 × 7 + 8?","50","54","56","48"],
+    [1,"Quanto fa 144 diviso 12?","12","14","11","13"],
+    [1,"Quanto fa 18 × 5?","90","80","95","85"],
+    [1,"Quanto fa un quarto di 360?","90","80","100","120"],
+    [2,"Quanto fa il 15% di 60?","9","6","12","15"],
+    [2,"Quanto fa 7 × 13?","91","81","93","101"],
+    [2,"Qual è la radice quadrata di 169?","13","12","14","17"],
+    [1,"Quanto fa 2 elevato alla quinta?","32","25","16","64"],
+    [1,"Cosa si rompe appena lo si nomina?","Il silenzio","Il vetro","Il ghiaccio","Il sapone"],
+    [1,"Cosa sale sempre e non scende mai?","L'età","Il sole","Un palloncino","Il prezzo"],
+    [1,"Cosa ha una testa e una coda ma non ha il corpo?","Una moneta","Una sedia","Un cassetto","Una lettera"],
+    [1,"Più ne togli e più diventa grande: cos'è?","Un buco","Un mucchio","Una torta","Un debito"],
+    [2,"Cosa ti appartiene ma gli altri usano più di te?","Il tuo nome","La tua casa","La tua macchina","Il tuo letto"],
+    [2,"Quale parola è sempre scritta male?","«Male»","«Sbagliato»","«Errore»","«Errata»"],
+    [2,"Un contadino ha 17 pecore e tutte tranne 9 muoiono: quante restano?","9","8","17","0"],
+    [1,"Un viaggio inizia alle 14:15 e finisce alle 16:45: quanto dura?","2 ore e 30","2 ore e 15","3 ore","2 ore e 45"],
+    [1,"Che angolo formano le lancette dell'orologio alle 6 in punto?","180°","90°","120°","360°"],
+    [2,"Quanti sono i mesi dell'anno con almeno 28 giorni?","Tutti e dodici","Uno solo","Sei","Undici"],
+    [2,"Quante strette di mano ci sono se 4 persone si salutano tutte tra loro?","6","4","8","12"],
+    [1,"Quante diagonali ha un quadrato?","2","1","4","0"],
+    [2,"Quale parola è un anagramma di DANTE?","TENDA","DENTI","TENNE","DONTE"],
+    [1,"Un'ora e un quarto: quanti minuti sono?","75","65","85","90"],
+    [2,"Completa le iniziali dei numeri: U, D, T, Q, C, S, S, O, ?","N","D","T","U"],
+    [2,"Quanto fa 3 elevato alla quarta?","81","27","64","243"],
+    [2,"Completa la serie: 1, 2, 4, 7, 11, ?","16","15","18","14"],
+    [2,"Completa la serie: 5, 8, 12, 17, ?","23","22","24","21"],
+    [1,"Completa la serie dei cubi: 1, 8, 27, 64, ?","125","100","216","81"],
+    [2,"Quanto fa 25 elevato alla seconda?","625","525","575","650"],
+    [2,"Cosa ha città ma nessuna casa, fiumi ma senza acqua?","Una mappa","Un sogno","Un romanzo","Una cartolina"],
+    [3,"Se 5 gatti prendono 5 topi in 5 minuti, quanti gatti servono per 100 topi in 100 minuti?","5","20","100","25"],
+    [3,"Quanti quadrati si contano in una griglia 3×3 di caselle?","14","9","10","13"],
+    [2,"Quante strette di mano ci sono se 5 persone si salutano tutte tra loro?","10","5","15","20"],
+    [3,"Quante diagonali ha un esagono?","9","6","12","15"],
+    [2,"Quale di queste parole contiene tutte e cinque le vocali?","Sequoia","Mozzarella","Orologio","Cantina"],
+    [3,"Che angolo formano le lancette dell'orologio alle 3 e 15?","7,5°","0°","15°","30°"],
+    [2,"Quanto fa 1.000 diviso 8?","125","120","150","128"],
+    [1,"Quanto fa 50 + 50 + 25?","125","115","150","100"],
+    [3,"Quante persone servono in una stanza perché sia più probabile che due compiano gli anni lo stesso giorno?","23","57","92","183"],
+    [2,"Tre porte, dietro una c'è l'auto. Scegli, chi conduce apre una porta vuota: vincere cambiando ha probabilità…","2/3","1/2","1/3","3/4"],
+    [3,"Da un angolo di un dado vedi tre facce: quanti punti hai al massimo, sommandole?","15","14","16","18"],
+    [3,"Quale di questi numeri tra 1 e 1.000 si scrive con più lettere in numeri romani?","888","777","999","444"],
+    [3,"Quante volte al giorno le lancette di ore e minuti si sovrappongono perfettamente?","22","24","23","12"],
+    [2,"Quale di questi anni NON è stato bisestile?","1900","1600","2000","1996"],
+    [3,"Qual è il break massimo a snooker, senza contare i falli dell'avversario?","147","140","127","180"],
+    [3,"Quanti punti deve vincere come minimo chi vince una partita di tennis in due set?","48","24","36","72"],
+    [2,"Lo zero è un numero pari o dispari?","Pari","Dispari","Né pari né dispari","Entrambi"],
+    [3,"Un miliardo di secondi equivalgono a quanto tempo?","Circa 32 anni","Circa 3 anni","Circa 11 anni","Circa 320 anni"],
+    [3,"Un padre ha 4 volte l'età del figlio; tra 20 anni ne avrà il doppio. Quanti anni ha il figlio?","10","5","8","15"],
+    [3,"Due treni (60 e 40 km/h), 200 km distanti, si vanno incontro. Un uccello a 100 km/h fa la spola: quanti km?","200 km","100 km","150 km","300 km"],
+    [3,"Sali una salita a 30 km/h e scendi la stessa strada a 60 km/h: qual è la velocità media?","40 km/h","45 km/h","50 km/h","35 km/h"],
+    [3,"Un prezzo sale del 20% e poi scende del 20%: rispetto all'inizio com'è?","4% in meno di prima","Uguale a prima","4% in più di prima","2% in meno di prima"],
+    [3,"Un cassetto ha 10 calze nere e 10 bianche, al buio: quante ne prendi per avere sicuramente due bianche?","12","3","10","20"],
+    [2,"Lanci una moneta equa e sono uscite 5 teste di fila: la probabilità di testa al lancio dopo è…","50%","Più del 50%","Meno del 50%","1 su 64"],
+    [2,"Al SuperEnalotto la sestina 1-2-3-4-5-6 è, rispetto a un'altra sestina qualsiasi…","Ugualmente probabile","Meno probabile","Più probabile","Più probabile se in ritardo"],
+    [2,"Quanto fa la somma di tutti i numeri sul quadrante di un orologio, da 1 a 12?","78","72","66","84"],
+    [3,"Quanto fa la somma di tutti i numeri della roulette, da 0 a 36?","666","555","703","777"],
+    [3,"Qual è il numero minimo di numeri già scritti in uno schema di Sudoku con una sola soluzione?","17","9","25","30"],
+    [3,"Un nodo, l'unità di velocità delle navi, vale circa quanti km/h?","1,85","1,6","1,2","2,5"],
+    [3,"Quanti «venerdì 13» ci possono essere al massimo in un solo anno?","3","2","4","5"],
+    [2,"Quale antico popolo usava il sistema a base 60 da cui derivano i minuti e i secondi?","I Babilonesi","Gli Egizi","I Romani","I Maya"],
+    [3,"Un orologio batte 6 rintocchi in 5 secondi: quanti secondi impiega a batterne 12?","11","10","12","8"],
+    [2,"Una mazza e una palla costano 1,10 €; la mazza costa 1 € più della palla. Quanto costa la palla?","5 centesimi","10 centesimi","1 centesimo","15 centesimi"],
+    [2,"Un torneo a eliminazione diretta ha 64 squadre: quante partite si giocano in tutto?","63","64","32","127"],
+    [3,"Quanti numeri primi ci sono tra 1 e 100?","25","20","30","15"]
+  ],
+  parole: [
+    [2,"Che cosa significa «effimero»?","Che dura poco","Che è molto raro","Che è molto antico","Che è molto costoso"],
+    [2,"Da quanti giorni di isolamento prende il nome la «quarantena»?","40","30","14","21"],
+    [2,"Che cos'è un ossimoro?","Termini opposti insieme","Ripetizione di una parola","Paragone con «come»","Parola che imita un suono"],
+    [3,"Che cosa significa «pletora»?","Quantità eccessiva","Grande dolore","Piccola riunione","Lungo viaggio"],
+    [1,"Completa il proverbio: «Chi dorme non piglia…»","pesci","lepri","uccelli","farfalle"],
+    [1,"Completa il proverbio: «Chi va piano va sano e va…»","lontano","avanti","dritto","presto"],
+    [1,"Completa il proverbio: «Can che abbaia…»","non morde","non dorme","non scappa","non mangia"],
+    [1,"Completa il proverbio: «Una rondine non fa…»","primavera","estate","giorno","festa"],
+    [1,"Completa il proverbio: «Chi la fa…»","l'aspetti","la rompe","la vince","la scrive"],
+    [1,"Completa il proverbio: «Roma non fu fatta in un…»","giorno","anno","mese","secolo"],
+    [1,"Completa il proverbio: «Il lupo perde il pelo ma non il…»","vizio","coraggio","istinto","morso"],
+    [1,"Completa il proverbio: «Tra il dire e il fare c'è di mezzo il…»","mare","fiume","muro","monte"],
+    [1,"Completa il proverbio: «Chi trova un amico trova un…»","tesoro","regno","segreto","fratello"],
+    [1,"Completa il proverbio: «A caval donato non si guarda…»","in bocca","negli occhi","nelle orecchie","negli zoccoli"],
+    [1,"Completa il proverbio: «Tutte le strade portano a…»","Roma","Atene","Parigi","Firenze"],
+    [1,"Completa il proverbio: «Non è tutto oro quel che…»","luccica","pesa","costa","si vede"],
+    [1,"Completa il proverbio: «Chi semina vento raccoglie…»","tempesta","pioggia","fulmini","neve"],
+    [1,"Completa il proverbio: «L'appetito vien…»","mangiando","dormendo","giocando","aspettando"],
+    [1,"Completa il proverbio: «Fatta la legge, trovato l'…»","inganno","errore","scampo","avvocato"],
+    [1,"Completa il proverbio: «Moglie e buoi dei paesi…»","tuoi","lontani","vicini","giusti"],
+    [2,"Completa il proverbio: «Il mattino ha l'oro in…»","bocca","mano","tasca","cielo"],
+    [1,"Completa il proverbio: «Tanto va la gatta al lardo che ci lascia…»","lo zampino","il pelo","la coda","il baffo"],
+    [1,"Completa il proverbio: «Occhio non vede, cuore non…»","duole","soffre","sente","piange"],
+    [1,"Completa il proverbio: «Chi fa da sé fa per…»","tre","due","quattro","dieci"],
+    [1,"Completa il proverbio: «L'unione fa la…»","forza","pace","festa","vittoria"],
+    [1,"Completa il proverbio: «Il diavolo fa le pentole ma non i…»","coperchi","tegami","manici","fornelli"],
+    [1,"Cosa significa «essere al verde»?","Essere senza soldi","Essere molto stanco","Essere arrabbiato","Essere in ottima forma"],
+    [1,"Cosa significa «prendere un granchio»?","Sbagliarsi","Andare al mare","Arrabbiarsi","Spaventarsi"],
+    [1,"Cosa significa «costare un occhio della testa»?","Costare moltissimo","Costare pochissimo","Costare il giusto","Essere in offerta"],
+    [1,"Cosa significa «avere le mani in pasta»?","Essere coinvolto in qualcosa","Saper cucinare bene","Avere le mani sporche","Essere molto goloso"],
+    [2,"Cosa significa «menare il can per l'aia»?","Tirare in lungo senza concludere","Portare fuori il cane","Fare un lavoro in fretta","Parlare chiaro e diretto"],
+    [2,"Cosa vuol dire «piove sul bagnato»?","Arriva altro a chi ha già tanto","Il tempo peggiora in fretta","Bisogna aspettare il sole","Meglio non uscire di casa"],
+    [1,"Cosa significa «prendere due piccioni con una fava»?","Due risultati con una mossa","Fare una cena abbondante","Sprecare un'occasione","Fare un lavoro doppio"],
+    [1,"Cosa significa «non avere peli sulla lingua»?","Dire le cose con franchezza","Parlare poco","Mentire spesso","Essere timidi"],
+    [1,"Cosa significa «fare il portoghese»?","Entrare senza pagare","Cucinare molto bene","Partire all'improvviso","Parlare molte lingue"],
+    [1,"Cosa significa «cadere dalle nuvole»?","Restare molto stupiti","Avere paura dell'altezza","Perdere molti soldi","Arrivare in ritardo"],
+    [2,"Cosa significa «avere la coda di paglia»?","Sentirsi in colpa e temere accuse","Essere molto vanitosi","Essere sempre in ritardo","Avere poca pazienza"],
+    [1,"Cosa significa «mettere una pulce nell'orecchio»?","Insinuare un dubbio","Dare un consiglio sincero","Parlare sottovoce","Fare uno scherzo"],
+    [1,"Cosa significa «gettare la spugna»?","Arrendersi","Pulire in fretta","Cominciare da capo","Sfidare qualcuno"],
+    [1,"Cosa significa «fare orecchie da mercante»?","Far finta di non sentire","Trattare bene sul prezzo","Ascoltare con attenzione","Parlare ad alta voce"],
+    [2,"Cosa significa «mangiare la foglia»?","Capire l'inganno","Farsi ingannare","Cambiare idea","Perdere la pazienza"],
+    [1,"Cosa significa «sentirsi un pesce fuor d'acqua»?","Sentirsi a disagio","Sentirsi molto stanchi","Sentirsi in forma","Sentirsi osservati"],
+    [2,"Cosa significa «rimandare alle calende greche»?","A un tempo che non verrà mai","A una data lontana ma certa","A dopo la prossima festa","A tempi molto più antichi"],
+    [1,"Cosa significa «pagare alla romana»?","Ognuno paga la sua parte","Paga il più ricco","Paga chi ha invitato","Paga chi perde"],
+    [1,"Cosa sono le «lacrime di coccodrillo»?","Un pianto finto","Un pianto di gioia","Un pianto silenzioso","Un pianto improvviso"],
+    [2,"Cosa significa «prendere in castagna» qualcuno?","Coglierlo sul fatto","Deriderlo in pubblico","Fargli una bella sorpresa","Perdonarlo subito"],
+    [1,"Qual è il «tallone d'Achille» di una persona?","Il suo punto debole","Il suo punto di forza","Il suo talento","La sua età"],
+    [1,"Chi disse, secondo la tradizione, «Il dado è tratto» passando il Rubicone?","Giulio Cesare","Augusto","Nerone","Marco Antonio"],
+    [2,"Chi sciolse tagliandolo con la spada il «nodo gordiano»?","Alessandro Magno","Giulio Cesare","Ulisse","Ciro il Grande"],
+    [2,"Cosa vuol dire «scugnizzo» in napoletano?","Ragazzino di strada","Pescatore del porto","Suonatore ambulante","Cuoco di pizzeria"],
+    [1,"Da quale lingua viene la parola «tsunami»?","Giapponese","Cinese","Coreano","Thailandese"],
+    [2,"Da quale lingua viene la parola «sauna»?","Finlandese","Svedese","Norvegese","Estone"],
+    [2,"Da quale lingua viene la parola «algebra»?","Arabo","Greco","Russo","Turco"],
+    [1,"Qual è il plurale di «uovo»?","Uova","Uovi","Uove","Ovi"],
+    [1,"Quale coppia di parole è un ossimoro?","Silenzio assordante","Bianco latte","Veloce come il vento","Rosso fuoco"],
+    [2,"Quale di queste parole è un palindromo?","Ottetto","Ottavo","Settetto","Quartetto"],
+    [1,"Completa il proverbio: «Meglio tardi che…»","mai","presto","subito","poco"],
+    [1,"Completa il proverbio: «Meglio un uovo oggi che una gallina…»","domani","ieri","sempre","mai"],
+    [1,"Completa il proverbio: «Ride bene chi ride…»","ultimo","prima","tanto","spesso"],
+    [1,"Completa il proverbio: «L'erba del vicino è sempre più…»","verde","alta","bella","grassa"],
+    [1,"Completa il proverbio: «Chi la dura la…»","vince","paga","fa","supera"],
+    [1,"Completa il proverbio: «Fidarsi è bene, non fidarsi è…»","meglio","male","giusto","peggio"],
+    [1,"Completa il proverbio: «Il buongiorno si vede dal…»","mattino","tramonto","giorno","caffè"],
+    [1,"Completa il proverbio: «A buon intenditor, poche…»","parole","risposte","cose","domande"],
+    [1,"Completa il proverbio: «Anno nuovo, vita…»","nuova","vecchia","lunga","bella"],
+    [1,"Completa il proverbio: «Una mano lava l'…»","altra","acqua","faccia","pelle"],
+    [1,"Cosa significa «in bocca al lupo»?","Buona fortuna","Stai attento","Mangia bene","Scappa via"],
+    [1,"Cosa si risponde, secondo tradizione, a «in bocca al lupo»?","Crepi!","Grazie mille","Magari","Anche tu"],
+    [1,"Cosa significa «avere la testa tra le nuvole»?","Essere distratti","Essere altissimi","Essere felici","Essere stanchi"],
+    [1,"Cosa significa «tagliare la corda»?","Scappare","Litigare","Risparmiare","Pulire"],
+    [1,"Cosa significa «chiudere un occhio»?","Far finta di non vedere","Dormire poco","Guardare meglio","Avere sonno"],
+    [1,"Cosa significa «essere al settimo cielo»?","Essere felicissimi","Essere distratti","Essere stanchi","Essere in alto"],
+    [1,"Cosa significa «avere le mani bucate»?","Spendere molto","Essere maldestri","Avere freddo","Lavorare tanto"],
+    [1,"Cosa significa «avere il pollice verde»?","Essere bravi con le piante","Aver mangiato troppo","Essere gelosi","Essere pittori"],
+    [1,"Cosa significa «mettere il bastone tra le ruote»?","Ostacolare","Aiutare","Riparare","Correre"],
+    [1,"Cosa significa «ridere a crepapelle»?","Ridere moltissimo","Ridere piano","Ridere con rabbia","Non ridere mai"],
+    [1,"Cosa significa «un colpo di fulmine»?","Innamorarsi subito","Un forte temporale","Una brutta notizia","Un grosso spavento"],
+    [1,"Cosa significa «avere un diavolo per capello»?","Essere furiosi","Essere trascurati","Avere i capelli lunghi","Essere simpatici"],
+    [1,"Cosa significa «essere sulla stessa barca»?","Avere lo stesso problema","Andare al mare","Litigare sempre","Fare una gita"],
+    [1,"Cosa significa «lavarsene le mani»?","Disinteressarsi","Pulire a fondo","Fare ordine","Aiutare tutti"],
+    [1,"Cosa significa il latino «carpe diem»?","Cogli l'attimo","Vivi in pace","Guarda avanti","Mangia bene"],
+    [1,"Completa il proverbio: «Rosso di sera, bel tempo si…»","spera","vede","sente","aspetta"],
+    [1,"Completa il proverbio: «Una mela al giorno toglie il medico di…»","torno","casa","mezzo","dietro"],
+    [2,"Completa il proverbio: «Chi ben comincia è a metà dell'…»","opera","arte","anno","impresa"],
+    [1,"Completa il proverbio: «Il pesce puzza dalla…»","testa","coda","pelle","lisca"],
+    [1,"Completa il proverbio: «Chi tace…»","acconsente","ride","perde","pensa"],
+    [2,"Completa il proverbio: «Chi troppo vuole nulla…»","stringe","tiene","prende","afferra"],
+    [1,"Completa il proverbio: «Se non è zuppa è pan…»","bagnato","secco","caldo","duro"],
+    [1,"Completa il proverbio: «Non svegliare il can che…»","dorme","abbaia","mangia","scappa"],
+    [2,"Completa il proverbio: «La fretta è cattiva…»","consigliera","maestra","guida","alleata"],
+    [2,"Completa il proverbio: «Cosa fatta capo…»","ha","è","fa","va"],
+    [1,"Cosa significa «avere un chiodo fisso»?","Pensare sempre a una cosa","Fare lavori di casa","Essere molto precisi","Essere pigri"],
+    [2,"Cosa significa «salvare capra e cavoli»?","Evitare danni a tutti","Fare la spesa","Scegliere il peggio","Rimandare tutto"],
+    [2,"Cosa significa «prendere lucciole per lanterne»?","Fare un grosso errore","Mentire per interesse","Cercare di farsi notare","Vedere troppo lontano"],
+    [1,"Cosa significa «fare una figura barbina»?","Fare una brutta figura","Essere eleganti","Vestirsi male","Fare la barba a qualcuno"],
+    [2,"Cosa significa «campare di rendita»?","Vivere senza lavorare","Lavorare molto","Vivere in affitto","Vendere casa"],
+    [2,"Cosa significa «alzare i tacchi»?","Andarsene via","Fare il prepotente","Cambiare idea","Mettersi in mostra"],
+    [1,"Cosa significa «fare spallucce»?","Mostrare indifferenza","Arrabbiarsi","Fare ginnastica","Essere stanchi"],
+    [2,"Cosa significa «dormire sugli allori»?","Riposarsi sui successi","Essere sempre stanchi","Rinunciare alla vittoria","Prepararsi alla gara"],
+    [1,"Cosa significa «mandare in fumo» un progetto?","Farlo fallire","Spiegarlo meglio","Portarlo avanti","Pubblicizzarlo"],
+    [1,"Cosa significa «essere nel pallone»?","Essere confusi","Giocare a calcio","Essere molto allegri","Essere in forma"],
+    [1,"Cosa significa «gettare acqua sul fuoco»?","Calmare gli animi","Spegnere un incendio","Fare il bucato","Litigare di più"],
+    [1,"Cosa significa «vedere tutto rosa»?","Essere ottimisti","Essere daltonici","Vedere male","Essere timidi"],
+    [1,"Cosa significa «andare a gonfie vele»?","Andare benissimo","Andare piano","Andare in barca","Andare male"],
+    [1,"Cosa significa «fare il passo più lungo della gamba»?","Pretendere troppo","Camminare veloce","Fare ginnastica","Andare piano"],
+    [1,"Cosa significa «prendere il toro per le corna»?","Affrontare il problema","Andare in campagna","Avere paura","Fare il torero"],
+    [2,"Cosa significa il latino «ad hoc»?","Fatto per questo scopo","Entro domani","Per sempre","Senza motivo"],
+    [2,"Cosa significa il latino «status quo»?","Lo stato attuale","Lo stato civile","Un grande cambiamento","Il passato"],
+    [2,"Cosa significa il latino «ex aequo»?","A pari merito","Senza regole","In ritardo","Di nascosto"],
+    [2,"Cosa significa il latino «una tantum»?","Una volta sola","Ogni tanto","Per ogni persona","Tutte insieme"],
+    [2,"Cosa significa il latino «dulcis in fundo»?","Il meglio arriva alla fine","Alla fine tutto si paga","Con dolcezza e pazienza","Meglio tardi che mai"],
+    [1,"Cosa significa il latino «alter ego»?","Un altro me stesso","Un nemico","Un fratello","Un estraneo"],
+    [2,"Cosa significa «de facto»?","Di fatto","Per legge","Per fortuna","Di nascosto"],
+    [2,"Completa il proverbio: «Chi non risica non…»","rosica","vince","guadagna","vive"],
+    [2,"Quale parola è scritta correttamente?","Soqquadro","Sozzquadro","Sogquadro","Soquadro"],
+    [2,"Che cosa significa «perspicace»?","Acuto e intelligente","Ostinato","Confuso","Pigro"],
+    [2,"Che cosa significa «parsimonioso»?","Che spende con misura","Che spreca tutto","Che parla troppo","Che ha sempre fretta"],
+    [3,"Che cosa significa «ubiquo»?","Che è presente ovunque","Che è invisibile","Che è antichissimo","Che è unico"],
+    [2,"Che cosa significa «ineffabile»?","Che non si può dire a parole","Che non finisce mai","Che non si vede","Che non è vero"],
+    [2,"Che cosa significa «sagace»?","Intelligente e acuto","Molto lento","Molto testardo","Molto timido"],
+    [3,"Che cosa significa «tergiversare»?","Prendere tempo, indugiare","Voltare pagina","Contraddire","Camminare in tondo"],
+    [2,"Che cosa significa «aleatorio»?","Che dipende dal caso","Che è sicuro","Che è antico","Che è doloroso"],
+    [2,"Che cosa significa «pernicioso»?","Dannoso","Utile","Molto lento","Divertente"],
+    [2,"Che cosa significa «oculato»?","Attento e prudente","Che vede male","Che guarda molto","Che sbaglia spesso"],
+    [2,"Cosa significa «piantare in asso» qualcuno?","Abbandonarlo all'improvviso","Premiarlo","Invitarlo a cena","Aspettarlo"],
+    [2,"Cosa significa il latino «sine die»?","Senza fissare una data","Senza dolore","Con calma","Di notte"],
+    [2,"Come si chiama la scienza che studia i suoni delle lingue?","Fonetica","Etimologia","Semantica","Sintassi"],
+    [3,"Il «ciao» viene dal veneziano «s'ciào», che in origine voleva dire…","Sono vostro schiavo","Buona giornata a voi","Che Dio vi protegga","Ci vediamo presto"],
+    [2,"Che cosa significa letteralmente «karaoke» in giapponese?","Orchestra vuota","Voce senza nome","Canto in coro","Microfono aperto"],
+    [3,"In origine, in Cina, il «ketchup» era…","Una salsa di pesce","Una salsa di pomodoro","Una zuppa di verdure","Un tè speziato"],
+    [2,"Che cosa significa «orangutan» in malese?","Persona della foresta","Scimmia rossa","Re degli alberi","Abitante dei fiumi"],
+    [2,"Il mese di «dicembre» deve il nome al numero…","Dieci","Dodici","Dieci e mezzo","Undici"],
+    [2,"Perché si chiama «candidato» chi si presenta a un'elezione?","Vestiva una toga bianca","Aveva un volto sincero","Portava una candela","Veniva da Candia"],
+    [3,"Il «calcolo» viene dal latino «calculus», che significava…","Un sassolino","Una tavoletta di cera","Una moneta d'argento","Un filo annodato"],
+    [3,"«Tragedia» in greco significava letteralmente…","Canto del caprone","Lamento degli dei","Maschera di pietra","Danza del toro"],
+    [2,"In latino «egregius», da cui «egregio», voleva dire…","Fuori dal gregge","Pieno di grazia","Degno di un re","Di nobile nascita"],
+    [3,"Il verbo «delirare» in latino significava…","Uscire dal solco","Perdere la memoria","Parlare nel sonno","Cadere dal cavallo"],
+    [2,"Chi «fa il maramaldo» si comporta così?","Infierisce su chi è a terra","Si vanta senza motivo","Cambia spesso idea","Prende in giro tutti"],
+    [2,"Un problema «annoso» è un problema…","Che dura da molti anni","Molto noioso","Difficile da risolvere","Appena nato"],
+    [3,"L'aggettivo «lapalissiano» nasce da…","Un epitaffio mal letto","Un'opera teatrale francese","Una battuta di Napoleone","Un antico gioco di carte"],
+    [3,"Che cos'è una «sinecura»?","Incarico comodo e ben pagato","Cura senza medicine","Guarigione completa","Medicina di erbe"],
+    [3,"Che cosa significa letteralmente il piemontese «bogia nen»?","Non ti muovere","Non ti preoccupare","Non dire niente","Non tornare più"],
+    [2,"Nel dialetto di Trieste, che cos'è un «mulo»?","Un ragazzo","Un facchino","Un pescatore","Un vecchio marinaio"],
+    [2,"Che cosa significa letteralmente «kamikaze» in giapponese?","Vento divino","Cielo in fiamme","Tuono del mare","Aquila d'acciaio"],
+    [3,"In greco il «sarcasmo» significava letteralmente…","Lacerare la carne","Parlare a bassa voce","Ridere di nascosto","Mentire con grazia"],
+    [3,"Da chi prende il nome il «mausoleo»?","Un satrapo della Caria","Un imperatore romano","Un faraone egizio","Un poeta greco"]
+  ],
+  giochi: [
+    [2,"Quante carte ha un mazzo di carte napoletane?","40","32","48","52"],
+    [1,"Quale NON è un seme delle carte napoletane?","Cuori","Coppe","Spade","Bastoni"],
+    [2,"A scopa, quante carte si danno a ogni giocatore a ogni mano?","3","4","5","2"],
+    [1,"A scopa, come si chiama il sette di denari?","Settebello","Belloro","Settenobile","Settedoro"],
+    [2,"A scopa, quante carte si mettono scoperte sul tavolo all'inizio?","4","2","3","6"],
+    [2,"A scopa, cosa fa guadagnare una «scopa»?","Prendere tutte le carte del tavolo","Prendere l'ultima carta","Giocare un re","Pescare un sette"],
+    [2,"A briscola, qual è la carta che vale più punti?","L'asso","Il tre","Il re","Il sette"],
+    [2,"Quanti punti vale il tre a briscola?","10","3","8","9"],
+    [2,"Quanti punti ci sono in tutto nel mazzo a briscola?","120","100","110","130"],
+    [2,"A briscola, quante carte si tengono in mano?","3","4","5","2"],
+    [2,"Nel tressette, qual è la carta che prende più di tutte?","Il tre","L'asso","Il re","Il sette"],
+    [2,"Nel poker, quale combinazione batte un full?","Il poker","Il colore","La scala","Il tris"],
+    [1,"Qual è il punteggio da fare nel Black Jack?","21","20","22","25"],
+    [2,"Nel Texas hold'em quante carte comuni vengono scoperte sul tavolo alla fine?","5","3","4","7"],
+    [2,"Quanti pezzi ha ogni giocatore all'inizio di una partita a scacchi?","16","14","18","20"],
+    [2,"Quante caselle ha una scacchiera?","64","49","72","81"],
+    [1,"Quale pezzo degli scacchi si muove «a L»?","Il cavallo","L'alfiere","La torre","Il pedone"],
+    [2,"Quale pezzo degli scacchi si muove solo in diagonale?","L'alfiere","La torre","La regina","Il re"],
+    [1,"Come si chiama la mossa che muove insieme re e torre?","Arrocco","Promozione","Gambetto","En passant"],
+    [2,"Chi batté Boris Spassky nel mondiale di scacchi del 1972?","Bobby Fischer","Anatolij Karpov","Garry Kasparov","Michail Tal'"],
+    [2,"Nel 1997 un computer batté a scacchi Kasparov: come si chiamava?","Deep Blue","Deep Thought","Deep Fritz","Watson"],
+    [2,"Quante pedine ha ogni giocatore nella dama italiana?","12","8","16","20"],
+    [1,"Nel Monopoli, da quale casella si parte?","Via!","Prigione","Imprevisti","Parcheggio gratuito"],
+    [3,"Chi ideò il gioco «The Landlord's Game», da cui nacque il Monopoli?","Elizabeth Magie","Milton Bradley","Alfred Butts","George Parker"],
+    [1,"Nel Cluedo si scopre chi è stato, con quale arma e…","in quale stanza","a che ora","per quale motivo","con quale alibi"],
+    [3,"Chi inventò lo Scrabble?","Alfred Butts","Milton Bradley","Charles Darrow","Elizabeth Magie"],
+    [1,"Quante caselle ha la griglia del tris?","9","6","8","12"],
+    [2,"Quanti sono i numeri della tombola?","90","75","99","100"],
+    [2,"Quanti numeri ci sono in una cartella della tombola?","15","12","18","20"],
+    [2,"Nella tombola, cos'è la «cinquina»?","5 numeri sulla stessa riga","5 numeri in colonna","5 numeri in diagonale","5 numeri su due righe"],
+    [2,"Quanti numeri si estraggono su ogni ruota del Lotto?","5","6","7","10"],
+    [2,"Nella smorfia napoletana il 90 è…","La paura","Il morto","Il pazzo","La disgrazia"],
+    [2,"Nella smorfia napoletana il 47 è…","Il morto","La paura","Il pazzo","La disgrazia"],
+    [1,"Come si chiama il gioco in cui uno conta e gli altri si nascondono?","Nascondino","Mosca cieca","Quattro cantoni","Ruba bandiera"],
+    [1,"Quale gioco si fa saltellando su un piede sui numeri disegnati a terra?","Campana","Elastico","Salta la corda","Girotondo"],
+    [1,"A quale gioco si gioca con gli occhi bendati per prendere gli altri?","Mosca cieca","Nascondino","Rialzo","Ruba bandiera"],
+    [2,"Di che nazionalità è l'inventore del cubo di Rubik?","Ungherese","Rumena","Polacca","Ceca"],
+    [3,"In che anno Ernő Rubik inventò il suo cubo?","1974","1969","1980","1985"],
+    [2,"Da quale lingua viene il nome «sudoku»?","Giapponese","Cinese","Coreano","Vietnamita"],
+    [3,"In quale paese nacque il cruciverba moderno nel 1913?","Stati Uniti","Regno Unito","Francia","Italia"],
+    [2,"In quale località della Grecia si svolgevano i Giochi olimpici antichi?","Olimpia","Delfi","Atene","Epidauro"],
+    [2,"Ogni quanti anni si svolgevano i Giochi olimpici antichi?","4","2","3","5"],
+    [2,"In quale città si tennero le prime Olimpiadi moderne nel 1896?","Atene","Parigi","Londra","Stoccolma"],
+    [2,"Di quanti pezzi è fatto il Tangram?","7","5","6","9"],
+    [3,"Quante pedine ha ogni giocatore a backgammon?","15","12","16","20"],
+    [3,"Quante tessere ha un domino classico fino al doppio sei?","28","24","32","36"],
+    [2,"Quanti punti si possono fare al massimo con tre freccette in un turno?","180","150","160","200"],
+    [2,"Sul dado classico, quanto fa la somma di due facce opposte?","7","6","8","9"],
+    [3,"Da quante caselle è fatto il gioco dell'oca classico?","63","60","64","72"],
+    [3,"Chi ideò il videogioco Pac-Man?","Toru Iwatani","Shigeru Miyamoto","Nolan Bushnell","Alekséj Pažitnov"],
+    [2,"Di che nazionalità è il creatore di Tetris?","Russo (sovietico)","Giapponese","Americano","Polacco"],
+    [3,"In quale paese nacque il gioco del Go?","Cina","Giappone","Corea","India"],
+    [3,"Che mestiere faceva Ernő Rubik quando inventò il suo cubo?","Professore di architettura","Professore di matematica","Ingegnere meccanico","Costruttore di giocattoli"],
+    [3,"Qual è il numero massimo di mosse che bastano per risolvere un cubo di Rubik 3×3?","20","12","28","35"],
+    [3,"Quanti pezzi si vedono all'esterno di un cubo di Rubik 3×3?","26","27","24","20"],
+    [3,"Quante mosse servono al minimo per dare scacco matto negli scacchi?","Due mosse a testa","Tre mosse a testa","Quattro mosse a testa","Cinque mosse a testa"],
+    [3,"Come si chiama in italiano la presa «en passant» degli scacchi?","Presa al varco","Presa di passaggio","Presa a sorpresa","Presa doppia"],
+    [3,"Quale animale indicava in origine il nome arabo dell'alfiere degli scacchi?","L'elefante","Il cammello","Il leone","Il cavallo"],
+    [3,"Il gioco da cui nacque Risiko fu ideato dal regista de «Il palloncino rosso»: chi era?","Albert Lamorisse","Jacques Tati","François Truffaut","Jean Renoir"],
+    [3,"Quanti territori ha la mappa di Risiko?","42","36","48","52"],
+    [3,"Quante sono le stanze della villa nel Cluedo classico?","9","6","8","12"],
+    [2,"Il nome Cluedo unisce «clue» (indizio) con il nome latino di che cosa?","Gioco (ludo)","Mistero (arcanum)","Delitto (crimen)","Caccia (venatio)"],
+    [3,"In quale paese fu inventato Trivial Pursuit?","Canada","Stati Uniti","Regno Unito","Irlanda"],
+    [3,"Quale Medici regalò il gioco dell'oca al re di Spagna Filippo II?","Francesco I","Lorenzo il Magnifico","Cosimo I","Ferdinando I"],
+    [3,"Nel gioco dell'oca, su quale casella c'è lo scheletro che ti rimanda al via?","58","52","42","31"],
+    [3,"In quale paese sudamericano nacque probabilmente il Burraco?","Uruguay","Paraguay","Perù","Cile"],
+    [3,"Quante carte si usano a Scala 40, jolly compresi?","108","104","52","120"],
+    [3,"Quale personaggio storico era raffigurato nel re di picche delle carte francesi?","Davide","Carlo Magno","Giulio Cesare","Alessandro Magno"],
+    [2,"A scopa, quanti punti si assegnano a fine mano senza contare le scope?","4","3","5","6"],
+    [3,"In che anno nacque La Settimana Enigmistica?","1932","1922","1946","1957"],
+    [3,"Dal latino, che cosa significa all'incirca la parola «rebus»?","Con le cose","Con le parole","Senza risposta","Al contrario"],
+    [3,"Su quale giornale fu pubblicato nel 1913 il primo cruciverba moderno?","New York World","New York Times","Chicago Tribune","Washington Post"],
+    [3,"Di che nazionalità era Howard Garns, l'architetto che ideò il sudoku moderno?","Americano","Giapponese","Svizzero","Russo"],
+    [3,"In quale città nacque il gioco del Lotto?","Genova","Napoli","Venezia","Firenze"],
+    [3,"Quante sono le ruote del Lotto italiano, compresa la Nazionale?","11","8","10","12"],
+    [3,"Che cosa significa «leg godt», da cui deriva il nome Lego?","Gioca bene","Costruisci in fretta","Piccolo mattone","Mondo in scatola"],
+    [2,"Da chi prende il nome la bambola Barbie?","Dalla figlia di chi la ideò","Da un'attrice degli anni '50","Dalla moglie del fondatore","Da una principessa europea"],
+    [3,"Da cosa prende il nome il Frisbee?","Dalla ditta di torte Frisbie","Dal suo inventore","Dal nome di un cane","Dal rumore del volo"],
+    [3,"In quale lingua «jenga» significa «costruisci»?","Swahili","Giapponese","Zulu","Hindi"],
+    [2,"In quale paese nacquero i tarocchi, come gioco di carte, nel Quattrocento?","Italia","Egitto","Francia","Cina"],
+    [3,"Come si chiamava il bingo prima di prendere questo nome?","Beano","Keno","Lotto","Tombolino"],
+    [1,"Quale pezzo degli scacchi è il più potente?","La regina","Il re","L'alfiere","La torre"],
+    [1,"Come si chiama la minaccia diretta al re negli scacchi?","Scacco","Stallo","Patta","Arrocco"],
+    [1,"Nel Texas hold'em, quante carte coperte riceve ogni giocatore?","2","1","3","5"],
+    [1,"Di che nazionalità è il campione di scacchi Magnus Carlsen?","Norvegese","Svedese","Russa","Danese"],
+    [1,"Nel poker, che cosa significa andare «all in»?","Puntare tutte le fiches","Lasciare la mano","Vedere le carte","Cambiare tutte le carte"],
+    [2,"Quale figura delle carte napoletane NON esiste nelle carte francesi?","Il cavallo","Il re","Il fante","L'asso"],
+    [1,"Quale gioco di carte per computer è stato incluso per anni in Windows?","Solitario","Scopa","Briscola","Poker"],
+    [1,"Nel Black Jack, quanto vale una figura (fante, donna, re)?","10","11","12","8"],
+    [1,"Come si chiama la partita di scacchi giocata in pochissimi minuti a testa?","Blitz","Gambetto","Stallo","Arrocco"],
+    [1,"Quale pezzo degli scacchi si muove solo in orizzontale e in verticale?","La torre","L'alfiere","Il cavallo","La regina"],
+    [1,"Quale pezzo degli scacchi può «promuoversi» arrivando all'ultima fila?","Il pedone","Il cavallo","La torre","L'alfiere"],
+    [2,"Come si chiama in italiano il «jack» delle carte francesi?","Fante","Cavallo","Donna","Re"],
+    [1,"Quale seme delle carte napoletane è disegnato con delle monete?","Denari","Coppe","Spade","Bastoni"],
+    [1,"Con quale altro nome si chiama il Black Jack?","Ventuno","Trentuno","Sette e mezzo","Quarantuno"],
+    [2,"Come si dice «alfiere» degli scacchi in inglese?","Bishop","Knight","Rook","King"],
+    [1,"Nel poker, come si chiama la combinazione di tre carte uguali?","Tris","Coppia","Poker","Full"],
+    [1,"Nel poker, qual è la combinazione più alta?","Scala reale","Poker","Full","Colore"],
+    [2,"In quale paese nacquero gli scacchi?","India","Cina","Egitto","Grecia"],
+    [2,"Quanti punti vale la regina negli scacchi, secondo il valore convenzionale?","9","6","7","12"],
+    [2,"Quante carte ha un mazzo completo di tarocchi?","78","52","54","64"],
+    [2,"In quale città si giocò il mondiale di scacchi Fischer-Spassky del 1972?","Reykjavik","Mosca","New York","Helsinki"],
+    [2,"Quanti punti vale il re a briscola?","4","2","3","5"],
+    [2,"A sette e mezzo, quanto valgono le figure?","Mezzo punto","Un punto","Due punti","Dieci punti"],
+    [2,"A tressette in quattro, quante carte riceve ogni giocatore?","10","5","8","13"],
+    [2,"Come si chiama la posizione in cui non hai mosse legali ma il re non è sotto scacco?","Stallo","Scacco matto","Zugzwang","Arrocco"],
+    [2,"Quante carte riceve ogni giocatore a bridge?","13","10","11","15"],
+    [3,"Nel modello parigino delle carte francesi, chi è il re di quadri?","Giulio Cesare","Augusto","Nerone","Napoleone"],
+    [3,"Quante mosse senza catture né mosse di pedone permettono di chiedere la patta?","50","30","40","100"],
+    [2,"Quante mosse legali ha il bianco alla prima mossa di una partita a scacchi?","20","16","18","24"],
+    [3,"Come si chiama il tris asso-due-tre di denari che dà punti in alcune varianti di scopa?","Napola","Primiera","Settebello","Napoleone"],
+    [3,"A tressette, come si chiama avere tre, due e asso dello stesso seme?","Napoletana","Primiera","Settebello","Scalata"],
+    [3,"Il Solitario di Windows è la versione di quale solitario?","Klondike","Canfield","Scorpion","Gaps"],
+    [3,"Quanti sono gli arcani maggiori dei tarocchi?","22","12","20","40"],
+    [3,"In quale città nel 1997 Deep Blue batté Kasparov a scacchi?","New York","Filadelfia","Mosca","Londra"],
+    [3,"Nel Burraco in quattro, quante carte ha ogni pozzetto (il «morto»)?","11","8","13","15"],
+    [3,"Come si chiamava l'automa del Settecento che giocava a scacchi nascondendo un uomo?","Il Turco","Il Sultano","Il Mago","Il Cavaliere"],
+    [3,"In quanti si gioca di solito alla briscola «chiamata»?","5","3","4","6"],
+    [3,"Quante volte deve ripetersi la stessa posizione per chiedere la patta a scacchi?","3","2","4","6"],
+    [2,"Quanti punti vale la torre negli scacchi, secondo il valore convenzionale?","5","4","6","7"],
+    [1,"Nella tombola, come si chiama avere due numeri sulla stessa riga?","Ambo","Terno","Quaterna","Cinquina"],
+    [2,"Nella smorfia napoletana il numero 1 è…","L'Italia","Il re","Il sole","Napoli"],
+    [2,"Nella smorfia napoletana il 33 sono…","Gli anni di Cristo","Gli apostoli","I giorni di Quaresima","Gli anni di Napoleone"],
+    [2,"Nella smorfia napoletana il 25 è…","Il Natale","La Pasqua","Il Carnevale","Il Capodanno"],
+    [1,"In quale paese ha sede l'azienda dei mattoncini Lego?","Danimarca","Svezia","Germania","Olanda"],
+    [1,"Come si chiama il fidanzato di Barbie?","Ken","Bob","Tom","Paul"],
+    [1,"Che tipo di domande si fanno a Indovina chi?","Con risposta sì o no","Di cultura generale","Sui nomi dei personaggi","Con tre risposte possibili"],
+    [1,"A Jenga, chi perde la partita?","Chi fa crollare la torre","Chi toglie più pezzi","Chi finisce per ultimo","Chi tocca un pezzo per primo"],
+    [2,"Di che nazionalità è l'azienda che produce gli omini Playmobil?","Tedesca","Danese","Francese","Inglese"],
+    [2,"Quale di questi colori NON è sul tappeto di Twister?","Arancione","Rosso","Giallo","Blu"],
+    [1,"Quante righe ha una cartella della tombola?","3","2","4","5"],
+    [2,"Nel Monopoli italiano, le carte si chiamano «Imprevisti» e…","Probabilità","Fortuna","Possibilità","Sorprese"],
+    [1,"Quante carte riceve ogni giocatore all'inizio di una partita a Uno?","7","5","9","10"],
+    [1,"Alla Battaglia navale, come si dice quando hai colpito tutte le caselle di una nave?","Affondata","Abbattuta","Mancata","Catturata"],
+    [3,"Quale di queste città NON ha una ruota del Lotto?","Bologna","Torino","Firenze","Bari"],
+    [2,"Quanti spicchi (categorie) ha il segnapunti di Trivial Pursuit originale?","6","4","5","8"],
+    [2,"Quante caselle ha il tabellone del Monopoli?","40","36","48","52"],
+    [2,"Quante colonne ha di solito la griglia di Forza Quattro?","7","5","6","8"],
+    [2,"Prima di diventare un gioco da tavolo, la Battaglia navale si giocava con…","Carta e penna","Sassi e sabbia","Carte da gioco","Dadi e pedine"],
+    [3,"Nel Mastermind originale, quanti sono i colori tra cui scegliere?","6","4","8","10"],
+    [2,"Di quale materiale erano i primi giocattoli prodotti dalla Lego?","Legno","Plastica","Metallo","Gomma"],
+    [3,"Su quale città americana sono ispirate le strade del Monopoli originale?","Atlantic City","New York","Las Vegas","Chicago"],
+    [3,"Giocando alla perfezione a Forza Quattro, chi vince?","Chi muove per primo","Chi muove per secondo","Finisce sempre in pareggio","Dipende dai colori"],
+    [3,"Da quale animale prende il nome il gioco di calcio da tavolo Subbuteo?","Un falco","Un cavallo","Un pesce","Un leone"],
+    [3,"A cosa serviva in origine l'impasto che diventò il Play-Doh?","A pulire la carta da parati","A sigillare le finestre","A lucidare le scarpe","A fare le impronte dentali"],
+    [3,"Qual è il cognome «ufficiale» di Barbie, Barbara Millicent…?","Roberts","Miller","Mattel","Williams"],
+    [2,"Da quale dio greco dei sogni si dice derivi la parola «smorfia»?","Morfeo","Orfeo","Eolo","Efesto"],
+    [3,"Secondo la tradizione, in quale festa fu vietato il lotto a Napoli nel 1734, facendo nascere la tombola?","Il Natale","La Pasqua","Il Carnevale","Ferragosto"],
+    [3,"A Genova, nel Cinquecento, su che cosa si scommetteva all'origine del Lotto?","Su 5 consiglieri sorteggiati","Sull'arrivo delle navi","Sul prezzo del grano","Sul vincitore di una regata"],
+    [3,"Con quale nome Frank Hornby brevettò nel 1901 quello che poi fu il Meccano?","Mechanics Made Easy","Build and Play","Iron Builder","Little Engineer"],
+    [3,"Che cosa spinse Playmobil a creare piccoli omini invece di grandi giocattoli?","La crisi petrolifera","Una crisi del legno","La mancanza di spazio","Una guerra commerciale"],
+    [3,"Di che nazionalità erano gli inventori di Indovina chi?","Israeliani","Giapponesi","Canadesi","Tedeschi"],
+    [3,"Quanti blocchi di legno compongono la torre di Jenga?","54","48","60","72"],
+    [1,"Nella morra cinese, cosa batte le forbici?","Il sasso","La carta","Il martello","Il fuoco"],
+    [1,"Quali numeri si usano per riempire uno schema di sudoku?","Da 1 a 9","Da 0 a 9","Da 1 a 10","Da 1 a 8"],
+    [1,"In un sudoku, quante volte può comparire lo stesso numero in una riga?","Una sola","Due","Tre","Quante si vuole"],
+    [1,"Nel cruciverba, a cosa servono le caselle nere?","A separare le parole","A scrivere le definizioni","A segnare i punti","A nascondere le lettere"],
+    [1,"Qual è l'obiettivo del cubo di Rubik?","Ogni faccia di un colore","Un disegno a colori","I numeri in ordine","Far cadere tutti i pezzi"],
+    [1,"Come si chiama anche il calcio balilla?","Biliardino","Flipper","Ping pong","Air hockey"],
+    [1,"Nel flipper, che cosa serve a rimandare in alto la pallina?","Le palette","Le molle","Le racchette","Le pinze"],
+    [1,"Come si chiama il gioco in cui un messaggio passa sussurrato da un orecchio all'altro?","Telefono senza fili","Radio sussurrata","Passaparola muto","Eco della voce"],
+    [1,"A «strega comanda color», che cosa devi fare?","Toccare il colore indicato","Nasconderti dalla strega","Cantare una filastrocca","Contare fino a cento"],
+    [2,"Nella palla prigioniera, che cosa succede a chi viene colpito dalla palla?","Va in prigione","Esce dal gioco per sempre","Dà un punto alla sua squadra","Ricomincia dal via"],
+    [1,"Come finisce la filastrocca del girotondo?","«Tutti giù per terra»","«Tutti a nanna»","«Tutti in cerchio»","«Tutti a casa»"],
+    [1,"In un rebus, la soluzione si ricava leggendo…","Figure e lettere","Solo numeri","Solo definizioni","Solo figure geometriche"],
+    [1,"Che cos'è un anagramma?","Parola con le stesse lettere","Parola letta al contrario","Parola con lo stesso suono","Parola senza vocali"],
+    [1,"Di che colori sono le pietre del gioco del Go?","Bianche e nere","Rosse e blu","Gialle e verdi","Bianche e rosse"],
+    [2,"Quanti dadi si usano nel backgammon?","2","1","3","4"],
+    [1,"Nei racchettoni da spiaggia, che cosa non deve cadere a terra?","La pallina","La racchetta","Il secchiello","La rete"],
+    [1,"A «Nomi cose città», con che cosa comincia ogni round?","Con una lettera scelta","Con un numero","Con un colore","Con una carta"],
+    [1,"A «Obbligo o verità», se scegli «verità» che cosa devi fare?","Rispondere con sincerità","Fare una penitenza","Cantare una canzone","Saltare il turno"],
+    [1,"Con quale attrezzo si colpiscono le palle nel biliardo?","Con la stecca","Con la mazza","Con la racchetta","Con il bastone"],
+    [1,"Che forma ha il tabellone della dama cinese?","Una stella","Una croce","Un quadrato","Un cerchio"],
+    [2,"Come si chiama il gioco in cui si cercano parole nascoste in una griglia di lettere?","Crucipuzzle","Cruciverba","Sudoku","Rebus"],
+    [1,"Completa il gioco dei bambini: «Un, due, tre…»","Stella!","Via!","Luna!","Ora!"],
+    [1,"Nel bowling, come si chiama l'abbattere tutti i birilli con il primo tiro?","Strike","Spare","Gutter","Split"],
+    [1,"Nelle bocce, vince il punto chi…","Avvicina le bocce al pallino","Colpisce più avversari","Lancia più lontano","Lancia per primo"],
+    [2,"Nelle freccette, quanti punti vale il centro rosso del bersaglio?","50","25","100","40"],
+    [2,"Che cosa significa «tilt» nel flipper?","Il flipper si blocca","Hai fatto il record","La pallina è nel buco","È iniziato il bonus"],
+    [2,"Nel mikado (sciangai), che cosa succede se muovi un altro bastoncino mentre ne sfili uno?","Tocca all'avversario","Perdi la partita","Perdi tutti i punti","Rimetti il bastoncino"],
+    [2,"Quanti pioli ha la Torre di Hanoi?","3","2","4","5"],
+    [2,"Con che cosa si gioca di solito a mancala?","Semi o sassolini in buche","Carte e dadi","Pedine su una scacchiera","Bastoncini colorati"],
+    [2,"Di quale antica civiltà è il gioco del senet?","Egizia","Greca","Romana","Babilonese"],
+    [3,"Nel Go, chi muove per primo in una partita normale?","Il Nero","Il Bianco","Chi tira una moneta","Il più giovane"],
+    [1,"In quale paese nacque il Mahjong?","Cina","Giappone","Corea","India"],
+    [2,"Nel bowling, come si chiama abbattere tutti i birilli in due tiri?","Spare","Strike","Gutter","Turkey"],
+    [3,"Quante mosse servono al minimo per spostare 3 dischi nella Torre di Hanoi?","7","5","6","9"],
+    [2,"In quale tomba sono stati trovati dei tavoli da senet?","Quella di Tutankhamon","Quella di Cheope","Quella di Ramses II","Quella di Cleopatra"],
+    [3,"Con quale nome Ernő Rubik chiamò il suo cubo?","Cubo magico","Cubo di Budapest","Cubo dei colori","Rompicubo"],
+    [3,"Quanti triangoli ha il tavoliere del backgammon?","24","20","28","32"],
+    [3,"Quante intersezioni ha il tavoliere del Go, di 19 × 19 linee?","361","324","380","400"],
+    [3,"Quali numeri stanno ai due lati del 20 sul bersaglio delle freccette?","1 e 5","12 e 18","3 e 17","10 e 15"],
+    [2,"In quale paese nacque la pétanque?","Francia","Italia","Spagna","Grecia"],
+    [3,"Da quale gioco da tavolo francese del Settecento deriva il flipper?","Bagatelle","Roulette","Dama","Tombola"],
+    [3,"In quale paese nacque la dama cinese, nonostante il nome?","Germania","Cina","Giappone","Stati Uniti"],
+    [3,"Nel gioco del Go, come si chiama il tavoliere?","Goban","Gomoku","Tatami","Shogi"],
+    [1,"A scacchi, quale pezzo non può mai essere catturato?","Il re","La regina","La torre","Il pedone"],
+    [1,"Nel gioco degli scacchi, chi muove per primo?","Il Bianco","Il Nero","Il giocatore più giovane","Il giocatore più anziano"],
+    [2,"Nella tombola, come si chiama avere tre numeri sulla stessa riga?","Terno","Ambo","Quaterna","Tris"],
+    [1,"Qual è il punteggio massimo che si può fare tirando due dadi normali?","12","6","10","14"],
+    [1,"In quale gioco si girano le carte per trovare le coppie uguali?","Memory","Tressette","Briscola","Burraco"],
+    [1,"Con che cosa si formano le parole a Scarabeo?","Tessere con le lettere","Carte illustrate","Dadi con le lettere","Pedine colorate"],
+    [1,"A quale gioco da tavolo si conquistano territori con le armate?","Risiko","Cluedo","Scarabeo","Forza Quattro"],
+    [1,"Quale di questi colori NON è presente tra le carte di Uno?","Viola","Rosso","Giallo","Verde"],
+    [2,"Quanti numeri si giocano in una combinazione minima al SuperEnalotto?","6","5","7","10"],
+    [1,"Che cosa si costruisce sui terreni al Monopoli per far aumentare gli affitti?","Case e alberghi","Garage e negozi","Ville e piscine","Torri e castelli"]
+  ]
+};
+
+// 🔀 IL QUIZ — lo Smistamento (la sfida a sorpresa a metà partita): i temi e le loro parole. Fatto da D:/SG-quiz-prove/smista/fai-dati.js
+// dalle liste controllate (D:/SG-quiz-prove/smista/controllati): NON modificarlo a mano. Ogni parola: [testo, 0 = a sinistra / 1 = a destra, sotto].
+window.SG_QUIZ_SMISTA = [{"id":"prima2000","nome":"Prima o dopo il 2000?","icona":"⏳","em":"23f3","colore":"#b39bff","sx":"Prima del 2000","dx":"Dopo il 2000","sec":25,"p":[["Google",0],["Amazon",0],["eBay",0],["Windows 95",0],["PlayStation",0,"La prima, di Sony"],["Tamagotchi",0],["Titanic",0,"Il film"],["Toy Story",0,"Il primo film"],["Friends",0,"Serie TV"],["Il primo SMS",0],["DVD",0],["Internet Explorer",0],["iMac",0],["Napster",0],["Furby",0],["Teletubbies",0],["Viagra",0],["Fight Club",0],["Baby One More Time",0,"Britney Spears"],["Wannabe",0,"Spice Girls"],["Macarena",0,"Los del Río"],["Nintendo 64",0],["Game Boy",0],["Tomb Raider",0],["Pulp Fiction",0],["Forrest Gump",0],["Il Re Leone",0,"Il film Disney"],["Jurassic Park",0,"Il film"],["I Simpson",0,"Serie TV"],["ICQ",0],["MSN Messenger",0],["Windows 98",0],["X-Files",0,"Serie TV"],["Super Nintendo",0],["Caduta del Muro",0,"Di Berlino"],["Dawson's Creek",0,"Serie TV"],["Wikipedia",1],["iPod",1],["iPhone",1],["Facebook",1],["YouTube",1],["Twitter",1],["Instagram",1],["WhatsApp",1],["Spotify",1],["Bitcoin",1],["Tinder",1],["TikTok",1],["Snapchat",1],["Skype",1],["Xbox",1],["Nintendo Wii",1],["Nintendo Switch",1],["Fortnite",1,"Il videogioco"],["Candy Crush",1],["Angry Birds",1,"Il videogioco"],["Shrek",1,"Il primo film"],["Il Codice da Vinci",1,"Il romanzo"],["Gomorra",1,"Il libro"],["Twilight",1,"Il primo libro"],["Hunger Games",1,"Il primo libro"],["Il Trono di Spade",1,"Serie TV"],["Breaking Bad",1,"Serie TV"],["Lost",1,"Serie TV"],["Despacito",1,"Luis Fonsi"],["Gmail",1],["Windows XP",1],["Myspace",1],["Cinquanta sfumature",1,"Il primo libro"],["Kill Bill",1,"Il primo film"],["Amélie",1,"Film con Audrey Tautou"]]},{"id":"calcant","nome":"Calciatore o cantante?","icona":"🎤","em":"1f3a4","colore":"#e0225a","sx":"Calciatore","dx":"Cantante","sec":25,"p":[["Baggio",0],["Maldini",0],["Cannavaro",0],["Nesta",0],["Pirlo",0],["Gattuso",0],["Vieri",0],["Inzaghi",0],["Zola",0],["Riva",0],["Rivera",0],["Zoff",0],["Scirea",0],["Tardelli",0],["Altobelli",0],["Platini",0],["Zidane",0],["Balotelli",0],["Chiellini",0],["Bonucci",0],["Barzagli",0],["Verratti",0],["Donnarumma",0],["Toni",0],["Pazzini",0],["Antognoni",0],["Baresi",0],["Vialli",0],["Zenga",0],["Batistuta",0],["Seedorf",0],["Montella",0],["Tozzi",1],["Mengoni",1],["Ramazzotti",1],["Ligabue",1],["Giorgia",1],["Renga",1],["Pelù",1],["Masini",1],["Baglioni",1],["Venditti",1],["De Gregori",1],["Battisti",1],["Cocciante",1],["Nek",1],["Antonacci",1],["Mannoia",1],["Grignani",1],["Annalisa",1],["Morandi",1],["Cutugno",1],["Zanicchi",1],["Pezzali",1],["Cremonini",1],["Nannini",1],["Pupo",1],["Povia",1],["Fabi",1],["Gazzè",1],["Vecchioni",1],["Bennato",1],["Endrigo",1],["Tenco",1],["Salmo",1]]},{"id":"nordsud","nome":"A nord o a sud di Roma?","icona":"🧭","em":"1f9ed","colore":"#4fd8ff","sx":"Nord di Roma","dx":"Sud di Roma","sec":25,"p":[["Milano",0],["Torino",0],["Genova",0],["Venezia",0],["Trieste",0],["Bologna",0],["Firenze",0],["Perugia",0],["Pescara",0],["L'Aquila",0],["Viterbo",0],["Rieti",0],["Terni",0],["Grosseto",0],["Orvieto",0],["Ascoli Piceno",0],["Parigi",0],["Londra",0],["Berlino",0],["Mosca",0],["Stoccolma",0],["Oslo",0],["Varsavia",0],["Zurigo",0],["Boston",0],["Toronto",0],["Seattle",0],["Montréal",0],["Sapporo",0],["Marsiglia",0],["Nizza",0],["Sofia",0],["Vladivostok",0],["Dubrovnik",0],["Podgorica",0],["Sarajevo",0],["Detroit",0],["Ulan Bator",0],["Vancouver",0],["Reykjavik",0],["Napoli",1],["Bari",1],["Palermo",1],["Catania",1],["Reggio Calabria",1],["Cagliari",1],["Taranto",1],["Lecce",1],["Campobasso",1],["Isernia",1],["Foggia",1],["Latina",1],["Caserta",1],["Benevento",1],["Potenza",1],["Olbia",1],["Sassari",1],["Cassino",1],["Madrid",1],["Lisbona",1],["Istanbul",1],["Pechino",1],["New York",1],["Barcellona",1],["Atene",1],["Tokyo",1],["Seul",1],["Washington D.C.",1],["Philadelphia",1],["Porto",1],["Tirana",1],["Salonicco",1],["Ankara",1],["Los Angeles",1],["Il Cairo",1],["Rio de Janeiro",1],["Sydney",1],["Buenos Aires",1],["Bangkok",1],["Dubai",1],["Miami",1]]},{"id":"italia","nome":"Più grande o più piccolo dell'Italia?","icona":"🌍","em":"1f30d","colore":"#3ee0a8","sx":"Più grande","dx":"Più piccolo","sec":25,"p":[["Russia",0],["Canada",0],["Stati Uniti",0],["Cina",0],["Brasile",0],["Australia",0],["India",0],["Argentina",0],["Kazakistan",0],["Algeria",0],["Arabia Saudita",0],["Messico",0],["Indonesia",0],["Libia",0],["Iran",0],["Mongolia",0],["Perù",0],["Sudafrica",0],["Colombia",0],["Egitto",0],["Nigeria",0],["Venezuela",0],["Pakistan",0],["Turchia",0],["Zambia",0],["Myanmar",0],["Afghanistan",0],["Francia",0],["Ucraina",0],["Madagascar",0],["Kenya",0],["Thailandia",0],["Spagna",0],["Camerun",0],["Svezia",0],["Iraq",0],["Paraguay",0],["Zimbabwe",0],["Giappone",0],["Germania",0],["Regno Unito",1],["Nuova Zelanda",1],["Romania",1],["Ghana",1],["Uganda",1],["Guinea",1],["Senegal",1],["Siria",1],["Cambogia",1],["Uruguay",1],["Tunisia",1],["Bangladesh",1],["Nepal",1],["Grecia",1],["Nicaragua",1],["Corea del Nord",1],["Cuba",1],["Islanda",1],["Corea del Sud",1],["Ungheria",1],["Portogallo",1],["Serbia",1],["Austria",1],["Irlanda",1],["Sri Lanka",1],["Croazia",1],["Paesi Bassi",1],["Svizzera",1],["Belgio",1],["Kuwait",1],["Giamaica",1],["Cipro",1],["Giordania",1],["Bulgaria",1],["Honduras",1],["Panama",1],["Qatar",1],["Slovenia",1],["Albania",1],["Haiti",1],["Norvegia",0],["Finlandia",0],["Vietnam",0],["Malesia",0],["Costa d'Avorio",0],["Polonia",0],["Uzbekistan",0]]},{"id":"sanremo","nome":"Ha vinto Sanremo?","icona":"🎶","em":"1f3b6","colore":"#ff9a4a","sx":"Ha vinto","dx":"Non ha vinto","sec":28,"p":[["Grazie dei fiori",0,"Nilla Pizzi"],["Romantica",0,"Dallara e Rascel"],["Al di là",0,"Curtis e Tajoli"],["Uno per tutte",0,"Renis e Pericoli"],["Non ho l'età",0,"Gigliola Cinquetti"],["Zingara",0,"Bobby Solo e Zanicchi"],["Canzone per te",0,"Endrigo e Roberto Carlos"],["Il cuore è uno zingaro",0,"Nada e Nicola Di Bari"],["...e dirsi ciao",0,"Matia Bazar"],["Solo noi",0,"Toto Cutugno"],["Per Elisa",0,"Alice"],["Sarà quel che sarà",0,"Tiziana Rivale"],["Ci sarà",0,"Al Bano e Romina"],["Se m'innamoro",0,"Ricchi e Poveri"],["Si può dare di più",0,"Morandi, Ruggeri, Tozzi"],["Perdere l'amore",0,"Massimo Ranieri"],["Ti lascerò",0,"Oxa e Leali"],["Portami a ballare",0,"Luca Barbarossa"],["Passerà",0,"Aleandro Baldi"],["Come saprei",0,"Giorgia"],["Fiumi di parole",0,"Jalisse"],["Senza te o con te",0,"Annalisa Minetti"],["Luce",0,"Elisa"],["Messaggio d'amore",0,"Matia Bazar"],["Angelo",0,"Francesco Renga"],["Ti regalerò una rosa",0,"Simone Cristicchi"],["Colpo di fulmine",0,"Di Tonno e Lola Ponce"],["La forza mia",0,"Marco Carta"],["Non è l'inferno",0,"Emma"],["L'essenziale",0,"Marco Mengoni"],["Grande amore",0,"Il Volo"],["Un giorno mi dirai",0,"Stadio"],["Occidentali's Karma",0,"Francesco Gabbani"],["Soldi",0,"Mahmood"],["Fai rumore",0,"Diodato"],["Zitti e buoni",0,"Måneskin"],["Brividi",0,"Mahmood e Blanco"],["Due vite",0,"Marco Mengoni"],["La noia",0,"Angelina Mango"],["Balorda nostalgia",0,"Olly"],["Vita spericolata",1,"Vasco Rossi"],["Vado al massimo",1,"Vasco Rossi"],["Con te partirò",1,"Andrea Bocelli"],["4 marzo 1943",1,"Lucio Dalla"],["Piazza Grande",1,"Lucio Dalla"],["Gianna",1,"Rino Gaetano"],["L'italiano",1,"Toto Cutugno"],["Sarà perché ti amo",1,"Ricchi e Poveri"],["Strani amori",1,"Laura Pausini"],["Sono solo parole",1,"Noemi"],["Cenere",1,"Lazza"],["Tango",1,"Tananai"],["Casa mia",1,"Ghali"],["Sinceramente",1,"Annalisa"],["La cura per me",1,"Giorgia"],["Musica leggerissima",1,"Colapesce Dimartino"],["Chiamami per nome",1,"Fedez e Michielin"],["Rolls Royce",1,"Achille Lauro"],["Una vita in vacanza",1,"Lo Stato Sociale"],["Che sia benedetta",1,"Fiorella Mannoia"],["Ciao ciao",1,"La Rappresentante di Lista"],["Felicità",1,"Al Bano e Romina"],["Ma che freddo fa",1,"Nada"],["L'albero delle noci",1,"Brunori Sas"],["Maledetta primavera",1,"Loretta Goggi"],["Che sarà",1,"Ricchi e Poveri"],["Jesahel",1,"Delirium"],["Un'emozione da poco",1,"Anna Oxa"],["Vacanze romane",1,"Matia Bazar"],["Sotto le lenzuola",1,"Adriano Celentano"],["Montagne verdi",1,"Marcella Bella"],["Cieli azzurri",1,"Pupo"]]},{"id":"animali","nome":"Animale vero o inventato?","icona":"🐉","em":"1f409","colore":"#7ed957","sx":"Esiste davvero","dx":"Inventato","sec":25,"p":[["Axolotl",0],["Okapi",0],["Aye-aye",0],["Quokka",0],["Pangolino",0],["Tarsio",0],["Binturong",0],["Kinkajou",0],["Dugongo",0],["Proteo",0],["Narvalo",0],["Tapiro",0],["Ornitorinco",0],["Echidna",0],["Diavolo della Tasmania",0],["Numbat",0],["Capibara",0],["Dik-dik",0],["Saiga",0],["Babirussa",0],["Pesce luna",0],["Ghiottone",0],["Coati",0],["Oritteropo",0],["Uccello lira",0],["Kakapo",0],["Indri",0],["Suricato",0],["Panda rosso",0],["Wombat",0],["Gerenuk",0],["Tenrec",0],["Fossa",0],["Mara",0],["Dahu",1],["Jackalope",1],["Drop bear",1],["Fenice",1],["Ippogrifo",1],["Minotauro",1],["Centauro",1],["Cerbero",1],["Manticora",1],["Fenrir",1],["Sleipnir",1],["Jormungandr",1],["Wendigo",1],["Pegaso",1],["Bunyip",1],["Lupo mannaro",1],["Ciclope",1],["Satiro",1],["Simurgh",1],["Kraken",1],["Chupacabra",1],["Unicorno",1],["Tengu",1],["Roc",1],["Viverna",1],["Gorgone",1]]},{"id":"capitali","nome":"Capitale o no?","icona":"🏛️","em":"1f3db","colore":"#ffc247","sx":"Capitale","dx":"Non è la capitale","sec":27,"p":[["Canberra",0,"Australia"],["Ottawa",0,"Canada"],["Ankara",0,"Turchia"],["Brasilia",0,"Brasile"],["Abuja",0,"Nigeria"],["Wellington",0,"Nuova Zelanda"],["Washington D.C.",0,"Stati Uniti"],["Astana",0,"Kazakistan"],["Islamabad",0,"Pakistan"],["Naypyidaw",0,"Myanmar"],["Rabat",0,"Marocco"],["Abu Dhabi",0,"Emirati Arabi"],["Nuova Delhi",0,"India"],["Skopje",0,"Macedonia del Nord"],["Chisinau",0,"Moldavia"],["Bratislava",0,"Slovacchia"],["Lubiana",0,"Slovenia"],["Tirana",0,"Albania"],["Nairobi",0,"Kenya"],["Hanoi",0,"Vietnam"],["Kiev",0,"Ucraina"],["Varsavia",0,"Polonia"],["Vienna",0,"Austria"],["Praga",0,"Repubblica Ceca"],["Bucarest",0,"Romania"],["Sofia",0,"Bulgaria"],["Zagabria",0,"Croazia"],["Reykjavik",0,"Islanda"],["Helsinki",0,"Finlandia"],["Lisbona",0,"Portogallo"],["Atene",0,"Grecia"],["Buenos Aires",0,"Argentina"],["Bogotà",0,"Colombia"],["Montevideo",0,"Uruguay"],["Teheran",0,"Iran"],["Dacca",0,"Bangladesh"],["Sydney",1,"Australia"],["Melbourne",1,"Australia"],["Toronto",1,"Canada"],["Montréal",1,"Canada"],["Istanbul",1,"Turchia"],["Smirne",1,"Turchia"],["Rio de Janeiro",1,"Brasile"],["San Paolo",1,"Brasile"],["Lagos",1,"Nigeria"],["Auckland",1,"Nuova Zelanda"],["New York",1,"Stati Uniti"],["Los Angeles",1,"Stati Uniti"],["Chicago",1,"Stati Uniti"],["San Francisco",1,"Stati Uniti"],["Casablanca",1,"Marocco"],["Marrakech",1,"Marocco"],["Almaty",1,"Kazakistan"],["Karachi",1,"Pakistan"],["Mumbai",1,"India"],["Calcutta",1,"India"],["Shanghai",1,"Cina"],["Dubai",1,"Emirati Arabi"],["Yangon",1,"Myanmar"],["Barcellona",1,"Spagna"],["Monaco di Baviera",1,"Germania"],["Amburgo",1,"Germania"],["Francoforte",1,"Germania"],["Milano",1,"Italia"],["Alessandria d'Egitto",1,"Egitto"],["San Pietroburgo",1,"Russia"],["Odessa",1,"Ucraina"],["Cracovia",1,"Polonia"],["Salonicco",1,"Grecia"],["Guayaquil",1,"Ecuador"],["Medellín",1,"Colombia"],["Ho Chi Minh",1,"Vietnam"],["Mombasa",1,"Kenya"],["Gedda",1,"Arabia Saudita"],["Perth",1,"Australia"]]},{"id":"acdc","nome":"Avanti o dopo Cristo?","icona":"🏺","em":"1f3fa","colore":"#d08a5a","sx":"Avanti Cristo","dx":"Dopo Cristo","sec":25,"p":[["Piramide di Cheope",0],["Codice di Hammurabi",0],["Primi Giochi olimpici",0],["Battaglia di Maratona",0],["Battaglia delle Termopili",0],["Battaglia di Salamina",0],["Partenone",0],["Morte di Socrate",0],["Battaglia di Gaugamela",0],["Morte di Alessandro Magno",0],["Guerra del Peloponneso",0],["Via Appia",0],["Colosso di Rodi",0],["Faro di Alessandria",0],["Esercito di terracotta",0],["Battaglia di Canne",0],["Battaglia di Zama",0],["Stele di Rosetta",0],["Distruzione di Cartagine",0],["Rivolta di Spartaco",0],["Congiura di Catilina",0],["Assedio di Alesia",0],["Passaggio del Rubicone",0],["Battaglia di Farsalo",0],["Morte di Giulio Cesare",0],["Battaglia di Azio",0],["Morte di Cleopatra",0],["Ara Pacis",0],["Teatro di Marcello",0],["Mausoleo di Augusto",0],["Biblioteca di Alessandria",0],["Battaglia di Teutoburgo",1],["Incendio di Roma",1],["Eruzione del Vesuvio",1],["Colosseo",1],["Assedio di Masada",1],["Foro di Traiano",1],["Colonna Traiana",1],["Vallo di Adriano",1],["Castel Sant'Angelo",1],["Terme di Caracalla",1],["Battaglia di Ponte Milvio",1],["Editto di Milano",1],["Arco di Costantino",1],["Battaglia di Adrianopoli",1],["Sacco di Roma dei Visigoti",1],["Fine dell'Impero d'Occidente",1],["Santa Sofia",1],["Incoronazione di Carlo Magno",1],["Battaglia di Hastings",1],["Prima crociata",1],["Torre di Pisa",1],["Battaglia di Legnano",1],["Magna Carta",1],["Peste nera in Europa",1],["Duomo di Milano",1],["Cupola del Brunelleschi",1],["Caduta di Costantinopoli",1],["Scoperta dell'America",1],["Sacco dei Lanzichenecchi",1],["Battaglia di Lepanto",1],["Rivoluzione francese",1],["Battaglia di Poitiers",1],["Peste di Giustiniano",1],["Basilica di Massenzio",1],["Colonna di Marco Aurelio",1]]}];
+
+// 🔗 IL QUIZ — l'Abbinamento (la sfida a sorpresa a metà partita): i temi e le loro coppie. Fatto da D:/SG-quiz-prove/abbina/fai-dati.js
+// dalle liste controllate (D:/SG-quiz-prove/abbina/controllati): NON modificarlo a mano. Ogni coppia: [pezzo di sinistra, pezzo di destra].
+window.SG_QUIZ_ABBINA = [{"id":"squadre","nome":"Squadra e città","icona":"⚽","em":"26bd","colore":"#3ee0a8","sx":"Squadra","dx":"Città","sec":30,"p":[["Atalanta","Bergamo"],["SPAL","Ferrara"],["Sampdoria","Genova"],["Juventus","Torino"],["Inter","Milano"],["Milan","Milano"],["Lazio","Roma"],["Hellas Verona","Verona"],["Chievo","Verona"],["Südtirol","Bolzano"],["Ternana","Terni"],["Salernitana","Salerno"],["Juve Stabia","Castellammare di Stabia"],["Cavese","Cava de' Tirreni"],["Fermana","Fermo"],["Nocerina","Nocera Inferiore"],["Paganese","Pagani"],["Turris","Torre del Greco"],["Virtus Francavilla","Francavilla Fontana"],["Pro Sesto","Sesto San Giovanni"],["Pro Vercelli","Vercelli"],["Sambenedettese","San Benedetto del Tronto"],["Pergolettese","Crema"],["Torres","Sassari"],["Giana Erminio","Gorgonzola"],["Pro Patria","Busto Arsizio"],["Virtus Entella","Chiavari"],["Carrarese","Carrara"],["Cremonese","Cremona"],["Reggiana","Reggio Emilia"],["Reggina","Reggio Calabria"],["Spezia","La Spezia"],["Ascoli","Ascoli Piceno"],["Fiorentina","Firenze"],["Udinese","Udine"],["Triestina","Trieste"],["Lucchese","Lucca"],["Pistoiese","Pistoia"],["Casertana","Caserta"],["Vis Pesaro","Pesaro"],["Lecce","Lecce"],["Palermo","Palermo"],["Pisa","Pisa"]]},{"id":"capitali","nome":"Capitale e nazione","icona":"🗺️","em":"1f5fa","colore":"#ffc247","sx":"Capitale","dx":"Nazione","sec":30,"p":[["Canberra","Australia"],["Ottawa","Canada"],["Brasilia","Brasile"],["Ankara","Turchia"],["Wellington","Nuova Zelanda"],["Abuja","Nigeria"],["Washington","Stati Uniti"],["Nuova Delhi","India"],["Rabat","Marocco"],["Islamabad","Pakistan"],["Astana","Kazakistan"],["Hanoi","Vietnam"],["Yaoundé","Camerun"],["Quito","Ecuador"],["Pechino","Cina"],["Riad","Arabia Saudita"],["Doha","Qatar"],["Mascate","Oman"],["Tashkent","Uzbekistan"],["Accra","Ghana"],["Bratislava","Slovacchia"],["Lubiana","Slovenia"],["Zagabria","Croazia"],["Belgrado","Serbia"],["Vilnius","Lituania"],["Riga","Lettonia"],["Tallinn","Estonia"],["Vientiane","Laos"],["Nairobi","Kenya"],["Addis Abeba","Etiopia"],["Dakar","Senegal"],["Algeri","Algeria"],["Tunisi","Tunisia"],["Kampala","Uganda"],["Kigali","Ruanda"],["Lima","Perù"],["Bogotà","Colombia"],["Buenos Aires","Argentina"],["Città del Messico","Messico"],["L'Avana","Cuba"],["Madrid","Spagna"],["Vienna","Austria"],["Varsavia","Polonia"],["Budapest","Ungheria"],["Bucarest","Romania"],["Sofia","Bulgaria"],["Tirana","Albania"],["Atene","Grecia"],["Minsk","Bielorussia"],["Kiev","Ucraina"],["Tokyo","Giappone"],["Bangkok","Thailandia"],["Manila","Filippine"],["Tbilisi","Georgia"],["Baku","Azerbaigian"],["Erevan","Armenia"],["Teheran","Iran"]]},{"id":"monumenti","nome":"Monumento e città","icona":"🗽","em":"1f5fd","colore":"#4fd8ff","sx":"Monumento","dx":"Città","sec":30,"p":[["Maschio Angioino","Napoli"],["Torre del Mangia","Siena"],["Fontana Maggiore","Perugia"],["Cappella degli Scrovegni","Padova"],["Ponte Vecchio","Firenze"],["Ponte di Rialto","Venezia"],["Torre Guinigi","Lucca"],["Mole Antonelliana","Torino"],["Castello Sforzesco","Milano"],["Torre degli Asinelli","Bologna"],["Castel Sant'Angelo","Roma"],["Castello Estense","Ferrara"],["Teatro Massimo","Palermo"],["Castel del Monte","Andria"],["Castello di Miramare","Trieste"],["Teatro La Fenice","Venezia"],["Ponte dei Sospiri","Venezia"],["Fontana di Trevi","Roma"],["Palazzo della Pilotta","Parma"],["Villa d'Este","Tivoli"],["Valle dei Templi","Agrigento"],["Basilica di San Francesco","Assisi"],["Sagrada Família","Barcellona"],["Park Güell","Barcellona"],["Alhambra","Granada"],["Mezquita","Cordova"],["Giralda","Siviglia"],["Torre di Belém","Lisbona"],["Statua della Libertà","New York"],["Burj Khalifa","Dubai"],["Opera House","Sydney"],["Big Ben","Londra"],["Atomium","Bruxelles"],["Manneken Pis","Bruxelles"],["Porta di Brandeburgo","Berlino"],["Ponte Carlo","Praga"],["Schönbrunn","Vienna"],["Cattedrale di San Basilio","Mosca"],["Hermitage","San Pietroburgo"],["Santa Sofia","Istanbul"],["CN Tower","Toronto"],["Gateway Arch","Saint Louis"],["Space Needle","Seattle"],["Ponte delle Catene","Budapest"],["Città Proibita","Pechino"],["Cremlino","Mosca"],["Cristo Redentore","Rio de Janeiro"],["Golden Gate","San Francisco"],["Taj Mahal","Agra"],["Torri Petronas","Kuala Lumpur"]]},{"id":"film","nome":"Le due metà del film","icona":"🎬","em":"1f3ac","colore":"#e0225a","sx":"Inizio","dx":"Fine","sec":30,"p":[["Arancia","meccanica"],["Via col","vento"],["Il buono, il brutto","il cattivo"],["Ritorno al","futuro"],["Il silenzio","degli innocenti"],["C'era una volta","il West"],["C'era una volta","in America"],["La vita","è bella"],["Nuovo Cinema","Paradiso"],["Per un pugno","di dollari"],["Per qualche dollaro","in più"],["La grande","bellezza"],["Il Signore","degli anelli"],["Il favoloso mondo","di Amélie"],["Qualcuno volò","sul nido del cuculo"],["Mamma, ho perso","l'aereo"],["Tre uomini","e una gamba"],["Il tempo","delle mele"],["Altrimenti ci","arrabbiamo"],["Ladri di","biciclette"],["La dolce","vita"],["Otto e","mezzo"],["Roma","città aperta"],["Non ci resta","che piangere"],["Benvenuti","al Sud"],["Cado dalle","nubi"],["Sole","a catinelle"],["Il fantasma","dell'opera"],["La bella e","la bestia"],["Il re","leone"],["Alla ricerca di","Nemo"],["Chi ha incastrato","Roger Rabbit"],["Salvate il","soldato Ryan"],["Il grande","Lebowski"],["Il curioso caso di","Benjamin Button"],["Il diavolo","veste Prada"],["Colazione da","Tiffany"],["Vacanze","romane"],["Una poltrona","per due"],["Harry, ti presento","Sally"],["Fuga","da Alcatraz"],["Il miglio","verde"],["Le ali","della libertà"],["Incontri ravvicinati","del terzo tipo"],["Il pianeta","delle scimmie"],["Piccole","donne"],["Il mago","di Oz"],["Biancaneve e i","sette nani"],["Il gobbo","di Notre Dame"],["Pomodori verdi fritti alla","fermata del treno"],["Ricomincio","da tre"],["Il Marchese","del Grillo"],["Un sacco","bello"],["Amici","miei"],["Bianco, rosso e","Verdone"],["Che bella","giornata"],["Quo","vado?"],["Compagni di","scuola"],["Acqua e","sapone"]]},{"id":"canzoni","nome":"Canzone e cantante","icona":"🎵","em":"1f3b5","colore":"#ff9a4a","sx":"Canzone","dx":"Cantante","sec":30,"p":[["Azzurro","Adriano Celentano"],["Nel blu dipinto di blu","Domenico Modugno"],["Albachiara","Vasco Rossi"],["Vita spericolata","Vasco Rossi"],["Sally","Vasco Rossi"],["La cura","Franco Battiato"],["Felicità","Al Bano e Romina Power"],["Sarà perché ti amo","Ricchi e Poveri"],["Gianna","Rino Gaetano"],["La donna cannone","Francesco De Gregori"],["Rimmel","Francesco De Gregori"],["L'italiano","Toto Cutugno"],["Emozioni","Lucio Battisti"],["Il mio canto libero","Lucio Battisti"],["Io vagabondo","Nomadi"],["Il pescatore","Fabrizio De André"],["Bocca di rosa","Fabrizio De André"],["Ti sento","Matia Bazar"],["Gloria","Umberto Tozzi"],["Fotoromanza","Gianna Nannini"],["Bello e impossibile","Gianna Nannini"],["Sere nere","Tiziano Ferro"],["Perdono","Tiziano Ferro"],["La solitudine","Laura Pausini"],["Strani amori","Laura Pausini"],["Io che non vivo","Pino Donaggio"],["Il ragazzo della via Gluck","Adriano Celentano"],["24.000 baci","Adriano Celentano"],["Se telefonando","Mina"],["Grande grande grande","Mina"],["Sapore di sale","Gino Paoli"],["Canzone per te","Sergio Endrigo"],["Margherita","Riccardo Cocciante"],["Bella senz'anima","Riccardo Cocciante"],["L'estate sta finendo","Righeira"],["Self Control","Raf"],["Senza una donna","Zucchero"],["Mi fido di te","Jovanotti"],["Penso positivo","Jovanotti"],["Yesterday","The Beatles"],["Bohemian Rhapsody","Queen"],["Imagine","John Lennon"],["Hotel California","Eagles"],["Smells Like Teen Spirit","Nirvana"],["Thriller","Michael Jackson"],["Like a Rolling Stone","Bob Dylan"],["Smoke on the Water","Deep Purple"],["Stairway to Heaven","Led Zeppelin"],["Wonderwall","Oasis"],["Sweet Child o' Mine","Guns N' Roses"],["Dancing Queen","ABBA"],["Every Breath You Take","The Police"],["Livin' on a Prayer","Bon Jovi"],["Another Brick in the Wall","Pink Floyd"],["Con te partirò","Andrea Bocelli"],["Caruso","Lucio Dalla"],["Sweet Home Alabama","Lynyrd Skynyrd"],["Space Oddity","David Bowie"],["Creep","Radiohead"]]},{"id":"libri","nome":"Libro e autore","icona":"📚","em":"1f4da","colore":"#b39bff","sx":"Libro","dx":"Autore","sec":30,"p":[["Il fu Mattia Pascal","Luigi Pirandello"],["Uno, nessuno e centomila","Luigi Pirandello"],["I Malavoglia","Giovanni Verga"],["Mastro-don Gesualdo","Giovanni Verga"],["Il giorno della civetta","Leonardo Sciascia"],["Il nome della rosa","Umberto Eco"],["Il pendolo di Foucault","Umberto Eco"],["Cent'anni di solitudine","Gabriel García Márquez"],["1984","George Orwell"],["Il mondo nuovo","Aldous Huxley"],["Delitto e castigo","Fëdor Dostoevskij"],["I fratelli Karamazov","Fëdor Dostoevskij"],["Guerra e pace","Lev Tolstoj"],["Anna Karenina","Lev Tolstoj"],["I promessi sposi","Alessandro Manzoni"],["Il Gattopardo","Tomasi di Lampedusa"],["Il barone rampante","Italo Calvino"],["Il visconte dimezzato","Italo Calvino"],["Le città invisibili","Italo Calvino"],["Se questo è un uomo","Primo Levi"],["Il deserto dei Tartari","Dino Buzzati"],["Gli indifferenti","Alberto Moravia"],["La coscienza di Zeno","Italo Svevo"],["Il piacere","Gabriele D'Annunzio"],["Il Decameron","Giovanni Boccaccio"],["La Divina Commedia","Dante Alighieri"],["Orlando furioso","Ludovico Ariosto"],["Gerusalemme liberata","Torquato Tasso"],["Il Principe","Niccolò Machiavelli"],["Cuore","Edmondo De Amicis"],["Le avventure di Pinocchio","Carlo Collodi"],["L'isola del tesoro","R. L. Stevenson"],["L'isola misteriosa","Jules Verne"],["Il conte di Montecristo","Alexandre Dumas"],["I tre moschettieri","Alexandre Dumas"],["I miserabili","Victor Hugo"],["Notre-Dame de Paris","Victor Hugo"],["Madame Bovary","Gustave Flaubert"],["Il rosso e il nero","Stendhal"],["Orgoglio e pregiudizio","Jane Austen"],["Cime tempestose","Emily Brontë"],["Jane Eyre","Charlotte Brontë"],["Il grande Gatsby","F. Scott Fitzgerald"],["Il vecchio e il mare","Ernest Hemingway"],["Addio alle armi","Ernest Hemingway"],["Furore","John Steinbeck"],["Il giovane Holden","J. D. Salinger"],["Il buio oltre la siepe","Harper Lee"],["Moby Dick","Herman Melville"],["Il processo","Franz Kafka"],["La metamorfosi","Franz Kafka"],["Il ritratto di Dorian Gray","Oscar Wilde"],["Dracula","Bram Stoker"],["Frankenstein","Mary Shelley"],["Lo straniero","Albert Camus"],["La nausea","Jean-Paul Sartre"],["Lo Hobbit","J. R. R. Tolkien"],["Fahrenheit 451","Ray Bradbury"],["Il maestro e Margherita","Michail Bulgakov"],["Lolita","Vladimir Nabokov"],["Va' dove ti porta il cuore","Susanna Tamaro"]]},{"id":"piatti","nome":"Piatto e regione","icona":"🍝","em":"1f35d","colore":"#ff7a59","sx":"Piatto","dx":"Regione","sec":30,"p":[["Pizzoccheri","Lombardia"],["Cassoeula","Lombardia"],["Ossobuco","Lombardia"],["Casoncelli","Lombardia"],["Trofie","Liguria"],["Pesto genovese","Liguria"],["Focaccia di Recco","Liguria"],["Agnolotti","Piemonte"],["Bagna cauda","Piemonte"],["Vitello tonnato","Piemonte"],["Gianduiotto","Piemonte"],["Bonet","Piemonte"],["Tortellini","Emilia-Romagna"],["Gnocco fritto","Emilia-Romagna"],["Piadina","Emilia-Romagna"],["Zampone","Emilia-Romagna"],["Orecchiette","Puglia"],["Burrata","Puglia"],["Pasticciotto","Puglia"],["'Nduja","Calabria"],["Cipolla di Tropea","Calabria"],["Culurgiones","Sardegna"],["Porceddu","Sardegna"],["Malloreddus","Sardegna"],["Fregola","Sardegna"],["Pane carasau","Sardegna"],["Seadas","Sardegna"],["Arrosticini","Abruzzo"],["Spaghetti alla chitarra","Abruzzo"],["Parrozzo","Abruzzo"],["Vincisgrassi","Marche"],["Olive all'ascolana","Marche"],["Amatriciana","Lazio"],["Saltimbocca alla romana","Lazio"],["Carciofi alla giudia","Lazio"],["Supplì","Lazio"],["Coda alla vaccinara","Lazio"],["Arancini","Sicilia"],["Caponata","Sicilia"],["Pasta con le sarde","Sicilia"],["Cassata","Sicilia"],["Cannoli","Sicilia"],["Sfogliatella","Campania"],["Pastiera","Campania"],["Babà","Campania"],["Pizza napoletana","Campania"],["Ribollita","Toscana"],["Pappa al pomodoro","Toscana"],["Pici","Toscana"],["Bistecca alla fiorentina","Toscana"],["Panforte","Toscana"],["Cantucci","Toscana"],["Tortel di patate","Trentino-Alto Adige"],["Risi e bisi","Veneto"],["Sarde in saor","Veneto"],["Baccalà alla vicentina","Veneto"],["Bigoli in salsa","Veneto"],["Frico","Friuli-Venezia Giulia"],["Prosciutto di San Daniele","Friuli-Venezia Giulia"],["Cjarsons","Friuli-Venezia Giulia"],["Torta al testo","Umbria"],["Pampanella","Molise"],["Peperoni cruschi","Basilicata"],["Rafanata","Basilicata"],["Lardo di Arnad","Valle d'Aosta"]]},{"id":"quadri","nome":"Quadro e pittore","icona":"🎨","em":"1f3a8","colore":"#c3a6ff","sx":"Quadro","dx":"Pittore","sec":30,"p":[["La Gioconda","Leonardo"],["L'ultima cena","Leonardo"],["La dama con l'ermellino","Leonardo"],["La Primavera","Botticelli"],["La nascita di Venere","Botticelli"],["La creazione di Adamo","Michelangelo"],["Il Giudizio universale","Michelangelo"],["La scuola di Atene","Raffaello"],["Sposalizio della Vergine","Raffaello"],["La vocazione di san Matteo","Caravaggio"],["Canestra di frutta","Caravaggio"],["La morte della Vergine","Caravaggio"],["Notte stellata","Van Gogh"],["I girasoli","Van Gogh"],["I mangiatori di patate","Van Gogh"],["La camera ad Arles","Van Gogh"],["L'urlo","Munch"],["Pubertà","Munch"],["Persistenza della memoria","Dalí"],["Tradimento delle immagini","Magritte"],["Golconda","Magritte"],["Il figlio dell'uomo","Magritte"],["L'impero delle luci","Magritte"],["Il bacio","Klimt"],["Adele Bloch-Bauer","Klimt"],["Le tre età della donna","Klimt"],["Il bacio","Hayez"],["I profughi di Parga","Hayez"],["Impressione, sole nascente","Monet"],["Donna con il parasole","Monet"],["La cattedrale di Rouen","Monet"],["Olympia","Manet"],["Bar delle Folies-Bergère","Manet"],["Il pifferaio","Manet"],["Guernica","Picasso"],["Les Demoiselles d'Avignon","Picasso"],["Ragazza con l'orecchino","Vermeer"],["Veduta di Delft","Vermeer"],["La lattaia","Vermeer"],["La ronda di notte","Rembrandt"],["Lezione di anatomia","Rembrandt"],["La sposa ebrea","Rembrandt"],["Las Meninas","Velázquez"],["Ritratto di Innocenzo X","Velázquez"],["La Venere Rokeby","Velázquez"],["Fucilazioni del 3 maggio","Goya"],["La maja desnuda","Goya"],["La famiglia di Carlo IV","Goya"],["La Libertà guida il popolo","Delacroix"],["La zattera della Medusa","Géricault"],["La grande onda di Kanagawa","Hokusai"],["I nottambuli","Hopper"],["American Gothic","Grant Wood"],["La Venere di Urbino","Tiziano"],["Il quarto stato","Pellizza da Volpedo"],["Il giardino delle delizie","Bosch"],["La morte di Marat","David"],["Le due Frida","Frida Kahlo"]]},{"id":"invenzioni","nome":"Invenzioni e scoperte","icona":"💡","em":"1f4a1","colore":"#7ed957","sx":"Cosa","dx":"Chi","sec":30,"p":[["Pila","Volta"],["Barometro a mercurio","Torricelli"],["Dinamite","Nobel"],["Penicillina","Fleming"],["World Wide Web","Berners-Lee"],["Vaccino antirabbico","Pasteur"],["Pastorizzazione","Pasteur"],["Bachelite","Baekeland"],["Termometro a mercurio","Fahrenheit"],["Scala centigrada","Celsius"],["Raggi X","Röntgen"],["Polonio e radio","I coniugi Curie"],["Mongolfiera","Montgolfier"],["Pianoforte","Cristofori"],["Fonografo","Edison"],["Ascensore di sicurezza","Otis"],["Dagherrotipo","Daguerre"],["Stetoscopio","Laennec"],["Antipolio, iniettabile","Salk"],["Vaccino antipolio orale","Sabin"],["Teflon","Plunkett"],["Velcro","de Mestral"],["Linotype","Mergenthaler"],["Kevlar","Kwolek"],["Bacillo della tubercolosi","Koch"],["Legge di gravitazione","Newton"],["Teoria della relatività","Einstein"],["DNA a doppia elica","Watson e Crick"],["Radioattività naturale","Becquerel"],["Tavola periodica","Mendeleev"],["Vaccino antivaiolo","Jenner"],["Leggi dell'ereditarietà","Mendel"],["Lune di Giove","Galileo"],["Orbite dei pianeti","Keplero"],["Elettrone","Thomson"],["Nucleo dell'atomo","Rutherford"],["Urano","Herschel"],["Plutone","Tombaugh"],["Gruppi sanguigni","Landsteiner"],["Nylon","Carothers"],["Nitroglicerina","Sobrero"],["Penna a sfera","Bíró"],["Quanto di energia","Planck"],["Indeterminazione","Heisenberg"],["Primo reattore nucleare","Fermi"],["Prova che la Terra ruota","Foucault"],["Evoluzione della specie","Darwin"]]}];
+
+/* =========================================================
+   💡 Il Quiz (id «quiz»; fino al 4 dic 2026 sera «Lo Sapevo!») — 🧰 nato il 4 dic 2026 con .agents/skills/nuovo-gioco/crea-gioco.js, poi il gioco vero
+   (le decisioni: docs/giochi/quiz.md). Solo online, 2-10, niente Bot.
+   - Prima di ogni giro escono 3 CATEGORIE e tutti votano (8 s): vince la più votata (a pari voti la luce salta e sceglie).
+     Una categoria giocata non torna nella partita. (La versione con la ruota è messa da parte: D:/SG-quiz-prove/gioco/quiz-con-ruota.js)
+   - Arrivano 3 domande della categoria. Rispondono TUTTI insieme, ognuno dal suo telefono, un tocco solo.
+   - I punti: il valore resta FERMO a 500 per i primi secondi, poi scende fino a 0 (si vede il numero d'oro che scende, niente barra:
+     il proprietario, 5 dic 2026 sera). Giusta = + il valore, SBAGLIATA = − il valore,
+     nessuna risposta = 0. Il totale può andare sotto zero.
+   - I MALUS (per chi gioca «i poteri»): 4 a testa per tutta la partita (3 nella Corta), in mano dall'inizio. Si tirano nella SCHERMATA
+     DEI POTERI (5 dic 2026 sera, il proprietario: «facciamo vedere bene in grande i poteri con una descrizione»): 8 s prima di ogni domanda
+     tranne la prima della partita, uno a domanda; si va avanti prima se hanno deciso tutti, e se nessuno può più tirare non c'è. Sulla stessa persona
+     al massimo 3 insieme, e ognuno può colpire la stessa persona UNA volta per categoria. Possono coprire anche la domanda
+     (melma, bombe, ghiaccio…), ma un malus non fa MAI toccare una risposta per sbaglio.
+   - 🧪 PROVA DA SOLO (5 dic 2026, il proprietario: «l'account IL PAPPONE può giocare anche da solo, così lo provo»): solo IL PAPPONE
+     vede «Prova da solo» (modi, soloPer). Si gioca sul suo telefono, senza rete, contro 3 Bot di SG.bot con le regole vere e 15 domande
+     (la Normale): i Bot votano, rispondono (a volte giusto, a volte no, con tempi diversi) e tirano i malus, soprattutto a lui (melma,
+     bombe e ghiaccio per primi); lui li tira a loro. Niente classifica della serata, XP, trofei né ripresa.
+   Le domande: data/quiz-domande.js (SG_QUIZ_ARG, SG_QUIZ_DOM), fatte da D:/SG-quiz-prove/domande/fai-dati.js.
+   Prove: .agents/skills/prova-nel-browser/quiz/prove.js. Per le prove: window.__QUIZ_TEMPI (tempi più corti), __QUIZ_GIRI, __quizOpz, __quizForza.
+   ========================================================= */
+(function () {
+  "use strict";
+
+  var ID = "quiz";
+  var MIN = 2, MAX = 10;
+  var RESPIRO = 5;                     // i secondi di respiro quando la partita riprende (gli amici intanto rientrano)
+  var RITARDATARI = "turno";           // chi arriva tardi entra alla categoria dopo, con 0 punti
+  var DOM_GIRO = 3, PUNTI = 500, COLPI_MAX = 3, OPZ = 3;
+  // ⭐ FACILE, MEDIA, DIFFICILE (6 dic 2026, il proprietario tramite il Cervello: «cerchiamo di renderlo un po' competitivo, se no scoccia»):
+  //    in ogni categoria la 1ª domanda è facile, la 2ª media, la 3ª difficile (il primo campo di ogni domanda, 1-3: pesca). Valgono 400, 500 e
+  //    600; il valore scende SEMPRE alla stessa velocità (500 in T.scende), quindi la difficile ha più tempo per pensare e la facile meno:
+  //    ferma 3, 4 o 5 s, poi giù in 9,6, 12 o 14,4 s (tDom). La Fretta resta com'è per qualunque domanda (2 s ferma, poi a 0 in 8 s).
+  //    Sbagliata = meno il valore di quel momento, come sempre. Le stelline sulla categoria e sulla domanda (stelle).
+  var PUNTI_D = { 1: 400, 2: 500, 3: 600 };
+  function livDi(d) { d = +d; return d === 1 || d === 3 ? d : 2; }   // (una domanda senza livello, o un host con l'app di prima: media)
+  function tDom(T, d) {
+    d = livDi(d); var max = PUNTI_D[d];
+    return { fermo: Math.round(T.fermo * (d + 2) / 4), scende: Math.round(T.scende * max / PUNTI), fermoF: T.fermoF, scendeF: T.scendeF, fumo: T.fumo, max: max, d: d };
+  }
+  var LUNGHEZZE = { corta: 4, normale: 5, lunga: 7 };   // quante categorie (da 3 domande)
+  var MANO_L = { corta: 3, normale: 4, lunga: 4 };       // i malus a testa per tutta la partita
+  var NOMI_L = { corta: "Corta", normale: "Normale", lunga: "Lunga" };
+  // i tempi in ms (le prove li accorciano con window.__QUIZ_TEMPI sul telefono di chi tiene la partita)
+  //   fermo = i secondi in cui la domanda MEDIA vale 500 (il tempo di leggere), scende = poi da 500 a 0 (la facile e la difficile: tDom); F = con la Fretta
+  // ✍️ LA DOMANDA CHE SI SCRIVE (5 dic 2026 sera, il proprietario: «la domanda non compare subito insieme alle risposte e il tempo, ma si
+  //    scrive pian piano; appena finisce la domanda escono le 4 risposte e parte il tempo»; «diamo un tempo fisso di lettere»): ogni carattere,
+  //    spazi compresi, esce ogni SCRIVI_MS, uguale per tutte le domande. Le risposte escono a inizio + lunghezza × SCRIVI_MS: lo calcola chi
+  //    tiene la partita, lo mette nella foto e ogni telefono lo mostra all’orologio di chi tiene la partita (come la Mini Asta). Prima: niente
+  //    risposte, niente 500, niente malus, e i tocchi non valgono.
+  var SCRIVI_MS = 60;
+  var T_BASE = { voto: 8000, tutti: 900, luce: 1600, vince: 1100, arg: 3200, arg1: 3200, fermo: 4000, scende: 12000, fermoF: 2000, scendeF: 8000,   // (500 fermi per 4 s, non più 6: il proprietario, 5 dic 2026; con la Fretta 2 + 8, non più 2 + 6: «la metà del tempo mi sembra eccessivo», 5 dic sera)
+    grazia: 1200, ris: 3500, ris3: 3500, fumo: 2000,   // (ris: dopo i punti; prima 4,5 s dall'inizio del risultato, ora c'è la rivelazione a passi davanti)
+    rivVia: 600, rivPasso: 900, rivPausa: 600, rivPunti: 800,   // 👀 la rivelazione a passi: la partenza, una sbagliata ogni 0,9 s, la pausa prima della giusta, poi i punti
+    poteri: 8000, poteriTutti: 1200,
+    smIntro: 7000, smRis: 9000, smSec: 0,
+    abIntro: 7000, abRis: 9000, abSec: 0,   // 🔗 lo stesso per l'Abbinamento   // 🔀 lo stacco della sfida a sorpresa (col 3-2-1) e i suoi risultati; smSec: quanto dura (0 = i secondi del tema; le prove la accorciano)
+    scrivi: 0 };   // ✍️ ogni quanto esce una lettera della domanda (0 = SCRIVI_MS; le prove la accorciano)   // ⚡ la schermata dei poteri (8 s; quando hanno deciso tutti, ancora 1,2 s per vedere l'ultimo tiro)
+  function tempi() { var o = {}, x = window.__QUIZ_TEMPI || {}; Object.keys(T_BASE).forEach(function (k) { o[k] = x[k] != null ? +x[k] : T_BASE[k]; }); if (!(o.scrivi > 0)) o.scrivi = SCRIVI_MS; return o; }
+  // 📐 LA REGOLA DEI MALUS (5 dic 2026 sera, il proprietario: «solo i rettangoli… devono avere il ghiaccio… le bombe devono girare solo
+  //    attorno alle domande, non pure sopra, sotto… se no che senso ha? Perché dovrei cliccare sopra?»). Vale per tutti e 6 e per ogni malus nuovo:
+  //    - un malus agisce SOLO dentro i 4 riquadri delle risposte (la melma, il ghiaccio, le bombe e il loro fumo, i morsi del tarlo, la giostra);
+  //    - non tocca MAI le parti vuote dello schermo, la domanda, i punteggi o il numero dei punti (il 500);
+  //    - la domanda resta sempre pulita e leggibile (niente tarlo sulla domanda);
+  //    - un malus non fa MAI toccare una risposta per sbaglio.
+  //    (La Fretta non ha un posto: cambia solo il tempo e il colore del numero.) Prova quiz-b8.
+  var MALUS = {
+    melma: { e: "🟢", f: "1f7e2", art: "la", nome: "Melma", desc: "Una chiazza su ogni risposta: strofina il centro di un riquadro per leggerla." },
+    bombe: { e: "💣", f: "1f4a3", art: "le", nome: "Bombe", desc: "Cinque bombe camminano piano sulle risposte: se ne tocchi una, fumo per 2 secondi." },
+    ghiaccio: { e: "🧊", f: "1f9ca", art: "il", nome: "Ghiaccio", desc: "Ogni risposta ha la sua lastra di ghiaccio: 4 tocchi la rompono, solo quella." },
+    giostra: { e: "🎠", f: "1f3a0", art: "la", nome: "Giostra", desc: "Le risposte girano come su una giostra: ogni 2 secondi cambiano posto." },
+    tarlo: { e: "🐛", f: "1f41b", art: "il", nome: "Tarlo", desc: "Il tarlo morde le risposte: qualche lettera si vede solo a metà." },
+    // (🪞 lo Specchio non c'è più dal 5 dic 2026 sera, il proprietario: «l'unica cosa che toglierei è lo specchio»)
+    fretta: { e: "⏱️", f: "23f1", art: "la", nome: "Fretta", desc: "I tuoi punti scendono molto più in fretta: corri!" }
+  };
+  var TIPI = Object.keys(MALUS);
+  var BOMBE_N = 5, GIOSTRA_OGNI = 2000;   // 💣 quante bombe; 🎠 ogni quanto la giostra cambia di posto le risposte (5 dic 2026 sera: più cattivi)
+  // 🧪 la prova da solo: quanti Bot, quanto sanno (uno a testa), i malus che il proprietario deve vedere su di sé per primi
+  var BOT_N = 3, BOT_BRAVI = [0.72, 0.6, 0.48], BOT_VISTOSI = ["melma", "bombe", "ghiaccio"], BOT_TIRA = 0.45, BOT_A_TE = 0.7;
+
+  function fmtN(n) { var s = String(Math.round(Math.abs(n || 0))).replace(/\B(?=(\d{3})+(?!\d))/g, "."); return (n < 0 ? "−" : "") + s; }   // 1.000, −380
+  function conSegno(n) { return n > 0 ? "+" + fmtN(n) : n < 0 ? fmtN(n) : "0"; }
+  function avatarValido(o) { return o && typeof o === "object" && JSON.stringify(o).length < 3000 ? o : null; }
+  function classificaDa(lista) {
+    var ord = lista.slice().sort(function (a, b) { return b.punti - a.punti; });
+    return ord.map(function (p) { return { id: p.id, nome: p.nome, punti: p.punti, giuste: p.giuste || 0, pos: 1 + ord.filter(function (q) { return q.punti > p.punti; }).length }; });
+  }
+  // quanto vale la domanda dopo ms: fermo al suo valore (T.max: 400, 500 o 600) per i primi secondi, poi giù fino a 0 a passi di 10
+  function valore(ms, T, fretta) {
+    var f = fretta ? T.fermoF : T.fermo, s = fretta ? T.scendeF : T.scende, M = T.max || PUNTI;
+    if (!(ms >= 0)) ms = f + s;
+    if (ms <= f) return M;
+    return Math.max(0, Math.ceil(M / 10 * (1 - Math.min(ms - f, s) / s)) * 10);
+  }
+  function limDi(T, fretta) { return fretta ? T.fermoF + T.scendeF : T.fermo + T.scende; }
+  function rivFine(R) { return R.parte + (R.ord || []).length * R.passo + R.pausa + R.punti; }   // 👀 quando la rivelazione arriva ai punti (ora di chi tiene la partita)
+  function mescola(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
+  // un caso col seme: gli effetti dei malus (lettere mangiate, giostra, bombe, melma)
+  function semeDi(s) { var h = 2166136261; s = String(s); for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+  function rndDa(seed) { var a = seed || 1; return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function ARG() { return window.SG_QUIZ_ARG || []; }
+  function argDi(id) { var a = ARG(); for (var i = 0; i < a.length; i++) if (a[i].id === id) return a[i]; return { id: id, nome: String(id || "?"), corto: String(id || "?"), icona: "💡", em: "1f4a1", colore: "#7a5be0" }; }
+  // 🎨 (5 dic 2026 sera) le coppie di categorie coi colori più simili (colore pieno, luce della scena o tasto: D:/SG-quiz-prove/grafica-c/vicini-nuovi.js):
+  //    nel voto non escono mai insieme, così le tre carte non si somigliano mai. Se cambia un colore in data/quiz-domande.js, si rifà la lista.
+  var VICINI = ("calcio-musicaita motori-libri sport-cucina sport-storia cucina-cartoni cucina-famosi musicamondo-natura musicamondo-miti " +
+    "natura-videogiochi natura-italia natura-geografia natura-miti geografia-numeri geografia-videogiochi geografia-italia numeri-scienza " +
+    "numeri-parole numeri-anni80 scienza-tecnologia tecnologia-spazio tecnologia-serietv spazio-cinema cinema-arte cinema-giochi " +
+    "videogiochi-parole videogiochi-italia arte-musicaita cartoni-storia parole-anni80 diritto-serietv giochi-moda storia-libri").split(" ");
+  function vicini(a, b) { return VICINI.indexOf(a + "-" + b) >= 0 || VICINI.indexOf(b + "-" + a) >= 0; }
+  function hashQ(s) { var h = 0; s = String(s); for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return (h >>> 0).toString(36); }
+  // la memoria delle domande uscite, sul telefono di chi tiene la partita (prima le mai uscite, poi quelle uscite da più tempo)
+  var MEM_K = "sg-quiz-uscite";
+  function memLeggi() { try { var a = JSON.parse(localStorage.getItem(MEM_K) || "[]"); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
+  function memSegna(k) { try { var a = memLeggi().filter(function (x) { return x !== k; }); a.push(k); if (a.length > 5000) a = a.slice(-5000); localStorage.setItem(MEM_K, JSON.stringify(a)); } catch (e) {} }
+  // 👥 LE DOMANDE GIÀ VISTE DA TUTTI (8 dic 2026, il proprietario: prima ha ospitato lui, poi la sua fidanzata, «sono riapparse alcune delle
+  //   stesse domande… c'è un ordine fisso?»). Nessun ordine fisso (si pesca a caso): la memoria stava solo sul telefono di chi ospita. Ora
+  //   ognuno segna le domande che vede (anche chi gioca da ospite e chi guarda: segnaVista) e quando entra manda a chi tiene la partita le
+  //   sue ultime VISTE_AMICI (solo l'impronta, memHash); chi tiene la partita le evita tutte (pesca), come la Ruota.
+  var VISTE_AMICI = 800;
+  function memHash(k) { k = String(k); var i = k.indexOf("|"); return i >= 0 ? k.slice(i + 1) : k; }
+  function vistePerJoin() { return memLeggi().slice(-VISTE_AMICI).map(memHash); }
+  var ULTIMA_VISTA = null;
+  function segnaVista(vm) { var k = vm && vm.dom && vm.dom.k; if (k && k !== ULTIMA_VISTA && (vm.passo === "domanda" || vm.passo === "risultato")) { ULTIMA_VISTA = k; memSegna(k); } }
+
+  // =========================================================
+  //  🔀 LO SMISTAMENTO (8 dic 2026, il proprietario tramite il Cervello, come in «Sapere è Potere»): la sfida a sorpresa a metà partita.
+  //  Una parola alla volta al centro, le due categorie ai lati, la si butta col dito (swipe vero) dalla sua parte: giusta +100, sbagliata
+  //  −100, niente bonus per la velocità (chi è veloce fa più parole). Il TEMA è uguale per tutti e anche le 20 parole, ma ognuno le vede in
+  //  un ORDINE DIVERSO («se no uno sbircia il telefono dell'altro e vede in che direzione fa lo swipe»). I temi: data/quiz-smista.js
+  //  (SG_QUIZ_SMISTA: { id, nome, icona, em, colore, sx, dx, sec, p: [[parola, 0 = sinistra / 1 = destra, sotto]] }); a ogni sfida se ne
+  //  pescano SM_N, prima quelle che non ha visto nessuno (come le domande: ognuno ricorda le parole che ha visto e le manda nel join).
+  //  Esce SEMPRE, una volta a partita, a metà: Corta dopo la 2ª categoria, Normale dopo la 3ª, Lunga dopo la 4ª (smDopo). Lo stesso gruppo
+  //  non ha due volte di fila lo stesso tema (ognuno ricorda i suoi ultimi temi e li manda nel join). Niente poteri durante la sfida
+  //  (quelli già mandati restano in arrivo). L'ordine di ognuno e i punti li tiene chi tiene la partita (si ricordano con la partita:
+  //  chi ricarica riprende dalla sua parola, la sfida sopravvive a chi tiene la partita che ricarica e al vice).
+  // =========================================================
+  // nel riassunto della saletta solo quello che è spento
+  function niente(imp) { var sm = regolaSfida(imp, "sm"), ab = regolaSfida(imp, "ab"); return !sm && !ab ? " · niente sfide" : !sm ? " · niente Smistamento" : !ab ? " · niente Abbinamento" : ""; }
+  var SM_N = 20, SM_PUNTI = 100, SM_SEC = 25, SM_GRAZIA = 700;   // (SM_GRAZIA: una parola smistata all'ultimo istante arriva lo stesso)
+  var SM_MEM = "sg-quiz-smista-viste", SM_ULT = "sg-quiz-smista-temi", SM_AMICI = 800;
+  function TEMI() { return (window.SG_QUIZ_SMISTA || []).filter(function (x) { return x && x.id && Array.isArray(x.p) && x.p.length >= 8; }); }
+  function temaDi(id) { var a = TEMI(); for (var i = 0; i < a.length; i++) if (a[i].id === id) return a[i]; return null; }
+  function smChiave(tema, i) { var w = tema && tema.p[i]; return w ? hashQ(tema.id + "|" + w[0]) : ""; }
+  function smLeggi(k) { try { var a = JSON.parse(localStorage.getItem(k) || "[]"); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
+  function smScrivi(k, a) { try { localStorage.setItem(k, JSON.stringify(a)); } catch (e) {} }
+  function smSegnaParola(h) { if (!h) return; var a = smLeggi(SM_MEM).filter(function (x) { return x !== h; }); a.push(h); smScrivi(SM_MEM, a.slice(-3000)); }
+  function smSegnaTema(id) { if (!id) return; var a = smLeggi(SM_ULT); if (a[a.length - 1] === id) return; a.push(id); smScrivi(SM_ULT, a.slice(-6)); }
+  function smPerJoin() { return { v: smLeggi(SM_MEM).slice(-SM_AMICI), u: smLeggi(SM_ULT).slice(-3) }; }
+  function smGiusto(tema, i) { var w = tema && tema.p[i]; return w && w[1] ? 1 : 0; }
+
+  // =========================================================
+  //  🔗 L'ABBINAMENTO (9 dic 2026, il proprietario tramite il Cervello): la seconda sfida a sorpresa. Due colonne da 5 pezzi: si tocca un
+  //  pezzo a sinistra e il suo compagno a destra (o il contrario) e la coppia si unisce con una linea. Giusta +100, sbagliata −100 (si
+  //  accende di rosso e si scioglie: si può riprovare). Finite le 5 ne arrivano altre 5: chi è veloce ne fa di più. Il TEMA e le AB_N coppie
+  //  sono uguali per tutti, ma ognuno le vede in un ORDINE DIVERSO, anche dentro le colonne. I temi: data/quiz-abbina.js (SG_QUIZ_ABBINA:
+  //  { id, nome, icona, em, colore, sx, dx, sec, p: [[sinistra, destra]] }); in una partita mai due coppie con lo stesso pezzo (Chievo e
+  //  Hellas Verona: tutte e due «Verona»). Come lo Smistamento: ognuno ricorda le coppie viste e i temi; ordine e punti li tiene chi tiene
+  //  la partita. Le mosse { a: "ab", k, x, y }: x e y sono i posti (nel SUO ordine) del pezzo di sinistra e di quello di destra, giusta se
+  //  x === y; k = il numero della mossa (1, 2, 3…): chi tiene la partita le prende in fila (una mossa persa si rimanda, mai contata due volte).
+  // =========================================================
+  var AB_N = 25, AB_G = 5, AB_SEC = 30, AB_GRAZIA = 700;
+  var AB_MEM = "sg-quiz-abbina-viste", AB_ULT = "sg-quiz-abbina-temi", SF_ULT = "sg-quiz-sfida-ult";
+  function TEMI_AB() { return (window.SG_QUIZ_ABBINA || []).filter(function (x) { return x && x.id && Array.isArray(x.p) && x.p.length >= 10; }); }
+  function temaAbDi(id) { var a = TEMI_AB(); for (var i = 0; i < a.length; i++) if (a[i].id === id) return a[i]; return null; }
+  function abChiave(tema, i) { var w = tema && tema.p[i]; return w ? hashQ(tema.id + "|" + w[0] + "|" + w[1]) : ""; }
+  function abSegna(h) { if (!h) return; var a = smLeggi(AB_MEM).filter(function (x) { return x !== h; }); a.push(h); smScrivi(AB_MEM, a.slice(-3000)); }
+  function abSegnaTema(id) { if (!id) return; var a = smLeggi(AB_ULT); if (a[a.length - 1] === id) return; a.push(id); smScrivi(AB_ULT, a.slice(-6)); }
+  function abPerJoin() { return { v: smLeggi(AB_MEM).slice(-SM_AMICI), u: smLeggi(AB_ULT).slice(-3) }; }
+  function abGruppo(n, g) { var o = []; for (var i = g * AB_G; i < Math.min(n, (g + 1) * AB_G); i++) o.push(i); return o; }
+  function abGruppoDi(r) { var i = r.indexOf("."); return i < 0 ? -1 : Math.floor(i / AB_G); }
+  // l'ordine di una colonna di un gruppo: uguale a ogni disegno (anche dopo una ricarica), diverso per ognuno e per colonna
+  function abColonna(pos, seme) {
+    var o = pos.slice(), h = 0; for (var i = 0; i < seme.length; i++) h = (h * 31 + seme.charCodeAt(i)) | 0;
+    for (var j = o.length - 1; j > 0; j--) { h = (h * 1103515245 + 12345) | 0; var r = ((h >>> 16) & 0x7fff) % (j + 1); var tt = o[j]; o[j] = o[r]; o[r] = tt; }
+    return o;
+  }
+  // 🔀🔗 le sfide nel ⚙️: una riga per sfida; una regola di prima con «Sfide speciali» (sfide) le accende o spegne tutte e due
+  function regolaSfida(imp, k) { imp = imp || {}; if (imp[k] === true || imp[k] === false) return imp[k]; return imp.sfide !== false; }
+
+  // =========================================================
+  //  HOST: tiene la partita vera e manda a tutti la "foto" (vm)
+  // =========================================================
+  function host(t) {
+    var imp = t.impostazioni || {}, prova = imp.modo === "prova";   // 🧪 prova da solo (solo IL PAPPONE): coi Bot, senza rete
+    if (!prova && !(window.SGNet && SGNet.disponibile())) return senzaRete(t);
+    if (!window.SG_QUIZ_DOM || !ARG().length) return errore(t, "Le domande non sono arrivate: riprova tra un attimo.");
+    var TM = tempi();
+    var nomeHost = (t.giocatori && t.giocatori[0]) || t.nomeProfilo() || "Host";
+    var IO = t.mioId || "host";   // chi tiene la partita (dopo un subentro è il vice, col suo id da amico): MAI "host" fisso
+    var lung0 = !prova && LUNGHEZZE[imp.lung] ? imp.lung : "normale";   // (la prova: 15 domande, come la Normale)
+    var H = { fase: "lobby", codice: "…", pronta: false, lung: lung0, giri: LUNGHEZZE[lung0], giro: 0, nd: 0, nq: 0, partita: 0, passo: "voto", prima: null,
+      classifica: null, scadenza: 0, avvio: 0, esce: 0, to: null, rip: 0, visteAmici: {},
+      players: [{ id: IO, nome: nomeHost, omino: t.mioOmino(nomeHost), punti: 0, giuste: 0 }],
+      guarda: [], prossimi: [],
+      opz: [], voti: {}, offerte: [], usate: [], luce: null, luceFine: 0, cat: null,
+      dom: null, qui: [], risp: {}, ris: null,
+      mani: {}, colpi: [], colpiOra: [], tirato: {}, colpitiCat: {}, passa: {}, ndP: 0, mani0: {},
+      sm: null, smFatto: false, smAmici: {}, smUlt: {}, sfide: imp.sfide !== false, sfSm: regolaSfida(imp, "sm"), sfAb: regolaSfida(imp, "ab"),
+      ab: null, abAmici: {}, abUlt: {}, sfPiano: null, sfFatte: {}, sfUlt: null };   // (🔗 l'Abbinamento; sfPiano: le sfide della partita, sfFatte: quelle già uscite)   // (🔀 sfide: le sfide speciali, accese di partenza: chi ospita le spegne nel ⚙️)   // 🔀 lo Smistamento (smAmici: le parole viste dagli amici; smUlt: i loro ultimi temi)
+    var R = prova ? null : t.ripresa, riprendo = !!(R && R.stato && R.stato.fase && R.stato.fase !== "lobby" && R.stato.players), respiroMs = 0, attesi = [];
+    if (riprendo) {
+      H = R.stato;
+      H.to = null; H.pronta = false; H.rip = H.rip || 0; H.prossimi = [];
+      H.visteAmici = (R.soloQui && R.soloQui.visteAmici) || H.visteAmici || {};
+      H.smAmici = (R.soloQui && R.soloQui.smAmici) || H.smAmici || {}; if (!H.smUlt || typeof H.smUlt !== "object") H.smUlt = {};
+      H.abAmici = (R.soloQui && R.soloQui.abAmici) || H.abAmici || {}; if (!H.abUlt || typeof H.abUlt !== "object") H.abUlt = {}; if (!H.sfFatte) H.sfFatte = {};   // 🔗   // 🔀   // 👥 (chi porta avanti la partita da vice: solo le sue; gli amici che rientrano le rimandano)
+      ["opz", "offerte", "usate", "qui", "colpi", "colpiOra"].forEach(function (k) { if (!Array.isArray(H[k])) H[k] = []; });
+      ["voti", "mani", "risp", "tirato", "colpitiCat", "passa", "mani0"].forEach(function (k) { if (!H[k] || typeof H[k] !== "object") H[k] = {}; });
+      // 🪞 (5 dic 2026 sera) lo Specchio non c'è più: chi l'aveva in mano (una copia di prima) ne ha un altro che non aveva, quello in arrivo sparisce
+      Object.keys(H.mani).concat(Object.keys(H.mani0)).forEach(function (id) {
+        var m = Array.isArray(H.mani[id]) ? H.mani[id] : [], m0 = Array.isArray(H.mani0[id]) ? H.mani0[id] : [];
+        var altro = TIPI.filter(function (x) { return m.indexOf(x) < 0 && m0.indexOf(x) < 0; })[0];
+        function pulisci(l) { return l.map(function (x) { return MALUS[x] ? x : altro; }).filter(function (x, i, a) { return x && a.indexOf(x) === i; }); }
+        H.mani[id] = pulisci(m); H.mani0[id] = pulisci(m0);
+      });
+      H.colpi = H.colpi.filter(function (c) { return c && MALUS[c.m]; }); H.colpiOra = H.colpiOra.filter(function (c) { return c && MALUS[c.m]; });
+      H.players.forEach(function (p) {
+        if (p.id !== IO && !p.via && p.id !== (R.daRiserva && R.vecchioHost)) attesi.push(p.id);
+        p.forse = false; p.via = p.id !== IO; p.giuste = p.giuste || 0; if (p.id === IO) p.omino = t.mioOmino(p.nome);
+      });
+      // si riprende dal passo di prima (riparti): la domanda a metà si rifà con una domanda nuova, MAI punti dati due volte
+      if (H.fase === "gioco") { if (H.passo !== "ripresa") H.prima = H.passo; H.passo = "ripresa"; respiroMs = RESPIRO * 1000; }
+    }
+    if (prova) {   // i Bot fissi del gruppo (SG.bot), ognuno con quanto sa
+      var cast = window.SG && SG.bot && SG.bot.prendi ? SG.bot.prendi(BOT_N, { escludi: [nomeHost] }) : [];
+      for (var bi = 0; bi < BOT_N; bi++) {
+        var bb = cast[bi] || { nome: "Bot " + (bi + 1), omino: null };
+        H.players.push({ id: "bot" + (bi + 1), nome: String(bb.nome || "Bot").slice(0, 16), omino: avatarValido(bb.omino), punti: 0, giuste: 0, bot: true, sa: BOT_BRAVI[bi % BOT_BRAVI.length] });
+      }
+    }
+    function pById(id) { for (var i = 0; i < H.players.length; i++) if (H.players[i].id === id) return H.players[i]; return null; }
+    function presenti() { return H.players.filter(function (p) { return !p.via; }); }
+    function inProssimi(id) { return H.prossimi.some(function (x) { return x.id === id; }); }
+    function entrano(conMano) {
+      H.prossimi.forEach(function (x) {
+        if (pById(x.id) || presenti().length >= MAX) return;
+        H.players.push({ id: x.id, nome: x.nome, omino: x.omino, punti: 0, giuste: 0 });
+        if (conMano) daiMano(x.id);   // chi arriva tardi riceve i malus come gli altri
+      });
+      H.prossimi = [];
+    }
+    function ferma() { if (H.to) { clearTimeout(H.to); H.to = null; } }
+    function nomeDi(id) { var p = pById(id); return p ? p.nome : "?"; }
+
+    t.onRegole = function (im) { if (H.fase !== "lobby") return; H.lung = LUNGHEZZE[im.lung] ? im.lung : "normale"; H.giri = LUNGHEZZE[H.lung]; H.sfSm = regolaSfida(im, "sm"); H.sfAb = regolaSfida(im, "ab"); H.sfide = H.sfSm || H.sfAb; bd(); };
+
+    var rete = prova ? { invia: function () {}, inviaVeloce: function () {}, chiudi: function () {}, codice: null } : SGNet.ospita(ID, {
+      onCodice: function (c) { H.codice = c; bd(); },
+      onConnesso: function () { H.pronta = true; bd(); },
+      onErrore: function () {
+        if (H.pronta) return;
+        ferma(); if (rete) rete.chiudi();
+        erroreRete(t, "Non riesco ad aprire la stanza.", function () { host(t); });
+      },
+      onForse: function (id) { var p = pById(id); if (p && !p.forse) { p.forse = true; bd(); } },
+      onTornato: function (id) { var p = pById(id); if (p && p.forse) { p.forse = false; bd(); } },
+      onAddio: function (id) {
+        if (H.guarda.some(function (x) { return x.id === id; })) { H.guarda = H.guarda.filter(function (x) { return x.id !== id; }); bd(); return; }
+        if (inProssimi(id)) { H.prossimi = H.prossimi.filter(function (x) { return x.id !== id; }); bd(); return; }
+        var p = pById(id); if (!p) return;
+        p.forse = false;
+        if (H.fase === "lobby") { H.players = H.players.filter(function (x) { return x.id !== id; }); bd(); return; }
+        p.via = true;
+        if (H.fase === "gioco" && H.passo !== "ripresa" && presenti().length < MIN) return fine();
+        bd();
+        if (H.fase === "gioco" && H.passo === "domanda") controllaTutti();   // era l'ultimo che mancava
+        if (H.fase === "gioco" && H.passo === "voto") controllaVoti();
+        if (H.fase === "gioco" && H.passo === "poteri") controllaPoteri();   // (era l'ultimo che doveva decidere)
+        if (H.fase === "gioco" && H.passo === "smista") smControlla();   // 🔀 (era l'ultimo che smistava)
+        if (H.fase === "gioco" && H.passo === "abbina") abControlla();   // 🔗
+      },
+      onMsg: function (id, m) {
+        if (!m || !m.t) return;
+        if (m.t === "ora") { rete.inviaVeloce({ t: "ora", to: id, c: m.c, h: Date.now(), nf: H.nf || 0 }); return; }   // ✍️⏱️ il botta e risposta dell'orologio (📸 col numero dell'ultima foto)
+        // 📸 (6 dic 2026) un ospite ha perso una foto (rete che singhiozza, app un attimo in secondo piano): gliela rimando, solo a lui, coi suoi poteri
+        if (m.t === "foto") { if (H.fase !== "lobby") { rete.inviaVeloce({ t: "vm", vm: vm(), to: id }); if (H.fase === "gioco" && pById(id)) privato(id, manoMsg(id)); } return; }
+        if (m.t === "join") {
+          var p = pById(id), nome = String(m.nome || "Amico").slice(0, 16);
+          if (Array.isArray(m.viste)) m.viste.slice(-VISTE_AMICI).forEach(function (h) { if (typeof h === "string" && h.length <= 8) H.visteAmici[h] = 1; });   // 👥
+          if (m.sm && typeof m.sm === "object") {   // 🔀 le parole dello Smistamento che ha già visto e i suoi ultimi temi
+            if (Array.isArray(m.sm.v)) m.sm.v.slice(-SM_AMICI).forEach(function (h) { if (typeof h === "string" && h.length <= 8) H.smAmici[h] = 1; });
+            if (Array.isArray(m.sm.u)) H.smUlt[id] = m.sm.u.filter(function (x) { return typeof x === "string" && x.length < 30; }).slice(-3);
+          }
+          if (m.ab && typeof m.ab === "object") {   // 🔗 le coppie dell'Abbinamento che ha già visto e i suoi ultimi temi
+            if (Array.isArray(m.ab.v)) m.ab.v.slice(-SM_AMICI).forEach(function (h) { if (typeof h === "string" && h.length <= 8) H.abAmici[h] = 1; });
+            if (Array.isArray(m.ab.u)) H.abUlt[id] = m.ab.u.filter(function (x) { return typeof x === "string" && x.length < 30; }).slice(-3);
+          }
+          if (!p && !t.puoSedersi(id, nome)) {
+            if (!H.guarda.some(function (x) { return x.id === id; })) H.guarda.push({ id: id, nome: nome });
+            bd(); return;
+          }
+          if (!p && H.fase === "gioco") {
+            if (!inProssimi(id) && presenti().length + H.prossimi.length < MAX) H.prossimi.push({ id: id, nome: nome, omino: avatarValido(m.omino) });
+            bd(); return;
+          }
+          if (!p && H.fase === "lobby" && H.players.length < MAX)
+            H.players.push({ id: id, nome: nome, omino: avatarValido(m.omino), punti: 0, giuste: 0 });
+          if (p) { p.forse = false; if (p.via && H.fase !== "lobby") p.via = false; if (!p.omino) p.omino = avatarValido(m.omino); }
+          if (p && H.fase === "gioco" && H.sm && (H.passo === "smIntro" || H.passo === "smista")) smAggiungi(id, true);   // 🔀 (tornato durante la sfida: gioca col tempo che resta)
+          if (p && H.fase === "gioco" && H.ab && (H.passo === "abIntro" || H.passo === "abbina")) abAggiungi(id, true);   // 🔗
+          bd();
+          if (p && H.fase === "gioco") privato(id, manoMsg(id));   // chi rientra ritrova i suoi malus
+          return;
+        }
+        if (H.fase !== "gioco" || H.passo === "ripresa") return;
+        var pm = pById(id); if (!pm || pm.via) return;
+        if (m.t === "mossa") mossa(pm, m);
+      }
+    }, { ripresa: riprendo });
+    if (!rete) return senzaRete(t);
+    if (riprendo && rete.codice) H.codice = rete.codice;
+
+    // ⚡ i poteri si tirano SOLO nella loro schermata, prima di ogni domanda tranne la prima della partita
+    function puoTirare() { return H.fase === "gioco" && H.passo === "poteri"; }
+    // p ha ancora un potere da mandare e qualcuno a cui mandarlo (non già colpito in questa categoria, non pieno, che non ha già quel potere)
+    function puoColpire(p) {
+      var mano = H.mani[p.id] || []; if (!mano.length) return false;
+      var gia = H.colpitiCat[p.id] || [];
+      return presenti().some(function (q) {
+        if (q.id === p.id || gia.indexOf(q.id) >= 0) return false;
+        var su = H.colpi.filter(function (c) { return c.a === q.id; }).map(function (c) { return c.m; });
+        return su.length < COLPI_MAX && mano.some(function (m) { return su.indexOf(m) < 0; });
+      });
+    }
+    // chi deve ancora decidere (tirare o «Non tiro»): gli altri non si aspettano
+    function chiSceglie() { return presenti().filter(function (p) { return !H.tirato[p.id] && !H.passa[p.id] && puoColpire(p); }); }
+    // i gettoni piccoli di chi gioca, per «A chi lo mandi?» (un avatar vecchio e pesante no: lì l'iniziale)
+    function ominiPiccoli() {
+      var o = {};
+      H.players.forEach(function (p) { if (p.omino && JSON.stringify(p.omino).length < 400) o[p.id] = p.omino; });
+      return o;
+    }
+    function haFretta(id) { return H.colpiOra.some(function (c) { return c.a === id && c.m === "fretta"; }); }
+    // la "foto" per tutti: MAI la risposta giusta prima del risultato, MAI le mani degli altri; chi ha tirato a chi si vede nella
+    //   schermata dei poteri (5 dic 2026 sera: prima era segreto fino alla domanda)
+    function vm() {
+      var ora = Date.now(), inDom = H.passo === "domanda" || H.passo === "risultato", inVoto = H.passo === "voto" || H.passo === "scelta", inPot = H.passo === "poteri", pieni = [], tipiIn = {};
+      if (puoTirare()) H.colpi.forEach(function (c) { (tipiIn[c.a] = tipiIn[c.a] || []).push(c.m); });
+      Object.keys(tipiIn).forEach(function (id) { if (tipiIn[id].length >= COLPI_MAX) pieni.push(id); });
+      return { fase: H.fase, codice: H.codice, pronta: H.pronta, lung: H.lung, giri: H.giri, giro: H.giro, nd: H.nd, nq: H.nq, partita: H.partita,
+        passo: H.passo, classifica: H.classifica, tiene: IO, rip: H.rip, nf: H.nf || 0,
+        resta: Math.max(0, H.scadenza - ora),   // i ms che mancano (mai l'ora: gli orologi dei telefoni sono diversi)
+        opz: inVoto ? H.opz : [], voti: inVoto ? H.voti : {},
+        luce: H.passo === "scelta" && H.luce ? { seq: H.luce.seq, dur: H.luce.dur, resta: Math.max(0, H.luceFine - ora) } : null,
+        usate: H.usate, cat: inVoto ? null : H.cat,
+        dom: inDom && H.dom ? { k: H.dom.k, q: H.dom.q, r: H.dom.r, d: livDi(H.dom.d) } : null,   // (⭐ d: il livello)
+        dopo: H.passo === "domanda" ? ora - H.esce : 0,   // da quanti ms sono uscite le risposte (negativo: la domanda si sta scrivendo; per l'app di prima)
+        // ✍️ quando ha cominciato a scriversi la domanda e quando escono le risposte, sull'orologio di chi tiene la partita, e l'ora di questa foto
+        //    (ogni telefono le mostra all'ora di chi tiene la partita: oraH)
+        h0: H.passo === "domanda" || H.passo === "risultato" ? H.avvio : 0, esce: H.passo === "domanda" || H.passo === "risultato" ? H.esce : 0, ora: ora,
+        T: { fermo: TM.fermo, scende: TM.scende, fermoF: TM.fermoF, scendeF: TM.scendeF, fumo: TM.fumo },
+        risposto: H.passo === "domanda" ? Object.keys(H.risp) : [],
+        ris: H.passo === "risultato" ? H.ris : null,
+        colpi: inDom ? H.colpiOra : inPot ? H.colpi : [],
+        pieni: pieni, tipiIn: tipiIn, puo: puoTirare(), mano: MANO_L[H.lung] || 4,
+        ndP: inPot ? H.ndP : 0, tirato: inPot ? Object.keys(H.tirato) : [], passa: inPot ? Object.keys(H.passa) : [],
+        scelgono: inPot ? chiSceglie().map(function (p) { return p.id; }) : [], om: inPot || H.passo === "risultato" ? ominiPiccoli() : null,   // (👀 al risultato i gettoni sulle risposte)
+        players: H.players.map(function (p) { return { id: p.id, nome: p.nome, punti: p.punti, giuste: p.giuste || 0, via: !!p.via, forse: !!p.forse, omino: H.fase === "lobby" ? (p.omino || null) : undefined }; }),
+        guarda: H.guarda,
+        stat: H.fase === "fine" ? H.statFine : null, pid: H.fase === "fine" ? H.pid : null,
+        sm: smVm(),   // 🔀
+        ab: abVm(),   // 🔗
+        prossimi: H.prossimi.map(function (x) { return { id: x.id, nome: x.nome }; }) };
+    }
+    // un messaggio per un telefono solo (i malus in mano, un avviso): inviaVeloce con "to", così non resta in stanza
+    function privato(id, m) {
+      if (id === IO) { riceviPriv(m); return; }
+      m.to = id; rete.inviaVeloce(m);
+    }
+    function manoMsg(id) {
+      var chi = H.tirato[id];
+      return { t: "mano", mano: (H.mani[id] || []).slice(), tutte: (H.mani0[id] || []).slice(), per: chi && puoTirare() ? H.nq + 1 : 0, chi: chi ? nomeDi(chi) : null,
+        colpiti: (H.colpitiCat[id] || []).slice(), giro: H.giro, partita: H.partita };
+    }
+    function daiMano(id) {
+      var n = MANO_L[H.lung] || 4, m = mescola(TIPI).slice(0, n), b = pById(id);
+      if (b && b.bot) {   // 🧪 ogni Bot ha uno dei malus che si vedono di più (melma, bombe, ghiaccio), così tra tutti ci sono tutti e tre
+        var forte = BOT_VISTOSI[(+String(id).slice(3) - 1) % BOT_VISTOSI.length] || BOT_VISTOSI[0];
+        m = [forte].concat(mescola(TIPI.filter(function (x) { return x !== forte; })).slice(0, n - 1));
+      }
+      H.mani[id] = m; H.mani0[id] = m.slice(); privato(id, manoMsg(id));
+    }
+    function ricorda() {
+      if (prova) return;   // (la prova da solo non riprende)
+      if (H.fase === "lobby") return t.ricorda(null);
+      if (H.passo === "smista" && H.sm) H.sm.resta = Math.max(0, H.sm.fine - Date.now());
+      if (H.passo === "abbina" && H.ab) H.ab.resta = Math.max(0, H.ab.fine - Date.now());   // 🔗   // 🔀 (se chi tiene la partita ricarica, la sfida riprende con questo tempo)
+      var s = {};
+      Object.keys(H).forEach(function (k) { if (k !== "to" && k !== "prossimi" && k !== "visteAmici" && k !== "smAmici" && k !== "abAmici") s[k] = H[k]; });
+      s.players = H.players.map(function (p) { return { id: p.id, nome: p.nome, punti: p.punti, giuste: p.giuste || 0, via: !!p.via }; });
+      t.ricorda(s, { visteAmici: H.visteAmici, smAmici: H.smAmici, abAmici: H.abAmici });   // (👥 le viste degli amici: solo qui, la copia per il vice resta leggera)
+    }
+    // 📸 (6 dic 2026) ogni foto ha il suo numero (nf): l'ospite che ne ha persa una se ne accorge dalla risposta all'ora e la richiede (foto)
+    function bd() { H.nf = (H.nf || 0) + 1; var v = vm(); rete.invia({ t: "vm", vm: v }); ricorda(); disegna(t, v, cbHost); if (prova) pianificaBot(); }
+
+    // ----- 🧪 i Bot della prova da solo: votano, rispondono e tirano i malus (decide il loro telefono finto, qui) -----
+    var TB = [], kBot = "", uscito = false;
+    function fermaBot() { TB.forEach(function (x) { clearTimeout(x); }); TB = []; }
+    function dopo(ms, fn) { TB.push(setTimeout(function () { if (H.fase === "gioco" && !spento()) fn(); }, Math.max(150, ms))); }
+    function spento() { return uscito; }
+    function pianificaBot() {
+      var k = H.fase + "|" + H.partita + "|" + H.giro + "|" + H.nd + "|" + H.nq + "|" + H.passo;
+      if (k === kBot) return;
+      kBot = k; fermaBot();
+      if (H.fase !== "gioco") return;
+      var bots = presenti().filter(function (p) { return p.bot; }), resta = Math.max(0, H.scadenza - Date.now());
+      if (H.passo === "voto") bots.forEach(function (b) {
+        dopo(700 + Math.random() * Math.max(300, Math.min(5000, resta - 1500)), function () {
+          if (H.passo === "voto" && H.opz.length) vota(b, H.opz[Math.floor(Math.random() * H.opz.length)]);
+        });
+      });
+      else if (H.passo === "domanda" && H.dom) bots.forEach(function (b) { botRisponde(b, H.dom); });
+      else if (H.passo === "smista") bots.forEach(function (b) { botSmista(b); });   // 🔀
+      else if (H.passo === "abbina") bots.forEach(function (b) { botAbbina(b); });   // 🔗
+      else if (H.passo === "poteri") bots.forEach(function (b) {   // ⚡ tira o «Non tiro», tra 0,9 e 4,4 s
+        if (H.tirato[b.id] || H.passa[b.id] || !puoColpire(b)) return;
+        dopo(900 + Math.random() * Math.min(3500, Math.max(300, resta - 1500)), function () {
+          if (H.passo !== "poteri" || H.tirato[b.id] || H.passa[b.id]) return;
+          if (!(Math.random() < BOT_TIRA && botTira(b))) passa(b);
+        });
+      });
+    }
+    // sa giusto più o meno spesso (BOT_BRAVI); a volte non risponde; i malus lo rallentano un po'
+    function botRisponde(b, D) {
+      if (Math.random() < 0.1) return;
+      var td = TD(), lim = limDi(td, haFretta(b.id)), colpito = H.colpiOra.some(function (c) { return c.a === b.id; });
+      var ms = 1400 + Math.random() * (td.fermo + 4000) + (colpito ? 1500 + Math.random() * 2500 : 0);
+      ms = Math.max(300, Math.min(ms, lim - 500));   // (dall'uscita delle risposte: prima i Bot leggono la domanda come tutti)
+      var giusta = Math.random() < (b.sa || 0.6) + (2 - td.d) * 0.12, altre = [0, 1, 2, 3].filter(function (x) { return x !== D.g; });
+      var i = giusta ? D.g : altre[Math.floor(Math.random() * altre.length)];
+      dopo(Math.max(0, H.esce - Date.now()) + ms, function () { if (H.passo === "domanda" && H.dom === D) risponde(b, { k: D.k, i: i, ms: ms }); });
+    }
+    // 🔀 il Bot smista: tra 1,2 e 2 s a parola (un po' a caso), giusto più spesso di quanto sa le domande (smistare è più facile; almeno 3 su 4)
+    function botSmista(b) {
+      var S = H.sm, tema = S && temaDi(S.tema); if (!tema || !S.ord[b.id]) return;
+      var vel = 1150 + Math.random() * 850, sa = Math.max(0.75, Math.min(0.95, (b.sa || 0.6) + 0.15)), t0 = Math.max(0, S.fine - Date.now() - S.sec * 1000);
+      S.ord[b.id].forEach(function (pi, n) {
+        t0 += vel + (Math.random() - 0.5) * 700;
+        if (t0 > S.fine - Date.now() - 150) return;
+        var g = smGiusto(tema, S.par[pi]), l = Math.random() < sa ? g : 1 - g;
+        dopo(t0, function () { if (H.passo === "smista") smMossa(b, { n: n, l: l }); });
+      });
+    }
+    // 🔗 il Bot abbina: una coppia ogni 1,7-2,7 s circa, giusta almeno 3 volte su 4 (se sbaglia, la riprova)
+    function botAbbina(b) {
+      var S = H.ab; if (!S || !S.ord[b.id]) return;
+      var vel = 1700 + Math.random() * 1000, sa = Math.max(0.75, Math.min(0.95, (b.sa || 0.6) + 0.15)), t0 = 0, k = S.k[b.id] || 0, lim = S.fine - Date.now() - 150;
+      var r = S.r[b.id], n = r.length;
+      for (var g = 0; g * AB_G < n; g++) {
+        var rem = abGruppo(n, g).filter(function (i) { return r.charAt(i) === "."; });
+        while (rem.length) {
+          t0 += vel + (Math.random() - 0.5) * 800; if (t0 > lim) return;
+          var x = rem[Math.floor(Math.random() * rem.length)], y = x;
+          if (rem.length > 1 && Math.random() >= sa) { var altri = rem.filter(function (z) { return z !== x; }); y = altri[Math.floor(Math.random() * altri.length)]; }
+          else rem = rem.filter(function (z) { return z !== x; });
+          (function (m) { dopo(t0, function () { if (H.passo === "abbina") abMossa(b, m); }); })({ k: ++k, x: x, y: y });
+        }
+      }
+    }
+    // il malus per q: con lui prima quelli che si vedono (melma, bombe, ghiaccio); mai uno che q ha già in arrivo
+    function tipoPer(b, q) {
+      var su = H.colpi.filter(function (c) { return c.a === q.id; }).map(function (c) { return c.m; });
+      var ok = (H.mani[b.id] || []).filter(function (m) { return su.indexOf(m) < 0; });
+      if (!ok.length) return null;
+      var v = ok.filter(function (m) { return BOT_VISTOSI.indexOf(m) >= 0; });
+      return q.id === IO && v.length ? v[0] : ok[Math.floor(Math.random() * ok.length)];
+    }
+    function botTira(b) {
+      if (!puoTirare() || H.tirato[b.id] || !(H.mani[b.id] || []).length) return;
+      var gia = H.colpitiCat[b.id] || [];
+      var cand = presenti().filter(function (q) { return q.id !== b.id && gia.indexOf(q.id) < 0 && H.colpi.filter(function (c) { return c.a === q.id; }).length < COLPI_MAX && tipoPer(b, q); });
+      if (!cand.length) return;
+      var io = cand.filter(function (q) { return q.id === IO; })[0];
+      var q = io && Math.random() < BOT_A_TE ? io : cand[Math.floor(Math.random() * cand.length)];
+      tira(b, tipoPer(b, q), q.id);
+      return !!H.tirato[b.id];
+    }
+
+    // ----- la ripresa -----
+    var nRespiri = 0;
+    function respiro(ms) { ferma(); H.rip++; H.passo = "ripresa"; H.scadenza = Date.now() + ms; bd(); H.to = setTimeout(dopoRespiro, ms); }
+    function dopoRespiro() {
+      H.to = null;
+      var tutti = attesi.every(function (id) { var p = pById(id); return !p || !p.via; });
+      if (tutti && presenti().length >= MIN) return riparti();
+      if (++nRespiri < 4) return respiro(RESPIRO * 1000);
+      if (presenti().length >= MIN) return riparti();
+      fine();
+    }
+    function riparti() {
+      var pr = H.prima; H.prima = null;
+      t.aCheSiamo("Categoria " + H.giro + " di " + H.giri);
+      if (pr === "argomento") return annuncio();
+      if (pr === "poteri") return vaiPoteri(H.ndP || 1);   // (la schermata dei poteri si rifà: chi aveva già tirato ha tirato)
+      if (pr === "domanda") {   // la domanda a metà: i malus tornano in arrivo e si rifà con una domanda nuova
+        H.colpi = H.colpiOra.concat(H.colpi); H.colpiOra = [];
+        H.tirato = {}; H.colpi.forEach(function (c) { H.tirato[c.da] = c.a; });
+        H.nq = Math.max(0, H.nq - 1);
+        return domanda(H.nd || 1);
+      }
+      if (pr === "risultato") return dopoRis();
+      if (pr === "smIntro" && H.sm) return smIntroVai();   // 🔀 lo stacco si rifà
+      if (pr === "smista" && H.sm) return smVia(Math.max(8000, H.sm.resta || 0));   // 🔀 la sfida riprende: ognuno dalla sua parola, col tempo che restava (almeno 8 s)
+      if (pr === "smRis") return smPoi();
+      if (pr === "abIntro" && H.ab) return abIntroVai();   // 🔗 come lo Smistamento
+      if (pr === "abbina" && H.ab) return abVia(Math.max(8000, H.ab.resta || 0));
+      if (pr === "abRis") return dopoSfida();
+      votazione();   // il voto (o la luce) si rifà da capo
+    }
+
+    // ----- la partita -----
+    function comincia() {
+      if (H.fase !== "lobby" || presenti().length < MIN) return;
+      ferma();
+      H.fase = "gioco"; H.giro = 0; H.nd = 0; H.nq = 0; H.partita++; H.classifica = null;
+      if (window.__QUIZ_GIRI) H.giri = +window.__QUIZ_GIRI;   // (prove: partite più corte)
+      entrano(false);
+      H.players.forEach(function (p) { p.punti = 0; p.giuste = 0; });
+      H.usate = []; H.offerte = []; H.cat = null; H.luce = null; H.opz = []; H.voti = {};
+      H.qui = []; H.mani = {}; H.colpi = []; H.colpiOra = []; H.tirato = {}; H.colpitiCat = {}; H.dom = null; H.ris = null; H.risp = {};
+      H.passa = {}; H.mani0 = {}; H.ndP = 0; H.sm = null; H.smFatto = false; H.ab = null; H.sfFatte = {}; H.sfPiano = pianoSfide();   // 🔀🔗
+      H.stat = {}; H.gCat = {}; H.statFine = null; H.pid = (H.codice || "q") + "-" + H.partita + "-" + Date.now().toString(36);   // 🏆 i numeri dei trofei
+      presenti().forEach(function (p) { daiMano(p.id); });   // 4 malus a testa (3 nella Corta), a caso e diversi, per tutta la partita
+      nuovoGiro();
+    }
+    function nuovoGiro() {
+      ferma();
+      H.giro++; H.nd = 0;
+      entrano(true);
+      H.colpitiCat = {};   // ognuno può colpire di nuovo tutti
+      H.gCat = {};         // (le giuste della categoria, per «3 su 3»)
+      votazione();
+    }
+    // le 3 categorie: mai una già giocata in questa partita, e meglio una mai proposta prima (cambiano ogni volta)
+    function votazione() {
+      ferma();
+      var tutte = ARG().map(function (a) { return a.id; }).filter(function (id) { return H.usate.indexOf(id) < 0; });
+      if (tutte.length < OPZ) tutte = ARG().map(function (a) { return a.id; });
+      // (🎨 mai due categorie coi colori simili tra le tre: prima le mai proposte, poi le altre; se proprio non basta, come capita)
+      var prendi3 = function (lista, gia, regola) { lista.forEach(function (id) { if (gia.length < OPZ && gia.indexOf(id) < 0 && (!regola || !gia.some(function (g) { return vicini(g, id); }))) gia.push(id); }); return gia; };
+      var nuove = mescola(tutte.filter(function (id) { return H.offerte.indexOf(id) < 0; })), altre = mescola(tutte.filter(function (id) { return H.offerte.indexOf(id) >= 0; }));
+      var opz = prendi3(nuove, [], true); prendi3(altre, opz, true); prendi3(nuove.concat(altre), opz, false);
+      if (window.__quizOpz && window.__quizOpz.length) opz = window.__quizOpz.shift().slice(0, OPZ);   // (prove e foto)
+      H.opz = opz; opz.forEach(function (id) { if (H.offerte.indexOf(id) < 0) H.offerte.push(id); });
+      H.voti = {}; H.cat = null; H.luce = null; H.ris = null; H.dom = null;
+      H.passo = "voto"; H.scadenza = Date.now() + TM.voto;
+      t.aCheSiamo("Categoria " + H.giro + " di " + H.giri);
+      bd();
+      H.to = setTimeout(function () { H.to = null; scegli(); }, TM.voto);
+    }
+    function vota(p, c) {
+      if (H.passo !== "voto" || H.opz.indexOf(c) < 0 || H.voti[p.id] === c) return;
+      H.voti[p.id] = c; bd();
+      controllaVoti();
+    }
+    function controllaVoti() {
+      if (H.passo !== "voto") return;
+      var pr = presenti(); if (!pr.length) return;
+      if (pr.every(function (p) { return H.voti[p.id]; })) { ferma(); H.to = setTimeout(function () { H.to = null; scegli(); }, TM.tutti); }
+    }
+    // vince la più votata; a pari voti (o nessun voto) la luce salta tra le pari e si ferma su una a caso
+    function scegli() {
+      if (H.passo !== "voto") return;
+      ferma();
+      var pr = presenti(), conta = H.opz.map(function (c) { return pr.filter(function (p) { return H.voti[p.id] === c; }).length; });
+      var max = Math.max.apply(null, conta), cand = [];
+      conta.forEach(function (n, i) { if (n === max) cand.push(i); });
+      var vince = cand[Math.floor(Math.random() * cand.length)], seq = [vince], dur = 0;
+      if (cand.length > 1) {
+        var n = 9 + Math.floor(Math.random() * 4), s = cand.indexOf(vince) - (n - 1);
+        seq = []; for (var k = 0; k < n; k++) seq.push(cand[((s + k) % cand.length + cand.length) % cand.length]);
+        dur = TM.luce;
+      }
+      H.cat = H.opz[vince]; H.luce = { seq: seq, dur: dur }; H.luceFine = Date.now() + dur;
+      H.passo = "scelta"; H.scadenza = Date.now() + dur + TM.vince;
+      bd();
+      H.to = setTimeout(function () { H.to = null; annuncio(); }, dur + TM.vince);
+    }
+    function annuncio() {
+      ferma();
+      if (H.usate.indexOf(H.cat) < 0) H.usate.push(H.cat);
+      H.luce = null; H.passo = "argomento";
+      var ms = H.giro === 1 ? TM.arg1 : TM.arg;
+      H.scadenza = Date.now() + ms;
+      t.aCheSiamo(("Categoria " + H.giro + " di " + H.giri + " · " + argDi(H.cat).corto).slice(0, 40));
+      bd();
+      H.to = setTimeout(function () { H.to = null; if (H.giro > 1) vaiPoteri(1); else domanda(1); }, ms);   // (alla prima della partita niente poteri)
+    }
+    // una domanda della categoria: mai uscita in questa partita, del livello della domanda (⭐ la 1ª, ⭐⭐ la 2ª, ⭐⭐⭐ la 3ª); dentro il livello
+    //   prima le mai uscite su questo telefono, se no quella uscita da più tempo (la memoria vale per ogni livello); se nella categoria quel
+    //   livello non c'è più, il livello più vicino (la partita non si ferma mai)
+    var ORDINE_D = { 1: [1, 2, 3], 2: [2, 1, 3], 3: [3, 2, 1] };
+    function pesca(cat, nd) {
+      var lista = (window.SG_QUIZ_DOM || {})[cat] || [], mem = memLeggi(), pos = {}, amici = H.visteAmici || {};
+      mem.forEach(function (k, i) { pos[k] = i; });
+      var pool = lista.map(function (q) { return { q: q, k: cat + "|" + hashQ(q[1]) }; }).filter(function (x) { return H.qui.indexOf(x.k) < 0; });
+      if (!pool.length) pool = lista.map(function (q) { return { q: q, k: cat + "|" + hashQ(q[1]) }; });
+      var scelta = null, ord = ORDINE_D[nd] || ORDINE_D[2];
+      for (var j = 0; j < ord.length && !scelta; j++) {
+        var c = pool.filter(function (x) { return livDi(x.q[0]) === ord[j]; });
+        if (!c.length) continue;
+        // 👥 il «quando»: mai vista da nessuno = null; vista solo da un amico = −1 (come la più vecchia); vista qui = il suo posto nella memoria
+        var quando = function (x) { return pos[x.k] != null ? pos[x.k] : amici[memHash(x.k)] ? -1 : null; };
+        var mai = c.filter(function (x) { return quando(x) == null; });
+        if (mai.length) scelta = mai[Math.floor(Math.random() * mai.length)];
+        else {   // (tutte già viste: la vista da più tempo, dello stesso livello; a pari, a caso)
+          var meno = Math.min.apply(null, c.map(quando)), pari = c.filter(function (x) { return quando(x) === meno; });
+          scelta = pari[Math.floor(Math.random() * pari.length)];
+        }
+      }
+      if (!scelta) { pool.sort(function (a, b) { return (pos[a.k] || 0) - (pos[b.k] || 0); }); scelta = pool[0]; }   // la uscita da più tempo
+      if (window.__quizForza && window.__quizForza.length) {   // (prove e foto: le domande scelte per testo)
+        var f = String(window.__quizForza.shift()).toLowerCase();
+        Object.keys(window.SG_QUIZ_DOM).forEach(function (c2) { window.SG_QUIZ_DOM[c2].forEach(function (q) { if (String(q[1]).toLowerCase().indexOf(f) >= 0) scelta = { q: q, k: c2 + "|" + hashQ(q[1]) }; }); });
+      }
+      H.qui.push(scelta.k);
+      var r = mescola([0, 1, 2, 3]);
+      return { k: scelta.k, q: scelta.q[1], r: r.map(function (j2) { return scelta.q[2 + j2]; }), g: r.indexOf(0), d: livDi(scelta.q[0]) };
+    }
+    // ✍️ la domanda si scrive (SCRIVI_MS a carattere), poi arrivano risposte e malus insieme e parte il 500
+    function TD() { return tDom(TM, H.dom && H.dom.d); }   // ⭐ i tempi e il valore della domanda di adesso (una copia di prima senza livello: media)
+    function domanda(nd) {
+      ferma();
+      H.nd = nd; H.nq++;
+      H.dom = pesca(H.cat, nd);
+      // i malus tirati prima arrivano adesso; quelli su chi è uscito tornano a chi li aveva tirati
+      var ok = [], rimandati = {};
+      H.colpi.forEach(function (c) {
+        var q = pById(c.a);
+        if (q && !q.via) ok.push(c);
+        else { (H.mani[c.da] = H.mani[c.da] || []).push(c.m); rimandati[c.da] = 1; }
+      });
+      H.colpiOra = ok; H.colpi = []; H.tirato = {}; H.passa = {};
+      ok.forEach(function (c) { piu(c.da, "tiri", 1); });   // 🏆 un malus conta quando arriva davvero
+      H.risp = {}; H.ris = null; H.avvio = Date.now(); H.passo = "domanda";
+      H.esce = H.avvio + String(H.dom.q || "").length * TM.scrivi;   // ✍️ quando escono le risposte (uguale per tutti: lo dice la foto)
+      H.scadenza = H.esce + limDi(TD(), false);
+      bd();
+      Object.keys(rimandati).forEach(function (id) { if (pById(id) && !pById(id).via) privato(id, manoMsg(id)); });
+      H.to = setTimeout(function () { H.to = null; risultato(); }, Math.max(0, H.esce - Date.now()) + limDi(TD(), false) + TM.grazia);
+    }
+    function risponde(p, m) {
+      if (H.passo !== "domanda" || !H.dom || m.k !== H.dom.k || H.risp[p.id]) return;
+      if (Date.now() < H.esce - 250) return;   // ✍️ un tocco arrivato prima che escano le risposte non vale (250 ms per gli orologi stimati)
+      var i = +m.i; if (!(i >= 0 && i < 4)) return;
+      var lim = limDi(TD(), haFretta(p.id));
+      H.risp[p.id] = { i: i, ms: Math.max(0, Math.min(lim, +m.ms || 0)) };   // il tempo lo misura il suo telefono (la rete non pesa)
+      bd();
+      controllaTutti();
+    }
+    function controllaTutti() {
+      if (H.passo !== "domanda") return;
+      var pr = presenti(); if (!pr.length) return;
+      if (pr.every(function (p) { return H.risp[p.id]; })) { ferma(); H.to = setTimeout(function () { H.to = null; risultato(); }, TM.tutti); }
+    }
+    // giusta = + il valore in quel momento, sbagliata = − il valore in quel momento, nessuna risposta = 0
+    function risultato() {
+      if (H.passo !== "domanda") return;
+      ferma();
+      var sc = {}, pr = {}, td = TD();
+      H.players.forEach(function (p) {
+        var r = H.risp[p.id]; if (!r) return;
+        sc[p.id] = r.i;
+        var v = valore(r.ms, td, haFretta(p.id));
+        if (r.i === H.dom.g) {
+          pr[p.id] = v; p.punti += v; p.giuste = (p.giuste || 0) + 1;
+          piu(p.id, "giuste", 1); if (v === td.max) piu(p.id, "a500", 1);   // 🏆 (giusta quando vale ancora tutti i suoi punti: 400, 500 o 600)
+          if (H.colpiOra.some(function (c) { return c.a === p.id; })) piu(p.id, "sottoMalus", 1);
+          H.gCat = H.gCat || {}; H.gCat[p.id] = (H.gCat[p.id] || 0) + 1;
+        }
+        else { pr[p.id] = v ? -v : 0; p.punti -= v; }
+      });
+      if (H.nd === DOM_GIRO) Object.keys(H.gCat || {}).forEach(function (id) { if (H.gCat[id] >= DOM_GIRO) piu(id, "catPerfette", 1); });
+      // 👀 la rivelazione a passi (6 dic 2026, il proprietario: «escono i puntini di quello che le persone hanno risposto, a partire da chi
+      //   ha sbagliato fino a chi ha fatto giusto… non tutto insieme»): le sbagliate scelte da qualcuno una alla volta, in ordine a caso
+      //   (mai dalla più votata: lo decide chi tiene la partita e va nella foto, uguale per tutti), poi la giusta, poi i punti. I tempi
+      //   dipendono SOLO da quante sbagliate sono state scelte (il ritmo non svela niente); l'ora di partenza è quella di chi tiene la partita.
+      var sbagl = [];
+      Object.keys(sc).forEach(function (id) { if (sc[id] !== H.dom.g && sbagl.indexOf(sc[id]) < 0) sbagl.push(sc[id]); });
+      sbagl.sort();
+      H.ris = { g: H.dom.g, scelte: sc, presi: pr, ord: mescola(sbagl), parte: Date.now() + TM.rivVia, passo: TM.rivPasso, pausa: TM.rivPausa, punti: TM.rivPunti };
+      memSegna(H.dom.k);
+      H.passo = "risultato";
+      H.scadenza = rivFine(H.ris) + (H.nd < DOM_GIRO ? TM.ris : TM.ris3);
+      bd();
+      H.to = setTimeout(function () { H.to = null; dopoRis(); }, Math.max(0, H.scadenza - Date.now()));
+    }
+    function dopoRis() {
+      if (H.nd < DOM_GIRO) return vaiPoteri(H.nd + 1);
+      if (H.giro >= H.giri) return fine();
+      var sf = sfidaQui(); if (sf) return sf === "ab" ? abIntro() : smIntro();   // 🔀🔗 a metà partita
+      nuovoGiro();
+    }
+
+    // ----- 🔀 lo Smistamento -----
+    // 🔀🔗 le sfide della partita (una riga per sfida nel ⚙️, accese di partenza): Corta dopo la 2ª categoria, Normale dopo la 3ª, Lunga
+    // dopo la 4ª; con più sfide accese ne esce UNA a caso (meglio non quella della partita prima); nella Lunga con tutte e due accese due sfide,
+    // una per tipo, dopo la 2ª e dopo la 5ª. (Prove: window.__QUIZ_SMISTA / __QUIZ_ABBINA = dopo quale categoria, false o nulla = mai)
+    function accesa(k) { var v = H["sf" + k]; return v == null ? H.sfide !== false : v !== false; }
+    function pianoSfide() {
+      var xs = window.__QUIZ_SMISTA, xa = window.__QUIZ_ABBINA, out = [];
+      var ok = { sm: accesa("Sm") && TEMI().length > 0, ab: accesa("Ab") && TEMI_AB().length > 0 };
+      if (xs !== undefined || xa !== undefined) {
+        if (typeof xs === "number" && ok.sm) out.push({ dopo: xs, tipo: "sm" });
+        if (typeof xa === "number" && ok.ab) out.push({ dopo: xa, tipo: "ab" });
+        return out;
+      }
+      var tipi = ["sm", "ab"].filter(function (x) { return ok[x]; });
+      if (!tipi.length || H.giri < 3) return out;
+      var ult = H.sfUlt; if (!ult) { try { ult = localStorage.getItem(SF_ULT); } catch (e) {} }
+      if (tipi.length === 2) tipi = ult === "sm" ? ["ab", "sm"] : ult === "ab" ? ["sm", "ab"] : mescola(tipi);
+      if (H.giri >= 7 && tipi.length === 2) return [{ dopo: 2, tipo: tipi[0] }, { dopo: 5, tipo: tipi[1] }];
+      return [{ dopo: Math.ceil(H.giri / 2), tipo: tipi[0] }];
+    }
+    // la sfida dopo questa categoria (o nulla)
+    function sfidaQui() {
+      if (!H.sfPiano) H.sfPiano = H.smFatto ? [] : pianoSfide();   // (una partita ripresa da una copia di prima)
+      if (!H.sfFatte) H.sfFatte = {};
+      for (var i = 0; i < H.sfPiano.length; i++) { var x = H.sfPiano[i]; if (x.dopo === H.giro && !H.sfFatte[x.dopo + x.tipo]) return x.tipo; }
+      return null;
+    }
+    function sfidaVia(tipo) { if (!H.sfFatte) H.sfFatte = {}; H.sfFatte[H.giro + tipo] = 1; H.sfUlt = tipo; try { localStorage.setItem(SF_ULT, tipo); } catch (e) {} }
+    // finita una sfida: un'altra sfida qui (le prove), la classifica o la categoria dopo
+    function dopoSfida() { ferma(); var sf = sfidaQui(); if (sf) return sf === "ab" ? abIntro() : smIntro(); if (H.giro >= H.giri) return fine(); nuovoGiro(); }
+    // il tema: mai l'ultimo di chi c'è (nessuno ha lo stesso tema due volte di fila); meglio uno che nessuno ha avuto di recente
+    function smTema() {
+      var temi = TEMI(), f = window.__quizSmTema && temaDi(window.__quizSmTema);
+      if (f) return f;
+      var ult = {}, rec = {};
+      [smLeggi(SM_ULT).slice(-3)].concat(presenti().map(function (p) { return p.id === IO ? [] : (H.smUlt[p.id] || []); })).forEach(function (l) {
+        if (l.length) ult[l[l.length - 1]] = 1;
+        l.forEach(function (x) { rec[x] = 1; });
+      });
+      var a = temi.filter(function (x) { return !rec[x.id]; });
+      if (!a.length) a = temi.filter(function (x) { return !ult[x.id]; });
+      if (!a.length) a = temi;
+      return a[Math.floor(Math.random() * a.length)];
+    }
+    // le 20 parole: tra 9 e 11 per parte; prima quelle che non ha visto nessuno, poi quelle viste solo dagli amici, poi le mie più vecchie
+    function smPesca(tema) {
+      var mie = smLeggi(SM_MEM), pos = {}; mie.forEach(function (h, i) { pos[h] = i + 1; });
+      function ordina(l) {
+        return mescola(l).map(function (i) { var h = smChiave(tema, i); return { i: i, v: pos[h] ? 2 + pos[h] / 1e5 : H.smAmici[h] ? 1 : 0 }; })
+          .sort(function (a, b) { return a.v - b.v; }).map(function (x) { return x.i; });
+      }
+      var sx = [], dx = []; tema.p.forEach(function (w, i) { (w[1] ? dx : sx).push(i); });
+      var n = Math.min(SM_N, tema.p.length), nSx = Math.round(n / 2) - 1 + Math.floor(Math.random() * 3);
+      nSx = Math.max(n - dx.length, Math.min(sx.length, nSx));
+      return mescola(ordina(sx).slice(0, nSx).concat(ordina(dx).slice(0, n - nSx)));
+    }
+    function smIntro() {
+      ferma();
+      sfidaVia("sm");
+      var tema = smTema(); if (!tema) return dopoSfida();
+      H.smFatto = true;
+      H.sm = { tema: tema.id, par: smPesca(tema), ord: {}, r: {}, sec: TM.smSec > 0 ? TM.smSec / 1000 : Math.max(10, +tema.sec || SM_SEC), fine: 0, resta: 0, ris: null };
+      presenti().forEach(function (p) { smAggiungi(p.id, true); });
+      smIntroVai();
+    }
+    function smIntroVai() {
+      ferma();
+      H.passo = "smIntro"; H.scadenza = Date.now() + TM.smIntro;
+      t.aCheSiamo("🔀 Sfida a sorpresa");
+      bd();
+      H.to = setTimeout(function () { H.to = null; smVia(H.sm.sec * 1000); }, TM.smIntro);
+    }
+    // l'ordine di ognuno (a caso, diverso per ognuno) e le sue risposte: «.» = non ancora, «0» = a sinistra, «1» = a destra
+    function smAggiungi(id, zitto) {
+      var S = H.sm; if (!S || S.ord[id]) return;
+      var o = []; for (var i = 0; i < S.par.length; i++) o.push(i);
+      S.ord[id] = mescola(o); S.r[id] = new Array(S.par.length + 1).join(".");
+      if (!zitto) bd();
+    }
+    var smT = null;
+    function smVia(ms) {
+      ferma();
+      H.passo = "smista"; H.sm.fine = Date.now() + ms; H.scadenza = H.sm.fine;
+      bd();
+      H.to = setTimeout(function () { H.to = null; smChiudi(); }, ms + SM_GRAZIA);
+    }
+    // una parola smistata { a: "sm", n: il posto nel SUO ordine, l: 0 sinistra / 1 destra }: vale la prima volta, mai dopo il tempo
+    function smMossa(p, m) {
+      var S = H.sm; if (H.passo !== "smista" || !S || !S.r[p.id]) return;
+      if (Date.now() > S.fine + SM_GRAZIA) return;
+      var n = +m.n, l = +m.l, r = S.r[p.id]; if (!(n >= 0 && n < r.length) || (l !== 0 && l !== 1) || r.charAt(n) !== ".") return;
+      S.r[p.id] = r.slice(0, n) + l + r.slice(n + 1);
+      if (!smT) smT = setTimeout(function () { smT = null; if (H.passo === "smista") bd(); }, 350);   // (la foto al massimo ~3 volte al secondo: ognuno vede già le sue)
+      smControlla();
+    }
+    // hanno finito tutti (chi c'è): un attimo e i risultati
+    function smControlla() {
+      var S = H.sm; if (H.passo !== "smista" || !S || H.smTutti) return;
+      var pr = presenti().filter(function (p) { return S.r[p.id]; }); if (!pr.length) return;
+      if (pr.every(function (p) { return S.r[p.id].indexOf(".") < 0; })) { ferma(); H.smTutti = true; H.to = setTimeout(function () { H.to = null; H.smTutti = false; smChiudi(); }, TM.tutti); }
+    }
+    function smChiudi() {
+      if (H.passo !== "smista") return;
+      ferma(); if (smT) { clearTimeout(smT); smT = null; }
+      var S = H.sm, tema = temaDi(S.tema), righe = [], sbagliate = {}, viste = {};
+      Object.keys(S.r).forEach(function (id) {
+        var p = pById(id); if (!p) return;
+        var r = S.r[id], g = 0, f = 0;
+        for (var i = 0; i < r.length; i++) {
+          var c = r.charAt(i); if (c === ".") continue;
+          var pi = S.ord[id][i]; f++; viste[pi] = (viste[pi] || 0) + 1;
+          if (+c === smGiusto(tema, S.par[pi])) g++; else sbagliate[pi] = (sbagliate[pi] || 0) + 1;
+        }
+        var pt = (g - (f - g)) * SM_PUNTI;
+        p.punti += pt;
+        righe.push({ id: id, g: g, f: f, pt: pt });
+      });
+      righe.sort(function (a, b) { return b.pt - a.pt || b.f - a.f; });
+      var top = righe[0] && righe[0].pt > 0 && !(righe[1] && righe[1].pt === righe[0].pt) ? righe[0].id : null;
+      var piuF = righe.slice().sort(function (a, b) { return b.f - a.f; }), veloce = piuF[0] && piuF[0].f > 0 && !(piuF[1] && piuF[1].f === piuF[0].f) ? piuF[0].id : null;
+      var trap = null;   // 😈 la parola sbagliata da più persone (almeno 2)
+      Object.keys(sbagliate).forEach(function (pi) { if (sbagliate[pi] >= 2 && (!trap || sbagliate[pi] > trap.n)) trap = { i: S.par[+pi], n: sbagliate[pi], di: viste[pi] }; });
+      S.ris = { righe: righe, top: top, veloce: veloce !== top ? veloce : null, trap: trap };
+      H.passo = "smRis"; H.scadenza = Date.now() + TM.smRis;
+      bd();
+      H.to = setTimeout(function () { H.to = null; smPoi(); }, TM.smRis);
+    }
+    function smPoi() { dopoSfida(); }
+    // nella foto: il tema, le parole (i numeri del tema), l'ordine e le risposte di ognuno; ai risultati i punti
+    function smVm() {
+      var S = H.sm; if (!S || !(H.passo === "smIntro" || H.passo === "smista" || H.passo === "smRis")) return null;
+      return { tema: S.tema, par: S.par, ord: S.ord, r: S.r, sec: S.sec, ris: H.passo === "smRis" ? S.ris : null };
+    }
+
+    // ----- 🔗 l'Abbinamento -----
+    // il tema: come lo Smistamento (mai l'ultimo di chi c'è, meglio uno che nessuno ha avuto di recente)
+    function abTema() {
+      var temi = TEMI_AB(), f = window.__quizAbTema && temaAbDi(window.__quizAbTema);
+      if (f) return f;
+      var ult = {}, rec = {};
+      [smLeggi(AB_ULT).slice(-3)].concat(presenti().map(function (p) { return p.id === IO ? [] : (H.abUlt[p.id] || []); })).forEach(function (l) {
+        if (l.length) ult[l[l.length - 1]] = 1;
+        l.forEach(function (x) { rec[x] = 1; });
+      });
+      var a = temi.filter(function (x) { return !rec[x.id]; });
+      if (!a.length) a = temi.filter(function (x) { return !ult[x.id]; });
+      if (!a.length) a = temi;
+      return a.length ? a[Math.floor(Math.random() * a.length)] : null;
+    }
+    // le AB_N coppie: prima quelle che non ha visto nessuno, poi quelle viste solo dagli amici, poi le mie più vecchie. Lo stesso pezzo
+    // (Sicilia, Van Gogh) al massimo AB_RIP volte: tante coppie hanno lo stesso compagno, ma mai due nelle stesse 5 (abOrdina)
+    var AB_RIP = 3;
+    function abK(tema, i, l) { return String(tema.p[i][l]).toLowerCase().trim(); }
+    function abPesca(tema) {
+      var mie = smLeggi(AB_MEM), pos = {}; mie.forEach(function (h, i) { pos[h] = i + 1; });
+      var lista = mescola(tema.p.map(function (w, i) { return i; })).map(function (i) { var h = abChiave(tema, i); return { i: i, v: pos[h] ? 2 + pos[h] / 1e5 : H.abAmici[h] ? 1 : 0 }; })
+        .sort(function (a, b) { return a.v - b.v; });
+      var na = {}, nb = {}, out = [];
+      lista.forEach(function (x) {
+        if (out.length >= AB_N) return;
+        var ka = abK(tema, x.i, 0), kb = abK(tema, x.i, 1);
+        if ((na[ka] || 0) >= AB_RIP || (nb[kb] || 0) >= AB_RIP) return;
+        na[ka] = (na[ka] || 0) + 1; nb[kb] = (nb[kb] || 0) + 1; out.push(x.i);
+      });
+      return out.slice(0, Math.floor(out.length / AB_G) * AB_G);
+    }
+    // l'ordine di uno: a caso, ma nelle stesse 5 mai due pezzi uguali (né a sinistra né a destra: sarebbe una coppia con due risposte)
+    function abOrdina(S, tema) {
+      var base = []; for (var i = 0; i < S.par.length; i++) base.push(i);
+      var o = base;
+      function urta(i, p) {
+        var ka = abK(tema, S.par[i], 0), kb = abK(tema, S.par[i], 1);
+        for (var q = Math.floor(p / AB_G) * AB_G; q < p; q++) if (abK(tema, S.par[o[q]], 0) === ka || abK(tema, S.par[o[q]], 1) === kb) return true;
+        return false;
+      }
+      // (si mescola e si sistema in avanti; se nelle ultime 5 resta un doppione si riprova da capo: con al massimo AB_RIP uguali va quasi sempre al primo colpo)
+      for (var giro = 0; giro < 40; giro++) {
+        o = mescola(base); var ok = true;
+        for (var p = 0; p < o.length; p++) {
+          if (!urta(o[p], p)) continue;
+          for (var q = p + 1; q < o.length; q++) if (!urta(o[q], p)) { var tt = o[p]; o[p] = o[q]; o[q] = tt; break; }
+          if (urta(o[p], p)) ok = false;
+        }
+        if (ok) break;
+      }
+      return o;
+    }
+    function abIntro() {
+      ferma(); sfidaVia("ab");
+      var tema = abTema(), par = tema ? abPesca(tema) : [];
+      if (par.length < AB_G) return dopoSfida();
+      H.ab = { tema: tema.id, par: par, ord: {}, r: {}, e: {}, k: {}, sb: {}, sec: TM.abSec > 0 ? TM.abSec / 1000 : Math.max(10, +tema.sec || AB_SEC), fine: 0, resta: 0, ris: null };
+      presenti().forEach(function (p) { abAggiungi(p.id, true); });
+      abIntroVai();
+    }
+    function abIntroVai() {
+      ferma();
+      H.passo = "abIntro"; H.scadenza = Date.now() + TM.abIntro;
+      t.aCheSiamo("🔗 Sfida a sorpresa");
+      bd();
+      H.to = setTimeout(function () { H.to = null; abVia(H.ab.sec * 1000); }, TM.abIntro);
+    }
+    // l'ordine di ognuno (a caso, diverso per ognuno); r: «.» = da fare, «1» = abbinata; e: le coppie sbagliate; k: l'ultima mossa presa
+    function abAggiungi(id, zitto) {
+      var S = H.ab; if (!S || S.ord[id]) return;
+      S.ord[id] = abOrdina(S, temaAbDi(S.tema)); S.r[id] = new Array(S.par.length + 1).join("."); S.e[id] = 0; S.k[id] = 0;
+      if (!zitto) bd();
+    }
+    var abT = null;
+    function abVia(ms) {
+      ferma();
+      H.passo = "abbina"; H.ab.fine = Date.now() + ms; H.scadenza = H.ab.fine;
+      bd();
+      H.to = setTimeout(function () { H.to = null; abChiudi(); }, ms + AB_GRAZIA);
+    }
+    // una coppia { a: "ab", k, x, y }: in fila (k = l'ultima + 1), mai dopo il tempo, solo nel gruppo dove sta
+    function abMossa(p, m) {
+      var S = H.ab; if (H.passo !== "abbina" || !S || !S.r[p.id]) return;
+      if (Date.now() > S.fine + AB_GRAZIA) return;
+      var k = +m.k; if (k !== (S.k[p.id] || 0) + 1) return;
+      S.k[p.id] = k;
+      var r = S.r[p.id], x = +m.x, y = +m.y, g = abGruppoDi(r);
+      if (!(x >= 0 && x < r.length && y >= 0 && y < r.length) || r.charAt(x) !== "." || r.charAt(y) !== "." || Math.floor(x / AB_G) !== g || Math.floor(y / AB_G) !== g) return;
+      if (x === y) S.r[p.id] = r.slice(0, x) + "1" + r.slice(x + 1);
+      else {
+        S.e[p.id] = (S.e[p.id] || 0) + 1;
+        var kk = S.par[S.ord[p.id][x]] + "-" + S.par[S.ord[p.id][y]]; if (!S.sb[kk]) S.sb[kk] = {}; S.sb[kk][p.id] = 1;   // (😈 per «la trappola»)
+      }
+      if (!abT) abT = setTimeout(function () { abT = null; if (H.passo === "abbina") bd(); }, 350);
+      abControlla();
+    }
+    function abControlla() {
+      var S = H.ab; if (H.passo !== "abbina" || !S || H.abTutti) return;
+      var pr = presenti().filter(function (p) { return S.r[p.id]; }); if (!pr.length) return;
+      if (pr.every(function (p) { return S.r[p.id].indexOf(".") < 0; })) { ferma(); H.abTutti = true; H.to = setTimeout(function () { H.to = null; H.abTutti = false; abChiudi(); }, TM.tutti); }
+    }
+    function abChiudi() {
+      if (H.passo !== "abbina") return;
+      ferma(); if (abT) { clearTimeout(abT); abT = null; }
+      var S = H.ab, righe = [];
+      Object.keys(S.r).forEach(function (id) {
+        var p = pById(id); if (!p) return;
+        var g = S.r[id].replace(/[^1]/g, "").length, e = S.e[id] || 0, pt = (g - e) * SM_PUNTI;
+        p.punti += pt;
+        righe.push({ id: id, g: g, e: e, pt: pt });
+      });
+      righe.sort(function (a, b) { return b.pt - a.pt || b.g - a.g; });
+      var top = righe[0] && righe[0].pt > 0 && !(righe[1] && righe[1].pt === righe[0].pt) ? righe[0].id : null;
+      var piuG = righe.slice().sort(function (a, b) { return b.g - a.g; }), veloce = piuG[0] && piuG[0].g > 0 && !(piuG[1] && piuG[1].g === piuG[0].g) ? piuG[0].id : null;
+      var trap = null;   // 😈 la coppia sbagliata da più persone (almeno 2)
+      Object.keys(S.sb).forEach(function (kk) { var n = Object.keys(S.sb[kk]).length, ab = kk.split("-"); if (n >= 2 && (!trap || n > trap.n)) trap = { a: +ab[0], b: +ab[1], n: n }; });
+      S.ris = { righe: righe, top: top, veloce: veloce !== top ? veloce : null, trap: trap };
+      H.passo = "abRis"; H.scadenza = Date.now() + TM.abRis;
+      bd();
+      H.to = setTimeout(function () { H.to = null; dopoSfida(); }, TM.abRis);
+    }
+    // nella foto: il tema, le coppie (i numeri del tema), l'ordine, le coppie fatte, gli sbagli e l'ultima mossa presa di ognuno; ai risultati i punti
+    function abVm() {
+      var S = H.ab; if (!S || !(H.passo === "abIntro" || H.passo === "abbina" || H.passo === "abRis")) return null;
+      return { tema: S.tema, par: S.par, ord: S.ord, r: S.r, e: S.e, k: S.k, sec: S.sec, ris: H.passo === "abRis" ? S.ris : null };
+    }
+    function tira(p, tipo, chi) {
+      if (!MALUS[tipo]) return;
+      if (!puoTirare()) return privato(p.id, { t: "avv", testo: "⏰ Troppo tardi: la domanda è partita. Il potere resta tuo" });
+      var mano = H.mani[p.id] || [], i = mano.indexOf(tipo);
+      if (i < 0) return privato(p.id, manoMsg(p.id));
+      if (H.tirato[p.id] || H.passa[p.id]) return privato(p.id, { t: "avv", testo: "Un potere a domanda: il prossimo alla domanda dopo" });
+      var q = pById(chi);
+      if (!q || q.via || q.id === p.id) return;
+      var gia = H.colpitiCat[p.id] || [];
+      if (gia.indexOf(chi) >= 0) return privato(p.id, { t: "avv", testo: q.nome + " l'hai già colpito: alla prossima categoria" });
+      var su = H.colpi.filter(function (c) { return c.a === chi; });
+      if (su.length >= COLPI_MAX) return privato(p.id, { t: "avv", testo: q.nome + " ha già 3 poteri in arrivo: scegli un altro" });
+      if (su.some(function (c) { return c.m === tipo; })) return privato(p.id, { t: "avv", testo: q.nome + " ha già " + MALUS[tipo].art + " " + MALUS[tipo].nome + " in arrivo: manda un altro potere" });
+      mano.splice(i, 1); H.mani[p.id] = mano;
+      H.colpi.push({ m: tipo, da: p.id, a: chi }); H.tirato[p.id] = chi; H.colpitiCat[p.id] = gia.concat([chi]);
+      privato(p.id, manoMsg(p.id));
+      bd();
+      controllaPoteri();
+    }
+    // ⚡ la schermata dei poteri prima della domanda nd: 8 s, o finché hanno deciso tutti; se nessuno può tirare, niente schermata
+    function vaiPoteri(nd) {
+      ferma();
+      H.ndP = nd; H.passa = {}; H.pChiude = false;
+      if (!chiSceglie().length) return domanda(nd);
+      H.passo = "poteri"; H.scadenza = Date.now() + TM.poteri;
+      bd();
+      H.to = setTimeout(function () { H.to = null; domanda(nd); }, TM.poteri);
+    }
+    function controllaPoteri() {
+      if (H.passo !== "poteri" || H.pChiude || chiSceglie().length) return;
+      ferma(); H.pChiude = true;
+      H.scadenza = Math.min(H.scadenza, Date.now() + TM.poteriTutti); bd();
+      H.to = setTimeout(function () { H.to = null; domanda(H.ndP); }, Math.max(0, H.scadenza - Date.now()));
+    }
+    function passa(p) {   // «Non tiro»
+      if (H.passo !== "poteri" || H.tirato[p.id] || H.passa[p.id]) return;
+      H.passa[p.id] = 1; bd(); controllaPoteri();
+    }
+    function mossa(p, m) {
+      if (m.a === "voto") return vota(p, String(m.c || ""));
+      if (m.a === "risp") return risponde(p, m);
+      if (m.a === "tira") return tira(p, String(m.m || ""), String(m.chi || ""));
+      if (m.a === "passo") return passa(p);
+      if (m.a === "sm") return smMossa(p, m);   // 🔀
+      if (m.a === "ab") return abMossa(p, m);   // 🔗
+    }
+    function fine() {
+      if (H.fase !== "gioco") return;
+      ferma();
+      H.classifica = classificaDa(H.players);
+      H.statFine = prova ? null : statDellaFine();
+      H.fase = "fine"; bd();
+      if (prova) return;   // 🧪 la prova da solo non conta: niente classifica della serata, XP né trofei
+      if (t.risultato) t.risultato(H.classifica.map(function (r) { return { nome: r.nome, pos: r.pos }; }));
+    }
+    // 🏆 i numeri dei trofei, contati da chi tiene la partita; nella foto SOLO a fine partita (ognuno salva i suoi sulla classifica)
+    function piu(id, k, n) { if (!n || !id) return; H.stat = H.stat || {}; var s = H.stat[id] = H.stat[id] || {}; s[k] = (s[k] || 0) + n; }
+    function statDellaFine() {
+      if (H.players.length < MIN) return null;
+      var out = {};
+      H.classifica.forEach(function (c) {
+        var s = H.stat && H.stat[c.id] || {};
+        out[c.id] = { giuste: s.giuste || 0, a500: s.a500 || 0, tiri: s.tiri || 0, catPerfette: s.catPerfette || 0, sottoMalus: s.sottoMalus || 0,
+          vittorie: c.pos === 1 && H.players.length >= 3 ? 1 : 0 };   // (vincere in due non conta)
+      });
+      return out;
+    }
+    function nuova() {
+      if (H.fase !== "fine") return;
+      ferma(); H.fase = "lobby"; H.passo = "voto"; H.classifica = null; H.players = presenti(); entrano(false);
+      H.players.forEach(function (p) { p.punti = 0; p.giuste = 0; });
+      H.mani = {}; H.colpi = []; H.colpiOra = []; H.tirato = {}; H.colpitiCat = {}; H.dom = null; H.ris = null; H.passa = {}; H.mani0 = {}; H.sm = null; H.ab = null;
+      if (prova) return comincia();   // 🧪 «Un'altra prova»: si ricomincia subito, coi stessi Bot
+      bd();
+    }
+    t.onRivincita = nuova;
+    // (solo per le prove: lo stato di chi tiene la partita, e i malus in mano scelti)
+    window.__quizH = function () { return H; };
+    window.__quizMani = function (id, tipi) { H.mani[id] = tipi.slice(); H.mani0[id] = tipi.slice(); privato(id, manoMsg(id)); bd(); };
+    window.__quizMossa = function (id, m) { var p = pById(id); if (p && !p.via && H.fase === "gioco") mossa(p, m); };   // (una mossa come se arrivasse da quel telefono)
+
+    var cbHost = { sonoHost: true, myId: IO, prova: prova, onComincia: comincia, onNuova: nuova,
+      onMossa: function (m) { var p = pById(IO); if (p && !p.via && H.fase === "gioco" && H.passo !== "ripresa") mossa(p, m); },
+      onEsci: function () {
+        function via() { uscito = true; ferma(); fermaBot(); if (!prova) t.ricorda(null); rete.chiudi(); t.esci(); }
+        if (H.fase === "gioco") return prova ? t.conferma("Uscire dalla prova?", null, "Esci", via) : t.conferma("Chiudere la partita per tutti?", "Gli amici tornano alla home.", "Chiudi", via);
+        via();
+      } };
+    if (prova) { H.codice = "PROVA"; H.pronta = true; comincia(); }   // 🧪 niente saletta: si comincia subito
+    else if (riprendo) { if (H.fase === "gioco") respiro(respiroMs); else bd(); } else bd();
+  }
+
+  // =========================================================
+  //  ⏱️ L'OROLOGIO DI CHI TIENE LA PARTITA (5 dic 2026 sera, per la domanda che si scrive: le risposte escono nello stesso momento
+  //  su tutti i telefoni). Come la Mini Asta: ogni ospite chiede l'ora a chi tiene la partita ({ t: "ora", c } → { t: "ora", to, c, h })
+  //  e tiene il viaggio più corto (il più preciso); in più ogni foto porta la sua ora (vm.ora): chi la riceve sa che l'ora di chi tiene
+  //  la partita è almeno quella (chi guarda soltanto non può chiedere: usa solo questa). Si rifà tutto quando cambia chi tiene la
+  //  partita e quando l'orologio del telefono salta (Date.now confrontato con performance.now, che non salta). MAI l'ora del
+  //  telefono presa così com'è.
+  // =========================================================
+  var QO = { off: 0, cam: [], stima: null, di: null, base: null, ping: null };
+  function oraH(cb) { if (!cb || cb.sonoHost) return Date.now(); saltoQO(); return Date.now() + QO.off; }
+  function azzeraQO(di) { QO.cam = []; QO.stima = null; QO.off = 0; QO.di = di; QO.base = window.performance && performance.now ? Date.now() - performance.now() : null; }
+  function contaQO() {
+    var b = null; QO.cam.forEach(function (c) { if (!b || c.rtt < b.rtt) b = c; });
+    var o = b ? b.off : null;
+    if (QO.stima != null && (o == null || QO.stima > o)) o = QO.stima;   // (la foto dice che l'ora di là è ALMENO quella)
+    QO.off = o == null ? 0 : o;
+  }
+  function campioneQO(c, h) {
+    var adesso = Date.now(), rtt = adesso - c;
+    if (!(rtt >= 0 && rtt < 20000) || !(h > 0)) return;
+    QO.cam.push({ rtt: rtt, off: h + rtt / 2 - adesso }); if (QO.cam.length > 16) QO.cam.shift();
+    contaQO();
+  }
+  function stimaQO(h) { if (!(h > 0)) return; var x = h - Date.now(); if (QO.stima == null || x > QO.stima) { QO.stima = x; contaQO(); } }
+  function saltoQO() {
+    if (!(window.performance && performance.now)) return;
+    var b = Date.now() - performance.now();
+    if (QO.base == null) { QO.base = b; return; }
+    if (Math.abs(b - QO.base) > 300) { azzeraQO(QO.di); if (QO.ping) QO.ping(5); }   // l'orologio del telefono è saltato: si rimisura
+  }
+
+  // =========================================================
+  //  OSPITE: disegna le foto dell'host e manda solo le sue mosse
+  // =========================================================
+  function ospite(t, codice) {
+    if (!(window.SGNet && SGNet.disponibile())) return senzaRete(t);
+    var S = { rete: null, myId: null, nome: "", vm: null, chiuso: false };
+    azzeraQO(null);
+    // ⏱️ l'ora a chi tiene la partita: 5 subito (e quando cambia chi la tiene), una ogni 4 s durante la partita, 3 al ritorno in primo piano
+    function chiediOra(n) {
+      if (t.guarda) return;   // (chi guarda soltanto non può mandare niente: usa l'ora delle foto)
+      for (var k = 0; k < n; k++) setTimeout(function () { if (!S.chiuso && S.rete && S.myId) S.rete.invia({ t: "ora", c: Date.now() }); }, k * 150);
+    }
+    QO.ping = chiediOra;
+    var ivOra = setInterval(function () {
+      if (S.chiuso) return clearInterval(ivOra);
+      if (S.vm && S.vm.fase === "gioco" && UI && UI.s && document.body.contains(UI.s)) chiediOra(1);
+    }, 4000);
+    function sveglia() { if (!document.hidden && !S.chiuso) { saltoQO(); chiediOra(3); } }
+    document.addEventListener("visibilitychange", sveglia);
+    // 📸 (6 dic 2026, il proprietario: «dal 2° giro l'ospite non vedeva più il voto dell'host») una foto persa per strada (la rete che
+    //    singhiozza, l'app un attimo in secondo piano proprio quando si apre il voto) NON si aspetta più fino alla foto dopo, che nel voto può
+    //    non arrivare mai: la risposta all'ora (ogni 4 s, e 3 volte appena si torna nell'app) dice il numero dell'ultima foto di chi tiene la
+    //    partita; se è più avanti della mia, la chiedo (foto, solo a me). E un mio voto o una mia risposta che non risulta nella foto dopo
+    //    1,5 s si rimanda uguale (chi tiene la partita tiene il primo e scarta i doppioni): prima il tasto restava acceso ma non contava.
+    function chiediFoto() { var ora = Date.now(); if (S.chiuso || !S.rete || !S.myId || t.guarda || ora - (S.chiesta || 0) < 1500) return; S.chiesta = ora; S.rete.invia({ t: "foto" }); }
+    var ivRim = setInterval(function () {
+      if (S.chiuso) return clearInterval(ivRim);
+      var v = S.vm, ora = Date.now(); if (!v || v.fase !== "gioco" || !UI || !S.myId || t.guarda) return;
+      var vv = UI.vVoto;
+      if (v.passo === "voto" && vv && vv.mio && !(v.voti || {})[S.myId] && ora - (vv.mioT || 0) > 1500 && ora - (S.rimV || 0) > 1500) { S.rimV = ora; cb.onMossa({ a: "voto", c: vv.mio }); }
+      var D = UI.D;
+      if (v.passo === "domanda" && D && D.risposto != null && v.dom && D.k === v.dom.k && (v.risposto || []).indexOf(S.myId) < 0 && ora - (D.rispT || 0) > 1500 && ora - (S.rimR || 0) > 1500) { S.rimR = ora; cb.onMossa({ a: "risp", k: D.k, i: D.risposto, ms: Math.round(D.ms) }); }
+      var Vs = UI.vSm, hr = v.passo === "smista" && v.sm && v.sm.r && v.sm.r[S.myId];   // 🔀 una parola smistata che nella foto non c'è dopo 1,5 s si rimanda (chi tiene la partita tiene la prima)
+      if (hr && Vs && Vs.inv) Object.keys(Vs.inv).forEach(function (n) { var x = Vs.inv[n]; if (hr.charAt(+n) !== ".") { delete Vs.inv[n]; return; } if (ora - x.t > 1500) { x.t = ora; cb.onMossa({ a: "sm", n: +n, l: x.l }); } });
+      // 🔗 le coppie che chi tiene la partita non ha ancora preso (anche dopo che ha ricaricato): si rimandano tutte, in fila
+      var Va = UI.vAb, ha = v.passo === "abbina" && v.ab && v.ab.r && v.ab.r[S.myId];
+      if (ha && Va && Va.mosse && Va.mosse.length) {
+        var hk = (v.ab.k || {})[S.myId] || 0, pend = Va.mosse.filter(function (x) { return x.k > hk; });
+        if (pend.length && ora - pend[0].t > 1500 && ora - (S.rimA || 0) > 1500) { S.rimA = ora; pend.forEach(function (x) { x.t = ora; cb.onMossa({ a: "ab", k: x.k, x: x.x, y: x.y }); }); }
+      }
+    }, 1500);
+    function chiusa() { S.chiuso = true; clearInterval(ivOra); clearInterval(ivRim); document.removeEventListener("visibilitychange", sveglia); if (QO.ping === chiediOra) QO.ping = null; }
+    var cb = { sonoHost: false, myId: null,
+      onMossa: function (m) { if (S.rete) S.rete.invia(Object.assign({ t: "mossa" }, m)); },
+      onEsci: function () {
+        function via() { chiusa(); if (S.rete) S.rete.chiudi(); t.esci(); }
+        if (t.guarda) return t.conferma("Smetti di guardare?", null, "Esci", via);
+        if (S.vm && S.vm.fase === "gioco") return t.conferma("Uscire dalla partita?", null, "Esci", via);
+        via();
+      } };
+    if (t.nomeProfilo()) { S.nome = t.nomeProfilo(); collega(); } else chiediNome();
+    function chiediNome() {
+      var s = t.schermata({ icona: "💡", titolo: "Entra nella partita", sotto: "Stanza " + String(codice).toUpperCase(), indietro: t.esci });
+      var input = t.el("input", { type: "text", placeholder: "Il tuo nome", maxlength: "16", class: "link-campo" });
+      s._contenuto.appendChild(input);
+      s._piede.appendChild(t.el("button", { class: "btn btn-primario", text: "Entra ▶", onclick: function () {
+        try { SG.audioCtx && SG.audioCtx(); } catch (e) {}
+        S.nome = (input.value || "").trim().slice(0, 16) || "Amico"; collega();
+      } }));
+      t.mostra(s);
+    }
+    function collega() {
+      attesa();
+      S.rete = SGNet.entra(codice, {
+        onAperto: function (id) { S.myId = id; cb.myId = id; S.rete.invia({ t: "join", nome: S.nome, omino: t.mioOmino(S.nome), viste: vistePerJoin(), sm: smPerJoin(), ab: abPerJoin() }); chiediOra(5); },   // (👥 le domande che ho già visto)
+        onMsg: function (m) {
+          if (!m || !m.t) return;
+          if (m.to && m.to !== S.myId) return;
+          if (m.t === "ora") { if (+m.nf > (S.nf || 0)) chiediFoto(); return campioneQO(+m.c, +m.h); }   // (📸 chi tiene la partita ha mandato una foto che non ho visto)
+          if (m.t === "vm") {
+            if (m.vm && m.vm.tiene !== QO.di) { azzeraQO(m.vm.tiene); chiediOra(5); }   // (chi tiene la partita è cambiato: un altro orologio)
+            if (m.vm) stimaQO(+m.vm.ora);
+            if (m.vm && m.vm.tiene !== S.nfDi) S.nf = 0;   // (📸 un altro tiene la partita: contano i suoi numeri)
+            if (m.vm) { S.nfDi = m.vm.tiene; if (+m.vm.nf > (S.nf || 0)) S.nf = +m.vm.nf; }
+            S.vm = m.vm; disegna(t, m.vm, cb);
+          }
+          else riceviPriv(m);
+        },
+        onChiuso: function (perche) { chiusa(); errore(t, perche && perche.sparito ? "L'host non è tornato: la stanza è chiusa." : "L'host ha chiuso la partita."); },
+        onErrore: function () { if (S.rete) S.rete.chiudi(); erroreRete(t, "Non riesco a entrare nella stanza.", collega); }
+      });
+      if (!S.rete) senzaRete(t);
+    }
+    function attesa() {
+      var s = t.schermata({ icona: "💡", titolo: "Entro nella partita…", sotto: "Stanza " + String(codice).toUpperCase(), indietro: t.esci });
+      s._contenuto.appendChild(t.el("p", { class: "modulo-nota", style: "text-align:center;margin-top:24px", text: "Collegamento in corso…" }));
+      t.mostra(s);
+    }
+  }
+
+  // ----- i messaggi solo per me: i miei malus in mano, gli avvisi -----
+  var MIA = { mano: [], per: 0, chi: null, colpiti: [], giro: 0, partita: -1 };
+  function riceviPriv(m) {
+    if (!m) return;
+    if (m.t === "avv" || m.t === "priv") { avviso(m.testo); if (UI) { UI.inviando = false; UI.kVas = null; vassoio(UI); potRidisegna(UI); } return; }
+    if (m.t !== "mano") return;
+    var prima = MIA;
+    MIA = { mano: Array.isArray(m.mano) ? m.mano.filter(function (x) { return MALUS[x]; }) : [], tutte: Array.isArray(m.tutte) ? m.tutte.filter(function (x) { return MALUS[x]; }) : [], per: +m.per || 0, chi: m.chi || null,
+      colpiti: Array.isArray(m.colpiti) ? m.colpiti : [], giro: +m.giro || 0, partita: m.partita };
+    if (UI) {
+      UI.inviando = false;
+      if (UI.selP && MIA.mano.indexOf(UI.selP) < 0) UI.selP = null;
+      UI.kVas = null; vassoio(UI); potRidisegna(UI);
+    }
+  }
+
+  // =========================================================
+  //  DISEGNO
+  // =========================================================
+  var UI = null, FIN = null;
+  function disegna(t, vm, cb) {
+    segnaVista(vm);   // 👥 la domanda che vedo: la ricordo anche da ospite e da chi guarda
+    if (vm.fase === "lobby") { UI = FIN = null; return lobby(t, vm, cb); }
+    if (vm.fase === "fine") {
+      if (UI) { UI.loopOn = false; if (UI.D) togliEffetti(UI, UI.D); UI = null; }
+      var kf = "fine|" + vm.partita;
+      if (FIN && FIN.k === kf && FIN.t === t && document.body.contains(FIN.s)) return;
+      FIN = { k: kf, t: t, s: finale(t, vm, cb) };
+      return;
+    }
+    FIN = null;
+    if (!UI || UI.t !== t || !document.body.contains(UI.s)) UI = creaSchermo(t, cb);
+    aggiorna(UI, vm, cb);
+  }
+  function lobby(t, vm, cb) {
+    var dentro = vm.players.some(function (p) { return p.id === cb.myId; });
+    var guardano = vm.guarda || [], guardo = guardano.some(function (p) { return p.id === cb.myId; });
+    var extra = [];
+    if (guardano.length) extra.push(t.el("p", { class: "modulo-nota", text: "👀 Guardano: " + guardano.map(function (p) { return p.id === cb.myId ? "tu" : p.nome; }).join(", ") }));
+    t.lobby({ host: cb.sonoHost, codice: vm.codice, pronta: vm.pronta, min: MIN,
+      vuoti: Math.max(0, MIN - vm.players.length),
+      giocatori: vm.players.map(function (p, i) { return { id: p.id, nome: p.nome, omino: p.omino || null, host: vm.tiene ? p.id === vm.tiene : i === 0, tu: p.id === cb.myId }; }),
+      extra: extra,
+      spettatore: t.guarda ? "👀 Guardi soltanto" : guardo ? "👀 Questa volta guardi" : !cb.sonoHost && !dentro && vm.players.length >= MAX ? "👀 La stanza è piena: guardi la partita" : false,
+      attesa: "Aspetta che l'host cominci!", onComincia: cb.onComincia, onEsci: cb.onEsci });
+  }
+  // un'emoji 3D (carte/emoji); se l'immagine non arriva, l'emoji del telefono
+  function ico(el, f, ch, cls, grande) { return immagine(el, (grande ? "carte/emoji-grandi/" : "carte/emoji/") + f + ".webp", ch, cls); }
+  // (5 dic 2026 sera, dalla foto del proprietario: sull'annuncio della categoria Giostra, Melma e Fretta erano riquadri vuoti, solo il
+  //  Ghiaccio si vedeva: un'immagine che non arriva — la rete lenta, una richiesta che resta appesa — non deve MAI lasciare il buco.
+  //  Se dopo 1,5 s non c'è ancora, al suo posto l'emoji del telefono; se poi arriva, torna l'immagine. E le immagini dei poteri si
+  //  chiedono appena si apre la partita.)
+  var PRONTE = {};   // src → 1 arrivata, 2 non arriva
+  function immagine(el, src, ch, cls) {
+    var i = el("img", { class: cls || "", alt: ch || "", draggable: "false" }), s = null;
+    function aEmoji() { if (s) return; s = el("span", { class: (cls || "") + " quiz-emo", text: ch || "" }); if (i.parentNode) i.parentNode.replaceChild(s, i); }
+    i.onload = function () { PRONTE[src] = 1; if (s) { if (s.parentNode) s.parentNode.replaceChild(i, s); s = null; } };
+    i.onerror = function () { PRONTE[src] = 2; aEmoji(); };
+    i.src = src;
+    if (PRONTE[src] === 1 || (i.complete && i.naturalWidth)) return i;
+    if (PRONTE[src] === 2) { aEmoji(); return s; }
+    var gia = PARTITE[src] ? Date.now() - PARTITE[src] : 0;
+    if (gia >= 1500) { aEmoji(); return s; }   // (è in viaggio da un pezzo: non arriverà subito)
+    if (!PARTITE[src]) PARTITE[src] = Date.now();
+    setTimeout(function () { if (!(i.complete && i.naturalWidth)) aEmoji(); }, 1500 - gia);
+    return i;
+  }
+  var PARTITE = {};   // quando ogni immagine ha cominciato ad arrivare
+  function precarica(src) {
+    if (PRONTE[src] || PARTITE[src]) return;
+    PARTITE[src] = Date.now();
+    var i = new Image(); i.onload = function () { PRONTE[src] = 1; }; i.onerror = function () { PRONTE[src] = 2; }; i.src = src;
+  }
+  function vuota(n) { while (n.firstChild) n.removeChild(n.firstChild); }
+  function nomeIn(vm, id, myId) { if (id === myId) return "te"; var p = vm.players.filter(function (x) { return x.id === id; })[0]; return p ? p.nome : "?"; }
+  
+  // ─── 🎨 LA GRAFICA C (5 dic 2026 sera, il proprietario: «la C con le risposte in rilievo della B e il display della A… vogliamo fare
+  //     che c'è un colore per ogni categoria?»). La scena prende il colore della categoria (29 colori diversi in data/quiz-domande.js) con
+  //     la sua emoji 3D grande e leggera nell'angolo; il voto, l'attesa e la classifica hanno la scena neutra (nel voto ogni carta ha già
+  //     il suo colore). I colori si calcolano qui (niente color-mix: i telefoni vecchi non lo conoscono); il fondo dietro le scritte resta
+  //     scuro abbastanza perché si leggano (bianco almeno 4,5:1: luminanza del fondo fino a 0,12). Il cambio di categoria è una
+  //     dissolvenza: il fondo nuovo sale sopra il vecchio in 0,6 s (solo opacity), mai un lampo.
+  var NOTTE = [17, 20, 46], COLORI_CAT = {};
+  function rgbDi(h) { h = String(h || "#7a5be0").replace("#", ""); if (h.length === 3) h = h.replace(/./g, "$&$&"); var n = parseInt(h, 16) || 0; return [n >> 16 & 255, n >> 8 & 255, n & 255]; }
+  function aLin(c) { c /= 255; return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); }
+  function daLin(x) { x = x <= 0.0031308 ? x * 12.92 : 1.055 * Math.pow(x, 1 / 2.4) - 0.055; return Math.max(0, Math.min(255, Math.round(x * 255))); }
+  function lumDi(c) { return 0.2126 * aLin(c[0]) + 0.7152 * aLin(c[1]) + 0.0722 * aLin(c[2]); }
+  function aLum(c, L) { var l = lumDi(c) || 0.001; return c.map(function (x) { return daLin(aLin(x) * L / l); }); }   // la stessa tinta alla luminanza L
+  function mescolaC(a, b, t) { return a.map(function (x, i) { return Math.round(x + (b[i] - x) * t); }); }
+  function rgbaC(c, a) { return a == null ? "rgb(" + c.join(",") + ")" : "rgba(" + c.join(",") + "," + a + ")"; }
+  function coloriCat(hex) {
+    if (COLORI_CAT[hex]) return COLORI_CAT[hex];
+    var c = rgbDi(hex), tx = c, l = lumDi(c);   // (la luce della scena tiene un po' della chiarezza del colore: le 29 si distinguono anche scurite, grafica-c/scene.js)
+    for (var i = 0; i < 20 && lumDi(tx) < 0.5; i++) tx = mescolaC(tx, [255, 255, 255], 0.12);   // (il nome sul fondo scuro: schiarito finché si legge)
+    return (COLORI_CAT[hex] = { qc: rgbaC(c), qtx: rgbaC(tx), qa: rgbaC(c, 0.36), qb: rgbaC(c, 0.72), qg: rgbaC(c, 0.32),
+      s1: aLum(c, Math.min(0.125, 0.045 + 0.1 * Math.pow(l, 0.75))), s2: aLum(mescolaC(NOTTE, c, 0.5), Math.min(0.045, 0.018 + 0.03 * Math.pow(l, 0.75))) });
+  }
+  function varsCat(n, hex) { var k = coloriCat(hex); ["qc", "qtx", "qa", "qb", "qg"].forEach(function (x) { n.style.setProperty("--" + x, k[x]); }); }
+  var FONDO_NEUTRO = "radial-gradient(110% 55% at 88% 4%,rgba(122,91,224,.34),rgba(122,91,224,0) 70%),radial-gradient(90% 45% at 0% 104%,rgba(224,34,90,.2),rgba(224,34,90,0) 72%),linear-gradient(180deg,#1c1942 0%,#11142e 78%)";
+  function fondoCat(hex) {
+    if (!hex) return FONDO_NEUTRO;
+    var k = coloriCat(hex);
+    return "radial-gradient(110% 55% at 88% 4%," + rgbaC(k.s1, 0.95) + "," + rgbaC(k.s1, 0) + " 70%),radial-gradient(90% 45% at 0% 104%," + rgbaC(k.s1, 0.4) + "," + rgbaC(k.s1, 0) + " 72%),linear-gradient(180deg," + rgbaC(k.s2) + " 0%,#11142e 78%)";
+  }
+  // la scena della categoria a (null = neutra): un fondo nuovo che sale sopra il vecchio; i vecchi si tolgono quando è arrivato
+  function tingi(ui, a, subito) {
+    var k = a ? String(a.id) : "";
+    if (ui.tinta === k) return;
+    ui.tinta = k;
+    var L = ui.el("div", { class: "quiz-fl" + (subito ? " su" : "") });
+    L.style.background = fondoCat(a && a.colore);
+    if (a) L.appendChild(ico(ui.el, a.em, a.icona, "quiz-wm", true));
+    varsCat(ui.scena, a ? a.colore : "#7a5be0");
+    ui.fondo.appendChild(L);
+    if (!subito) { void L.offsetWidth; L.classList.add("su"); }
+    setTimeout(function () { while (ui.fondo.firstChild && ui.fondo.firstChild !== L) ui.fondo.removeChild(ui.fondo.firstChild); }, subito ? 0 : 700);
+  }
+
+  function creaSchermo(t, cb) {
+    stile();
+    var el = t.el, s = t.schermata({}); s.classList.add("quiz-piena");
+    var ui = { t: t, el: el, s: s, chip: {}, vista: null, guardo: false, aspetto: false, faccine: null, loopOn: false, selP: null, inviando: false, kVas: null, D: null, fine: 0, volati: {}, passato: null };
+    TIPI.forEach(function (tp) { precarica("carte/emoji/" + MALUS[tp].f + ".webp"); precarica(POTERI_IMG[tp] ? "carte/quiz/poteri/" + tp + ".webp" : "carte/emoji-grandi/" + MALUS[tp].f + ".webp"); });
+    ui.info = el("div", { class: "quiz-info" });
+    var esci = el("button", { class: "quiz-esci", "aria-label": "Esci", text: "‹", onclick: function () { if (ui.cb) ui.cb.onEsci(); } });
+    ui.punti = el("div", { class: "quiz-punti" });
+    ui.centro = el("div", { class: "quiz-centro" });
+    ui.vVoto = vistaVoto(ui); ui.vArg = vistaArg(ui); ui.vDom = vistaDom(ui); ui.vPot = vistaPot(ui); ui.vSm = vistaSm(ui); ui.vAb = vistaAb(ui);
+    ui.vAttesa = { box: el("div", { class: "quiz-v quiz-vattesa" }) };
+    [ui.vVoto, ui.vArg, ui.vDom, ui.vPot, ui.vSm, ui.vAb, ui.vAttesa].forEach(function (v) { ui.centro.appendChild(v.box); });
+    ui.vas = el("div", { class: "quiz-vassoio via" });
+    ui.avviso = el("div", { class: "quiz-avviso" });
+    ui.targa = !!t.guarda && !t.eliminazione;
+    ui.fondo = el("div", { class: "quiz-fondi" });   // 🎨 il fondo della scena (la grafica C)
+    ui.scena = el("div", { class: "quiz-scena" + (ui.targa ? " quiz-con-targa" : "") }, [ui.fondo, el("div", { class: "quiz-barra" }, [esci, ui.info]), ui.punti, ui.centro, ui.vas, ui.avviso]);
+    tingi(ui, null, true);
+    s._contenuto.appendChild(ui.scena);
+    t.mostra(s);
+    return ui;
+  }
+
+  function aggiorna(ui, vm, cb) {
+    if (vm.colpi) vm.colpi = vm.colpi.filter(function (c) { return c && MALUS[c.m]; });   // (🪞 un potere che non c'è più, da chi ha ancora l'app di prima)
+    ui.vm = vm; ui.cb = cb;
+    var io = null; vm.players.forEach(function (p) { if (p.id === cb.myId) io = p; });
+    ui.guardo = !io || io.via;
+    ui.aspetto = (vm.prossimi || []).some(function (p) { return p.id === cb.myId; });
+    if (MIA.partita !== vm.partita) { MIA = { mano: [], tutte: [], per: 0, chi: null, colpiti: [], giro: 0, partita: vm.partita }; ui.selP = null; }
+    ui.fine = Date.now() + (vm.resta || 0);
+    // la riga in alto (5 dic 2026: la domanda la dice già la riga della categoria, «Domanda 1 di 3»; «Guardi» la targhetta di chi guarda col link)
+    var inSm = vm.passo === "smIntro" || vm.passo === "smista" || vm.passo === "smRis";   // 🔀
+    var inAb = vm.passo === "abIntro" || vm.passo === "abbina" || vm.passo === "abRis";   // 🔗
+    var base = inSm ? "🔀 Sfida a sorpresa" : inAb ? "🔗 Sfida a sorpresa" : "Categoria " + vm.giro + " di " + vm.giri;
+    var info = vm.passo === "ripresa" ? "🔁 Si riprende" : (ui.aspetto ? "✋ Entri alla prossima categoria · " : ui.guardo && !ui.targa ? "👀 Guardi · " : "") + base;
+    if (ui.info.textContent !== info) ui.info.textContent = info;
+    chips(ui, vm, cb);
+    var vista = vm.passo === "ripresa" ? "attesa" : (vm.passo === "voto" || vm.passo === "scelta") ? "voto" : vm.passo === "argomento" ? "arg" : vm.passo === "poteri" ? "pot" : inSm ? "sm" : inAb ? "ab" : "dom";
+    if (ui.vista !== vista) {
+      ui.vista = vista; ui.scena.setAttribute("data-v", vista);
+      ui.vVoto.box.classList.toggle("on", vista === "voto");
+      ui.vArg.box.classList.toggle("on", vista === "arg");
+      ui.vDom.box.classList.toggle("on", vista === "dom");
+      ui.vPot.box.classList.toggle("on", vista === "pot");
+      ui.vSm.box.classList.toggle("on", vista === "sm");
+      ui.vAb.box.classList.toggle("on", vista === "ab");
+      ui.vAttesa.box.classList.toggle("on", vista === "attesa");
+      if (vista !== "dom" && ui.D) { togliEffetti(ui, ui.D); ui.D = null; }
+    }
+    // 🎨 la scena: neutra nel voto (finché la luce non ha scelto) e nell'attesa, del colore della categoria nel resto
+    var tSm = inSm && vm.sm && temaDi(vm.sm.tema), tAb = inAb && vm.ab && temaAbDi(vm.ab.tema);
+    tingi(ui, vista === "attesa" ? null : vista === "voto" ? (vm.passo === "scelta" && ui.vVoto.vinto && ui.vVoto.vintoId ? argDi(ui.vVoto.vintoId) : null) : vista === "sm" ? (tSm ? { id: "sm-" + tSm.id, colore: tSm.colore || "#ff9a4a", em: tSm.em, icona: tSm.icona } : null) : vista === "ab" ? (tAb ? { id: "ab-" + tAb.id, colore: tAb.colore || "#4fd8ff", em: tAb.em, icona: tAb.icona } : null) : argDi(vm.cat));
+    if (vista === "voto") aggiornaVoto(ui, vm, cb);
+    else if (vista === "arg") aggiornaArg(ui, vm);
+    else if (vista === "dom") aggiornaDom(ui, vm, cb);
+    else if (vista === "pot") aggiornaPot(ui, vm, cb);
+    else if (vista === "sm") aggiornaSm(ui, vm, cb);
+    else if (vista === "ab") aggiornaAb(ui, vm, cb);
+    else attesaRipresa(ui, vm);
+    vassoio(ui);
+    if (ui.guardo && !ui.targa && !ui.faccine) { ui.faccine = ui.t.faccine(); if (ui.faccine) ui.scena.insertBefore(ui.faccine, ui.avviso); }
+    if (ui.faccine) ui.faccine.style.display = ui.guardo ? "" : "none";
+    avviaLoop(ui);
+  }
+
+  // ----- i punteggi in alto: nome, punti, ✓ chi ha votato o risposto, i malus ricevuti in questa domanda -----
+  function chips(ui, vm, cb) {
+    ui.punti.classList.toggle("tanti", vm.players.length > 6);
+    ui.punti.classList.toggle("guardo", !!ui.guardo);   // 👀 chi guarda vede la ✓ di chi ha già risposto (mai cosa: le risposte solo al risultato)
+    var kc = vm.dom ? vm.dom.k : "";
+    var scriveOra = vm.passo === "domanda" && vm.dom && (!ui.D || ui.D.k !== vm.dom.k || ui.D.scrive);   // ✍️ mentre si scrive la domanda i poteri non si vedono
+    var fatti = vm.passo === "domanda" ? (vm.risposto || []) : vm.passo === "voto" ? Object.keys(vm.voti || {}) : vm.passo === "poteri" ? (vm.tirato || []).concat(vm.passa || []) :
+      vm.passo === "smista" && vm.sm ? Object.keys(vm.sm.r || {}).filter(function (id) { return vm.sm.r[id].indexOf(".") < 0; }) :
+      vm.passo === "abbina" && vm.ab ? Object.keys(vm.ab.r || {}).filter(function (id) { return vm.ab.r[id].indexOf(".") < 0; }) : [];   // (🔗 chi ha unito tutte le coppie)   // (🔀 chi ha smistato tutte le sue parole)
+    // 👀 al risultato i punti in alto cambiano solo quando la rivelazione arriva ai punti (prima si vedrebbe chi ha fatto giusto)
+    var Dr = ui.D, rivOk = !!(Dr && Dr.riv && Dr.riv.pOk && vm.dom && Dr.k === vm.dom.k && Dr.kRis === Dr.k + "|" + vm.nq);
+    var primaDeiPunti = vm.passo === "risultato" && !!vm.ris && !rivOk;
+    vm.players.forEach(function (p) {
+      var c = ui.chip[p.id];
+      if (!c) {
+        c = ui.chip[p.id] = { box: ui.el("div", { class: "quiz-chip" }), mal: ui.el("span", { class: "mal" }), ok: ui.el("i", { class: "ok", text: "✓" }), nome: ui.el("span", { class: "nm" }), pt: ui.el("b"), bolla: ui.el("span", { class: "quiz-bolla" }), km: null, kb: null };
+        c.box.appendChild(c.ok); c.box.appendChild(c.mal); c.box.appendChild(c.nome); c.box.appendChild(c.pt); c.box.appendChild(c.bolla);
+        ui.punti.appendChild(c.box);
+      }
+      var nm = (p.forse ? "📶 " : "") + p.nome;
+      if (c.nome.textContent !== nm) c.nome.textContent = nm;
+      var punti = primaDeiPunti ? p.punti - (vm.ris.presi[p.id] || 0) : p.punti;
+      var pt = fmtN(punti); if (c.pt.textContent !== pt) c.pt.textContent = pt;
+      c.pt.classList.toggle("neg", punti < 0);
+      c.box.classList.toggle("io", p.id === cb.myId);
+      c.box.classList.toggle("via", !!p.via || !!p.forse);
+      c.box.classList.toggle("fatto", fatti.indexOf(p.id) >= 0);
+      var miei = scriveOra ? [] : (vm.colpi || []).filter(function (x) { return x.a === p.id; });
+      var km = kc + "|" + miei.map(function (x) { return x.m; }).join(",");
+      if (c.km !== km) { c.km = km; vuota(c.mal); miei.forEach(function (x) { c.mal.appendChild(icoP(ui.el, x.m)); }); c.box.classList.toggle("colpito", miei.length > 0); }
+      // 🔀 ai risultati della sfida: il suo «+700» o «−200»
+      var sfR = vm.passo === "smRis" ? vm.sm && vm.sm.ris : vm.passo === "abRis" ? vm.ab && vm.ab.ris : null;   // (🔗 anche l'Abbinamento)
+      var smx = sfR && (sfR.righe || []).filter(function (x) { return x.id === p.id; })[0];
+      if (smx && smx.pt) {
+        var kbs = vm.passo + "|" + vm.partita + "|" + vm.giro;
+        if (c.kb !== kbs) {
+          c.kb = kbs; c.bolla.textContent = conSegno(smx.pt); c.bolla.classList.toggle("neg", smx.pt < 0);
+          c.bolla.style.minWidth = (c.pt.offsetWidth + 6) + "px";
+          c.bolla.classList.remove("su"); void c.bolla.offsetWidth; c.bolla.classList.add("su");
+        }
+      }
+      // a risultato: «+420» verde o «−380» rosso che sale
+      if (vm.passo === "risultato" && vm.ris && vm.ris.presi[p.id] && !primaDeiPunti) {
+        var kb = kc + "|" + vm.nq;
+        if (c.kb !== kb) {
+          c.kb = kb; var n = vm.ris.presi[p.id];
+          c.bolla.textContent = conSegno(n); c.bolla.classList.toggle("neg", n < 0);
+          c.bolla.style.minWidth = (c.pt.offsetWidth + 6) + "px";   // (copre tutto il numero dei punti)
+          c.bolla.classList.remove("su"); void c.bolla.offsetWidth; c.bolla.classList.add("su");
+        }
+      }
+    });
+    Object.keys(ui.chip).forEach(function (id) { if (!vm.players.some(function (p) { return p.id === id; })) { ui.punti.removeChild(ui.chip[id].box); delete ui.chip[id]; } });
+  }
+
+  // ----- il VOTO: tre categorie, ognuno tocca la sua (si può cambiare finché c'è tempo) -----
+  function vistaVoto(ui) {
+    var el = ui.el, box = el("div", { class: "quiz-v quiz-vvoto" });
+    var v = { box: box, tit: el("div", { class: "quiz-vtitolo", text: "Che categoria giochiamo?" }), sotto: el("div", { class: "quiz-vsotto" }),
+      bar: el("i"), opz: el("div", { class: "quiz-opzs" }), card: [], k: null, kLuce: null, luce: null, lit: -1, vinto: false, mio: null };
+    v.barra = el("div", { class: "quiz-vbar" }, [v.bar]);
+    [v.tit, v.barra, v.opz, v.sotto].forEach(function (n) { box.appendChild(n); });
+    return v;
+  }
+  function aggiornaVoto(ui, vm, cb) {
+    var v = ui.vVoto, k = vm.partita + "|" + vm.giro + "|" + (vm.opz || []).join(",") + "|" + (vm.rip || 0);
+    if (v.k !== k) {   // tre carte nuove
+      v.k = k; vuota(v.opz); v.card = []; v.kLuce = null; v.luce = null; v.lit = -1; v.vinto = false; v.mio = null;
+      (vm.opz || []).forEach(function (id) {
+        var a = argDi(id);
+        var n = ui.el("b", { class: "n" }), vt = ui.el("span", { class: "vt" });
+        var b = ui.el("button", { class: "quiz-opz", onclick: function () {
+          if (ui.guardo || !ui.vm || ui.vm.passo !== "voto" || v.mio === id) return;
+          v.mio = id; v.mioT = Date.now(); segnaVoto(ui);
+          ui.cb.onMossa({ a: "voto", c: id });
+          suona("voto");
+        } }, [ico(ui.el, a.em, a.icona, "", true), ui.el("span", { class: "tt" }, [ui.el("span", { class: "nm", text: a.nome }), vt]), n]);
+        varsCat(b, a.colore);   // (🎨 ogni carta col colore della sua categoria)
+        v.opz.appendChild(b); v.card.push({ b: b, n: n, vt: vt, id: id });
+      });
+      v.box.classList.remove("entra"); void v.box.offsetWidth; v.box.classList.add("entra");
+    }
+    if (vm.voti && vm.voti[cb.myId]) v.mio = vm.voti[cb.myId];
+    // chi ha votato cosa (i voti sono a vista)
+    v.card.forEach(function (c) {
+      var chi = vm.players.filter(function (p) { return !p.via && vm.voti && vm.voti[p.id] === c.id; });
+      var n = chi.length ? String(chi.length) : "";
+      if (c.n.textContent !== n) c.n.textContent = n;
+      var t2 = chi.map(function (p) { return p.id === cb.myId ? "tu" : p.nome; }).join(", ");
+      if (c.vt.textContent !== t2) c.vt.textContent = t2;
+      c.b.disabled = ui.guardo || vm.passo !== "voto";
+    });
+    segnaVoto(ui);
+    var sotto = vm.passo === "scelta" ? (vm.luce && vm.luce.seq.length > 1 ? "Pari! Decide la luce…" : "") :
+      ui.guardo ? "👀 Votano gli altri" : v.mio ? "Hai votato: puoi cambiare finché c'è tempo" : "Tocca la categoria che vuoi giocare";
+    if (v.sotto.textContent !== sotto) v.sotto.textContent = sotto;
+    v.barra.style.visibility = vm.passo === "voto" ? "" : "hidden";
+    if (vm.passo === "scelta" && vm.luce) {
+      var kl = k + "|" + vm.nq;
+      if (v.kLuce !== kl) { v.kLuce = kl; v.luce = { seq: vm.luce.seq, dur: vm.luce.dur, t0: Date.now() - Math.max(0, vm.luce.dur - (vm.luce.resta || 0)) }; v.lit = -1; v.vinto = false; }
+    }
+  }
+  function segnaVoto(ui) { var v = ui.vVoto; v.card.forEach(function (c) { c.b.classList.toggle("mio", !!v.mio && c.id === v.mio); }); }
+  function tempoVoto(ui) {
+    var v = ui.vVoto, vm = ui.vm; if (!vm) return false;
+    if (vm.passo === "voto") {
+      var f = Math.max(0, Math.min(1, (ui.fine - Date.now()) / 8000));
+      v.bar.style.transform = "scaleX(" + f.toFixed(4) + ")";
+      return f > 0;
+    }
+    if (vm.passo !== "scelta" || !v.luce || v.vinto) return false;
+    var L = v.luce, el = Date.now() - L.t0, n = L.seq.length;
+    if (L.dur > 0 && el < L.dur) {
+      var i = L.seq[Math.min(n - 1, Math.floor(el / (L.dur / n)))];
+      if (i !== v.lit) { v.lit = i; v.card.forEach(function (c, j) { c.b.classList.toggle("luce", j === i); }); if (!ui.guardo) suona("luce"); }
+      return true;
+    }
+    v.vinto = true;
+    var w = L.seq[n - 1];
+    v.vintoId = v.card[w] ? v.card[w].id : null;
+    if (v.vintoId) tingi(ui, argDi(v.vintoId));   // (🎨 la scena prende il colore della categoria che ha vinto)
+    v.card.forEach(function (c, j) { c.b.classList.remove("luce"); c.b.classList.toggle("vince", j === w); c.b.classList.toggle("spenta", j !== w); });
+    suona("vince");
+    return false;
+  }
+
+  // ----- l'annuncio della categoria col conto (qui si tirano i malus per la domanda 1) -----
+  function vistaArg(ui) {
+    var el = ui.el, box = el("div", { class: "quiz-v quiz-varg" });
+    var v = { box: box, ico: el("div", { class: "quiz-aico" }), nome: el("div", { class: "quiz-anome" }), dn: el("div", { class: "quiz-adn" }), conto: el("div", { class: "quiz-aconto" }), k: null, ultimo: null };
+    box.appendChild(v.ico); box.appendChild(v.nome); box.appendChild(v.dn); box.appendChild(v.conto);
+    return v;
+  }
+  function aggiornaArg(ui, vm) {
+    var v = ui.vArg, a = argDi(vm.cat), k = vm.partita + "|" + vm.giro + "|" + (vm.rip || 0) + "|" + ui.guardo;
+    if (v.k === k) return;
+    v.k = k;
+    vuota(v.ico); v.ico.appendChild(ico(ui.el, a.em, a.icona, "", true));
+    v.nome.textContent = a.nome; v.box.style.setProperty("--qc", a.colore);
+    // (chi gioca ha il vassoio, che dice già dei malus: qui solo «3 domande», 5 dic 2026)
+    // ⭐ (6 dic 2026) al posto di «3 domande» la scala delle tre: ⭐ 400 · ⭐⭐ 500 · ⭐⭐⭐ 600 (i poteri hanno la loro schermata: qui non si dice niente)
+    vuota(v.dn);
+    [1, 2, 3].forEach(function (d) { var c = ui.el("span", { class: "quiz-ascala" }); stelle(ui.el, c, d); c.appendChild(ui.el("b", { text: fmtN(PUNTI_D[d]) })); c.setAttribute("aria-label", NOMI_D[d] + " " + PUNTI_D[d]); v.dn.appendChild(c); });
+    v.ultimo = null;
+    v.box.classList.remove("entra"); void v.box.offsetWidth; v.box.classList.add("entra");
+    if (!ui.guardo) suona("arg");
+  }
+  function contoArg(ui) {
+    var v = ui.vArg, s = Math.max(0, Math.ceil((ui.fine - Date.now()) / 1000));
+    if (s !== v.ultimo) { v.ultimo = s; v.conto.textContent = s > 0 ? String(s) : "Via!"; if (!ui.guardo && s > 0 && s <= 3) suona("conto"); }
+    return s > 0;
+  }
+
+  // ----- la DOMANDA -----
+  function vistaDom(ui) {
+    var el = ui.el, box = el("div", { class: "quiz-v quiz-vdom" });
+    var v = { box: box };
+    v.cat = el("span", { class: "quiz-dcat" }); v.lato = el("span", { class: "quiz-dlato" }); v.stelle = el("span", { class: "quiz-dstelle" });
+    v.testa = el("div", { class: "quiz-dtesta" }, [v.cat, el("span", { class: "sp" }), v.stelle, v.lato]);
+    v.colpi = el("div", { class: "quiz-colpi" });
+    // ✍️ la domanda che si scrive: la parte scritta e il resto invisibile (occupa già il suo posto: il riquadro ha subito l'altezza giusta)
+    v.qa = el("span"); v.qb = el("span", { class: "qb" });
+    v.qtx = el("span", { class: "tx" }, [v.qa, v.qb]);
+    v.q = el("div", { class: "quiz-q" }, [v.qtx]);
+    // 🪙 (5 dic 2026 sera, il proprietario: «non voglio la lineetta, voglio il 500 che parte e scorre»): il numero d'oro grande, fermo a 500,
+    //    poi giù a passi di 10 come dice valore(); con la Fretta rosso e di corsa; quando rispondi si ferma col ✓; sopra i malus (si legge sempre)
+    v.pt = el("span", { class: "quiz-pt" }); v.rok = el("span", { class: "quiz-rok", text: "✓" });
+    v.riga = el("div", { class: "quiz-riga" }, [icoP(el, "fretta", "quiz-rfr"), v.rok, v.pt, el("span", { class: "quiz-ptu", text: "punti" })]);
+    v.esito = el("div", { class: "quiz-esito" });
+    v.tiri = el("div", { class: "quiz-tiri" });
+    v.risp = el("div", { class: "quiz-risp" });
+    v.btn = []; v.tx = []; v.chi = [];
+    for (var i = 0; i < 4; i++) (function (i) {
+      var tx = el("span", { class: "tx" }), chi = el("span", { class: "quiz-chi" });
+      var b = el("button", { class: "quiz-r", onclick: function () { rispondi(ui, i); } }, [tx, chi]);
+      v.btn.push(b); v.tx.push(tx); v.chi.push(chi); v.risp.appendChild(b);
+    })(i);
+    v.fx = el("div", { class: "quiz-fx" });   // le bombe e il fumo: sopra a tutto
+    [v.testa, v.colpi, v.q, v.riga, v.esito, v.tiri, v.risp, v.fx].forEach(function (n) { box.appendChild(n); });
+    // se lo schermo cambia misura a metà domanda (la barra del browser che sparisce, il telefono girato) si rimisura tutto
+    if (window.ResizeObserver) new ResizeObserver(function () { rimisura(ui); }).observe(box);
+    return v;
+  }
+  function aggiornaDom(ui, vm, cb) {
+    var v = ui.vDom; if (!vm.dom) return;
+    var D = ui.D;
+    if (!D || D.k !== vm.dom.k) {   // una domanda nuova: si prepara una volta
+      if (D) togliEffetti(ui, D);
+      var miei = vm.passo === "domanda" && !ui.guardo ? (vm.colpi || []).filter(function (c) { return c.a === cb.myId; }) : [];
+      var tipi = {}; miei.forEach(function (c) { tipi[c.m] = c; });
+      var T = tDom(vm.T || T_BASE, vm.dom.d), fr = !!tipi.fretta;   // ⭐ i tempi e il valore del suo livello (un host con l'app di prima: media)
+      // ✍️ quando ha cominciato a scriversi e quando escono le risposte, sull'orologio di chi tiene la partita (un host con l'app di prima: subito)
+      var esce = vm.esce > 0 ? +vm.esce : oraH(cb) - (vm.dopo || 0), h0 = vm.h0 > 0 && vm.h0 <= esce ? +vm.h0 : esce;
+      D = ui.D = { k: vm.dom.k, r: vm.dom.r.slice(), q: vm.dom.q, tipi: tipi, miei: miei, h0: h0, esce: esce, scrive: true, pronto: false, nScr: -1, tick: 0, T: T, fretta: fr, lim: limDi(T, fr),
+        risposto: null, ms: 0, scaduto: false, pos: [0, 1, 2, 3], giostraN: 0, gelo: null, melma: null, bombe: null, fumo: null, morsi: null, blocco: 0, kRis: null, ultimoPt: null, ultimoLato: null };
+      var a = argDi(vm.cat);
+      vuota(v.cat); v.cat.appendChild(ico(ui.el, a.em, a.icona)); v.cat.appendChild(ui.el("span", { text: a.nome }));
+      v.box.style.setProperty("--qc", a.colore);
+      v.qa.textContent = ""; v.qb.textContent = vm.dom.q;   // (la domanda è sempre pulita: il tarlo morde solo le risposte)
+      v.box.classList.add("scrive");
+      v.btn.forEach(function (b, i) {
+        b.className = "quiz-r"; b.disabled = false; b.style.order = i;
+        v.tx[i].textContent = D.r[i]; v.tx[i].className = "tx";   // (🐛 il tarlo non cambia le lettere: ci mette sopra i morsi, mettiMorsi)
+        v.chi[i].textContent = "";
+      });
+      v.risp.className = "quiz-risp" + (ui.guardo ? " guardo" : "");
+      v.box.classList.remove("ris", "stretta", "strettissima", "ra", "rb", "rc", "rd");
+      v.riga.className = "quiz-riga" + (fr ? " fretta" : ""); D.liv = ""; D.corre = false;
+      v.pt.textContent = fmtN(T.max);
+      stelle(ui.el, v.stelle, T.d); v.stelle.setAttribute("aria-label", NOMI_D[T.d]);
+      vuota(v.tiri); v.esito.textContent = "";
+      // chi mi ha colpito, coi nomi: «🟢 Melma · Paky» (il posto c'è da subito, così la domanda non si sposta; si vede quando escono le risposte)
+      vuota(v.colpi);
+      if (ui.guardo && vm.passo === "domanda") tiriGuarda(ui, vm).forEach(function (n) { v.colpi.appendChild(n); });
+      else miei.forEach(function (c) {
+        v.colpi.appendChild(ui.el("span", { class: "quiz-colpo" }, [icoP(ui.el, c.m), ui.el("span", { text: MALUS[c.m].nome + " da " + nomeIn(vm, c.da, cb.myId) })]));
+      });
+      v.colpi.classList.toggle("guarda", !!ui.guardo);
+      v.colpi.classList.toggle("on", v.colpi.childNodes.length > 0);
+      scriviDom(ui);   // ✍️ subito la parte già scritta (chi arriva tardi o ricarica la vede già scritta)
+      requestAnimationFrame(function () {
+        if (ui.D !== D) return;
+        adattaDom(ui);
+        D.misW = v.box.clientWidth; D.misH = v.box.clientHeight;
+        D.pronto = true; scriviDom(ui);   // (se il momento è già passato le risposte escono adesso, coi malus)
+      });
+    }
+    else if (D.scrive && D.pronto) scriviDom(ui);
+    if (vm.passo === "risultato" && vm.ris) mostraRisultato(ui, vm, cb);
+  }
+  // ✍️ la domanda che si scrive: ogni carattere al suo momento (a ogni fotogramma), un tic leggero ogni 4 lettere; al momento giusto
+  //    escono le risposte. Chi arriva in ritardo (più di 0,4 s) le trova già fuori, senza animazione né suoni.
+  function scriviDom(ui) {
+    var D = ui.D, v = ui.vDom, vm = ui.vm; if (!D || !D.scrive || !vm) return;
+    var ora = oraH(ui.cb), L = D.q.length;
+    if (D.pronto && (ora >= D.esce || vm.passo !== "domanda")) return esciRisposte(ui, vm.passo === "domanda" && ora - D.esce < 400);
+    var per = L ? (D.esce - D.h0) / L : 0, n = per > 0 ? Math.max(0, Math.min(L, Math.floor((ora - D.h0) / per))) : L;
+    if (n === D.nScr) return;
+    if (D.nScr < 0) D.tick = n;   // (la prima volta: niente tic per le lettere già scritte)
+    else if (n >= D.tick + 4 && !ui.guardo) { D.tick = n; suona("scrivi"); }
+    D.nScr = n; v.qa.textContent = D.q.slice(0, n); v.qb.textContent = D.q.slice(n);
+  }
+  function esciRisposte(ui, anima) {
+    var D = ui.D, v = ui.vDom, vm = ui.vm, cb = ui.cb; if (!D || !D.scrive) return;
+    D.scrive = false; D.nScr = D.q.length;
+    v.qa.textContent = D.q; v.qb.textContent = "";
+    v.box.classList.remove("scrive");
+    chips(ui, vm, cb);   // (i poteri sui punteggi escono con le risposte)
+    var inDom = vm.passo === "domanda", miei = D.miei;
+    // (👀 chi guarda: chi ha tirato cosa a chi sta nella riga dei poteri sopra la domanda, per tutta la domanda: aggiornaDom, tiriGuarda)
+    v.colpi.classList.toggle("on", inDom && v.colpi.childNodes.length > 0);
+    // dopo una ricarica il mio telefono non sa quale avevo toccato: la risposta c'è già (e niente malus)
+    var giaRisposto = inDom && !ui.guardo && (vm.risposto || []).indexOf(cb.myId) >= 0;
+    if (giaRisposto && D.risposto == null) { D.risposto = -1; chiudi(ui); v.riga.classList.add("preso"); v.pt.textContent = ""; }
+    if (inDom && !ui.guardo && !giaRisposto && anima) suona("tac");
+    // i malus si mettono coi riquadri già al loro posto (le misure giuste), poi i riquadri si accendono uno dopo l'altro (il riquadro solo
+    //   opacità: così i malus, i morsi e il ghiaccio restano esattamente sopra le loro scritte)
+    adattaDom(ui); D.misW = v.box.clientWidth; D.misH = v.box.clientHeight;   // (le etichette dei colpi sono appena comparse: si rimisura prima dei malus)
+    if (inDom && miei.length && !giaRisposto && !ui.guardo) {
+      // (chi e cosa lo dicono già le etichette sopra la domanda: qui solo il colpo; niente emoji del telefono, sui telefoni vecchi certe non ci sono)
+      //  💥 (6 dic 2026) dopo adattaDom: l'avviso si mette sulla riga della categoria, coi posti già giusti (posAvviso)
+      avviso(miei.length === 1 ? "💥 Ti hanno colpito!" : "💥 Ti hanno colpito " + miei.length + " volte!");
+      setTimeout(function () { if (ui.D === D) { suona("colpo"); vibra([60, 40, 60]); } }, anima ? 140 : 0);
+    }
+    if (inDom && !ui.guardo && D.risposto == null) mettiEffetti(ui);
+    if (anima && v.btn[0].animate) {
+      v.btn.forEach(function (b, i) {
+        var o = { duration: 190, delay: (D.pos[i] || 0) * 45, easing: "cubic-bezier(.2,.8,.3,1)", fill: "backwards" };
+        b.animate([{ opacity: 0.16 }, { opacity: 1 }], o);
+        if (v.tx[i].animate) v.tx[i].animate([{ opacity: 0 }, { opacity: 1 }], o);
+      });
+      // (la melma NO: c'è già piena, se no per un attimo si leggerebbero le risposte sotto)
+      if (v.fx.animate) v.fx.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200, delay: 120, fill: "backwards" });
+      v.riga.animate([{ opacity: 0, transform: "scale(.7)" }, { opacity: 1, transform: "none" }], { duration: 230, easing: "cubic-bezier(.2,.9,.3,1.25)" });
+    }
+  }
+  function adattaDom(ui) {
+    var b = ui.vDom.box; if (!b.classList.contains("on")) return;
+    b.classList.remove("stretta", "strettissima", "ra", "rb", "rc", "rd");
+    if (b.scrollHeight > b.clientHeight + 4) { b.classList.add("stretta"); if (b.scrollHeight > b.clientHeight + 4) { b.classList.remove("stretta"); b.classList.add("strettissima"); } }
+    if (b.classList.contains("ris")) adattaRis(ui);
+  }
+  // 👀 (6 dic 2026, il proprietario: dal secondo giro l ospite non vedeva più cosa aveva scelto lui) al risultato i nomi sulle risposte
+  //   devono vedersi SEMPRE interi: il riquadro della risposta taglia quello che non ci sta, e dal secondo giro la riga di chi ha tirato
+  //   cosa a chi toglie spazio. Se un nome non ci sta: le risposte si dividono lo spazio secondo quello che hanno dentro (ra), poi
+  //   scritte e gettoni più piccoli (rb), poi via la riga dei tiri e la domanda più piccola (rc), poi i nomi senza gettone (rd). Si
+  //   misura all inizio del risultato, quando i nomi ci sono già ma nascosti: durante la rivelazione niente si sposta.
+  var LIV_RIS = ["ra", "rb", "rc", "rd"];
+  function risTaglia(ui) {
+    var v = ui.vDom, b = v.box;
+    if (b.scrollHeight > b.clientHeight + 2 || v.risp.scrollHeight > v.risp.clientHeight + 2) return true;
+    return v.btn.some(function (x, i) {
+      var c = v.chi[i]; if (!c.firstChild) return false;
+      var cs = getComputedStyle(x), dentro = x.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+      return v.tx[i].offsetHeight + c.offsetHeight + 2 > dentro + 1 || c.scrollWidth > c.clientWidth + 1;
+    });
+  }
+  function adattaRis(ui) {
+    var b = ui.vDom.box;
+    for (var k = 0; k < LIV_RIS.length && risTaglia(ui); k++) b.classList.add(LIV_RIS[k]);
+  }
+  // lo schermo ha cambiato misura: le scritte si rifanno, le chiazze di melma tornano sopra i loro riquadri, le bombe restano dentro
+  function rimisura(ui) {
+    var D = ui.D, v = ui.vDom; if (!D || !v.box.classList.contains("on")) return;
+    var W = v.box.clientWidth, Hh = v.box.clientHeight;
+    if (!W || (D.misW === W && D.misH === Hh)) return;
+    D.misW = W; D.misH = Hh;
+    var M = D.melma;   // (le gocce escono sotto il riquadro: mentre si misura non ci sono)
+    if (M) M.ch.forEach(function (K) { K.box.style.display = "none"; });
+    adattaDom(ui);
+    if (M) { M.ch.forEach(function (K) { K.box.style.display = ""; }); posMelma(ui); }
+    if (D.bombe) D.bombe.Z = zonaBombe(ui);
+    if (D.morsi) mettiMorsi(ui, true);   // (i morsi tornano sulle loro lettere, senza il crunch)
+    if (D.fumo) { var Zf = zonaBombe(ui), fs = D.fumo.el.style; fs.left = Zf.x0 + "px"; fs.top = Zf.y0 + "px"; fs.width = (Zf.x1 - Zf.x0) + "px"; fs.height = (Zf.y1 - Zf.y0) + "px"; }
+  }
+  function mettiEffetti(ui) {
+    var D = ui.D; if (!D) return;
+    if (D.tipi.ghiaccio) mettiGhiaccio(ui);
+    if (D.tipi.melma) mettiMelma(ui);
+    if (D.tipi.bombe) mettiBombe(ui);
+    if (D.tipi.tarlo) mettiMorsi(ui);
+  }
+  function tempoDom(ui) {
+    var D = ui.D, v = ui.vDom, vm = ui.vm; if (!D || !vm) return false;
+    if (vm.passo === "risultato") {   // (dopo il risultato vengono i poteri: niente conto alla domanda dopo)
+      var lato = vm.nd < DOM_GIRO ? "Domanda " + vm.nd + " di " + DOM_GIRO : vm.giro >= vm.giri ? "Ultima domanda" : "Fine categoria";
+      if (lato !== D.ultimoLato) { D.ultimoLato = lato; v.lato.textContent = lato; }
+      return rivela(ui);   // 👀 i passi della rivelazione
+    }
+    if (vm.passo !== "domanda") return false;
+    var ora = Date.now(), dt = D.ultimoT ? Math.min(60, ora - D.ultimoT) : 16; D.ultimoT = ora;
+    var lato2 = "Domanda " + vm.nd + " di " + DOM_GIRO; if (lato2 !== D.ultimoLato) { D.ultimoLato = lato2; v.lato.textContent = lato2; }
+    if (D.scrive) { scriviDom(ui); if (D.scrive) return true; }   // ✍️ la domanda si sta scrivendo: niente 500, niente malus
+    var el = oraH(ui.cb) - D.esce;   // (dall'uscita delle risposte, sull'orologio di chi tiene la partita)
+    var f = D.fretta ? D.T.fermoF : D.T.fermo, sc = D.fretta ? D.T.scendeF : D.T.scende;
+    if (D.risposto == null && !D.scaduto) {   // (si cambia solo il numero, e i colori quando passa una soglia)
+      var pt = valore(el, D.T, D.fretta);
+      if (pt !== D.ultimoPt) {
+        D.ultimoPt = pt; v.pt.textContent = fmtN(pt);
+        var liv = pt >= D.T.max * 0.6 ? "" : pt >= D.T.max * 0.24 ? "medio" : "basso";   // (come prima con 500: 300 e 120)
+        if (liv !== D.liv) { D.liv = liv; v.riga.classList.toggle("medio", liv === "medio"); v.riga.classList.toggle("basso", liv === "basso"); }
+      }
+      var corre = el > f && pt > 0;
+      if (corre !== D.corre) { D.corre = corre; v.riga.classList.toggle("corre", corre); }
+      if (el >= D.lim) {
+        D.scaduto = true; v.riga.classList.remove("corre"); v.riga.classList.add("zero"); v.pt.textContent = "0";
+        if (!ui.guardo) { chiudi(ui); togliEffetti(ui, D); }
+      }
+    }
+    if (D.tipi.giostra && D.risposto == null && !D.scaduto && el >= GIOSTRA_OGNI * (D.giostraN + 1)) giostra(ui);
+    if (D.bombe && !D.scaduto && D.risposto == null) muoviBombe(ui, dt);
+    if (D.fumo && ora >= D.fumo.fine) togliFumo(ui);
+    return !D.scaduto || !!D.fumo;
+  }
+  function chiudi(ui) { ui.vDom.risp.classList.add("chiuse"); ui.vDom.btn.forEach(function (b) { b.disabled = true; }); }
+  function rispondi(ui, i) {
+    var D = ui.D, v = ui.vDom;
+    if (!D || D.scrive || D.risposto != null || ui.guardo || !ui.vm || ui.vm.passo !== "domanda") return;   // (✍️ prima che escano le risposte niente)
+    var ora = Date.now(), el = oraH(ui.cb) - D.esce;
+    if (el < 0 || el > D.lim) return;
+    // un malus non fa MAI toccare una risposta per sbaglio: col fumo, col ghiaccio o un attimo dopo un cambio niente risposte
+    if (D.fumo || ora < D.blocco || (D.gelo && D.gelo[i] && D.gelo[i].n > 0)) return;
+    D.risposto = i; D.ms = el; D.rispT = Date.now();
+    v.btn[i].classList.add("scelta"); chiudi(ui);
+    v.pt.textContent = fmtN(valore(el, D.T, D.fretta)); v.riga.classList.remove("corre"); v.riga.classList.add("preso");   // (si ferma sul valore preso)
+    togliEffetti(ui, D);
+    ui.cb.onMossa({ a: "risp", k: D.k, i: i, ms: Math.round(el) });
+    suona("tocco");
+  }
+  // 🧊 il ghiaccio (5 dic 2026 sera, il proprietario: «solo i rettangoli delle domande devono avere il ghiaccio»): una lastra DENTRO ogni
+  //   riquadro delle risposte (niente sopra il resto dello schermo); ognuna si rompe con 4 tocchi, solo quella che tocchi (le altre restano
+  //   chiuse, ognuna col suo conto), poi si risponde. I tocchi li prende la lastra, mai la risposta (anche il click dopo il tocco si ferma lì).
+  //   Dal 5 dic 2026 sera (il proprietario: «il ghiaccio deve coprire un po' la risposta, non essere così visibile») la lastra COPRE:
+  //   ghiaccio smerigliato fitto e la scritta sotto sfocata (classe «gelo» sul riquadro), si intuisce la forma delle parole ma non si legge.
+  //   Ferma non si muove niente; a ogni tocco il colpo (un lampo dove tocchi e la lastra che trema) e le crepe; alla rottura i cocci
+  //   cadono e svaniscono dentro il riquadro (solo spostamenti e dissolvenze) e la scritta torna nitida.
+  //   ❄️ A PASSI (8 dic 2026, il proprietario: «appena messo il ghiaccio renda illeggibile quasi tutte le risposte. Con un colpo più o meno
+  //   riesce a leggere qualcosina. Quando manca l'ultimo colpo da dare, la parola comunque deve essere leggibile, sfocata ma leggibile»):
+  //   lo smeriglio sta in un velo suo (.quiz-gvel) che a ogni colpo si fa più chiaro (solo opacity), e la scritta sotto è un po' meno
+  //   sfocata (classi g0-g3 sul riquadro: la sfocatura cambia una volta per colpo, non si anima). Uguale su ogni telefono (solo CSS).
+  var COCCI = [   // i pezzi della lastra (in % del riquadro) intorno al punto della rottura
+    [[0, 0], [38, 0], [46, 52], [0, 40]], [[38, 0], [72, 0], [46, 52]], [[72, 0], [100, 0], [100, 45], [46, 52]],
+    [[100, 45], [100, 100], [64, 100], [46, 52]], [[64, 100], [28, 100], [46, 52]], [[28, 100], [0, 100], [0, 40], [46, 52]]];
+  function mettiGhiaccio(ui) {
+    var D = ui.D, v = ui.vDom, el = ui.el;
+    D.gelo = v.btn.map(function (b, i) {
+      var badge = el("span", { class: "quiz-gb" }, [icoP(el, "ghiaccio"), el("b", { text: "4" })]);
+      var lampo = el("span", { class: "quiz-gfl" });
+      var g = el("div", { class: "quiz-ghiaccio c0", "data-i": String(i) }, [el("span", { class: "quiz-gvel" }), lampo, badge]);
+      g.addEventListener("pointerdown", function (e) { e.preventDefault(); e.stopPropagation(); colpoGhiaccio(ui, i, e.clientX, e.clientY); });
+      g.addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); });
+      b.appendChild(g); b.classList.add("gelo", "g0");
+      return { el: g, bt: b, fl: lampo, b: badge.querySelector("b") || badge, n: 4, cz: null };
+    });
+  }
+  function colpoGhiaccio(ui, i, x, y) {
+    var D = ui.D, G = D && D.gelo && D.gelo[i]; if (!G || G.n <= 0 || D.fumo || D.risposto != null) return;
+    G.n--;
+    suona(G.n > 0 ? "crack" : "rompi"); vibra(12);
+    if (G.n <= 0) {
+      cocciGhiaccio(ui, G, x, y);
+      G.el.className = "quiz-ghiaccio rotto"; G.bt.classList.remove("gelo", "g0", "g1", "g2", "g3");
+      var tx = G.bt.querySelector(".tx"); if (tx && tx.animate) tx.animate([{ opacity: 0.35 }, { opacity: 1 }], { duration: 320, easing: "ease-out" });
+      D.blocco = Date.now() + 320;   // il tocco che lo rompe non diventa una risposta
+      setTimeout(function () { if (G.el.parentNode) G.el.parentNode.removeChild(G.el); }, 60);
+      return;
+    }
+    G.el.className = "quiz-ghiaccio c" + (4 - G.n);
+    G.bt.classList.remove("g0", "g1", "g2", "g3"); G.bt.classList.add("g" + (4 - G.n));   // ❄️ la scritta un po' meno sfocata a ogni colpo
+    if (G.b) G.b.textContent = String(G.n);
+    // il colpo: un lampo bianco dove tocchi, che svanisce
+    var r = G.el.getBoundingClientRect();
+    var px = x != null && r.width ? Math.max(0, Math.min(100, (x - r.left) / r.width * 100)) : 50, py = y != null && r.height ? Math.max(0, Math.min(100, (y - r.top) / r.height * 100)) : 50;
+    G.fl.style.setProperty("--x", px.toFixed(1) + "%"); G.fl.style.setProperty("--y", py.toFixed(1) + "%");
+    if (G.fl.animate) G.fl.animate([{ opacity: 0.9 }, { opacity: 0 }], { duration: 260, easing: "ease-out" });
+  }
+  // i cocci: sei pezzi della lastra (stessa tinta, ognuno ritagliato fermo) che si staccano, cadono e svaniscono DENTRO il riquadro
+  function cocciGhiaccio(ui, G, x, y) {
+    var el = ui.el, wrap = el("div", { class: "quiz-gcocci" });
+    COCCI.forEach(function (p, k) {
+      var cx = 0, cy = 0; p.forEach(function (q) { cx += q[0]; cy += q[1]; }); cx /= p.length; cy /= p.length;
+      var pz = el("i", { class: "quiz-gpz" });
+      pz.style.clipPath = "polygon(" + p.map(function (q) { return q[0] + "% " + q[1] + "%"; }).join(",") + ")";
+      pz.style.transformOrigin = cx.toFixed(1) + "% " + cy.toFixed(1) + "%";
+      wrap.appendChild(pz);
+      if (pz.animate) {
+        var dx = (cx - 46) * 0.28, rot = (k % 2 ? 1 : -1) * (8 + k * 3);
+        pz.animate([{ transform: "none", opacity: 1 }, { transform: "translate(" + dx.toFixed(1) + "px," + (34 + k * 4) + "px) rotate(" + rot + "deg)", opacity: 0 }],
+          { duration: 480 + k * 25, easing: "cubic-bezier(.45,0,.85,.55)", fill: "forwards" });
+      }
+    });
+    G.bt.appendChild(wrap); G.cz = wrap;
+    setTimeout(function () { if (wrap.parentNode) wrap.parentNode.removeChild(wrap); if (G.cz === wrap) G.cz = null; }, 700);
+  }
+  // 🐛 il tarlo (5 dic 2026 sera, il proprietario: «non riusciamo a mettere tipo una spaccatura in mezzo alla parola, che magari una
+  //   sola spaccatura ti spezza 2 lettere, però non del tutto… fai tipo 2 tarli per risposta… a seconda della lunghezza»): le lettere
+  //   restano scritte; sopra ci sono i MORSI, buchi irregolari col bordo di legno scuro e qualche briciola, ognuno a cavallo di 2 lettere
+  //   della stessa parola, che restano mezze visibili (la parte di fuori e quella sopra o sotto). 1 morso fino a 6 lettere, 2 fino a 16,
+  //   3 oltre; mai sulla prima lettera della risposta, mai due attaccati, mai una parola coperta tutta. Dove cadono lo decide il seme
+  //   (uguale su tutti i telefoni). Ognuno arriva col suo «crunch» (il tarlo spunta dal buco e rientra: spostamenti e dissolvenze), poi
+  //   fermo, sempre quelli. I morsi non prendono il dito (pointer-events:none): toccarli è toccare la risposta.
+  var LETTERA = /[A-Za-zÀ-ÿ0-9]/;
+  function quantiMorsi(s) { var n = (String(s).match(/[A-Za-zÀ-ÿ0-9]/g) || []).length; return n <= 6 ? 1 : n <= 16 ? 2 : 3; }
+  function postiMorsi(s, seme) {
+    var parole = [], w = null, cand = [];
+    for (var i = 0; i < s.length; i++) { if (LETTERA.test(s[i])) { if (!w) { w = { a: i, b: i }; parole.push(w); } w.b = i; } else w = null; }
+    // le coppie di lettere (j, j+1) della stessa parola da almeno 3 lettere; mai la prima della risposta; nelle parole lunghe mai la prima della parola
+    parole.forEach(function (p) { var n = p.b - p.a + 1; if (n < 3) return; for (var j = Math.max(1, p.a + (n >= 4 ? 1 : 0)); j < p.b; j++) cand.push(j); });
+    var n = Math.min(quantiMorsi(s), cand.length), r = rndDa(seme), scelti = [];
+    for (var k = 0; k < n; k++) {   // uno in ogni pezzo della risposta, mai attaccati (almeno una lettera intera in mezzo)
+      var pezzo = cand.slice(Math.floor(cand.length * k / n), Math.floor(cand.length * (k + 1) / n)).filter(function (j) { return scelti.every(function (x) { return Math.abs(x - j) >= 3; }); });
+      if (pezzo.length) scelti.push(pezzo[Math.floor(r() * pezzo.length)]);
+    }
+    return scelti;
+  }
+  // 🐛 un buco mangiato (fatto di numeri): il bordo seghettato dai denti del tarlo, sottile e di legno chiaro; dentro scuro ma trasparente
+  //   (6 dic 2026, il Cervello: «le lettere sotto si intravedono a metà»), più scuro verso il fondo, e qualche briciola intorno
+  function svgMorso(r) {
+    var k, pt = function (a, R) { return (50 + Math.cos(a) * R).toFixed(1) + " " + (50 + Math.sin(a) * R).toFixed(1); };
+    var o = [], n = 18, a0 = r() * 6.3;
+    for (k = 0; k < n; k++) o.push(pt(a0 + k / n * Math.PI * 2, (k % 2 ? 41 : 48) * (0.92 + r() * 0.1)));   // il bordo seghettato
+    var b = [], m = 10;
+    for (k = 0; k < m; k++) b.push(pt(a0 + k / m * Math.PI * 2, 27 * (0.82 + r() * 0.26)));
+    var c = [];
+    for (k = 0; k < m; k++) c.push(pt(a0 + (k + 0.5) / m * Math.PI * 2, 13 * (0.8 + r() * 0.35)));
+    var br = "";
+    for (k = 0; k < 4; k++) { var a2 = (k / 4 + r() * 0.18) * Math.PI * 2, R = 56 + r() * 8, z = 4 + r() * 3.5;
+      br += "<path d=\"M" + pt(a2, R + z) + "L" + pt(a2 + z / R * 1.4, R - z * 0.6) + "L" + pt(a2 - z / R * 1.4, R - z * 0.4) + "Z\"/>"; }
+    return "<svg viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path class=\"o\" d=\"M" + o.join("L") + "Z\"/><path class=\"b\" d=\"M" + b.join("L") +
+      "Z\"/><path class=\"f\" d=\"M" + c.join("L") + "Z\"/><g class=\"c\">" + br + "</g></svg>";
+  }
+  function togliMorsi(D) { if (D && D.morsi) { D.morsi.forEach(function (s) { if (s.parentNode) s.parentNode.removeChild(s); }); D.morsi = null; } }
+  function mettiMorsi(ui, subito) {
+    var D = ui.D, v = ui.vDom, el = ui.el; if (!D) return;
+    togliMorsi(D); D.morsi = [];
+    var rg = document.createRange(), dopo = 0;
+    v.btn.forEach(function (b, i) {
+      var nodo = v.tx[i].firstChild; if (!nodo || nodo.nodeType !== 3) return;
+      var s = nodo.data, posti = postiMorsi(s, semeDi(D.k + "|tarlo|" + i + "|" + s)); if (!posti.length) return;
+      var strato = el("div", { class: "quiz-morsi" }); b.appendChild(strato); D.morsi.push(strato);
+      var rb = strato.getBoundingClientRect(), r = rndDa(semeDi(D.k + "|morsi|" + i)), prec = null;
+      rg.setStart(nodo, 0); rg.setEnd(nodo, 1); var p0 = rg.getBoundingClientRect();   // (la prima lettera: un morso non la tocca MAI)
+      posti.forEach(function (j) {
+        rg.setStart(nodo, j); rg.setEnd(nodo, j + 1); var a = rg.getBoundingClientRect();
+        rg.setStart(nodo, j + 1); rg.setEnd(nodo, j + 2); var c = rg.getBoundingClientRect();
+        var su = r() < 0.5 ? -1 : 1, forma = svgMorso(r);
+        if (!a.width || !c.width || Math.abs(a.top - c.top) > 2) return;   // (le due lettere su due righe: niente morso lì)
+        // 🐛 (6 dic 2026, il Cervello: «sembrano anellini sopra le lettere… il morso copre circa 2 lettere per l'altezza della scritta e le
+        //    lettere sotto si intravedono a metà»): largo quanto le 2 lettere, alto quanto la scritta; dentro il buco le lettere si intravedono
+        var h = Math.max(a.height, c.height) * 1.04, w = Math.max((a.width + c.width) * 1.02, h * 0.72);   // (sulle lettere strette, «ll» o «rr», resta un morso vero)
+        var x0 = a.right - rb.left - w / 2;
+        if (Math.abs(a.top - p0.top) < 2) x0 = Math.max(x0, p0.right - rb.left + 0.8);   // (sulla riga della prima lettera: il morso si sposta a destra, mai sopra di lei)
+        if (prec && Math.abs(prec.top - a.top) < 2 && x0 < prec.right + 3) { var dx = prec.right + 3 - x0; x0 += dx; w -= dx; }   // (mai due morsi attaccati)
+        if (x0 + w > rb.width - 1) w = rb.width - 1 - x0;
+        if (w < h * 0.45) return;
+        prec = { top: a.top, right: x0 + w };
+        var m = el("div", { class: "quiz-morso" });
+        m.style.left = x0.toFixed(1) + "px"; m.style.top = ((a.top + a.bottom) / 2 - rb.top - h / 2 + su * h * 0.04).toFixed(1) + "px";
+        m.style.width = w.toFixed(1) + "px"; m.style.height = h.toFixed(1) + "px";
+        m.innerHTML = forma;
+        strato.appendChild(m);
+        if (subito || !m.animate) return;
+        // il crunch: il buco si apre e il tarlo spunta dal buco e rientra (solo transform e opacity)
+        var t = ico(el, MALUS.tarlo.f, MALUS.tarlo.e, "quiz-tarlo-su"), th = Math.round(h * 1.25);
+        t.style.width = t.style.height = th + "px"; t.style.fontSize = Math.round(th * 0.8) + "px";
+        t.style.left = (a.right - rb.left - th / 2).toFixed(1) + "px"; t.style.top = ((a.top + a.bottom) / 2 - rb.top - th / 2).toFixed(1) + "px";
+        strato.appendChild(t);
+        m.animate([{ transform: "scale(.15)", opacity: 0 }, { transform: "scale(1.18)", opacity: 1, offset: 0.6 }, { transform: "none", opacity: 1 }], { duration: 280, delay: dopo, easing: "ease-out", fill: "backwards" });
+        var ta = t.animate([{ transform: "translateY(35%) scale(.6)", opacity: 0 }, { transform: "translateY(-55%) scale(1)", opacity: 1, offset: 0.45 }, { transform: "translateY(-45%) scale(1)", opacity: 1, offset: 0.7 }, { transform: "translateY(30%) scale(.6)", opacity: 0 }],
+          { duration: 620, delay: dopo, easing: "ease-in-out", fill: "both" });
+        ta.onfinish = function () { if (t.parentNode) t.parentNode.removeChild(t); };
+        (function (ms) { setTimeout(function () { if (ui.D === D && D.morsi) suona("morso"); }, ms); })(dopo);
+        dopo += 150;
+      });
+    });
+  }
+  // 🎠 la giostra (5 dic 2026 sera, il proprietario tramite il Cervello: «il movimento deve essere da giostra»): ogni 2 secondi
+  //   (GIOSTRA_OGNI), per tutta la domanda, tutte e 4 le risposte fanno UN passo in giro: ognuna scende di un posto e l'ultima torna in
+  //   cima passando DIETRO le altre (più piccola e velata). Solo transform e opacity. Il tocco vale per la risposta che si vede davvero
+  //   sotto il dito anche mentre gira (il telefono guarda dove si vede il riquadro, e quella che passa dietro sta sotto le altre); se il
+  //   dito si appoggia su una e si alza su un'altra non vale niente: mai una per sbaglio.
+  var GIRO_MS = 430;
+  function giostra(ui) {
+    var D = ui.D, v = ui.vDom;
+    D.giostraN++;
+    var nuova = D.pos.map(function (p) { return (p + 1) % 4; });
+    var prima = v.btn.map(function (b) { return b.getBoundingClientRect().top; });
+    D.pos = nuova; v.btn.forEach(function (b, i) { b.style.order = nuova[i]; });
+    posMelma(ui, prima);   // le chiazze di melma girano coi loro riquadri
+    v.btn.forEach(function (b, i) {
+      var dy = prima[i] - b.getBoundingClientRect().top;
+      if (!dy || !b.animate) return;
+      if (nuova[i] === 0) {   // l'ultima torna in cima dietro le altre
+        b.style.zIndex = "1";
+        var a = b.animate(giroDietro(dy), { duration: GIRO_MS, easing: "cubic-bezier(.45,.05,.4,1)" });
+        a.onfinish = a.oncancel = function () { b.style.zIndex = ""; };
+      } else {
+        b.style.zIndex = "2";
+        var a2 = b.animate([{ transform: "translateY(" + dy + "px)" }, { transform: "none" }], { duration: GIRO_MS, easing: "cubic-bezier(.3,.8,.3,1)" });
+        a2.onfinish = a2.oncancel = function () { b.style.zIndex = ""; };
+      }
+    });
+    suona("giostra");
+  }
+  function giroDietro(dy) {
+    return [{ transform: "translateY(" + dy + "px)", opacity: 1 }, { transform: "translateY(" + (dy * 0.82) + "px) scale(.88)", opacity: 0.5, offset: 0.18 },
+      { transform: "translateY(" + (dy * 0.18) + "px) scale(.88)", opacity: 0.5, offset: 0.82 }, { transform: "none", opacity: 1 }];
+  }
+  // 🟢 la melma (5 dic 2026, il proprietario: «non vorrei che la melma coprisse tutto lo schermo… copre solamente i riquadri, così
+  //   puoi pulire la parte centrale per vedere subito le risposte»): UNA CHIAZZA PER RISPOSTA, col bordo irregolare e qualche goccia
+  //   che cola; la domanda si legge. Si toglie strofinando: quando il centro di un riquadro (dove c'è la scritta) è pulito, quella
+  //   chiazza se ne va con lo «splat». Un tocco fermo dove ERA già pulito vale come tocco lì sotto (sul ghiaccio o sulla risposta):
+  //   mai un tocco per sbaglio. Le chiazze stanno sopra i riquadri (anche quando la giostra li sposta o lo schermo cambia misura).
+  var MELMA = { fuori: 10, gocce: 22, pennello: 24, cella: 9, basta: 0.8 };
+  function mettiMelma(ui) {
+    var D = ui.D, v = ui.vDom, M = { ch: [] };
+    v.btn.forEach(function (b, i) { var K = chiazza(ui, b, i); if (K) M.ch.push(K); });
+    if (M.ch.length) D.melma = M;
+  }
+  function chiazza(ui, b, i) {
+    var D = ui.D, v = ui.vDom, bw = b.offsetWidth, bh = b.offsetHeight;
+    if (!bw || bh < 20) return null;
+    var F = MELMA.fuori, G = MELMA.gocce, W = bw + 2 * F, H = bh + F + G, dpr = Math.min(2, window.devicePixelRatio || 1);
+    var box = document.createElement("div"); box.className = "quiz-melma";
+    var c = document.createElement("canvas"); c.width = Math.round(W * dpr); c.height = Math.round(H * dpr);
+    box.appendChild(c);
+    var x = c.getContext("2d"); x.scale(dpr, dpr);
+    disegnaChiazza(x, F, bw, bh, G, rndDa(semeDi(D.k + "|melma|" + i)));
+    // il centro da pulire: dove c'è la scritta (un po' più largo), almeno metà del riquadro per lungo e per largo
+    var br = b.getBoundingClientRect(), rg = document.createRange(); rg.selectNodeContents(v.tx[i]);
+    var tr = rg.getBoundingClientRect(); if (!tr.width) tr = { left: br.left + bw * 0.25, right: br.left + bw * 0.75, top: br.top + bh * 0.3, bottom: br.top + bh * 0.7 };
+    var x0 = Math.max(4, Math.min(tr.left - br.left - 6, bw * 0.25)), x1 = Math.min(bw - 4, Math.max(tr.right - br.left + 6, bw * 0.75));
+    var y0 = Math.max(3, Math.min(tr.top - br.top - 3, bh * 0.25)), y1 = Math.min(bh - 3, Math.max(tr.bottom - br.top + 3, bh * 0.75));
+    var nx = Math.max(2, Math.ceil((x1 - x0) / MELMA.cella)), ny = Math.max(2, Math.ceil((y1 - y0) / MELMA.cella));
+    var K = { i: i, box: box, c: c, x: x, dpr: dpr, bw: bw, bh: bh, F: F, G: G, z: { x0: x0 + F, y0: y0 + F, cw: (x1 - x0) / nx, ch: (y1 - y0) / ny, nx: nx, ny: ny },
+      puliti: {}, n: 0, d: null, via: false };
+    v.risp.appendChild(box);
+    posChiazza(ui, K);
+    function pos(e) { var r = box.getBoundingClientRect(); return { x: (e.clientX - r.left) * (bw / (r.width || bw)) + F, y: (e.clientY - r.top) * (bh / (r.height || bh)) + F }; }
+    box.addEventListener("pointerdown", function (e) {
+      e.preventDefault(); e.stopPropagation();
+      if (D.fumo || K.via || D.risposto != null) return;
+      var p = pos(e);
+      K.d = { p: p, mosso: 0, era: pulitoIn(K, p) };   // se lì era GIÀ pulito il tocco fermo passa sotto (si guarda prima di pulire)
+      pulisci(ui, K, p);
+      try { box.setPointerCapture(e.pointerId); } catch (er) {}
+    });
+    box.addEventListener("pointermove", function (e) {
+      if (!K.d || K.via) return;
+      var p = pos(e), dx = p.x - K.d.p.x, dy = p.y - K.d.p.y, d = Math.hypot(dx, dy), passi = Math.max(1, Math.ceil(d / 8));
+      for (var k = 1; k <= passi && !K.via; k++) pulisci(ui, K, { x: K.d.p.x + dx * k / passi, y: K.d.p.y + dy * k / passi });
+      if (K.d) { K.d.mosso += d; K.d.p = p; }   // (se la chiazza è appena andata via col suo «splat», il dito non c'è più)
+    });
+    function su(e) {
+      var d = K.d; K.d = null;
+      if (!d || d.mosso > 10 || !d.era || K.via || e.type !== "pointerup") return;
+      // un tocco fermo dove si vedeva già sotto: vale come tocco lì (sul ghiaccio o sulla risposta)
+      box.style.pointerEvents = "none";
+      var sotto = document.elementFromPoint(e.clientX, e.clientY);
+      box.style.pointerEvents = "";
+      if (!sotto || !sotto.closest) return;
+      var gh = sotto.closest(".quiz-ghiaccio"); if (gh) return colpoGhiaccio(ui, +gh.getAttribute("data-i"));
+      var bt = sotto.closest(".quiz-r"); if (bt) { var j = ui.vDom.btn.indexOf(bt); if (j >= 0) rispondi(ui, j); }
+    }
+    box.addEventListener("pointerup", su); box.addEventListener("pointercancel", su);
+    return K;
+  }
+  // il disegno: la chiazza intorno al riquadro (bordo che si gonfia e rientra), le gocce che colano sotto, macchie, bolle e un filo di luce
+  function disegnaChiazza(x, F, bw, bh, G, rnd) {
+    var r = Math.min(20, bh / 2 - 1), ox = F, oy = F;
+    var lati = [[bw - 2 * r, 0], [Math.PI * r / 2, 1], [bh - 2 * r, 0], [Math.PI * r / 2, 1], [bw - 2 * r, 0], [Math.PI * r / 2, 1], [bh - 2 * r, 0], [Math.PI * r / 2, 1]];
+    var P = lati.reduce(function (s, l) { return s + Math.max(0, l[0]); }, 0);
+    function base(s) {   // il punto del riquadro (angoli tondi) a distanza s lungo il bordo, e la sua normale verso fuori
+      var cx = [ox + bw - r, ox + bw - r, ox + r, ox + r], cy = [oy + r, oy + bh - r, oy + bh - r, oy + r];
+      for (var k = 0; k < 8; k++) {
+        var L = Math.max(0, lati[k][0]);
+        if (s <= L || k === 7) {
+          var t = L ? Math.min(1, s / L) : 0, q = k >> 1;
+          if (!lati[k][1]) {
+            if (q === 0) return [ox + r + t * (bw - 2 * r), oy, 0, -1];
+            if (q === 1) return [ox + bw, oy + r + t * (bh - 2 * r), 1, 0];
+            if (q === 2) return [ox + bw - r - t * (bw - 2 * r), oy + bh, 0, 1];
+            return [ox, oy + bh - r - t * (bh - 2 * r), -1, 0];
+          }
+          var a = -Math.PI / 2 + (q * Math.PI / 2) + t * Math.PI / 2;
+          return [cx[q] + Math.cos(a) * r, cy[q] + Math.sin(a) * r, Math.cos(a), Math.sin(a)];
+        }
+        s -= L;
+      }
+    }
+    // il bordo: onde grandi e lente (bozzi e rientri) più onde piccole; rientra al massimo di 4 px (si vede un pezzo di riquadro, mai la scritta)
+    var n = Math.max(28, Math.round(P / 7)), k1 = 2 + Math.floor(rnd() * 3), k2 = 6 + Math.floor(rnd() * 4), f1 = rnd() * 6.3, f2 = rnd() * 6.3, pts = [];
+    for (var j = 0; j < n; j++) {
+      var p = base(j / n * P), t = j / n;
+      var o = 3 + 3.6 * Math.sin(t * 6.283 * k1 + f1) + 1.7 * Math.sin(t * 6.283 * k2 + f2) + (rnd() - 0.5) * 1.6;
+      o = Math.max(-4, Math.min(F - 1, o));
+      pts.push([p[0] + p[2] * o, p[1] + p[3] * o]);
+    }
+    function bordo() {   // la curva morbida che passa per i punti
+      x.beginPath();
+      var m0 = [(pts[n - 1][0] + pts[0][0]) / 2, (pts[n - 1][1] + pts[0][1]) / 2]; x.moveTo(m0[0], m0[1]);
+      for (var j = 0; j < n; j++) { var a = pts[j], b = pts[(j + 1) % n]; x.quadraticCurveTo(a[0], a[1], (a[0] + b[0]) / 2, (a[1] + b[1]) / 2); }
+      x.closePath();
+    }
+    var g = x.createLinearGradient(0, oy - F, 0, oy + bh + G);
+    g.addColorStop(0, "#7ee352"); g.addColorStop(0.5, "#43b02c"); g.addColorStop(1, "#227f18");
+    x.fillStyle = g;
+    // le gocce che colano dal bordo di sotto (2 o 3, mai negli angoli)
+    var ng = bw > 220 ? 3 : 2, yb = oy + bh;
+    for (var d = 0; d < ng; d++) {
+      var xd = ox + r + 12 + (bw - 2 * r - 24) * ((d + 0.2 + rnd() * 0.6) / ng), w = 4 + rnd() * 4, L = 9 + rnd() * (G - 12), rb = w * 0.6;
+      x.beginPath(); x.moveTo(xd - w - 3, yb - 3);
+      x.bezierCurveTo(xd - w * 0.5, yb + 1, xd - rb, yb + L * 0.45, xd - rb, yb + L);
+      x.arc(xd, yb + L, rb, Math.PI, 0, true);
+      x.bezierCurveTo(xd + rb, yb + L * 0.45, xd + w * 0.5, yb + 1, xd + w + 3, yb - 3);
+      x.closePath(); x.fill();
+      x.beginPath(); x.arc(xd - rb * 0.35, yb + L - rb * 0.2, rb * 0.3, 0, Math.PI * 2); x.fillStyle = "rgba(230,255,210,.7)"; x.fill(); x.fillStyle = g;
+    }
+    bordo(); x.fill();
+    for (var e = 0, ne = 2 + Math.floor(rnd() * 3); e < ne; e++) {   // qualche schizzo staccato, sopra e ai lati
+      var lato = rnd(), ex, ey, er = 1.5 + rnd() * 2;
+      if (lato < 0.6) { ex = ox + r + rnd() * (bw - 2 * r); ey = 2 + er + rnd() * 2; }
+      else { ex = lato < 0.8 ? 2 + er : ox + bw + F - 2 - er; ey = oy + r + rnd() * Math.max(1, bh - 2 * r); }
+      x.beginPath(); x.arc(ex, ey, er, 0, Math.PI * 2); x.fill();
+    }
+    x.save(); bordo(); x.clip();
+    var area = bw * bh;
+    for (var s = 0, ns = Math.round(area / 900); s < ns; s++) {   // macchie più chiare e più scure
+      var sx = ox + rnd() * bw, sy = oy + rnd() * bh, sw = 8 + rnd() * Math.min(34, bh * 0.6);
+      x.beginPath(); x.ellipse(sx, sy, sw, sw * (0.45 + rnd() * 0.45), rnd() * 3, 0, Math.PI * 2);
+      x.fillStyle = rnd() < 0.5 ? "rgba(160,245,100," + (0.22 + rnd() * 0.3).toFixed(2) + ")" : "rgba(20,90,20," + (0.18 + rnd() * 0.25).toFixed(2) + ")";
+      x.fill();
+    }
+    for (var u = 0, nu = Math.round(area / 1400); u < nu; u++) {   // le bolle
+      var ux = ox + rnd() * bw, uy = oy + rnd() * bh, ur = 2 + rnd() * Math.min(6, bh * 0.08);
+      x.beginPath(); x.arc(ux, uy, ur, 0, Math.PI * 2); x.fillStyle = "rgba(190,255,150,.35)"; x.fill();
+      x.lineWidth = 1; x.strokeStyle = "rgba(225,255,200,.7)"; x.stroke();
+      x.beginPath(); x.arc(ux - ur * 0.35, uy - ur * 0.35, ur * 0.28, 0, Math.PI * 2); x.fillStyle = "rgba(255,255,255,.85)"; x.fill();
+    }
+    bordo(); x.lineWidth = 6; x.strokeStyle = "rgba(205,255,170,.28)"; x.stroke();   // la luce appena dentro il bordo
+    x.restore();
+    bordo(); x.lineWidth = 1.6; x.strokeStyle = "rgba(18,80,16,.6)"; x.stroke();
+  }
+  // la chiazza sopra il suo riquadro (stessa misura; la tela esce un po' ai lati e sotto per il bordo e le gocce)
+  function posChiazza(ui, K) {
+    var b = ui.vDom.btn[K.i], bw = b.offsetWidth, bh = b.offsetHeight, sx = bw / K.bw, sy = bh / K.bh, s = K.box.style, cs = K.c.style;
+    s.left = b.offsetLeft + "px"; s.top = b.offsetTop + "px"; s.width = bw + "px"; s.height = bh + "px";
+    s.zIndex = 7 - (ui.D.pos[K.i] || 0);   // quella più in alto sopra: le sue gocce colano sulla chiazza di sotto
+    cs.left = (-K.F * sx).toFixed(1) + "px"; cs.top = (-K.F * sy).toFixed(1) + "px";
+    cs.width = ((K.bw + 2 * K.F) * sx).toFixed(1) + "px"; cs.height = ((K.bh + K.F + K.G) * sy).toFixed(1) + "px";
+  }
+  // tutte le chiazze al loro posto; con prima (le altezze di prima, per riquadro) scivolano come i riquadri della giostra
+  function posMelma(ui, prima) {
+    var M = ui.D && ui.D.melma; if (!M) return;
+    M.ch.forEach(function (K) {
+      if (K.via) return;
+      posChiazza(ui, K);
+      if (prima && K.box.animate) {
+        var dy = prima[K.i] - K.box.getBoundingClientRect().top;
+        if (!dy) return;
+        if (ui.D.pos[K.i] === 0 && dy > 0) {   // torna in cima dietro le altre, come il suo riquadro
+          var z = K.box.style.zIndex; K.box.style.zIndex = "3";
+          var a = K.box.animate(giroDietro(dy), { duration: GIRO_MS, easing: "cubic-bezier(.45,.05,.4,1)" });
+          a.onfinish = a.oncancel = function () { K.box.style.zIndex = z; };
+        } else K.box.animate([{ transform: "translateY(" + dy + "px)" }, { transform: "none" }], { duration: GIRO_MS, easing: "cubic-bezier(.3,.8,.3,1)" });
+      }
+    });
+  }
+  function pulitoIn(K, p) {   // in quel punto la melma è già tolta?
+    if (p.x < 0 || p.y < 0 || p.x >= K.bw + 2 * K.F || p.y >= K.bh + K.F + K.G) return true;
+    try { return K.x.getImageData(Math.floor(p.x * K.dpr), Math.floor(p.y * K.dpr), 1, 1).data[3] < 60; } catch (e) { return false; }
+  }
+  function pulisci(ui, K, p) {
+    if (K.via) return;
+    var R = MELMA.pennello, x = K.x, z = K.z;
+    x.globalCompositeOperation = "destination-out"; x.beginPath(); x.arc(p.x, p.y, R, 0, Math.PI * 2); x.fill(); x.globalCompositeOperation = "source-over";
+    var c0 = Math.max(0, Math.floor((p.x - R - z.x0) / z.cw)), c1 = Math.min(z.nx - 1, Math.floor((p.x + R - z.x0) / z.cw));
+    var r0 = Math.max(0, Math.floor((p.y - R - z.y0) / z.ch)), r1 = Math.min(z.ny - 1, Math.floor((p.y + R - z.y0) / z.ch));
+    for (var cx = c0; cx <= c1; cx++) for (var cy = r0; cy <= r1; cy++) {
+      var mx = z.x0 + (cx + 0.5) * z.cw, my = z.y0 + (cy + 0.5) * z.ch;
+      if (Math.hypot(mx - p.x, my - p.y) < R && !K.puliti[cx + "," + cy]) { K.puliti[cx + "," + cy] = 1; K.n++; }
+    }
+    if (K.n >= z.nx * z.ny * MELMA.basta) { togliChiazza(K); suona("splat"); }
+  }
+  function togliChiazza(K) {
+    if (K.via) return; K.via = true; K.d = null;
+    K.box.classList.add("via");
+    setTimeout(function () { if (K.box.parentNode) K.box.parentNode.removeChild(K.box); }, 360);
+  }
+  function togliMelma(D) {
+    var M = D.melma; if (!M) return; D.melma = null;
+    M.ch.forEach(togliChiazza);
+  }
+  // 💣 le bombe che camminano (5 dic 2026 sera, il proprietario: «devono girare solo attorno alle domande, non pure sopra, sotto»): SOLO
+  //   sopra e tra i 4 riquadri delle risposte, mai sulla domanda, sul numero o sotto l'ultima risposta; il tocco prende la bomba (mai la
+  //   risposta sotto): botto e fumo per 2 s, anche loro solo sulle risposte. Dal 5 dic 2026 sera più cattive: 5 (BOMBE_N), grandi più di
+  //   metà riquadro, camminano piano avanti e indietro lungo le righe delle risposte, proprio sopra le scritte (una riga ne ha due)
+  function zonaBombe(ui) {   // il rettangolo delle 4 risposte, nelle misure dello strato delle bombe (.quiz-fx)
+    var v = ui.vDom, rr = v.risp.getBoundingClientRect(), rf = v.fx.getBoundingClientRect(), y0 = Infinity, y1 = -Infinity, x0 = Infinity, x1 = -Infinity, cy = [];
+    v.btn.forEach(function (b) { var r = b.getBoundingClientRect(); if (r.height) { y0 = Math.min(y0, r.top); y1 = Math.max(y1, r.bottom); x0 = Math.min(x0, r.left); x1 = Math.max(x1, r.right); cy.push((r.top + r.bottom) / 2 - rf.top); } });
+    if (!(y1 > y0)) { y0 = rr.top; y1 = rr.bottom; }
+    if (!(x1 > x0)) { x0 = rr.left; x1 = rr.right; }   // (i lati dei riquadri, non della loro scatola: il botto vicino al bordo resta sopra un riquadro)
+    cy.sort(function (a, b) { return a - b; });
+    var bh = cy.length > 1 ? (cy[cy.length - 1] - cy[0]) / (cy.length - 1) - 8 : (y1 - y0) / 4;   // (quanto è alto un riquadro)
+    return { x0: x0 - rf.left, x1: x1 - rf.left, y0: y0 - rf.top, y1: y1 - rf.top, cy: cy, bh: bh };
+  }
+  function mettiBombe(ui) {
+    var D = ui.D, v = ui.vDom, el = ui.el, Z = zonaBombe(ui);
+    var rnd = rndDa(semeDi(D.k + "|bombe")), L = Math.round(Math.max(40, Math.min(82, Z.bh * 0.82)));   // (la bomba disegnata è il 77%: circa 2/3 del riquadro)
+    D.bombe = { L: L, Z: Z, b: [] };
+    var doppia = Math.floor(rnd() * 4), righe = [0, 1, 2, 3, doppia];
+    for (var k = 0; k < BOMBE_N; k++) {
+      var gemella = k >= 4 ? D.bombe.b[righe[k] % 4] : null, sp = 26 + rnd() * 12;   // (px al secondo: piano)
+      var B = { riga: righe[k % righe.length], u: gemella ? (gemella.u + 0.5) % 1 : 0.1 + rnd() * 0.8, vx: (gemella ? -gemella.vx / Math.abs(gemella.vx) : (rnd() < 0.5 ? -1 : 1)) * sp, x: 0, y: 0, f: rnd() * 6, vivo: true };
+      B.el = el("div", { class: "quiz-bomba" }, [icoP(el, "bombe")]); B.el.style.width = B.el.style.height = L + "px";
+      (function (B) { B.el.addEventListener("pointerdown", function (e) { e.preventDefault(); e.stopPropagation(); scoppia(ui, B); }); })(B);
+      v.fx.appendChild(B.el); D.bombe.b.push(B);
+    }
+    muoviBombe(ui, 0);
+  }
+  function muoviBombe(ui, dt) {
+    var Q = ui.D.bombe, Z = Q.Z, s = dt / 1000, W = Z.x1 - Z.x0;
+    var xa = Z.x0 + W * 0.08, xb = Z.x1 - W * 0.08 - Q.L; if (xb <= xa) { xa = Z.x0; xb = Math.max(Z.x0, Z.x1 - Q.L); }   // (avanti e indietro dove ci sono le scritte)
+    Q.b.forEach(function (B) {
+      if (!B.vivo) return;
+      B.u += B.vx * s / Math.max(1, xb - xa); B.f += s * 6;
+      if (B.u < 0) { B.u = -B.u; B.vx = Math.abs(B.vx); } if (B.u > 1) { B.u = 2 - B.u; B.vx = -Math.abs(B.vx); }
+      var cy = Z.cy[B.riga] != null ? Z.cy[B.riga] : Z.y0 + (Z.y1 - Z.y0) * (B.riga + 0.5) / 4;
+      B.x = xa + B.u * (xb - xa); B.y = Math.max(Z.y0, Math.min(Z.y1 - Q.L, cy - Q.L / 2 + Math.sin(B.f) * 3));
+      B.el.style.transform = "translate(" + B.x.toFixed(1) + "px," + B.y.toFixed(1) + "px) rotate(" + (Math.sin(B.f) * 9).toFixed(1) + "deg)" + (B.vx < 0 ? " scaleX(-1)" : "");
+    });
+  }
+  function scoppia(ui, B) {
+    var D = ui.D; if (!D || !B.vivo || D.risposto != null || D.scaduto) return;
+    B.vivo = false;
+    if (B.el.parentNode) B.el.parentNode.removeChild(B.el);
+    var v = ui.vDom, L = D.bombe.L, Z = zonaBombe(ui), bs = Math.min(110, Z.y1 - Z.y0, Z.x1 - Z.x0);
+    var boom = ui.el("div", { class: "quiz-boom" }, [ico(ui.el, "1f4a5", "💥", "", true)]);   // (il botto resta dentro le risposte)
+    boom.style.width = boom.style.height = bs + "px";
+    var bx = Math.max(Z.x0, Math.min(Z.x1 - bs, B.x + L / 2 - bs / 2)), by = Math.max(Z.y0, Math.min(Z.y1 - bs, B.y + L / 2 - bs / 2));
+    boom.style.left = bx.toFixed(0) + "px"; boom.style.top = by.toFixed(0) + "px";   // (il posto con left/top: l’ingrandimento del botto, «scale», si fa intorno al suo centro, lì)
+    var fumo = ui.el("div", { class: "quiz-fumo" }, [ui.el("span", { text: "💨 Bum! Aspetta il fumo…" })]);   // il fumo copre solo le risposte
+    fumo.style.left = Z.x0 + "px"; fumo.style.top = Z.y0 + "px"; fumo.style.width = (Z.x1 - Z.x0) + "px"; fumo.style.height = (Z.y1 - Z.y0) + "px";
+    v.fx.appendChild(fumo); v.fx.appendChild(boom);
+    if (D.fumo) togliFumo(ui);
+    D.fumo = { el: fumo, boom: boom, fine: Date.now() + (D.T.fumo || 2000) };
+    suona("boom"); vibra([90, 40, 60]);
+    avviaLoop(ui);
+  }
+  function togliFumo(ui) {
+    var D = ui.D; if (!D || !D.fumo) return;
+    var F = D.fumo; D.fumo = null;
+    D.blocco = Math.max(D.blocco, Date.now() + 300);   // il tocco dopo il fumo non è una risposta per sbaglio
+    F.el.classList.add("via"); if (F.boom.parentNode) F.boom.parentNode.removeChild(F.boom);
+    setTimeout(function () { if (F.el.parentNode) F.el.parentNode.removeChild(F.el); }, 350);
+  }
+  function togliEffetti(ui, D) {
+    if (D.melma) togliMelma(D);
+    if (D.gelo) D.gelo.forEach(function (G) { if (G.el.parentNode) G.el.parentNode.removeChild(G.el); if (G.cz && G.cz.parentNode) G.cz.parentNode.removeChild(G.cz); if (G.bt) G.bt.classList.remove("gelo", "g0", "g1", "g2", "g3"); });
+    D.gelo = null;
+    if (D.bombe) { D.bombe.b.forEach(function (B) { B.vivo = false; if (B.el.parentNode) B.el.parentNode.removeChild(B.el); }); D.bombe = null; }
+    togliMorsi(D);
+    if (D.fumo) { var F = D.fumo; D.fumo = null; if (F.el.parentNode) F.el.parentNode.removeChild(F.el); if (F.boom.parentNode) F.boom.parentNode.removeChild(F.boom); }
+    vuota(ui.vDom.fx);
+  }
+  // 👀 IL RISULTATO A PASSI (6 dic 2026, il proprietario: «escono i puntini di quello che le persone hanno risposto, a partire da chi ha
+  //   sbagliato fino a chi ha fatto giusto… se siamo in 5 e tutti votano una cosa diversa, si vede chi ha votato cosa e infine chi ha votato
+  //   la risposta giusta. Non tutto insieme»). Sotto ogni risposta i gettoni di chi l'ha scelta, col nome (e i punti, nascosti fino alla fine):
+  //   sono già al loro posto, nascosti, così quando escono non si sposta niente. Le sbagliate che nessuno ha scelto si spengono subito;
+  //   poi le sbagliate scelte da qualcuno, una alla volta nell'ordine deciso da chi tiene la partita (a caso), si spengono rosse coi loro
+  //   gettoni; per ultima la giusta, verde, coi suoi gettoni e la festa; poi i punti (sui gettoni, in alto e nella riga dell'esito) e chi
+  //   non ha risposto. Ogni passo all'ora di chi tiene la partita (oraH): tutti vedono lo stesso momento; chi arriva dopo trova i passi già
+  //   fatti, senza suoni. Un host con l'app di prima (niente ora nella foto): tutto insieme, come prima.
+  function mostraRisultato(ui, vm, cb) {
+    var D = ui.D, v = ui.vDom, kr = D.k + "|" + vm.nq, el = ui.el;
+    if (D.kRis === kr) return;
+    D.kRis = kr;
+    togliEffetti(ui, D);
+    var ris = vm.ris, mia = ris.scelte[cb.myId], om = vm.om || {};
+    if (D.scrive) esciRisposte(ui, false);   // (✍️ non succede, ma la domanda dev'essere scritta tutta)
+    v.qa.textContent = D.q; v.qb.textContent = "";
+    var per = [[], [], [], []], senza = [];
+    vm.players.forEach(function (p) { var i = ris.scelte[p.id]; if (i >= 0 && i < 4) per[i].push(p); else if (!p.via && p.id !== cb.myId) senza.push(p.nome); });
+    v.btn.forEach(function (b, i) {
+      v.tx[i].textContent = D.r[i]; v.tx[i].className = "tx";
+      b.disabled = true; b.classList.remove("giusta", "sbagliata", "rossa", "spenta", "festa");
+      vuota(v.chi[i]); v.chi[i].className = "quiz-chi" + (per[i].length ? " nasc" : "");
+      per[i].forEach(function (p) {
+        var g = el("i", { class: "g" }); gettone(g, om[p.id], p.nome);
+        v.chi[i].appendChild(el("span", { class: "quiz-tk" + (p.id === cb.myId ? " io" : "") }, [g, el("span", { class: "n", text: p.id === cb.myId ? "tu" : p.nome }), el("b", { class: "p" + ((ris.presi[p.id] || 0) < 0 ? " neg" : ""), text: conSegno(ris.presi[p.id] || 0) })]));
+      });
+      if (i !== ris.g && !per[i].length) b.classList.add("spenta");   // (le sbagliate che nessuno ha scelto: subito, insieme)
+    });
+    v.risp.classList.add("chiuse"); v.risp.classList.remove("punti");
+    v.box.classList.add("ris");
+    v.colpi.classList.remove("on");
+    v.esito.textContent = ""; v.esito.className = "quiz-esito";
+    // chi ha tirato cosa a chi; chi non ha risposto (al suo posto ma nascosto fino ai punti)
+    vuota(v.tiri);
+    var colpi = vm.colpi || [];
+    if (colpi.length) {
+      var max = 4;
+      colpi.slice(0, max).forEach(function (c) {
+        v.tiri.appendChild(el("span", { class: "t" }, [icoP(el, c.m), el("span", { text: nomeIn(vm, c.da, cb.myId) + " → " + nomeIn(vm, c.a, cb.myId) })]));
+      });
+      if (colpi.length > max) v.tiri.appendChild(el("span", { class: "t", text: "e altri " + (colpi.length - max) }));
+    }
+    D.senza = senza.length ? el("span", { class: "t nasc", text: "⏰ Senza risposta: " + senza.join(", ") }) : null;
+    if (D.senza) v.tiri.appendChild(D.senza);
+    var ord = Array.isArray(ris.ord) ? ris.ord.filter(function (i) { return i !== ris.g && per[i] && per[i].length; }) : [0, 1, 2, 3].filter(function (i) { return i !== ris.g && per[i].length; });
+    D.riv = { ris: ris, mia: mia, ord: ord, parte: ris.parte > 0 ? +ris.parte : 0, passo: +ris.passo || 0, pausa: +ris.pausa || 0, punti: +ris.punti || 0, n: 0, gOk: false, pOk: false };
+    D.riv.subito = !D.riv.parte;
+    D.ultimoLato = null;
+    adattaDom(ui);   // (prima di svelare: i nomi nascosti ci sono già, così durante la rivelazione niente si sposta)
+    rivela(ui);
+    requestAnimationFrame(function () { adattaDom(ui); });
+  }
+  // a ogni fotogramma: i passi arrivati a quest'ora (vero = c'è ancora qualcosa da svelare)
+  function rivela(ui) {
+    var D = ui.D, R = D && D.riv; if (!R || R.pOk) return false;
+    var t = R.subito ? 1e15 : oraH(ui.cb) - R.parte, n = R.ord.length, tG = n * R.passo + R.pausa, tP = tG + R.punti;
+    while (R.n < n && t >= R.n * R.passo) { rivSbagliata(ui, R.ord[R.n], R.subito || t - R.n * R.passo < 400); R.n++; }
+    if (!R.gOk && t >= tG) { R.gOk = true; rivGiusta(ui, R.subito || t - tG < 400); }
+    if (!R.pOk && t >= tP) { R.pOk = true; rivPunti(ui, R.subito || t - tP < 600); }
+    return !R.pOk;
+  }
+  function rivSbagliata(ui, i, fresco) {
+    var D = ui.D, v = ui.vDom, b = v.btn[i], mia = D.riv.mia === i && !ui.guardo;
+    b.classList.add(mia ? "sbagliata" : "rossa");
+    v.chi[i].classList.remove("nasc");
+    if (!fresco) return;
+    if (v.chi[i].animate) v.chi[i].animate([{ opacity: 0, transform: "translateY(5px) scale(.9)" }, { opacity: 1, transform: "none" }], { duration: 240, easing: "cubic-bezier(.2,.9,.3,1.2)" });
+    if (mia) { suona("sbagliata"); vibra([20, 40, 20]); } else suona("passo");
+  }
+  function rivGiusta(ui, fresco) {
+    var D = ui.D, v = ui.vDom, g = D.riv.ris.g, b = v.btn[g], io = D.riv.mia === g && !ui.guardo;
+    b.classList.add("giusta");
+    v.chi[g].classList.remove("nasc");
+    if (!fresco) return;
+    b.classList.add("festa");
+    if (b.animate) b.animate([{ transform: "none" }, { transform: "scale(1.05)", offset: 0.35 }, { transform: "none" }], { duration: 520, easing: "cubic-bezier(.2,.9,.3,1.2)" });
+    if (v.chi[g].animate) v.chi[g].animate([{ opacity: 0, transform: "translateY(5px) scale(.9)" }, { opacity: 1, transform: "none" }], { duration: 260, easing: "cubic-bezier(.2,.9,.3,1.2)" });
+    scintille(ui, b);
+    suona(io ? "giusta" : "rivela"); if (io) vibra(35);
+  }
+  // 🎉 la festa sulla giusta: qualche scintilla verde e oro che vola via dal riquadro (solo spostamenti e dissolvenze)
+  function scintille(ui, b) {
+    var fx = ui.vDom.fx; if (!fx || !b.getBoundingClientRect) return;
+    var rf = fx.getBoundingClientRect(), rb = b.getBoundingClientRect(), cx = rb.left + rb.width / 2 - rf.left, cy = rb.top + rb.height / 2 - rf.top;
+    for (var k = 0; k < 12; k++) {
+      var s = ui.el("i", { class: "quiz-sc" + (k % 3 ? "" : " oro") }), a = k / 12 * Math.PI * 2 + 0.3, dx = Math.cos(a) * rb.width * 0.55, dy = Math.sin(a) * (rb.height * 0.5 + 26);
+      s.style.left = (cx + Math.cos(a) * rb.width * 0.3).toFixed(1) + "px"; s.style.top = (cy + Math.sin(a) * rb.height * 0.3).toFixed(1) + "px";
+      fx.appendChild(s);
+      if (!s.animate) { s.remove(); continue; }
+      (function (s) { s.animate([{ transform: "translate(-50%,-50%) scale(.4)", opacity: 1 }, { transform: "translate(calc(-50% + " + dx.toFixed(1) + "px),calc(-50% + " + dy.toFixed(1) + "px)) scale(1)", opacity: 0 }],
+        { duration: 700 + (k % 4) * 90, easing: "cubic-bezier(.15,.7,.3,1)" }).onfinish = function () { if (s.parentNode) s.parentNode.removeChild(s); }; })(s);
+    }
+  }
+  function rivPunti(ui, fresco) {
+    var D = ui.D, v = ui.vDom, vm = ui.vm, cb = ui.cb, ris = D.riv.ris, mia = D.riv.mia;
+    v.risp.classList.add("punti");
+    if (D.senza) D.senza.classList.remove("nasc");
+    var es, n = ris.presi[cb.myId] || 0;
+    if (ui.guardo) {
+      var giusti = vm.players.filter(function (p) { return !p.via && ris.scelte[p.id] === ris.g; }).length, tot = vm.players.filter(function (p) { return !p.via; }).length;
+      es = giusti ? "✅ Giusta per " + giusti + " su " + tot : "❌ Nessuno l'ha indovinata";
+      v.esito.className = "quiz-esito " + (giusti ? "si" : "no");
+    } else if (mia == null) { es = "⏰ Nessuna risposta: 0 punti"; v.esito.className = "quiz-esito zero"; if (fresco) suona("sbagliata"); }
+    else if (mia === ris.g) { es = "✅ Giusta! " + conSegno(n); v.esito.className = "quiz-esito si"; }
+    else { es = "❌ Sbagliata: " + conSegno(n); v.esito.className = "quiz-esito no"; }
+    v.esito.textContent = es;
+    chips(ui, vm, cb);   // (adesso i punti in alto cambiano, con la bolla)
+  }
+  function attesaRipresa(ui, vm) {
+    var b = ui.vAttesa.box, k = "r|" + vm.partita + "|" + (vm.rip || 0);
+    if (ui.vAttesa.k === k) return;
+    ui.vAttesa.k = k; vuota(b);
+    b.appendChild(ui.el("div", { class: "quiz-big", text: "🔁" }));
+    var p = ui.el("p", { class: "quiz-conto" }); b.appendChild(p);
+    ui.t.contoAvanti(p, Math.max(1, Math.ceil((vm.resta || RESPIRO * 1000) / 1000)), null, k, "Si riprende tra ");
+  }
+
+  // =========================================================
+  //  🔀 LO SMISTAMENTO: lo stacco (col 3-2-1), la sfida col dito, chi guarda (quante parole ha fatto ognuno), i risultati.
+  //  La carta segue il dito e vola via dalla sua parte (solo transform e opacità); la prossima è già lì dietro. Il verde o il rosso e il
+  //  «+100 / −100» li calcola il telefono (il tema è nei dati di tutti), i punti veri li conta chi tiene la partita. Vibra UNA volta, alla
+  //  fine (tempo scaduto o tutte fatte), mai a ogni parola. Sul computer si trascina col mouse o si usano le frecce ← →.
+  // =========================================================
+  function vistaSm(ui) {
+    var el = ui.el, box = el("div", { class: "quiz-v quiz-vsm" });
+    var v = { box: box, k: null, kg: null, modo: null, tema: null, mie: [], r: "", inv: {}, card: null, next: null, fermo: false, vibrato: false, conto: null, gr: {} };
+    v.intro = el("div", { class: "quiz-smintro" }); v.gioco = el("div", { class: "quiz-smgioco" });
+    v.guarda = el("div", { class: "quiz-smguarda" }); v.ris = el("div", { class: "quiz-smris" });
+    [v.intro, v.gioco, v.guarda, v.ris].forEach(function (n) { box.appendChild(n); });
+    function tasto(e) {   // ⌨️ le frecce
+      if (UI && UI !== ui || !document.body.contains(ui.s)) { document.removeEventListener("keydown", tasto); return; }
+      if (ui.vista !== "sm" || v.modo !== "gioco") return;
+      if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); smButta(ui, e.key === "ArrowRight" ? 1 : 0, true); }
+    }
+    document.addEventListener("keydown", tasto);
+    return v;
+  }
+  function smPuntatore() { try { return window.matchMedia && matchMedia("(pointer:fine)").matches; } catch (e) { return false; } }
+  function smLati(ui, tema) {
+    var el = ui.el;
+    var sx = el("div", { class: "quiz-smlato sx" }, [el("span", { class: "lu" }), el("span", { class: "es" }), el("i", { text: "←" }), el("span", { class: "tx", text: tema.sx })]);
+    var dx = el("div", { class: "quiz-smlato dx" }, [el("span", { class: "lu" }), el("span", { class: "es" }), el("span", { class: "tx", text: tema.dx }), el("i", { text: "→" })]);
+    return { box: el("div", { class: "quiz-smlati" }, [sx, dx]), sx: sx, dx: dx };
+  }
+  function aggiornaSm(ui, vm, cb) {
+    var v = ui.vSm, S = vm.sm, tema = S && temaDi(S.tema);
+    if (!S || !tema) { v.box.setAttribute("data-m", "nessuno"); return; }   // (un tema che questo telefono non ha: un'app di prima)
+    var gioca = !ui.guardo && !ui.aspetto && !!(S.ord && S.ord[cb.myId] && S.r && S.r[cb.myId]);
+    var modo = vm.passo === "smIntro" ? "intro" : vm.passo === "smRis" ? "ris" : gioca ? "gioco" : "guarda";
+    var kg = vm.partita + "|" + vm.giro + "|" + S.tema;
+    if (v.kg !== kg) { v.kg = kg; v.tema = tema; v.mie = []; v.r = ""; v.inv = {}; v.card = v.next = null; v.fermo = v.vibrato = false; smSegnaTema(S.tema); }
+    var k = kg + "|" + modo + "|" + (vm.rip || 0);
+    if (v.k !== k) {
+      v.k = k; v.modo = modo; v.box.setAttribute("data-m", modo);
+      if (modo === "intro") smIntroDisegna(ui, vm, tema);
+      else if (modo === "gioco") smGiocoDisegna(ui, vm, cb, tema);
+      else if (modo === "guarda") smGuardaDisegna(ui, vm, tema);
+      else smRisDisegna(ui, vm, cb, tema);
+    }
+    if (modo === "gioco") { var hr = S.r[cb.myId] || ""; Object.keys(v.inv).forEach(function (n) { if (hr.charAt(+n) !== ".") delete v.inv[n]; }); }
+    if (modo === "guarda") smGuardaAgg(ui, vm);
+  }
+  function smIntroDisegna(ui, vm, tema) {
+    var v = ui.vSm, el = ui.el, b = v.intro, S = vm.sm; vuota(b);
+    b.appendChild(el("div", { class: "quiz-smsorpresa", text: "🔀 Sfida a sorpresa!" }));
+    b.appendChild(el("div", { class: "quiz-smico" }, [ico(el, tema.em, tema.icona, "", true)]));
+    b.appendChild(el("div", { class: "quiz-smnome", text: tema.nome }));
+    b.appendChild(smLati(ui, tema).box);
+    var sp = el("div", { class: "quiz-smspiega" });
+    sp.innerHTML = (smPuntatore() ? "Trascina ogni parola dalla sua parte, o usa le frecce ← →." : "Trascina ogni parola dalla sua parte.") +
+      " Giusta <b>+100</b>, sbagliata <b>−100</b>: " + (S.par || []).length + " parole in " + S.sec + " secondi, chi è veloce ne fa di più!";
+    b.appendChild(sp);
+    v.contoEl = el("div", { class: "quiz-smconto" }); b.appendChild(v.contoEl); v.conto = null;
+    b.classList.remove("entra"); void b.offsetWidth; b.classList.add("entra");
+    if (!ui.guardo) suona("arg");
+  }
+  function smGiocoDisegna(ui, vm, cb, tema) {
+    var v = ui.vSm, S = vm.sm, el = ui.el, g = v.gioco; vuota(g);
+    v.mie = S.ord[cb.myId].map(function (pi) { return S.par[pi]; });
+    var hr = S.r[cb.myId] || "", r = "";   // (le mie parole già smistate: le mie, e quelle che ha chi tiene la partita se ho ricaricato)
+    for (var i = 0; i < v.mie.length; i++) { var a = v.r.charAt(i), b = hr.charAt(i); r += a && a !== "." ? a : b && b !== "." ? b : "."; }
+    v.r = r;
+    v.barra = el("div", { class: "quiz-smbar" }, [v.bar = el("i")]);
+    v.conta = el("span"); v.pt = el("b"); v.piu = el("span", { class: "quiz-smpiu" });
+    v.lati = smLati(ui, tema);
+    v.pila = el("div", { class: "quiz-smpila" }, [v.fermoBox = el("div", { class: "quiz-smfermo" })]);
+    v.aiuto = el("div", { class: "quiz-smaiuto" + (r.indexOf(".") !== 0 ? " via" : ""), text: smPuntatore() ? "🖱️ Trascina col mouse o usa le frecce ← →" : "👆 Trascina la parola dalla sua parte" });
+    [el("div", { class: "quiz-smtesta" }, [ico(el, tema.em, tema.icona), el("span", { text: tema.nome })]), v.barra,
+      el("div", { class: "quiz-smstato" }, [v.conta, v.pt, v.piu]), v.lati.box, v.pila, v.aiuto].forEach(function (n) { g.appendChild(n); });
+    v.card = v.next = null; v.fermo = false;
+    smConta(ui);
+    smAvanti(ui);
+  }
+  function smConta(ui) {
+    var v = ui.vSm, f = 0, pt = 0;
+    for (var i = 0; i < v.r.length; i++) { var c = v.r.charAt(i); if (c === ".") continue; f++; pt += +c === smGiusto(v.tema, v.mie[i]) ? SM_PUNTI : -SM_PUNTI; }
+    v.conta.textContent = "✓ " + f + " / " + v.mie.length;
+    v.pt.textContent = conSegno(pt); v.pt.classList.toggle("neg", pt < 0);
+  }
+  function smDopoDi(r, da) { for (var i = da + 1; i < r.length; i++) if (r.charAt(i) === ".") return i; return -1; }
+  // una carta (dietro, pronta): la parola, e sotto (piccolo) l'aiuto per capire quale (es. l'artista)
+  function smCarta(ui, pos) {
+    var v = ui.vSm, w = v.tema.p[v.mie[pos]], el = ui.el;
+    var kids = [el("div", { class: "w", text: w[0] })]; if (w[2]) kids.push(el("div", { class: "s", text: w[2] }));
+    var c = el("div", { class: "quiz-smcarta dietro" }, kids);
+    c.__pos = pos;
+    v.pila.insertBefore(c, v.fermoBox);
+    smAdatta(c);
+    smTrascina(ui, c);
+    return c;
+  }
+  // la parola il più grande possibile su al massimo 2 righe, mai una parola spezzata
+  function smAdatta(c) {
+    var w = c.firstChild, f = 2.3;
+    w.style.setProperty("--smf", f + "rem");
+    for (var k = 0; k < 9 && (w.scrollWidth > w.clientWidth + 1 || w.scrollHeight > parseFloat(getComputedStyle(w).fontSize) * 2.5); k++) { f -= 0.18; w.style.setProperty("--smf", f.toFixed(2) + "rem"); }
+  }
+  // la prossima: quella che era dietro viene avanti, dietro se ne prepara un'altra
+  function smAvanti(ui) {
+    var v = ui.vSm, pos = smDopoDi(v.r, -1);
+    if (pos < 0) {
+      if (v.next && v.next.parentNode) v.next.parentNode.removeChild(v.next);
+      v.card = v.next = null;
+      return smFermo(ui, "✅ Finite tutte!", "Aspetta gli altri");
+    }
+    var c = v.next && v.next.__pos === pos ? v.next : null;
+    if (!c) { if (v.next && v.next.parentNode) v.next.parentNode.removeChild(v.next); c = smCarta(ui, pos); }
+    v.next = null; v.card = c;
+    c.classList.add("entra"); c.classList.remove("dietro");
+    setTimeout(function () { c.classList.remove("entra"); }, 180);
+    smSegnaParola(smChiave(v.tema, v.mie[pos]));   // 👥 la parola che ho visto
+    var p2 = smDopoDi(v.r, pos);
+    if (p2 >= 0) v.next = smCarta(ui, p2);
+  }
+  function smTrascina(ui, c) {
+    var v = ui.vSm, d = null;
+    c.addEventListener("pointerdown", function (e) {
+      if (v.fermo || c !== v.card || d) return;
+      var ora = performance.now();
+      d = { id: e.pointerId, x0: e.clientX, dx: 0, lx: e.clientX, lt: ora, vx: 0, w: v.pila.offsetWidth || 320 };
+      try { c.setPointerCapture(e.pointerId); } catch (er) {}
+      c.classList.add("presa"); c.classList.remove("entra");
+    });
+    c.addEventListener("pointermove", function (e) {
+      if (!d || e.pointerId !== d.id) return;
+      var ora = performance.now(), dt = Math.max(1, ora - d.lt);
+      d.vx = d.vx * 0.4 + 0.6 * (e.clientX - d.lx) / dt; d.lx = e.clientX; d.lt = ora;
+      d.dx = e.clientX - d.x0;
+      smPosa(v, c, d.dx, d.w);
+    });
+    function lascia(e) {
+      if (!d || e.pointerId !== d.id) return;
+      var dx = d.dx, vx = d.vx, w = d.w; d = null;
+      c.classList.remove("presa");
+      if (v.fermo || c !== v.card) return;
+      if (Math.abs(dx) > w * 0.2 || (Math.abs(dx) > 22 && Math.abs(vx) > 0.4 && (vx > 0) === (dx > 0))) smButta(ui, dx > 0 ? 1 : 0);
+      else { c.classList.add("entra"); c.style.transform = ""; smPosa(v, null, 0, w); setTimeout(function () { c.classList.remove("entra"); }, 180); }
+    }
+    c.addEventListener("pointerup", lascia); c.addEventListener("pointercancel", lascia);
+  }
+  function smPosa(v, c, dx, w) {
+    if (c) c.style.transform = "translate3d(" + dx.toFixed(1) + "px," + (Math.abs(dx) * 0.05).toFixed(1) + "px,0) rotate(" + (dx * 0.05).toFixed(2) + "deg)";
+    var thr = w * 0.2;
+    v.lati.sx.firstChild.style.opacity = dx < 0 ? Math.min(1, -dx / thr).toFixed(2) : "0";
+    v.lati.dx.firstChild.style.opacity = dx > 0 ? Math.min(1, dx / thr).toFixed(2) : "0";
+  }
+  // la parola va da quella parte (l: 0 sinistra, 1 destra): vola via, il lato si accende verde o rosso, +100 o −100
+  function smButta(ui, l, daTasto) {
+    var v = ui.vSm, c = v.card; if (v.fermo || !c || v.modo !== "gioco") return;
+    var n = c.__pos; if (v.r.charAt(n) !== ".") return;
+    var giusta = smGiusto(v.tema, v.mie[n]) === l, w = v.pila.offsetWidth || 320;
+    v.r = v.r.slice(0, n) + l + v.r.slice(n + 1);
+    v.inv[n] = { l: l, t: Date.now() };
+    if (ui.cb) ui.cb.onMossa({ a: "sm", n: n, l: l });
+    v.card = null; c.style.pointerEvents = "none";
+    var da = c.style.transform || "translate3d(0,0,0)", a = "translate3d(" + ((l ? 1 : -1) * (w * 0.75 + 140)).toFixed(0) + "px,30px,0) rotate(" + (l ? 24 : -24) + "deg)";
+    if (c.animate) { var an = c.animate([{ transform: da, opacity: 1 }, { transform: a, opacity: 0 }], { duration: daTasto ? 230 : 190, easing: "ease-in", fill: "forwards" }); an.onfinish = function () { if (c.parentNode) c.parentNode.removeChild(c); }; }
+    else if (c.parentNode) c.parentNode.removeChild(c);
+    smPosa(v, null, 0, w);
+    var lato = l ? v.lati.dx : v.lati.sx;
+    lato.classList.remove("ok", "no"); void lato.offsetWidth; lato.classList.add(giusta ? "ok" : "no");
+    v.piu.textContent = giusta ? "+" + SM_PUNTI : "−" + SM_PUNTI; v.piu.className = "quiz-smpiu " + (giusta ? "ok" : "no"); void v.piu.offsetWidth; v.piu.classList.add("su");
+    suona(giusta ? "smOk" : "smNo");
+    smConta(ui);
+    v.aiuto.classList.add("via");
+    smAvanti(ui);
+  }
+  function smFermo(ui, testo, sotto) {
+    var v = ui.vSm; if (v.fermo && v.fermoTesto === testo) return;
+    v.fermo = true; v.fermoTesto = testo;
+    [v.card, v.next].forEach(function (c) { if (c && c.parentNode) c.parentNode.removeChild(c); }); v.card = v.next = null;
+    vuota(v.fermoBox);
+    v.fermoBox.appendChild(ui.el("div", { text: testo }));
+    v.fermoBox.appendChild(ui.el("small", { text: (sotto ? sotto + " · " : "") + v.pt.textContent + " punti" }));
+    v.fermoBox.classList.remove("on"); void v.fermoBox.offsetWidth; v.fermoBox.classList.add("on");
+    if (!v.vibrato && v.r.replace(/\./g, "").length) { v.vibrato = true; vibra(60); }   // (una volta sola, alla fine)
+  }
+  // il tempo della sfida, il 3-2-1 dello stacco
+  function tempoSm(ui) {
+    var v = ui.vSm, vm = ui.vm, S = vm && vm.sm; if (!S) return false;
+    var resta = ui.fine - Date.now();
+    if (v.modo === "intro") {
+      var s = Math.max(0, Math.ceil(resta / 1000));
+      if (s !== v.conto && v.contoEl) { v.conto = s; v.contoEl.textContent = s > 0 && s <= 3 ? String(s) : s > 0 ? "" : "Via!"; if (s > 0 && s <= 3 && !ui.guardo) suona("conto"); }
+      return resta > -300;
+    }
+    if (v.modo === "gioco" || v.modo === "guarda") {
+      var q = Math.max(0, Math.min(1, resta / (S.sec * 1000))), bar = v.modo === "gioco" ? v.bar : v.gbar, barra = v.modo === "gioco" ? v.barra : v.gbarra;
+      if (bar) bar.style.transform = "scaleX(" + q.toFixed(4) + ")";
+      if (barra) barra.classList.toggle("poco", resta < 5000);
+      if (v.modo === "gioco" && resta <= 0 && !v.fermo) smFermo(ui, "⏰ Tempo!", "");
+      return resta > 0;
+    }
+    return false;
+  }
+  function smGuardaDisegna(ui, vm, tema) {
+    var v = ui.vSm, el = ui.el, b = v.guarda; vuota(b);
+    b.appendChild(el("div", { class: "quiz-smtesta" }, [ico(el, tema.em, tema.icona), el("span", { text: tema.nome })]));
+    b.appendChild(v.gbarra = el("div", { class: "quiz-smbar" }, [v.gbar = el("i")]));
+    b.appendChild(smLati(ui, tema).box);
+    b.appendChild(el("div", { class: "quiz-smaiuto", text: ui.aspetto ? "✋ Tu entri alla prossima categoria: guarda come vanno!" : "👀 Ognuno smista le stesse parole, in un ordine tutto suo" }));
+    b.appendChild(v.gl = el("div", { class: "quiz-smgl" })); v.gr = {};
+  }
+  function smGuardaAgg(ui, vm) {
+    var v = ui.vSm, S = vm.sm, el = ui.el; if (!v.gl) return;
+    vm.players.forEach(function (p) {
+      var r = S.r[p.id]; if (!r) return;
+      var x = v.gr[p.id];
+      if (!x) { x = v.gr[p.id] = { i: el("i"), b: el("b") }; v.gl.appendChild(el("div", { class: "quiz-smgr" }, [el("span", { class: "nm", text: p.nome }), el("span", { class: "br" }, [x.i]), x.b])); }
+      var f = r.length - r.replace(/[01]/g, "").length;
+      x.i.style.transform = "scaleX(" + (f / r.length).toFixed(3) + ")";
+      var tx = f + "/" + r.length; if (x.b.textContent !== tx) x.b.textContent = tx;
+    });
+  }
+  function smRisDisegna(ui, vm, cb, tema) {
+    var v = ui.vSm, el = ui.el, b = v.ris, X = vm.sm.ris || { righe: [] }; vuota(b);
+    function nomeId(id) { var p = vm.players.filter(function (q) { return q.id === id; })[0]; return p ? p.nome : "?"; }
+    b.appendChild(el("div", { class: "quiz-smtit", text: "🔀 " + tema.nome }));
+    var posti = [], ult = null, pos = 0;
+    X.righe.forEach(function (x, i) { if (x.pt !== ult) { pos = i + 1; ult = x.pt; } posti.push(pos); });
+    var med = medaglie(posti), lista = el("div", { class: "quiz-smrighe" });
+    X.righe.forEach(function (x, i) {
+      var pt = el("b", { text: conSegno(x.pt), class: x.pt < 0 ? "neg" : !x.pt ? "zero" : "" });
+      lista.appendChild(el("div", { class: "quiz-smriga" + (x.id === cb.myId ? " io" : "") }, [el("span", { class: "md", text: med[i] }),
+        el("span", { class: "nm", text: nomeId(x.id) }), el("span", { class: "gs", text: x.g + " giuste su " + x.f }), pt]));
+    });
+    b.appendChild(lista);
+    var pr = el("div", { class: "quiz-smpremi" }), riga = function (pezzi) { pr.appendChild(el("span", {}, pezzi.map(function (z) { return typeof z === "string" ? document.createTextNode(z) : z; }))); };
+    if (X.top) riga(["🏆 Smistatore migliore: ", el("em", { text: nomeId(X.top) })]);
+    if (X.veloce) { var fv = (X.righe.filter(function (x) { return x.id === X.veloce; })[0] || {}).f || 0; riga(["⚡ Il più veloce: ", el("em", { text: nomeId(X.veloce) }), " · " + fv + " parole"]); }
+    if (X.trap && tema.p[X.trap.i]) { var wt = tema.p[X.trap.i]; riga(["😈 La trappola: ", el("em", { text: "«" + wt[0] + "»" }), " era «" + (wt[1] ? tema.dx : tema.sx) + "» · sbagliata da " + X.trap.n]); }
+    if (pr.firstChild) b.appendChild(pr);
+    b.classList.remove("entra"); void b.offsetWidth; b.classList.add("entra");
+    var io = X.righe.filter(function (x) { return x.id === cb.myId; })[0];
+    suona(io ? (io.pt > 0 ? "giusta" : io.pt < 0 ? "sbagliata" : "tocco") : "vince");
+  }
+
+  // ----- 🔗 l'Abbinamento (sul telefono) -----
+  var AB_COLORI = ["#4fd8ff", "#ffc247", "#3ee0a8", "#c3a6ff", "#ff9a4a"];   // (una coppia giusta: i due pezzi e la linea dello stesso colore)
+  function rgba(hex, a) { var n = parseInt(hex.slice(1), 16); return "rgba(" + (n >> 16 & 255) + "," + (n >> 8 & 255) + "," + (n & 255) + "," + a + ")"; }
+  function vistaAb(ui) {
+    var el = ui.el, box = el("div", { class: "quiz-v quiz-vab" });
+    var v = { box: box, k: null, kg: null, modo: null, tema: null, mie: [], r: "", kk: 0, e: 0, mosse: [], g: -1, sel: null, col: null, gr: null, fermo: false, vibrato: false, conto: null, gl: null, grs: {} };
+    v.intro = el("div", { class: "quiz-smintro" }); v.gioco = el("div", { class: "quiz-smgioco" });
+    v.guarda = el("div", { class: "quiz-smguarda" }); v.ris = el("div", { class: "quiz-smris" });
+    [v.intro, v.gioco, v.guarda, v.ris].forEach(function (n) { box.appendChild(n); });
+    function tasto(e) {   // ⌨️ 1-5 i pezzi di sinistra, A-E quelli di destra (dall'alto), Esc toglie la scelta
+      if (UI && UI !== ui || !document.body.contains(ui.s)) { document.removeEventListener("keydown", tasto); return; }
+      if (ui.vista !== "ab" || v.modo !== "gioco" || v.fermo || !v.col || e.ctrlKey || e.metaKey || e.altKey) return;
+      var k = String(e.key || "").toLowerCase(), i = k.length === 1 ? "12345".indexOf(k) : -1, j = k.length === 1 ? "abcde".indexOf(k) : -1;
+      if (i >= 0 && v.col.sx[i]) { e.preventDefault(); abTocca(ui, v.col.sx[i]); }
+      else if (j >= 0 && v.col.dx[j]) { e.preventDefault(); abTocca(ui, v.col.dx[j]); }
+      else if (e.key === "Escape" && v.sel) abSel(v, null);
+    }
+    document.addEventListener("keydown", tasto);
+    return v;
+  }
+  function aggiornaAb(ui, vm, cb) {
+    var v = ui.vAb, S = vm.ab, tema = S && temaAbDi(S.tema);
+    if (!S || !tema) { v.box.setAttribute("data-m", "nessuno"); return; }   // (un tema che questo telefono non ha: un'app di prima)
+    var gioca = !ui.guardo && !ui.aspetto && !!(S.ord && S.ord[cb.myId] && S.r && S.r[cb.myId]);
+    var modo = vm.passo === "abIntro" ? "intro" : vm.passo === "abRis" ? "ris" : gioca ? "gioco" : "guarda";
+    var kg = vm.partita + "|" + vm.giro + "|" + S.tema;
+    if (v.kg !== kg) { v.kg = kg; v.tema = tema; v.mie = []; v.r = ""; v.kk = 0; v.e = 0; v.mosse = []; v.g = -1; v.sel = null; v.col = null; v.gr = null; v.fermo = v.vibrato = false; abSegnaTema(S.tema); }
+    var k = kg + "|" + modo + "|" + (vm.rip || 0);
+    if (v.k !== k) {
+      v.k = k; v.modo = modo; v.box.setAttribute("data-m", modo);
+      if (modo === "intro") abIntroDisegna(ui, vm, tema);
+      else if (modo === "gioco") abGiocoDisegna(ui, vm, cb, tema);
+      else if (modo === "guarda") abGuardaDisegna(ui, vm, tema);
+      else abRisDisegna(ui, vm, cb, tema);
+    } else if (modo === "gioco" && ((S.k || {})[cb.myId] || 0) > v.kk && !v.fermo) abGiocoDisegna(ui, vm, cb, tema);   // (ho ricaricato e chi tiene la partita ha preso coppie che io non so: mi rimetto in pari)
+    if (modo === "guarda") abGuardaAgg(ui, vm);
+  }
+  function abTeste(ui, tema) { return ui.el("div", { class: "quiz-abteste" }, [ui.el("span", { class: "sx", text: tema.sx }), ui.el("span", { class: "dx", text: tema.dx })]); }
+  function abIntroDisegna(ui, vm, tema) {
+    var v = ui.vAb, el = ui.el, b = v.intro, S = vm.ab; vuota(b);
+    b.appendChild(el("div", { class: "quiz-smsorpresa", text: "🔗 Sfida a sorpresa!" }));
+    b.appendChild(el("div", { class: "quiz-smico" }, [ico(el, tema.em, tema.icona, "", true)]));
+    b.appendChild(el("div", { class: "quiz-smnome", text: tema.nome }));
+    b.appendChild(el("div", { class: "quiz-abvs" }, [el("span", { class: "sx", text: tema.sx }), el("i", { text: "🔗" }), el("span", { class: "dx", text: tema.dx })]));
+    var sp = el("div", { class: "quiz-smspiega" });
+    sp.innerHTML = (smPuntatore() ? "Clicca un pezzo a sinistra e poi il suo compagno a destra (o i tasti 1-5 e A-E)." : "Tocca un pezzo a sinistra e poi il suo compagno a destra.") +
+      " Coppia giusta <b>+100</b>, sbagliata <b>−100</b>. Finite 5 coppie ne arrivano altre 5: hai " + S.sec + " secondi, chi è veloce ne fa di più!";
+    b.appendChild(sp);
+    v.contoEl = el("div", { class: "quiz-smconto" }); b.appendChild(v.contoEl); v.conto = null;
+    b.classList.remove("entra"); void b.offsetWidth; b.classList.add("entra");
+    if (!ui.guardo) suona("arg");
+  }
+  function abGiocoDisegna(ui, vm, cb, tema) {
+    var v = ui.vAb, S = vm.ab, el = ui.el, g = v.gioco; vuota(g);
+    v.mie = S.ord[cb.myId].map(function (pi) { return S.par[pi]; });   // (i numeri del tema, nel mio ordine)
+    var hr = S.r[cb.myId] || "", r = "", hk = (S.k || {})[cb.myId] || 0;
+    for (var i = 0; i < v.mie.length; i++) r += v.r.charAt(i) === "1" || hr.charAt(i) === "1" ? "1" : ".";
+    v.r = r; v.e = Math.max(v.e, (S.e || {})[cb.myId] || 0);
+    if (hk > v.kk) { v.kk = hk; v.mosse = []; }
+    v.barra = el("div", { class: "quiz-smbar" }, [v.bar = el("i")]);
+    v.conta = el("span"); v.pt = el("b"); v.piu = el("span", { class: "quiz-smpiu" });
+    v.tav = el("div", { class: "quiz-abtav" }, [v.fermoBox = el("div", { class: "quiz-smfermo" })]);
+    v.aiuto = el("div", { class: "quiz-smaiuto" + (r.indexOf("1") >= 0 || v.e ? " via" : ""), text: smPuntatore() ? "🖱️ Clicca un pezzo e il suo compagno, o usa i tasti 1-5 e A-E" : "👆 Tocca un pezzo, poi il suo compagno" });
+    [el("div", { class: "quiz-smtesta" }, [ico(el, tema.em, tema.icona), el("span", { text: tema.nome })]), v.barra,
+      el("div", { class: "quiz-smstato" }, [v.conta, v.pt, v.piu]), v.teste = abTeste(ui, tema), v.tav, v.aiuto].forEach(function (n) { g.appendChild(n); });
+    v.g = -1; v.sel = null; v.col = null; v.gr = null; v.fermo = false;
+    if (window.ResizeObserver) { if (!v.ro) v.ro = new ResizeObserver(function () { abRimisura(v); }); v.ro.disconnect(); v.ro.observe(v.tav); }
+    abConta(ui);
+    abGruppoMostra(ui, false);
+  }
+  function abConta(ui) {
+    var v = ui.vAb, f = v.r.replace(/[^1]/g, "").length, pt = (f - v.e) * SM_PUNTI;
+    v.conta.textContent = "🔗 " + f + " / " + v.mie.length;
+    v.pt.textContent = conSegno(pt); v.pt.classList.toggle("neg", pt < 0);
+  }
+  // le 5 coppie del gruppo dove sono: le due colonne in due ordini diversi (uguali a ogni disegno, anche dopo una ricarica)
+  function abGruppoMostra(ui, anim) {
+    var v = ui.vAb, el = ui.el, g = abGruppoDi(v.r);
+    if (v.gr) { var vecchio = v.gr; v.gr = null; vecchio.classList.add("esce"); setTimeout(function () { if (vecchio.parentNode) vecchio.parentNode.removeChild(vecchio); }, 260); }
+    if (g < 0) { v.col = null; return abFermo(ui, "✅ Finite tutte!", "Aspetta gli altri"); }
+    v.g = g; v.sel = null; v.nf = 0;
+    var pos = abGruppo(v.r.length, g), seme = [ui.vm.partita, ui.vm.giro, v.tema.id, ui.cb.myId, g].join("|");
+    var os = abColonna(pos, seme + "|s"), od = abColonna(pos, seme + "|d");
+    if (od.join() === os.join()) od.push(od.shift());   // (mai le due colonne nello stesso ordine)
+    var gr = el("div", { class: "quiz-abgr" + (anim ? " entra" : "") }), cs = el("div", { class: "quiz-abcol" }), cd = el("div", { class: "quiz-abcol" });
+    v.col = { sx: os.map(function (x, i) { return abPezzo(ui, cs, x, 0, i); }), dx: od.map(function (x, i) { return abPezzo(ui, cd, x, 1, i); }) };
+    gr.appendChild(cs); gr.appendChild(cd);
+    v.tav.insertBefore(gr, v.fermoBox); v.gr = gr;
+    abAdatta(v.col.sx.concat(v.col.dx)); abTesteGiu(v);
+    pos.forEach(function (x) {
+      abSegna(abChiave(v.tema, v.mie[x]));   // 👥 le coppie che ho visto
+      if (v.r.charAt(x) === "1") abFatta(ui, v.col.sx[os.indexOf(x)], v.col.dx[od.indexOf(x)], false);   // (già unite prima di una ricarica)
+    });
+  }
+  function abPezzo(ui, col, x, lato, i) {
+    var v = ui.vAb, w = v.tema.p[v.mie[x]], el = ui.el, tx = String(w[lato]);
+    var b = el("div", { class: "quiz-abp " + (lato ? "dx" : "sx") }, [el("span", { class: "tx", text: tx })]);
+    b.__f0 = tx.length <= 10 ? 1 : tx.length <= 16 ? 0.94 : tx.length <= 22 ? 0.88 : 0.82; b.style.setProperty("--abf", b.__f0 + "rem");
+    if (smPuntatore()) b.appendChild(el("i", { class: "kb", text: lato ? "ABCDE".charAt(i) : String(i + 1) }));
+    b.__x = x; b.__l = lato;
+    b.addEventListener("pointerdown", function (e) { if (e.pointerType === "mouse" && e.button !== 0) return; e.preventDefault(); abTocca(ui, b); });
+    col.appendChild(b);
+    return b;
+  }
+  // le scritte che non ci stanno si rimpiccioliscono (prima si legge tutto, poi si scrive: una misura sola per giro)
+  function abAdatta(lista, daCapo) {
+    if (daCapo) lista.forEach(function (b) { if (b.__f0) b.style.setProperty("--abf", b.__f0 + "rem"); });
+    for (var giro = 0; giro < 9; giro++) {
+      var troppo = lista.filter(function (b) {
+        var t = b.firstChild, fz = parseFloat(b.style.getPropertyValue("--abf")) * 16 || 16;
+        return t.scrollWidth > b.clientWidth - 10 || t.offsetHeight > b.clientHeight - 6 || t.offsetHeight > fz * 1.14 * 2 + 3;   // (più larga della carta, più alta, o su più di due righe)
+      });
+      if (!troppo.length) return;
+      troppo.forEach(function (b) { var f = parseFloat(b.style.getPropertyValue("--abf")) || 1; b.style.setProperty("--abf", Math.max(0.6, f - 0.05).toFixed(2) + "rem"); });
+    }
+  }
+  function abSel(v, b) { if (v.sel) v.sel.classList.remove("sel"); v.sel = b; if (b) b.classList.add("sel"); }
+  // un tocco: il primo pezzo si accende, il secondo (dell'altra colonna) fa la coppia; lo stesso pezzo di nuovo la toglie
+  function abTocca(ui, b) {
+    var v = ui.vAb; if (v.fermo || v.modo !== "gioco" || b.__fatto || !b.parentNode || b.parentNode.parentNode !== v.gr) return;
+    if (!v.sel || v.sel === b || v.sel.__l === b.__l) return abSel(v, v.sel === b ? null : b);
+    var a = v.sel.__l ? b : v.sel, d = v.sel.__l ? v.sel : b;   // (a: il pezzo di sinistra, d: quello di destra)
+    abSel(v, null);
+    abUnisci(ui, a, d);
+  }
+  function abUnisci(ui, a, d) {
+    var v = ui.vAb, x = a.__x, y = d.__x, giusta = x === y;
+    v.kk++; v.mosse.push({ k: v.kk, x: x, y: y, t: Date.now() });
+    if (ui.cb) ui.cb.onMossa({ a: "ab", k: v.kk, x: x, y: y });
+    if (giusta) { v.r = v.r.slice(0, x) + "1" + v.r.slice(x + 1); abFatta(ui, a, d, true); }
+    else {
+      v.e++;
+      var l = abLinea(ui, a, d, "#ff5c7a", true); l.classList.add("no");
+      [a, d].forEach(function (b) { b.classList.remove("no"); void b.offsetWidth; b.classList.add("no"); });
+      setTimeout(function () { a.classList.remove("no"); d.classList.remove("no"); l.classList.add("via"); }, 520);
+      setTimeout(function () { if (l.parentNode) l.parentNode.removeChild(l); }, 1000);
+    }
+    v.piu.textContent = giusta ? "+" + SM_PUNTI : "−" + SM_PUNTI; v.piu.className = "quiz-smpiu " + (giusta ? "ok" : "no"); void v.piu.offsetWidth; v.piu.classList.add("su");
+    suona(giusta ? "smOk" : "smNo");
+    abConta(ui);
+    v.aiuto.classList.add("via");
+    if (giusta && abGruppoDi(v.r) !== v.g) { var gNow = v.gr; setTimeout(function () { if (v.modo === "gioco" && !v.fermo && v.gr === gNow) abGruppoMostra(ui, true); }, 380); }
+  }
+  // una coppia giusta: i due pezzi e la linea del colore della coppia
+  function abFatta(ui, a, d, anim) {
+    var v = ui.vAb, c = AB_COLORI[(v.nf = (v.nf || 0) + 1) % AB_COLORI.length];
+    [a, d].forEach(function (b) { b.__fatto = true; b.classList.add("fatto"); b.style.setProperty("--abc", c); b.style.background = rgba(c, 0.22); });
+    abLinea(ui, a, d, c, anim);
+  }
+  function abLinea(ui, a, d, colore, anim) {
+    var gr = a.parentNode && a.parentNode.parentNode; if (!gr) return ui.el("i");
+    var l = ui.el("i", { class: "quiz-abl" }); l.__a = a; l.__d = d;
+    l.style.setProperty("--abc", colore);
+    var ang = abMettiLinea(l);
+    gr.appendChild(l);
+    if (anim && l.animate) l.animate([{ transform: "rotate(" + ang + "deg) scaleX(0)" }, { transform: "rotate(" + ang + "deg) scaleX(1)" }], { duration: 150, easing: "ease-out" });
+    return l;
+  }
+  function abMettiLinea(l) {
+    var a = l.__a, d = l.__d, x1 = a.offsetLeft + a.offsetWidth, y1 = a.offsetTop + a.offsetHeight / 2, x2 = d.offsetLeft, y2 = d.offsetTop + d.offsetHeight / 2;
+    var dx = x2 - x1, dy = y2 - y1, ang = (Math.atan2(dy, dx) * 180 / Math.PI).toFixed(2);
+    l.style.left = x1.toFixed(1) + "px"; l.style.top = y1.toFixed(1) + "px"; l.style.width = Math.sqrt(dx * dx + dy * dy).toFixed(1) + "px";
+    l.style.transform = "rotate(" + ang + "deg)";
+    return ang;
+  }
+  // lo schermo cambia misura (telefono girato, la barra del browser): le scritte si riadattano e le linee tornano tra i loro pezzi
+  function abRimisura(v) {
+    if (!v.gr || !v.col) return;
+    abAdatta(v.col.sx.concat(v.col.dx), true);
+    [].forEach.call(v.gr.querySelectorAll(".quiz-abl"), function (l) { if (l.__a) abMettiLinea(l); });
+    abTesteGiu(v);
+  }
+  // le scritte delle colonne («SQUADRA», «CITTÀ») scendono fin sopra le carte, che stanno al centro dello spazio (solo transform)
+  function abTesteGiu(v) {
+    if (!v.teste || !v.col || !v.col.sx[0]) return;
+    var giu = Math.max(0, v.col.sx[0].offsetTop - 6);
+    v.teste.style.transform = giu ? "translateY(" + giu + "px)" : "";
+  }
+  function abFermo(ui, testo, sotto) {
+    var v = ui.vAb; if (v.fermo && v.fermoTesto === testo) return;
+    v.fermo = true; v.fermoTesto = testo; abSel(v, null);
+    if (v.gr) { var vecchio = v.gr; v.gr = null; vecchio.classList.add("esce"); setTimeout(function () { if (vecchio.parentNode) vecchio.parentNode.removeChild(vecchio); }, 260); }
+    vuota(v.fermoBox);
+    v.fermoBox.appendChild(ui.el("div", { text: testo }));
+    v.fermoBox.appendChild(ui.el("small", { text: (sotto ? sotto + " · " : "") + v.pt.textContent + " punti" }));
+    v.fermoBox.classList.remove("on"); void v.fermoBox.offsetWidth; v.fermoBox.classList.add("on");
+    if (!v.vibrato && (v.kk > 0 || v.r.indexOf("1") >= 0)) { v.vibrato = true; vibra(60); }   // (una volta sola, alla fine)
+  }
+  function tempoAb(ui) {
+    var v = ui.vAb, vm = ui.vm, S = vm && vm.ab; if (!S) return false;
+    var resta = ui.fine - Date.now();
+    if (v.modo === "intro") {
+      var s = Math.max(0, Math.ceil(resta / 1000));
+      if (s !== v.conto && v.contoEl) { v.conto = s; v.contoEl.textContent = s > 0 && s <= 3 ? String(s) : s > 0 ? "" : "Via!"; if (s > 0 && s <= 3 && !ui.guardo) suona("conto"); }
+      return resta > -300;
+    }
+    if (v.modo === "gioco" || v.modo === "guarda") {
+      var q = Math.max(0, Math.min(1, resta / (S.sec * 1000))), bar = v.modo === "gioco" ? v.bar : v.gbar, barra = v.modo === "gioco" ? v.barra : v.gbarra;
+      if (bar) bar.style.transform = "scaleX(" + q.toFixed(4) + ")";
+      if (barra) barra.classList.toggle("poco", resta < 5000);
+      if (v.modo === "gioco" && resta <= 0 && !v.fermo) abFermo(ui, "⏰ Tempo!", "");
+      return resta > 0;
+    }
+    return false;
+  }
+  function abGuardaDisegna(ui, vm, tema) {
+    var v = ui.vAb, el = ui.el, b = v.guarda; vuota(b);
+    b.appendChild(el("div", { class: "quiz-smtesta" }, [ico(el, tema.em, tema.icona), el("span", { text: tema.nome })]));
+    b.appendChild(v.gbarra = el("div", { class: "quiz-smbar" }, [v.gbar = el("i")]));
+    b.appendChild(el("div", { class: "quiz-abvs" }, [el("span", { class: "sx", text: tema.sx }), el("i", { text: "🔗" }), el("span", { class: "dx", text: tema.dx })]));
+    b.appendChild(el("div", { class: "quiz-smaiuto", text: ui.aspetto ? "✋ Tu entri alla prossima categoria: guarda come vanno!" : "👀 Ognuno unisce le stesse coppie, in un ordine tutto suo" }));
+    b.appendChild(v.gl = el("div", { class: "quiz-smgl" })); v.grs = {};
+  }
+  function abGuardaAgg(ui, vm) {
+    var v = ui.vAb, S = vm.ab, el = ui.el; if (!v.gl) return;
+    vm.players.forEach(function (p) {
+      var r = S.r[p.id]; if (!r) return;
+      var x = v.grs[p.id];
+      if (!x) { x = v.grs[p.id] = { i: el("i"), b: el("b") }; v.gl.appendChild(el("div", { class: "quiz-smgr" }, [el("span", { class: "nm", text: p.nome }), el("span", { class: "br" }, [x.i]), x.b])); }
+      var f = r.replace(/[^1]/g, "").length;
+      x.i.style.transform = "scaleX(" + (f / r.length).toFixed(3) + ")";
+      var tx = f + "/" + r.length; if (x.b.textContent !== tx) x.b.textContent = tx;
+    });
+  }
+  function abRisDisegna(ui, vm, cb, tema) {
+    var v = ui.vAb, el = ui.el, b = v.ris, X = vm.ab.ris || { righe: [] }; vuota(b);
+    function nomeId(id) { var p = vm.players.filter(function (q) { return q.id === id; })[0]; return p ? p.nome : "?"; }
+    b.appendChild(el("div", { class: "quiz-smtit", text: "🔗 " + tema.nome }));
+    var posti = [], ult = null, pos = 0;
+    X.righe.forEach(function (x, i) { if (x.pt !== ult) { pos = i + 1; ult = x.pt; } posti.push(pos); });
+    var med = medaglie(posti), lista = el("div", { class: "quiz-smrighe" });
+    X.righe.forEach(function (x, i) {
+      var pt = el("b", { text: conSegno(x.pt), class: x.pt < 0 ? "neg" : !x.pt ? "zero" : "" });
+      lista.appendChild(el("div", { class: "quiz-smriga" + (x.id === cb.myId ? " io" : "") }, [el("span", { class: "md", text: med[i] }),
+        el("span", { class: "nm", text: nomeId(x.id) }), el("span", { class: "gs", text: x.g + " ✓" + (x.e ? " · " + x.e + " ✗" : "") }), pt]));
+    });
+    b.appendChild(lista);
+    var pr = el("div", { class: "quiz-smpremi" }), riga = function (pezzi) { pr.appendChild(el("span", {}, pezzi.map(function (z) { return typeof z === "string" ? document.createTextNode(z) : z; }))); };
+    if (X.top) riga(["🔗 Re degli abbinamenti: ", el("em", { text: nomeId(X.top) })]);
+    if (X.veloce) { var gv = (X.righe.filter(function (x) { return x.id === X.veloce; })[0] || {}).g || 0; riga(["⚡ Il più veloce: ", el("em", { text: nomeId(X.veloce) }), " · " + gv + " coppie"]); }
+    var ta = X.trap && tema.p[X.trap.a], tb = X.trap && tema.p[X.trap.b];
+    if (ta && tb) riga(["😈 La trappola: ", el("em", { text: "«" + ta[0] + "» con «" + tb[1] + "»" }), ", ma era «" + ta[1] + "» · sbagliata da " + X.trap.n]);
+    if (pr.firstChild) b.appendChild(pr);
+    b.classList.remove("entra"); void b.offsetWidth; b.classList.add("entra");
+    var io = X.righe.filter(function (x) { return x.id === cb.myId; })[0];
+    suona(io ? (io.pt > 0 ? "giusta" : io.pt < 0 ? "sbagliata" : "tocco") : "vince");
+  }
+
+  // ----- un solo giro di disegno a fotogrammi: la barra del voto e la luce, il conto, il tempo della domanda e le bombe -----
+  function avviaLoop(ui) {
+    if (ui.loopOn) return; ui.loopOn = true;
+    requestAnimationFrame(function f() {
+      if (!ui.loopOn || UI !== ui || !document.body.contains(ui.s)) { ui.loopOn = false; return; }
+      var ancora = false;
+      if (ui.vista === "voto" && tempoVoto(ui)) ancora = true;
+      if (ui.vista === "arg" && contoArg(ui)) ancora = true;
+      if (ui.vista === "dom" && tempoDom(ui)) ancora = true;
+      if (ui.vista === "pot" && contoPot(ui)) ancora = true;
+      if (ui.vista === "sm" && tempoSm(ui)) ancora = true;
+      if (ui.vista === "ab" && tempoAb(ui)) ancora = true;
+      if (ancora) requestAnimationFrame(f); else ui.loopOn = false;
+    });
+  }
+
+  // ----- i miei POTERI all'annuncio della 1ª categoria: si vedono, ma si tirano dalla domanda 2 nella loro schermata -----
+  function vassoio(ui) {
+    var vm = ui.vm; if (!vm) return;
+    var el = ui.el, mostra = !ui.guardo && !ui.aspetto && vm.fase === "gioco" && vm.passo === "argomento" && vm.giro === 1 && MIA.mano.length > 0;
+    var k = [mostra, vm.partita, MIA.mano.join(",")].join("|");
+    if (ui.kVas === k) return;
+    ui.kVas = k;
+    var box = ui.vas; vuota(box);
+    box.classList.toggle("via", !mostra);
+    box.classList.add("muto");
+    if (!mostra) return;
+    box.appendChild(el("div", { class: "quiz-vnota", text: "⚡ I tuoi poteri: si mandano dalla domanda 2" }));
+    box.appendChild(manoMuta(ui));
+  }
+  function manoMuta(ui) {
+    var el = ui.el, row = el("div", { class: "quiz-carte muta" });
+    MIA.mano.forEach(function (tp) { row.appendChild(el("span", { class: "quiz-carta" }, [icoP(el, tp), el("span", { text: MALUS[tp].nome })])); });
+    return row;
+  }
+
+  // ----- ⚡ I POTERI (5 dic 2026 sera, il proprietario: «facciamo vedere bene in grande i poteri con una descrizione… se lo clicchi dice
+  //       a chi mandarlo… una schermata di 7-8 secondi»). Prima di ogni domanda tranne la prima della partita. Ognuno vede i SUOI poteri
+  //       grandi (immagine, nome, cosa fa; quelli usati spenti); tocca un potere → «A chi lo mandi?» coi gettoni degli altri (spenti col
+  //       perché); tocca la persona → il potere vola sul suo punteggio. «‹ Indietro» prima di scegliere la persona; «Non tiro»; uno a
+  //       domanda. Tutti vedono chi ha già tirato a chi; chi guarda o ha finito i poteri vede solo quello, in grande.
+  // 🎨 i poteri disegnati da Gemini (carte/quiz/poteri/<nome>.webp: fondo tolto, 192 px, trasparenti; 5 dic 2026 sera). Ci sono tutti e 6;
+  //    un potere nuovo senza immagine usa l'emoji 3D. Le stesse immagini, piccole, ovunque c'è il potere (punteggi, colpi, tiri, bombe).
+  var POTERI_IMG = { melma: 1, bombe: 1, ghiaccio: 1, giostra: 1, tarlo: 1, fretta: 1 };
+  function immPotere(el, tipo, cls) {
+    var M = MALUS[tipo];
+    return POTERI_IMG[tipo] ? immagine(el, "carte/quiz/poteri/" + tipo + ".webp", M.e, cls) : ico(el, M.f, M.e, cls, true);
+  }
+  // ⭐ le stelline (disegnate: d'oro come il numero dei punti, uguali su ogni telefono)
+  var NOMI_D = { 1: "Facile", 2: "Media", 3: "Difficile" };
+  var STELLA = "M12 1.8l3 6.4 7 .8-5.2 4.8 1.4 6.9L12 17.2l-6.2 3.5 1.4-6.9L2 9l7-.8z";
+  function stelle(el, box, d) {
+    vuota(box); d = livDi(d);
+    for (var i = 0; i < d; i++) box.insertAdjacentHTML("beforeend", '<svg class="quiz-stella" viewBox="0 0 24 24" aria-hidden="true"><path d="' + STELLA + '"/></svg>');
+    box.className = box.className.replace(/ ?quiz-d[123]/g, "") + " quiz-d" + d;
+  }
+  function icoP(el, tipo, cls) {   // il potere piccolo
+    var M = MALUS[tipo];
+    return POTERI_IMG[tipo] ? immagine(el, "carte/quiz/poteri/" + tipo + ".webp", M.e, cls) : ico(el, M.f, M.e, cls);
+  }
+  function vistaPot(ui) {
+    var el = ui.el, box = el("div", { class: "quiz-v quiz-vpot" });
+    var v = { box: box, kC: null, kS: null, kT: null, nq: null, conto0: null };
+    v.tit = el("div", { class: "quiz-ptit" }); v.conto = el("div", { class: "quiz-pconto" });
+    v.sotto = el("div", { class: "quiz-psotto" });
+    v.carte = el("div", { class: "quiz-pcarte" });
+    v.scelta = el("div", { class: "quiz-pscelta" });
+    v.vetrina = el("div", { class: "quiz-pvetrina" });
+    v.corpo = el("div", { class: "quiz-pcorpo" }, [v.carte, v.scelta, v.vetrina]);
+    v.stato = el("div", { class: "quiz-pstato" });
+    v.tiri = el("div", { class: "quiz-ptiri" });
+    v.no = el("button", { class: "quiz-pno", text: "Non tiro", onclick: function () { nonTiro(ui); } });
+    [el("div", { class: "quiz-ptesta" }, [v.tit, v.conto]), v.sotto, v.corpo, v.stato, v.tiri, v.no].forEach(function (n) { box.appendChild(n); });
+    if (window.ResizeObserver) new ResizeObserver(function () { adattaPot(ui); }).observe(box);
+    return v;
+  }
+  // a chi posso mandare il potere tipo (senza tipo: se posso mandare almeno uno dei miei); il perché di chi non si può
+  function bersagliPot(ui, vm, tipo) {
+    var colpiti = MIA.giro === vm.giro ? MIA.colpiti : [];
+    return vm.players.filter(function (p) { return !p.via && p.id !== ui.cb.myId; }).map(function (p) {
+      var su = (vm.tipiIn || {})[p.id] || [], perche = "";
+      if (colpiti.indexOf(p.id) >= 0) perche = "Già colpito: alla prossima categoria";
+      else if ((vm.pieni || []).indexOf(p.id) >= 0) perche = "Ha già 3 poteri";
+      else if (tipo && su.indexOf(tipo) >= 0) perche = "Ha già " + MALUS[tipo].art + " " + MALUS[tipo].nome;
+      else if (!tipo && !MIA.mano.some(function (m) { return su.indexOf(m) < 0; })) perche = "Ha già i tuoi poteri";
+      return { p: p, perche: perche };
+    });
+  }
+  function statoPot(ui, vm) {
+    if (ui.guardo || ui.aspetto) return "guardo";
+    if (MIA.per && MIA.per === vm.nq + 1 && MIA.chi) return "tirato";
+    if ((vm.passa || []).indexOf(ui.cb.myId) >= 0 || ui.passato === vm.partita + "|" + vm.nq) return "passo";
+    if (ui.inviando) return "invio";
+    if (!MIA.mano.length) return "finiti";
+    if (!bersagliPot(ui, vm, null).some(function (b) { return !b.perche; })) return "nessuno";
+    return "scegli";
+  }
+  function potRidisegna(ui) { if (ui && ui.vm && ui.vista === "pot") aggiornaPot(ui, ui.vm, ui.cb); }
+  function aggiornaPot(ui, vm, cb) {
+    var v = ui.vPot, el = ui.el, my = cb.myId, nd = vm.ndP || vm.nd + 1;
+    if (v.nq !== vm.partita + "|" + vm.nq) {   // una schermata nuova: i tiri che ci sono già non volano
+      v.nq = vm.partita + "|" + vm.nq; ui.selP = null; ui.inviando = false; v.kC = v.kS = v.kT = null;
+      (vm.colpi || []).forEach(function (c) { ui.volati[vm.partita + "|" + vm.nq + "|" + c.da] = 1; });
+      v.box.classList.remove("entra"); void v.box.offsetWidth; v.box.classList.add("entra");
+      if (!ui.guardo) suona("poteri");
+    }
+    var st = statoPot(ui, vm), guarda = st === "guardo" || st === "finiti";
+    if (st !== "scegli") ui.selP = null;
+    v.box.classList.toggle("guarda", guarda);
+    var tit = st === "guardo" ? "⚡ Si mandano i poteri" : st === "finiti" ? "⚡ Hai finito i poteri" : "⚡ I tuoi poteri";
+    if (v.tit.textContent !== tit) v.tit.textContent = tit;
+    var sotto = guarda ? "Arrivano alla domanda " + nd : st === "scegli" && !ui.selP ? "Toccane uno e mandalo a un avversario: arriva alla domanda " + nd : "";
+    if (v.sotto.textContent !== sotto) v.sotto.textContent = sotto;
+    if (!guarda) cartePot(ui, vm, st);
+    var sce = st === "scegli" && !!ui.selP;
+    v.corpo.classList.toggle("sceglie", sce);
+    if (sce) sceltaPot(ui, vm); else v.kS = null;
+    // il mio stato, in una riga
+    var mio = (vm.colpi || []).filter(function (c) { return c.da === my; })[0], stato = "", ok = false;
+    if (st === "tirato") { ok = true; stato = mio ? "✅ " + MALUS[mio.m].nome + " a " + nomeIn(vm, mio.a, my) + ": arriva alla domanda " + nd : "✅ Potere mandato a " + MIA.chi; }
+    else if (st === "invio") stato = "⏳ Lo mando…";
+    else if (st === "passo") stato = "👍 Questa volta non tiri";
+    else if (st === "nessuno") stato = "Questa volta non puoi colpire nessuno";
+    if (v.stato.textContent !== stato) v.stato.textContent = stato;
+    v.stato.classList.toggle("ok", ok);
+    v.no.classList.toggle("via", st !== "scegli" || !!ui.selP);   // (mentre scegli la persona c'è «‹ Indietro»)
+    tiriPot(ui, vm, guarda);
+    adattaPot(ui);
+  }
+  function cartePot(ui, vm, st) {
+    var v = ui.vPot, el = ui.el;
+    var tutte = (MIA.tutte && MIA.tutte.length ? MIA.tutte : MIA.mano).slice();
+    MIA.mano.forEach(function (m) { if (tutte.indexOf(m) < 0) tutte.push(m); });   // (un potere tornato indietro: chi doveva riceverlo è uscito)
+    var k = [vm.partita, vm.nq, st, tutte.join(","), MIA.mano.join(",")].join("|");
+    if (v.kC === k) return;
+    v.kC = k; vuota(v.carte);
+    v.carte.className = "quiz-pcarte n" + Math.min(4, Math.max(1, tutte.length));
+    tutte.forEach(function (tp) {
+      var usata = MIA.mano.indexOf(tp) < 0, attiva = st === "scegli" && !usata, M = MALUS[tp];
+      v.carte.appendChild(el("button", { class: "quiz-pcarta" + (usata ? " usata" : attiva ? "" : " spenta"), "data-m": tp, disabled: attiva ? null : "disabled", onclick: function () {
+        if (!ui.vm || ui.vm.passo !== "poteri" || statoPot(ui, ui.vm) !== "scegli") return;
+        ui.selP = tp; aggiornaPot(ui, ui.vm, ui.cb);
+      } }, [immPotere(el, tp, "quiz-pimg"), el("b", { text: M.nome }), el("span", { class: "d", text: usata ? "Già usato" : M.desc })]));
+    });
+  }
+  // «A chi lo mandi?»: il potere scelto, i gettoni degli altri (spenti col perché), «‹ Indietro»
+  function sceltaPot(ui, vm) {
+    var v = ui.vPot, el = ui.el, tp = ui.selP, M = MALUS[tp], om = vm.om || {};
+    var bers = bersagliPot(ui, vm, tp);
+    var k = [vm.nq, tp, bers.map(function (b) { return b.p.id + ":" + b.p.nome + ":" + b.perche + ":" + (om[b.p.id] ? JSON.stringify(om[b.p.id]).length : 0); }).join(",")].join("|");
+    if (v.kS === k) return;
+    v.kS = k; vuota(v.scelta);
+    v.scelta.appendChild(el("div", { class: "quiz-pscelto" }, [immPotere(el, tp, "quiz-pimg"), el("div", { class: "tx" }, [el("b", { text: M.nome }), el("span", { class: "d", text: M.desc })])]));
+    var mezzo = el("div", { class: "quiz-pmezzo" }, [el("div", { class: "quiz-pchi", text: "A chi lo mandi?" })]);
+    var g = el("div", { class: "quiz-ptoks n" + Math.min(4, bers.length) + (bers.length > 6 ? " tanti" : "") });
+    bers.forEach(function (b) {
+      var gt = el("div", { class: "quiz-pgt" }); gettone(gt, om[b.p.id], b.p.nome);
+      g.appendChild(el("button", { class: "quiz-ptok", "data-id": b.p.id, disabled: b.perche ? "disabled" : null, onclick: function () { mandaPot(ui, tp, b.p.id); } },
+        [gt, el("span", { class: "nm", text: b.p.nome }), b.perche ? el("span", { class: "pc", text: b.perche }) : null]));
+    });
+    mezzo.appendChild(g);
+    mezzo.appendChild(el("button", { class: "quiz-pindietro", text: "‹ Indietro", onclick: function () { ui.selP = null; aggiornaPot(ui, ui.vm, ui.cb); } }));
+    v.scelta.appendChild(mezzo);
+  }
+  function gettone(box, om, nome) {
+    if (om && window.SGOmino) { try { box.innerHTML = SGOmino.svg(om, { quadrato: true }); return; } catch (e) {} }
+    box.classList.add("ini"); box.textContent = String(nome || "?").charAt(0).toUpperCase();
+  }
+  function mandaPot(ui, tp, id) {
+    var vm = ui.vm; if (!vm || vm.passo !== "poteri" || ui.inviando || ui.selP !== tp) return;
+    var da = ui.vPot.scelta.querySelector(".quiz-pscelto .quiz-pimg");
+    ui.volati[vm.partita + "|" + vm.nq + "|" + ui.cb.myId] = 1;
+    vola(ui, tp, da && da.getBoundingClientRect(), id);
+    ui.inviando = true; ui.selP = null;
+    ui.cb.onMossa({ a: "tira", m: tp, chi: id });
+    suona("tira");
+    aggiornaPot(ui, ui.vm, ui.cb);   // (ui.vm: per chi tiene la partita il tiro è già nella foto nuova, quella di prima direbbe «Potere mandato»)
+    setTimeout(function () { if (ui.inviando) { ui.inviando = false; potRidisegna(ui); } }, 3000);
+  }
+  function nonTiro(ui) {
+    var vm = ui.vm; if (!vm || vm.passo !== "poteri" || statoPot(ui, vm) !== "scegli") return;
+    ui.passato = vm.partita + "|" + vm.nq; ui.selP = null;
+    ui.cb.onMossa({ a: "passo" });
+    aggiornaPot(ui, ui.vm, ui.cb);   // (ui.vm: per chi tiene la partita il tiro è già nella foto nuova, quella di prima direbbe «Potere mandato»)
+  }
+  // chi ha tirato a chi: una riga sotto (chi gioca) o in grande al centro (chi guarda, chi ha finito i poteri); i tiri nuovi volano
+  function tiriPot(ui, vm, guarda) {
+    var v = ui.vPot, el = ui.el, my = ui.cb.myId, colpi = vm.colpi || [];
+    colpi.forEach(function (c) {
+      var kv = vm.partita + "|" + vm.nq + "|" + c.da;
+      if (ui.volati[kv]) return;
+      ui.volati[kv] = 1;
+      var d = ui.chip[c.da]; if (d) vola(ui, c.m, d.box.getBoundingClientRect(), c.a);
+    });
+    function chiDa(id) { return id === my ? "Tu" : nomeIn(vm, id, null); }
+    var sc = guarda ? (vm.scelgono || []).filter(function (id) { return id !== my; }).map(function (id) { return nomeIn(vm, id, my); }) : [];
+    var k = [guarda, vm.nq, colpi.map(function (c) { return c.m + c.da + ">" + c.a; }).join(","), sc.join(","), vm.players.map(function (p) { return p.nome; }).join(",")].join("|");
+    if (v.kT === k) return;
+    v.kT = k; vuota(v.tiri); vuota(v.vetrina);
+    if (guarda) {
+      colpi.forEach(function (c) { v.vetrina.appendChild(el("div", { class: "t" }, [immPotere(el, c.m, "quiz-pimg"), el("span", { text: chiDa(c.da) + " → " + nomeIn(vm, c.a, my) })])); });
+      if (!colpi.length) v.vetrina.appendChild(el("div", { class: "vuoto", text: "Ancora nessun potere" }));
+      if (sc.length) v.vetrina.appendChild(el("div", { class: "att", text: "⏳ Scelgono: " + sc.join(", ") }));
+      return;
+    }
+    colpi.filter(function (c) { return c.da !== my; }).forEach(function (c) {   // (il mio lo dice già la riga sopra)
+      v.tiri.appendChild(el("span", { class: "t" }, [icoP(el, c.m), el("span", { text: chiDa(c.da) + " → " + nomeIn(vm, c.a, my) })]));
+    });
+  }
+  // il potere che vola: dal punto da (un rettangolo dello schermo) al punteggio di chi lo riceve; solo transform e opacità
+  function vola(ui, tp, da, idA) {
+    var c = ui.chip[idA]; if (!da || !c || !ui.scena) return;
+    var a = c.box.getBoundingClientRect(), R = ui.scena.getBoundingClientRect(), s = 56;
+    if (!a.width || !da.width) return;
+    var x0 = da.left + da.width / 2 - R.left - s / 2, y0 = da.top + da.height / 2 - R.top - s / 2;
+    var x1 = a.left + a.width / 2 - R.left - s / 2, y1 = a.top + a.height / 2 - R.top - s / 2;
+    var n = ui.el("div", { class: "quiz-vola" }, [immPotere(ui.el, tp, "quiz-pimg")]);
+    ui.scena.appendChild(n);
+    function fine() { if (n.parentNode) n.parentNode.removeChild(n); c.box.classList.remove("arriva"); void c.box.offsetWidth; c.box.classList.add("arriva"); }
+    if (!n.animate) return fine();
+    var mx = (x0 + x1) / 2, my = Math.min(y0, y1) - 50;
+    var an = n.animate([{ transform: "translate(" + x0 + "px," + y0 + "px) scale(1)", opacity: 1 },
+      { transform: "translate(" + mx + "px," + my + "px) scale(.85)", opacity: 1, offset: 0.55 },
+      { transform: "translate(" + x1 + "px," + y1 + "px) scale(.38)", opacity: 0.2 }], { duration: 720, easing: "ease-in-out", fill: "forwards" });
+    an.onfinish = fine;
+  }
+  function contoPot(ui) {
+    var v = ui.vPot, s = Math.max(0, Math.ceil((ui.fine - Date.now()) / 1000));
+    if (s !== v.conto0) { v.conto0 = s; v.conto.textContent = String(s); v.conto.classList.toggle("poco", s <= 3); }
+    return s > 0;
+  }
+  // se le carte non ci stanno (telefono basso, tanti punteggi) tutto un po' più stretto: mai tagliato
+  function adattaPot(ui) {
+    var b = ui.vPot.box; if (!b.classList.contains("on")) return;
+    b.classList.remove("stretta", "strettissima");
+    var c = ui.vPot.corpo;
+    function trabocca() { return b.scrollHeight > b.clientHeight + 2 || c.scrollHeight > c.clientHeight + 2 || [].some.call(ui.vPot.carte.children, function (k) { return k.scrollHeight > k.clientHeight + 1; }); }
+    if (trabocca()) { b.classList.add("stretta"); if (trabocca()) { b.classList.remove("stretta"); b.classList.add("strettissima"); } }
+  }
+
+  // 👀 chi guarda: chi ha tirato cosa a chi, nella riga dei poteri sopra la domanda (6 dic 2026: prima era un avviso di 2,6 s sopra i
+  //   punteggi). Una pastiglia per ogni coppia «chi → a chi» coi suoi poteri; al massimo 4, poi «e altri N».
+  function tiriGuarda(ui, vm) {
+    var g = [], per = {};
+    (vm.colpi || []).forEach(function (c) { var k = c.da + ">" + c.a; if (!per[k]) { per[k] = { da: c.da, a: c.a, m: [] }; g.push(per[k]); } per[k].m.push(c.m); });
+    var max = 4, out = g.slice(0, max).map(function (x) {
+      return ui.el("span", { class: "quiz-colpo" }, x.m.map(function (m) { return icoP(ui.el, m); }).concat([ui.el("span", { text: nomeIn(vm, x.da, null) + " → " + nomeIn(vm, x.a, null) })]));
+    });
+    if (g.length > max) out.push(ui.el("span", { class: "quiz-colpo", text: "e altri " + (g.length - max) }));
+    return out;
+  }
+  // 💥 l'avviso (6 dic 2026, il Cervello: «"Ti hanno colpito!" copre i punteggi in alto… spostalo dove non copre i punti, le risposte né la
+  //   domanda»): MAI sopra i punteggi, la domanda, il 500 o le risposte. Nella domanda sta sulla riga della categoria («Diritto e leggi ·
+  //   Domanda 2 di 3»), tra i punteggi e le etichette dei poteri (più piccolo se lì non ci sta); nelle altre schermate subito sotto i punteggi.
+  function avviso(testo, nodi) {   // (nodi: al posto del testo, pezzi coi disegni dei malus)
+    if (!UI || !(testo || nodi && nodi.length)) return;
+    vuota(UI.avviso);
+    var s = UI.el("span", nodi ? { class: "su tiri" } : { class: "su", text: testo }, nodi || undefined); UI.avviso.appendChild(s);
+    posAvviso(UI, s);
+  }
+  function posAvviso(ui, s) {
+    var a = ui.avviso, v = ui.vDom, rs = ui.scena.getBoundingClientRect(), rp = ui.punti.getBoundingClientRect();
+    var su = (rp.height ? rp.bottom : rs.top + 52) + 2, giu = null, centro = null;
+    if (ui.vista === "dom" && v.box.classList.contains("on")) {
+      var rt = v.testa.getBoundingClientRect(), sotto = (v.colpi.classList.contains("on") ? v.colpi : v.q).getBoundingClientRect();
+      giu = sotto.top - 2; centro = (rt.top + rt.bottom) / 2;
+    }
+    s.classList.remove("corto");
+    var h = s.offsetHeight;
+    if (giu != null && h > giu - su) { s.classList.add("corto"); h = s.offsetHeight; }
+    var y = centro == null ? su : Math.max(su, Math.min(giu - h, centro - h / 2));
+    a.style.top = (y - rs.top).toFixed(1) + "px";
+  }
+  function suona(tipo) {
+    try {
+      var ac = SG.audioCtx && SG.audioCtx(); if (!ac) return;
+      var t0 = ac.currentTime;
+      var nota = function (f, da, dur, vol, ty, f2) {
+        var o = ac.createOscillator(), g = ac.createGain(); o.type = ty || "sine";
+        o.frequency.setValueAtTime(f, t0 + da); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t0 + da + dur);
+        g.gain.setValueAtTime(0.0001, t0 + da); g.gain.exponentialRampToValueAtTime(vol, t0 + da + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t0 + da + dur);
+        o.connect(g); g.connect(ac.destination); o.start(t0 + da); o.stop(t0 + da + dur + 0.03);
+      };
+      if (tipo === "luce") { nota(1300, 0, 0.05, 0.05, "triangle"); }
+      else if (tipo === "vince") { nota(523, 0, 0.12, 0.08); nota(784, 0.1, 0.12, 0.08); nota(1047, 0.2, 0.3, 0.09); }
+      else if (tipo === "voto") nota(880, 0, 0.08, 0.05, "triangle", 1320);
+      else if (tipo === "conto") nota(880, 0, 0.09, 0.06, "triangle");
+      else if (tipo === "scrivi") nota(1500, 0, 0.025, 0.018, "sine");   // ✍️ il tic leggero mentre si scrive la domanda
+      else if (tipo === "tac") { nota(1100, 0, 0.045, 0.06, "triangle", 700); nota(1650, 0.03, 0.08, 0.05, "triangle"); }   // ✍️ escono le risposte
+      else if (tipo === "passo") { nota(330, 0, 0.11, 0.07, "triangle", 220); nota(660, 0, 0.05, 0.025, "sine"); }   // 👀 una sbagliata che si svela
+      else if (tipo === "rivela") { nota(659, 0, 0.1, 0.06, "triangle"); nota(988, 0.08, 0.16, 0.07, "triangle"); nota(1319, 0.16, 0.24, 0.05, "sine"); }   // 👀 la giusta (per chi non l'ha presa)
+      else if (tipo === "via") { nota(660, 0, 0.1, 0.07, "triangle"); nota(990, 0.08, 0.18, 0.07, "triangle"); }
+      else if (tipo === "tocco") nota(700, 0, 0.06, 0.05, "triangle");
+      else if (tipo === "smOk") nota(988, 0, 0.07, 0.045, "triangle", 1318);   // 🔀 una parola giusta (leggero: sono tante)
+      else if (tipo === "smNo") nota(220, 0, 0.1, 0.05, "triangle", 165);
+      else if (tipo === "giusta") { nota(784, 0, 0.12, 0.1); nota(1047, 0.1, 0.26, 0.1); }
+      else if (tipo === "sbagliata") { nota(240, 0, 0.18, 0.08, "triangle"); nota(170, 0.14, 0.26, 0.08, "triangle"); }
+      else if (tipo === "colpo") { nota(330, 0, 0.12, 0.08, "square"); nota(190, 0.09, 0.22, 0.07, "square"); }
+      else if (tipo === "arg") { nota(523, 0, 0.12, 0.08); nota(659, 0.1, 0.12, 0.08); nota(784, 0.2, 0.32, 0.09); }
+      else if (tipo === "tira") nota(420, 0, 0.22, 0.07, "sine", 1400);
+      else if (tipo === "poteri") { nota(392, 0, 0.1, 0.06, "triangle"); nota(587, 0.08, 0.18, 0.07, "triangle", 784); }
+      else if (tipo === "giostra") nota(500, 0, 0.3, 0.05, "triangle", 900);
+      else if (tipo === "morso") { nota(1700, 0, 0.03, 0.05, "square", 500); nota(1200, 0.035, 0.04, 0.045, "square", 400); }   // (🐛 il crunch)
+      else if (tipo === "crack") nota(2400, 0, 0.05, 0.06, "square", 900);
+      else if (tipo === "rompi") { nota(2600, 0, 0.06, 0.07, "square", 700); nota(1800, 0.05, 0.12, 0.05, "triangle", 500); }
+      else if (tipo === "splat") nota(260, 0, 0.18, 0.06, "sine", 90);
+      else if (tipo === "boom") { nota(140, 0, 0.45, 0.14, "sawtooth", 40); nota(90, 0.03, 0.5, 0.1, "square", 30); }
+    } catch (e) {}
+  }
+  function vibra(p) { try { if (navigator.vibrate) navigator.vibrate(p); } catch (e) {} }
+
+  function medaglie(posti) { return posti.map(function (p) { return ["🥇", "🥈", "🥉"][p - 1] || p + "°"; }); }
+  // 🏆 i trofei (js/cuore/trofei.js, gioco «quiz»): ognuno salva i SUOI numeri sulla classifica, una volta sola (anche se ricarica);
+  //    mai nella prova da solo (lì i numeri non ci sono), mai per chi guarda, solo col profilo
+  var trofeiSalvati = {};
+  function salvaTrofei(t, pid, x) {
+    if (!pid || !x || trofeiSalvati[pid]) return;
+    trofeiSalvati[pid] = true;
+    if ((t.linkParams && (t.linkParams.prova || t.linkParams.guarda)) || t.guarda || (t.impostazioni && t.impostazioni.modo === "prova")) return;
+    if (!(window.SGNube && SGNube.disponibile && SGNube.disponibile() && SGNube.profilo && SGNube.profilo() && SGNube.salvaProgressi)) return;
+    var s0 = SGNube.statGioco ? (SGNube.statGioco(ID) || {}) : {};
+    if (s0.ultimaPartitaTrofei === pid) return;
+    var incr = [["partite", 1]];
+    ["giuste", "a500", "tiri", "catPerfette", "sottoMalus", "vittorie"].forEach(function (k) { if (x[k] > 0) incr.push([k, x[k]]); });
+    try { SGNube.salvaProgressi(null, ID, incr, [], [["ultimaPartitaTrofei", pid]]); } catch (e) {}
+  }
+  function finale(t, vm, cb) {
+    stile();
+    if (!cb.prova && vm.stat && vm.stat[cb.myId]) salvaTrofei(t, vm.pid, vm.stat[cb.myId]);
+    var s = t.schermata({ icona: "🏆", titolo: "Classifica finale" }); s.classList.add("quiz-fine");
+    var targa = !!t.guarda && !t.eliminazione, cl = vm.classifica || [], fac = targa ? null : t.faccine();
+    if (targa) s.classList.add("quiz-fine-targa");
+    var fitta = cl.length > 6 || cl.length * 71 + 300 + (fac ? 56 : 0) > (window.innerHeight || 640);
+    var ol = t.el("ol", { class: "classifica" + (fitta ? " fitta" : "") }), med = medaglie(cl.map(function (r) { return r.pos; }));
+    function giuste(r) { return t.el("small", { class: "quiz-giuste", text: " · " + r.giuste + (r.giuste === 1 ? " giusta" : " giuste") }); }
+    cl.forEach(function (r, i) {
+      ol.appendChild(t.el("li", { class: r.pos === 1 ? "vincitore" : "" }, [
+        t.el("span", { class: "pos", text: med[i] }),
+        // (5 dic 2026: nella classifica stretta, a due colonne, le giuste vanno accanto ai punti: nel nome si tagliavano, «IL PAPPONE · 6…»)
+        t.el("span", { class: "nome" }, [document.createTextNode(r.id === cb.myId ? r.nome + " (tu)" : r.nome)].concat(fitta ? [] : [giuste(r)])),
+        t.el("span", { class: "punti" + (r.punti < 0 ? " quiz-neg" : "") }, [document.createTextNode(fmtN(r.punti))].concat(fitta ? [giuste(r)] : [])) ]));
+    });
+    s._contenuto.appendChild(ol);
+    if (fac) { fac.classList.add("fine-faccine"); s._contenuto.appendChild(fac); }
+    if (!cl.some(function (r) { return r.id === cb.myId; })) s._contenuto.appendChild(t.el("p", { class: "modulo-nota", style: "text-align:center;margin-top:10px", text: "Questa partita l'hai guardata." }));
+    if (cb.prova || !t.tastiFine(s._piede, { host: cb.sonoHost, nuova: cb.sonoHost ? cb.onNuova : null, esci: cb.onEsci })) {
+      if (cb.sonoHost) s._piede.appendChild(t.el("button", { class: "btn btn-primario", text: cb.prova ? "↻ Un'altra prova" : "↻ Nuova partita (stessi amici)", onclick: cb.onNuova }));
+      else s._contenuto.appendChild(t.el("p", { class: "modulo-nota", style: "text-align:center;margin-top:10px", text: targa ? "👀 Se l'host fa un'altra partita, entri anche tu nella saletta." : "Se l'host fa un'altra partita, torni da solo nella saletta." }));
+      if (!targa) s._piede.appendChild(t.el("button", { class: "btn btn-fantasma", text: "🏠 Esci", onclick: cb.onEsci }));
+    }
+    t.mostra(s);
+    return s;
+  }
+  function errore(t, testo) {
+    var s = t.schermata({ icona: "⚠️", titolo: "Ops" });
+    s._contenuto.appendChild(t.el("p", { style: "font-size:1.05rem;line-height:1.5", text: testo }));
+    s._piede.appendChild(t.el("button", { class: "btn btn-primario", text: "🏠 Torna alla home", onclick: t.esci }));
+    t.mostra(s);
+  }
+  function erroreRete(t, testo, riprova) {
+    var s = t.schermata({ icona: "📶", titolo: "Niente rete?", indietro: t.esci });
+    s._contenuto.appendChild(t.el("p", { style: "font-size:1.05rem;line-height:1.5", text: testo + " Controlla la connessione e riprova." }));
+    s._piede.appendChild(t.el("button", { class: "btn btn-primario", text: "↻ Riprova", onclick: riprova }));
+    s._piede.appendChild(t.el("button", { class: "btn btn-fantasma", text: "🏠 Torna alla home", onclick: t.esci }));
+    t.mostra(s);
+  }
+  function senzaRete(t) {
+    var s = t.schermata({ icona: "🔗", titolo: "Serve il sito pubblicato", indietro: t.esci });
+    s._contenuto.appendChild(t.el("p", { style: "font-size:1.05rem;line-height:1.5", text: "Questo gioco si gioca online: funziona quando l'app è aperta dal sito pubblicato." }));
+    s._piede.appendChild(t.el("button", { class: "btn btn-primario", text: "Ok", onclick: t.esci }));
+    t.mostra(s);
+  }
+  var cssFatto = false;
+  function stile() {
+    if (cssFatto) return; cssFatto = true;
+    var st = document.createElement("style");
+    st.textContent = [
+      ".schermata.quiz-piena{padding:0!important;min-height:0;height:var(--alt,100dvh);overflow:hidden}",
+      ".schermata.quiz-piena>.testa,.schermata.quiz-piena>.piede{display:none}",
+      ".schermata.quiz-piena>.contenuto{height:100%;margin:0;padding:0}",
+      ".quiz-scena{position:relative;isolation:isolate;height:var(--alt,100dvh);box-sizing:border-box;display:flex;flex-direction:column;gap:8px;padding:calc(8px + env(safe-area-inset-top)) 12px calc(10px + env(safe-area-inset-bottom));overflow:hidden;user-select:none;-webkit-user-select:none;color:#f4f5fb}",
+      // 🎨 la grafica C: il fondo della categoria (uno sopra l'altro durante la dissolvenza) e la sua emoji grande e leggera nell'angolo
+      ".quiz-fondi{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:#11142e}",
+      ".quiz-fl{position:absolute;inset:0;opacity:0;transition:opacity .6s ease}.quiz-fl.su{opacity:1}",
+      ".quiz-wm{position:absolute;right:-34px;top:96px;width:200px;height:200px;opacity:.2;transform:rotate(-12deg);object-fit:contain;font-size:160px;line-height:200px;text-align:center;transition:opacity .6s}",
+      ".quiz-scena[data-v=arg] .quiz-wm{opacity:0}",   // (nell'annuncio l'emoji è già grande in mezzo)
+      ".quiz-emo{display:inline-block;line-height:1}",
+      ".quiz-barra{display:flex;align-items:center;gap:10px;flex:none}",
+      ".quiz-esci{flex:none;width:36px;height:36px;border-radius:50%;border:0;background:rgba(6,7,18,.42);box-shadow:inset 0 1px 0 rgba(255,255,255,.14);color:#fff;font:inherit;font-size:1.3rem;font-weight:900;cursor:pointer}",
+      ".quiz-info{flex:1 1 auto;min-width:0;font-weight:800;font-size:.9rem;line-height:1.2;color:#e6e8f5}",
+      // i punteggi: una o due righe; da 7 in su una riga che scorre di lato
+      ".quiz-punti{flex:none;display:flex;flex-wrap:wrap;gap:5px;justify-content:center}",
+      ".quiz-punti.tanti{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;padding:6px 0 2px}",
+      ".quiz-punti.tanti::-webkit-scrollbar{display:none}",
+      ".quiz-chip{position:relative;flex:none;display:flex;align-items:center;gap:5px;padding:5px 10px;border-radius:12px;background:rgba(6,7,18,.5);border:1.5px solid var(--qb,rgba(255,255,255,.18));box-shadow:inset 0 1px 0 rgba(255,255,255,.1);font-weight:800;font-size:.82rem;line-height:1.1;transition:border-color .6s}",
+      ".quiz-chip.io{border-color:rgba(255,194,71,.75)}",
+      ".quiz-chip b{color:#ffc247;font-weight:900}.quiz-chip b.neg{color:#ff8fa3}",
+      ".quiz-chip.fatto{border-color:#3ee0a8;background:rgba(62,224,168,.15)}",
+      ".quiz-chip.colpito{box-shadow:0 0 0 1.5px rgba(255,92,122,.75)}",
+      ".quiz-chip .ok{display:none;font-style:normal;font-weight:900;color:#3ee0a8}.quiz-punti.guardo .quiz-chip.fatto .ok{display:inline}",
+      ".quiz-chip.via{opacity:.4}",
+      ".quiz-chip .mal{display:flex;gap:1px}.quiz-chip .mal:empty{display:none}.quiz-chip .mal img,.quiz-chip .mal .quiz-emo{width:16px;height:16px;font-size:14px}",
+      // (5 dic 2026: il «+500 / −380» sta SOPRA il numero dei punti, dentro il riquadro, poi svanisce e lascia il totale nuovo;
+      //  prima saliva fin sopra la riga in alto e sui nomi vicini)
+      ".quiz-bolla{position:absolute;right:6px;top:50%;box-sizing:border-box;padding:3px 5px;border-radius:8px;background:#1c2033;font-weight:900;color:#3ee0a8;font-size:.82rem;line-height:1.1;text-align:right;opacity:0;pointer-events:none;white-space:nowrap;transform:translateY(-50%)}.quiz-bolla.neg{color:#ff6b86}",
+      ".quiz-bolla.su{animation:quizBolla 1.9s ease-out}",
+      "@keyframes quizBolla{0%{opacity:0;transform:translateY(-50%) scale(1)}12%{opacity:1;transform:translateY(-50%) scale(1.06)}24%{transform:translateY(-50%) scale(1)}78%{opacity:1}100%{opacity:0;transform:translateY(-50%)}}",
+      ".quiz-centro{position:relative;flex:1 1 auto;min-height:0}",
+      ".quiz-v{position:absolute;inset:0;display:none;flex-direction:column;align-items:center}.quiz-v.on{display:flex}",
+      "@keyframes quizPop{0%{transform:scale(.6)}100%{transform:scale(1)}}",
+      // il voto
+      ".quiz-vvoto{justify-content:center;gap:10px;align-items:stretch}",
+      ".quiz-vtitolo{flex:none;text-align:center;font-weight:900;font-size:1.4rem;line-height:1.2}",
+      ".quiz-vbar{flex:none;height:8px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden}",
+      ".quiz-vbar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#e0225a,#ffc247);transform-origin:left center}",
+      ".quiz-opzs{flex:0 1 auto;min-height:0;display:flex;flex-direction:column;gap:10px}",
+      ".quiz-opz{position:relative;flex:1 1 0;min-height:62px;max-height:124px;display:flex;align-items:center;gap:14px;padding:8px 16px 8px 12px;border-radius:18px;border:0;border-left:8px solid var(--qc,#e0225a);background:linear-gradient(90deg,var(--qa,rgba(224,34,90,.36)),rgba(43,46,76,0) 60%),linear-gradient(180deg,#2b2e4c,#1a1c33);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.28),inset 0 -3px 0 rgba(0,0,0,.2),0 5px 0 #0b0c1a,0 9px 16px rgba(0,0,0,.34);color:#fff;font:inherit;text-align:left;cursor:pointer;transition:transform .15s,opacity .3s}",
+      ".quiz-opz img,.quiz-opz .quiz-emo{flex:none;width:54px;height:54px;font-size:44px}",
+      ".quiz-opz .tt{flex:1 1 auto;min-width:0;display:flex;flex-direction:column}",
+      ".quiz-opz .nm{font-weight:900;font-size:1.25rem;line-height:1.12}",
+      ".quiz-opz .vt{font-weight:700;font-size:.8rem;color:#cdd1e6;margin-top:3px;line-height:1.2}.quiz-opz .vt:empty{display:none}",
+      ".quiz-opz .n{flex:none;min-width:1.2em;text-align:center;font-weight:900;font-size:1.45rem;color:#ffc247}",
+      ".quiz-opz:disabled{cursor:default;color:#fff}",
+      ".quiz-opz.mio{box-shadow:0 0 0 3px #ffc247,inset 0 1.5px 0 rgba(255,255,255,.28),0 5px 0 #0b0c1a,0 9px 16px rgba(0,0,0,.34)}",
+      ".quiz-opz:active:not(:disabled){transform:translateY(2px)}",
+      ".quiz-opz.luce{box-shadow:0 0 0 3px #fff2c4,0 0 28px rgba(255,194,71,.55),inset 0 1.5px 0 rgba(255,255,255,.28),0 5px 0 #0b0c1a;transform:scale(1.025)}",
+      ".quiz-opz.vince{box-shadow:0 0 0 3px #ffc247,0 0 32px rgba(255,194,71,.5),inset 0 1.5px 0 rgba(255,255,255,.28),0 5px 0 #0b0c1a;animation:quizPop .45s cubic-bezier(.3,1.6,.5,1)}",
+      ".quiz-opz.spenta{opacity:.3}",
+      ".quiz-vvoto.entra .quiz-opz{animation:quizEntra .4s ease both}.quiz-vvoto.entra .quiz-opz:nth-child(2){animation-delay:.07s}.quiz-vvoto.entra .quiz-opz:nth-child(3){animation-delay:.14s}",
+      "@keyframes quizEntra{0%{opacity:0;transform:translateY(14px)}100%{opacity:1;transform:none}}",
+      ".quiz-vsotto{flex:none;text-align:center;font-weight:700;color:#cdd1e6;font-size:.95rem;min-height:1.25em}",
+      // l'annuncio e il conto
+      ".quiz-varg{justify-content:center;gap:8px;text-align:center}",
+      ".quiz-aico img,.quiz-aico .quiz-emo{width:min(34vw,128px);height:min(34vw,128px);font-size:96px}",
+      ".quiz-varg.entra .quiz-aico{animation:quizPop .5s cubic-bezier(.3,1.6,.5,1)}",
+      ".quiz-anome{font-size:1.9rem;font-weight:900;color:var(--qtx,#fff);text-shadow:0 2px 0 rgba(0,0,0,.45);line-height:1.15}",
+      ".quiz-adn{font-size:1.05rem;font-weight:800;color:#e6e8f5;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}",
+      // ⭐ la scala delle tre domande (sotto il nome della categoria) e le stelline sulla domanda
+      ".quiz-stella{display:block;width:1em;height:1em;flex:none;fill:#ffc247;stroke:#5a3500;stroke-width:1.2px;stroke-linejoin:round;filter:drop-shadow(0 0 3px rgba(255,190,60,.45))}",
+      ".quiz-ascala{display:inline-flex;align-items:center;gap:2px;padding:5px 11px 5px 9px;border-radius:999px;background:rgba(0,0,0,.34);border:1px solid rgba(255,194,71,.42);font-size:.95rem;white-space:nowrap}",
+      ".quiz-ascala b{margin-left:5px;color:#ffc247;font-weight:900;font-variant-numeric:tabular-nums}",
+      ".quiz-dstelle{display:inline-flex;align-items:center;gap:1px;flex:none;font-size:15px;margin-right:-2px}",
+      ".quiz-aconto{font-size:3.2rem;font-weight:900;color:#ffc247;line-height:1;min-height:1em;font-variant-numeric:tabular-nums}",
+      // la domanda
+      ".quiz-vdom{justify-content:flex-start;gap:8px;align-items:stretch}",
+      ".quiz-dtesta{display:flex;align-items:center;gap:8px;font-weight:800;font-size:.9rem;color:#f4f5fb;text-shadow:0 1px 2px rgba(0,0,0,.5);flex:none;min-height:26px}",
+      ".quiz-dcat{display:flex;align-items:center;gap:6px;min-width:0}.quiz-dcat img,.quiz-dcat .quiz-emo{width:22px;height:22px;font-size:18px;flex:none}",
+      ".quiz-dtesta .sp{flex:1}.quiz-dlato{flex:none}",
+      ".quiz-colpi{flex:none;display:none;flex-wrap:wrap;gap:5px;justify-content:center}.quiz-colpi.on{display:flex}",
+      ".quiz-colpo{display:flex;align-items:center;gap:5px;padding:3px 10px 3px 5px;border-radius:99px;background:rgba(255,92,122,.2);border:1.5px solid rgba(255,92,122,.75);font-size:.8rem;font-weight:900}",
+      ".quiz-colpi.guarda .quiz-colpo{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.4)}",   // (👀 chi guarda: chi ha tirato a chi)
+      ".quiz-colpo img,.quiz-colpo .quiz-emo{width:18px;height:18px;font-size:15px}",
+      ".quiz-q{flex:none;background:linear-gradient(180deg,rgba(6,7,18,.5),rgba(6,7,18,.64));border:2px solid var(--qc,#e0225a);border-radius:18px;box-shadow:0 0 14px var(--qg,rgba(224,34,90,.32)),inset 0 1px 0 rgba(255,255,255,.16),0 6px 16px rgba(0,0,0,.35);padding:12px 14px;font-weight:800;font-size:1.22rem;line-height:1.3;text-align:center}",
+      ".quiz-q .tx{display:inline-block}.quiz-q .qb{visibility:hidden}",
+      // ✍️ mentre si scrive la domanda: i 4 riquadri vuoti e spenti, niente 500, niente malus, niente tocchi
+      ".quiz-vdom.scrive .quiz-risp{pointer-events:none}.quiz-vdom.scrive .quiz-r{opacity:.16}.quiz-vdom.scrive .quiz-r>*{visibility:hidden}.quiz-vdom.scrive .quiz-riga,.quiz-vdom.scrive .quiz-colpi{visibility:hidden}",
+      // 🪙 il 500 che scende: sopra le bombe e il fumo (z-index 9 > 8), il dito passa sotto (pointer-events:none)
+      ".quiz-riga{position:relative;z-index:9;flex:none;align-self:center;min-width:148px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:7px;height:46px;padding:0 18px;border-radius:999px;background:linear-gradient(180deg,#0b0620,#1a0f3c);border:2px solid rgba(255,194,71,.65);box-shadow:inset 0 0 14px rgba(0,0,0,.7),0 0 16px rgba(255,194,71,.22),0 4px 0 rgba(0,0,0,.4);pointer-events:none}",
+      ".quiz-pt{font-weight:900;font-size:2.35rem;line-height:1;color:#ffc247;font-variant-numeric:tabular-nums;letter-spacing:.01em;text-shadow:0 0 12px rgba(255,190,60,.8),0 2px 0 #5a3500}",
+      ".quiz-ptu{align-self:flex-end;margin-bottom:8px;font-size:.82rem;font-weight:800;color:#cdd1e6}",
+      ".quiz-rfr,.quiz-rok{display:none}.quiz-riga img.quiz-rfr,.quiz-riga .quiz-rfr.quiz-emo{width:28px;height:28px;font-size:23px}",
+      ".quiz-riga.medio .quiz-pt{color:#ffa04a;text-shadow:0 2px 0 rgba(0,0,0,.45),0 0 16px rgba(255,160,74,.3)}",
+      ".quiz-riga.basso .quiz-pt{color:#ff6b86;text-shadow:0 2px 0 rgba(0,0,0,.45),0 0 16px rgba(255,107,134,.3)}",
+      ".quiz-riga.fretta .quiz-pt{color:#ff3b5c;text-shadow:0 2px 0 rgba(0,0,0,.45),0 0 18px rgba(255,59,92,.5)}.quiz-riga.fretta .quiz-rfr{display:block}",
+      ".quiz-riga.fretta.corre .quiz-pt{animation:quizCorre .16s linear infinite}",
+      "@keyframes quizCorre{0%,100%{transform:translateX(0)}25%{transform:translateX(-1.5px)}75%{transform:translateX(1.5px)}}",
+      ".quiz-riga.preso .quiz-pt{color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.45)}.quiz-riga.preso .quiz-rok{display:block;font-weight:900;font-size:1.7rem;color:#3ee0a8}.quiz-riga.preso .quiz-rfr{display:none}",
+      ".quiz-riga.zero .quiz-pt{color:#8a90ad;text-shadow:none}",
+      ".quiz-riga.fretta{border-color:rgba(255,59,92,.85);box-shadow:inset 0 0 14px rgba(0,0,0,.7),0 0 18px rgba(255,59,92,.35),0 4px 0 rgba(0,0,0,.4)}.quiz-riga.preso{border-color:rgba(62,224,168,.8)}.quiz-riga.zero{border-color:rgba(160,166,196,.45)}",
+      ".quiz-esito{flex:none;height:28px;display:none;align-items:center;justify-content:center;font-weight:900;font-size:1.15rem}",
+      ".quiz-esito.si{color:#3ee0a8}.quiz-esito.no{color:#ff6b86}.quiz-esito.zero{color:#cdd1e6}",
+      ".quiz-tiri{flex:none;display:none;flex-wrap:wrap;gap:4px 10px;justify-content:center;font-size:.76rem;font-weight:800;color:#d6d9ea}",
+      ".quiz-tiri .t{display:inline-flex;align-items:center;gap:4px}.quiz-tiri img,.quiz-tiri .quiz-emo{width:16px;height:16px;font-size:13px}",
+      ".quiz-vdom.ris .quiz-riga{display:none}.quiz-vdom.ris .quiz-esito{display:flex}.quiz-vdom.ris .quiz-tiri:not(:empty){display:flex}",
+      ".quiz-risp{position:relative;flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:8px}",
+      ".quiz-r{position:relative;flex:1 1 0;min-height:46px;max-height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:16px;border:0;border-left:7px solid var(--qc,#e0225a);background:linear-gradient(90deg,var(--qa,rgba(224,34,90,.36)),rgba(43,46,76,0) 60%),linear-gradient(180deg,#2b2e4c,#1a1c33);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.28),inset 0 -3px 0 rgba(0,0,0,.18),0 5px 0 #0b0c1a,0 9px 16px rgba(0,0,0,.32);color:#fff;font:inherit;font-weight:800;font-size:1.1rem;line-height:1.15;padding:6px 17px 6px 10px;cursor:pointer;transition:transform .12s,opacity .25s;overflow:hidden}",
+      ".quiz-r:active:not(:disabled){transform:translateY(3px);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.22),0 2px 0 #0b0c1a,0 4px 8px rgba(0,0,0,.3)}",
+      ".quiz-risp.guardo .quiz-r{pointer-events:none}",
+      ".quiz-r:disabled{cursor:default;color:#fff}",
+      ".quiz-risp.chiuse .quiz-r{opacity:.5}",
+      ".quiz-r.scelta{border-left-color:#ffc247;background:linear-gradient(180deg,#6e5414,#47340a);box-shadow:0 0 0 2.5px #ffc247,inset 0 1.5px 0 rgba(255,255,255,.3),0 5px 0 #241a03,0 9px 16px rgba(0,0,0,.32);opacity:1!important}",
+      ".quiz-r.giusta{border-left-color:#3ee0a8;background:linear-gradient(180deg,#127552,#0a4c35);box-shadow:0 0 0 2.5px #3ee0a8,0 0 18px rgba(62,224,168,.45),inset 0 1.5px 0 rgba(255,255,255,.3),0 5px 0 #042418;opacity:1!important}",
+      ".quiz-r.sbagliata{border-left-color:#ff5c7a;background:linear-gradient(180deg,#9c1f3b,#6a1226);box-shadow:0 0 0 2.5px #ff5c7a,inset 0 1.5px 0 rgba(255,255,255,.25),0 5px 0 #2e0711,0 9px 16px rgba(0,0,0,.32);opacity:1!important}",
+      ".quiz-r .tx{display:inline-block}",
+      // 🐛 i morsi del tarlo: sopra la scritta, dentro il riquadro, non prendono il dito
+      ".quiz-morsi{position:absolute;inset:0;z-index:2;pointer-events:none}",
+      ".quiz-morso{position:absolute;pointer-events:none}.quiz-morso svg{display:block;width:100%;height:100%;overflow:visible}",
+      // 🐛 (6 dic 2026) il legno morso pieno sul bordo; il buco scuro ma trasparente: le lettere sotto si intravedono a metà
+      ".quiz-morso .o{fill:rgba(64,34,12,.5);stroke:#e2aa6a;stroke-width:2px;stroke-linejoin:round;vector-effect:non-scaling-stroke}",
+      ".quiz-morso .b{fill:rgba(26,12,4,.3);stroke:rgba(40,20,6,.55);stroke-width:1px;vector-effect:non-scaling-stroke}.quiz-morso .f{fill:rgba(0,0,0,.2)}.quiz-morso .c{fill:#d9a062}",
+      ".quiz-tarlo-su{position:absolute;pointer-events:none;object-fit:contain;text-align:center;line-height:1}",
+      ".quiz-chi{font-size:.74rem;font-weight:700;color:#eef0f8;margin-top:2px;line-height:1.15}.quiz-chi:empty{display:none}",
+      // 👀 la rivelazione a passi: i gettoni di chi ha scelto ogni risposta (al loro posto da subito, nascosti), i punti nascosti fino alla fine
+      ".quiz-chi{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 9px}.quiz-chi.nasc{visibility:hidden}",
+      ".quiz-tk{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;font-weight:800}.quiz-tk .g{flex:none;width:18px;height:18px;display:inline-flex;font-style:normal}.quiz-tk .g svg{width:100%;height:100%}",
+      ".quiz-tk .g.ini{align-items:center;justify-content:center;border-radius:50%;background:#3a3e66;color:#fff;font-size:.62rem;font-weight:900}",
+      ".quiz-tk.io .n{color:#ffd77a}.quiz-tk .p{visibility:hidden;font-weight:900;color:#7df0c5}.quiz-tk .p.neg{color:#ffb3c2}.quiz-risp.punti .quiz-tk .p{visibility:visible}",
+      ".quiz-r.spenta{opacity:.28!important}",
+      ".quiz-r.rossa{border-left-color:#ff5c7a;background:linear-gradient(180deg,#5c1626,#3c0c18);box-shadow:0 0 0 2px rgba(255,92,122,.8),inset 0 1.5px 0 rgba(255,255,255,.14),0 5px 0 #24060d;color:#ffd5dd;opacity:1!important}",
+      ".quiz-r.festa::after{content:\"\";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 26px 6px rgba(160,255,210,.75);opacity:0;pointer-events:none;animation:quizFesta 1.1s ease-out}",
+      "@keyframes quizFesta{0%{opacity:0}18%{opacity:1}100%{opacity:0}}",
+      ".quiz-sc{position:absolute;width:8px;height:8px;border-radius:50%;background:#3ee0a8;box-shadow:0 0 8px #3ee0a8;pointer-events:none;will-change:transform,opacity}.quiz-sc.oro{background:#ffc247;box-shadow:0 0 8px #ffc247}",
+      ".quiz-tiri .t.nasc{visibility:hidden}",
+      // 🧊 il ghiaccio dentro ogni risposta: smerigliato fitto, la scritta sotto sfocata (si intuisce, non si legge), 4 tocchi
+      // ❄️ a passi: g0 appena messo (non si legge), g1 dopo un colpo (qualcosina), g2, g3 manca l'ultimo colpo (sfocata ma si legge)
+      ".quiz-r.gelo .tx,.quiz-r.gelo .quiz-chi{filter:blur(2.6px)}.quiz-r.gelo.g0 .tx{filter:blur(4.2px)}.quiz-r.gelo.g1 .tx{filter:blur(2.5px)}.quiz-r.gelo.g2 .tx{filter:blur(1.5px)}.quiz-r.gelo.g3 .tx{filter:blur(.8px)}",
+      ".quiz-gvel{position:absolute;inset:0;border-radius:11px;pointer-events:none;transition:opacity .25s ease-out;will-change:opacity}",   // (disegnato una volta: a ogni colpo cambia solo l'opacità)
+      ".quiz-ghiaccio.c0 .quiz-gvel{opacity:1}.quiz-ghiaccio.c1 .quiz-gvel{opacity:.62}.quiz-ghiaccio.c2 .quiz-gvel{opacity:.38}.quiz-ghiaccio.c3 .quiz-gvel{opacity:.18}",
+      ".quiz-ghiaccio.c2::after{opacity:.8}.quiz-ghiaccio.c3::after{opacity:.55}",   // (le crepe non coprono la scritta quando manca l'ultimo colpo)
+      ".quiz-gcocci{opacity:.35}",   // (i cocci partono chiari come l'ultimo passo)
+      ".quiz-gvel,.quiz-gpz{background-color:rgba(182,220,245,.86);background-image:radial-gradient(ellipse at 50% 50%,rgba(255,255,255,.2),transparent 62%),radial-gradient(ellipse at 50% 50%,rgba(96,158,206,.13),transparent 60%),radial-gradient(ellipse at 50% 50%,rgba(255,255,255,.13),transparent 58%),radial-gradient(rgba(255,255,255,.34) .7px,transparent 1.3px),radial-gradient(rgba(255,255,255,.22) .9px,transparent 1.5px),radial-gradient(rgba(70,135,185,.16) .9px,transparent 1.6px),linear-gradient(160deg,rgba(255,255,255,.34),rgba(255,255,255,0) 42%,rgba(120,180,225,.22) 70%,rgba(255,255,255,.26));background-size:41px 27px,29px 43px,23px 17px,5px 6px,13px 11px,17px 19px,100% 100%;background-position:0 0,13px 9px,7px 4px,0 0,4px 7px,9px 3px,0 0}",
+      ".quiz-ghiaccio{position:absolute;inset:0;z-index:4;border-radius:12px;isolation:isolate;border:2px solid rgba(232,248,255,.95);box-shadow:inset 0 0 18px rgba(255,255,255,.6),inset 0 -3px 0 rgba(90,150,200,.25),0 0 14px rgba(150,210,255,.3);touch-action:manipulation;cursor:pointer}",
+      ".quiz-ghiaccio::before{content:'';position:absolute;inset:0;border-radius:11px;background:repeating-linear-gradient(115deg,transparent 0 30px,rgba(255,255,255,.26) 30px 33px,transparent 33px 64px);pointer-events:none}",
+      ".quiz-ghiaccio.c1::after,.quiz-ghiaccio.c2::after,.quiz-ghiaccio.c3::after{content:'';position:absolute;inset:0;border-radius:11px;pointer-events:none;background:linear-gradient(32deg,transparent 46.5%,rgba(28,86,128,.9) 47.1%,rgba(255,255,255,.95) 47.9%,transparent 48.9%),linear-gradient(-58deg,transparent 57.5%,rgba(28,86,128,.9) 58.1%,rgba(255,255,255,.95) 58.9%,transparent 59.9%)}",
+      ".quiz-ghiaccio.c2::after{background:linear-gradient(32deg,transparent 46.5%,rgba(28,86,128,.9) 47.1%,rgba(255,255,255,.95) 47.9%,transparent 48.9%),linear-gradient(-58deg,transparent 57.5%,rgba(28,86,128,.9) 58.1%,rgba(255,255,255,.95) 58.9%,transparent 59.9%),linear-gradient(80deg,transparent 29.5%,rgba(28,86,128,.9) 30.1%,rgba(255,255,255,.95) 30.9%,transparent 31.9%),linear-gradient(150deg,transparent 65.5%,rgba(28,86,128,.9) 66.1%,rgba(255,255,255,.95) 66.9%,transparent 67.9%)}",
+      ".quiz-ghiaccio.c3::after{background:linear-gradient(32deg,transparent 46.5%,rgba(28,86,128,.9) 47.1%,rgba(255,255,255,.95) 47.9%,transparent 48.9%),linear-gradient(-58deg,transparent 57.5%,rgba(28,86,128,.9) 58.1%,rgba(255,255,255,.95) 58.9%,transparent 59.9%),linear-gradient(80deg,transparent 29.5%,rgba(28,86,128,.9) 30.1%,rgba(255,255,255,.95) 30.9%,transparent 31.9%),linear-gradient(150deg,transparent 65.5%,rgba(28,86,128,.9) 66.1%,rgba(255,255,255,.95) 66.9%,transparent 67.9%),linear-gradient(10deg,transparent 17.5%,rgba(28,86,128,.9) 18.1%,rgba(255,255,255,.95) 18.9%,transparent 19.9%),linear-gradient(-20deg,transparent 79.5%,rgba(28,86,128,.9) 80.1%,rgba(255,255,255,.95) 80.9%,transparent 81.9%)}",
+      ".quiz-ghiaccio.c1{animation:quizTrema .18s}.quiz-ghiaccio.c2{animation:quizTrema2 .18s}.quiz-ghiaccio.c3{animation:quizTrema .18s}",
+      "@keyframes quizTrema{0%,100%{transform:none}50%{transform:translateX(3px)}}@keyframes quizTrema2{0%,100%{transform:none}50%{transform:translateX(-3px)}}",
+      ".quiz-ghiaccio.rotto{opacity:0;pointer-events:none}",
+      ".quiz-gfl{position:absolute;inset:0;border-radius:11px;pointer-events:none;opacity:0;background:radial-gradient(circle at var(--x,50%) var(--y,50%),rgba(255,255,255,.95),rgba(255,255,255,.35) 28%,transparent 55%)}",
+      ".quiz-gcocci{position:absolute;inset:0;z-index:4;border-radius:12px;overflow:hidden;pointer-events:none}",
+      ".quiz-gpz{position:absolute;inset:0;display:block;will-change:transform,opacity}",
+      ".quiz-gb{position:absolute;right:5px;top:4px;display:flex;align-items:center;gap:3px;padding:1px 7px 1px 3px;border-radius:99px;background:#dff3ff;color:#1f5f88;font-weight:900;font-size:.78rem;line-height:1.2;box-shadow:0 2px 6px rgba(0,0,0,.3);pointer-events:none}",
+      ".quiz-gb img,.quiz-gb .quiz-emo{width:15px;height:15px;font-size:12px}",
+      // 🟢 la melma
+      ".quiz-melma{position:absolute;z-index:4;touch-action:none;transition:opacity .3s,transform .3s}.quiz-melma>canvas{position:absolute;pointer-events:none;filter:drop-shadow(0 4px 6px rgba(0,0,0,.35))}",
+      ".quiz-melma.via{opacity:0;transform:scale(1.07);pointer-events:none}",
+      // 💣 le bombe e il fumo
+      ".quiz-fx{position:absolute;inset:0;z-index:8;pointer-events:none;overflow:hidden}",
+      ".quiz-bomba{position:absolute;left:0;top:0;width:60px;height:60px;display:flex;align-items:center;justify-content:center;pointer-events:auto;touch-action:none;will-change:transform;cursor:pointer}",
+      ".quiz-bomba img,.quiz-bomba .quiz-emo{width:77%;height:77%;font-size:38px;filter:drop-shadow(0 4px 4px rgba(0,0,0,.45))}",
+      ".quiz-boom{position:absolute;left:0;top:0;width:110px;height:110px;pointer-events:none;animation:quizBoom .5s ease-out forwards}.quiz-boom img,.quiz-boom .quiz-emo{width:100%;height:100%;font-size:90px}",
+      "@keyframes quizBoom{0%{opacity:0;scale:.35}35%{opacity:1;scale:1}100%{opacity:0;scale:1}}",   // (mai più grande del suo posto: il botto resta dentro le risposte)
+      ".quiz-fumo{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:auto;display:flex;align-items:center;justify-content:center;border-radius:16px;background:radial-gradient(circle at 30% 35%,rgba(120,124,140,.98) 0 22%,transparent 40%),radial-gradient(circle at 70% 30%,rgba(150,154,170,.97) 0 20%,transparent 38%),radial-gradient(circle at 45% 70%,rgba(110,114,130,.98) 0 26%,transparent 44%),radial-gradient(circle at 80% 75%,rgba(140,144,160,.96) 0 22%,transparent 40%),rgba(88,92,108,.94);animation:quizFumo .25s ease-out;transition:opacity .3s}",
+      ".quiz-fumo span{font-weight:900;font-size:1.15rem;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.5);padding:8px 14px;border-radius:12px;background:rgba(0,0,0,.25)}",
+      ".quiz-fumo.via{opacity:0;pointer-events:none}",
+      "@keyframes quizFumo{0%{opacity:0;transform:scale(.7)}100%{opacity:1;transform:none}}",
+      // il vassoio dei malus
+      ".quiz-vassoio{flex:none;display:flex;flex-direction:column;gap:6px;min-height:64px;justify-content:center}",
+      ".quiz-vassoio.via{display:none}",
+      ".quiz-vtit{font-size:.82rem;font-weight:700;color:#cdd1e6;text-align:center;line-height:1.25}.quiz-vtit b{color:#fff}.quiz-vtit img,.quiz-vtit .quiz-emo{width:18px;height:18px;font-size:15px;vertical-align:-4px}",
+      ".quiz-carte{display:flex;gap:6px;justify-content:center}",
+      ".quiz-carta{flex:1 1 0;max-width:118px;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px 4px;border-radius:14px;border:1.5px solid rgba(224,34,90,.6);background:rgba(224,34,90,.16);color:#fff;font:inherit;font-weight:800;font-size:.8rem;cursor:pointer;line-height:1.1}",
+      ".quiz-carta img,.quiz-carta .quiz-emo{width:28px;height:28px;font-size:23px;flex:none}",
+      ".quiz-carte.muta .quiz-carta{opacity:.55;cursor:default;border-color:rgba(255,255,255,.2);background:rgba(255,255,255,.06)}",
+      ".quiz-bers{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}",
+      ".quiz-ber{padding:8px 13px;border-radius:999px;border:1.5px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:#fff;font:inherit;font-weight:800;font-size:.92rem;cursor:pointer}",
+      ".quiz-ber.no{padding:8px 12px;color:#cdd1e6}",
+      ".quiz-ber:disabled{opacity:.4;cursor:default}",
+      ".quiz-vnota{font-size:.88rem;font-weight:700;color:#e6e8f5;text-align:center;line-height:1.3}.quiz-vnota.ok{color:#3ee0a8}.quiz-vnota.piccola{font-size:.76rem;color:#cdd1e6}",
+      // ⚡ la schermata dei poteri
+      ".quiz-vpot{justify-content:flex-start;align-items:stretch;gap:8px}",
+      ".quiz-vpot.entra .quiz-pcorpo{animation:quizSale .35s ease-out}",
+      "@keyframes quizSale{0%{opacity:0;transform:translateY(14px)}100%{opacity:1;transform:none}}",
+      ".quiz-ptesta{flex:none;display:flex;align-items:center;gap:10px}",
+      ".quiz-ptit{flex:1;min-width:0;font-weight:900;font-size:1.45rem;line-height:1.15}",
+      ".quiz-pconto{flex:none;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.3rem;color:#ffc247;background:rgba(6,7,18,.55);border:2px solid rgba(255,194,71,.6);font-variant-numeric:tabular-nums}",
+      ".quiz-pconto.poco{color:#ff6b86;border-color:rgba(255,107,134,.75)}",
+      ".quiz-psotto{flex:none;font-size:.9rem;font-weight:700;color:#e6e8f5;line-height:1.3}.quiz-psotto:empty{display:none}",
+      ".quiz-pcorpo{position:relative;flex:1 1 auto;min-height:0;display:flex;flex-direction:column}",
+      ".quiz-pcarte{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(0,1fr);gap:8px}",
+      ".quiz-pcarte.n1>.quiz-pcarta,.quiz-pcarte.n3>.quiz-pcarta:last-child{grid-column:1/3;justify-self:center;width:calc(50% - 4px)}",
+      ".quiz-pcarta{min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:8px 8px 10px;border-radius:18px;border:2px solid var(--qb,rgba(224,34,90,.72));background:linear-gradient(180deg,var(--qa,rgba(224,34,90,.36)),rgba(43,46,76,0) 70%),linear-gradient(180deg,#2b2e4c,#1a1c33);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.26),0 5px 0 #0b0c1a,0 9px 16px rgba(0,0,0,.32);color:#fff;font:inherit;text-align:center;cursor:pointer;overflow:hidden}",
+      ".quiz-pcarta .quiz-pimg{width:70px;height:70px;font-size:56px;flex:none}",
+      ".quiz-pcarta b{font-weight:900;font-size:1.12rem;line-height:1.1}",
+      ".quiz-pcarta .d{font-size:.78rem;font-weight:600;color:#e2e4f2;line-height:1.25}",
+      ".quiz-pcarta.spenta{opacity:.5;cursor:default}",
+      ".quiz-pcarta.usata{opacity:.3;cursor:default;border-color:rgba(255,255,255,.18);background:rgba(6,7,18,.45);box-shadow:none}",
+      ".quiz-pcorpo.sceglie>.quiz-pcarte{visibility:hidden}",
+      ".quiz-pscelta{position:absolute;inset:0;display:none;flex-direction:column;align-items:stretch;gap:8px;animation:quizSale .25s ease-out}",
+      ".quiz-pcorpo.sceglie>.quiz-pscelta{display:flex}",
+      ".quiz-pscelto{flex:none;display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:16px;background:linear-gradient(90deg,var(--qa,rgba(224,34,90,.36)),rgba(43,46,76,0) 70%),linear-gradient(180deg,#2b2e4c,#1a1c33);border:2px solid var(--qb,rgba(224,34,90,.72));box-shadow:inset 0 1.5px 0 rgba(255,255,255,.22),0 4px 0 #0b0c1a}",
+      ".quiz-pscelto .quiz-pimg{width:56px;height:56px;font-size:44px;flex:none}",
+      ".quiz-pscelto b{display:block;font-weight:900;font-size:1.1rem}.quiz-pscelto .d{display:block;font-size:.8rem;font-weight:600;color:#e2e4f2;line-height:1.25}",
+      ".quiz-pmezzo{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:12px}",
+      ".quiz-pchi{flex:none;font-weight:900;font-size:1.3rem;text-align:center}",
+      ".quiz-ptoks{flex:0 1 auto;min-height:0;overflow-y:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-content:start;padding-bottom:6px}",
+      ".quiz-ptoks.n1{grid-template-columns:minmax(0,150px);justify-content:center}.quiz-ptoks.n2{grid-template-columns:repeat(2,minmax(0,150px));justify-content:center}",
+      ".quiz-ptoks.tanti{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}",
+      ".quiz-ptok{min-width:0;display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 4px;border-radius:16px;border:1.5px solid var(--qb,rgba(255,255,255,.25));background:linear-gradient(180deg,#2b2e4c,#1a1c33);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.2),0 4px 0 #0b0c1a,0 8px 14px rgba(0,0,0,.3);color:#fff;font:inherit;font-weight:900;font-size:.95rem;cursor:pointer}",
+      ".quiz-ptok .nm{max-width:100%;overflow-wrap:anywhere;line-height:1.15}",
+      ".quiz-ptok .pc{font-size:.68rem;font-weight:700;color:#ffb3c2;line-height:1.15}",
+      ".quiz-ptok:disabled{opacity:.45;cursor:default}",
+      ".quiz-pgt{width:60px;height:60px;flex:none}.quiz-pgt svg{width:100%;height:100%;display:block}",
+      ".quiz-pgt.ini{border-radius:50%;background:#7a5be0;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.6rem}",
+      ".quiz-ptoks.tanti .quiz-pgt{width:44px;height:44px}.quiz-ptoks.tanti .quiz-ptok{font-size:.82rem;padding:7px 2px}",
+      ".quiz-pindietro{flex:none;align-self:center;padding:10px 20px;border-radius:999px;border:1.5px solid rgba(255,255,255,.3);background:rgba(6,7,18,.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 3px 0 rgba(0,0,0,.35);color:#fff;font:inherit;font-weight:800;font-size:.95rem;cursor:pointer}",
+      ".quiz-pvetrina{display:none;flex:1 1 auto;min-height:0;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center}",
+      ".quiz-vpot.guarda .quiz-pcarte,.quiz-vpot.guarda .quiz-pscelta,.quiz-vpot.guarda .quiz-ptiri{display:none}.quiz-vpot.guarda .quiz-pvetrina{display:flex}",
+      ".quiz-pvetrina .t{display:flex;align-items:center;gap:10px;font-size:1.15rem;font-weight:900;padding:8px 16px;border-radius:16px;background:rgba(6,7,18,.55);border:1.5px solid var(--qb,rgba(255,92,122,.55));box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 4px 0 rgba(0,0,0,.35)}",
+      ".quiz-pvetrina .t .quiz-pimg{width:44px;height:44px;font-size:36px;flex:none}",
+      ".quiz-pvetrina .vuoto{font-size:1.05rem;font-weight:800;color:#e6e8f5}.quiz-pvetrina .att{font-size:.92rem;font-weight:700;color:#cdd1e6}",
+      ".quiz-pstato{flex:none;text-align:center;font-weight:900;font-size:1.05rem;line-height:1.3}.quiz-pstato:empty{display:none}.quiz-pstato.ok{color:#3ee0a8}",
+      ".quiz-ptiri{flex:none;display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:center;font-size:.88rem;font-weight:800;color:#d6d9ea}.quiz-ptiri:empty{display:none}",
+      ".quiz-ptiri .t{display:inline-flex;align-items:center;gap:5px}.quiz-ptiri img,.quiz-ptiri .quiz-emo{width:20px;height:20px;font-size:16px}",
+      ".quiz-pno{flex:none;align-self:center;min-width:170px;padding:12px 24px;border-radius:999px;border:1.5px solid rgba(255,255,255,.32);background:rgba(6,7,18,.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 3px 0 rgba(0,0,0,.35);color:#fff;font:inherit;font-weight:900;font-size:1rem;cursor:pointer}",
+      ".quiz-pno.via{display:none}",
+      ".quiz-vola{position:absolute;left:0;top:0;width:56px;height:56px;z-index:30;pointer-events:none;display:flex;align-items:center;justify-content:center;will-change:transform}",
+      ".quiz-vola .quiz-pimg{width:56px;height:56px;font-size:44px}",
+      ".quiz-chip.arriva{animation:quizArriva .45s ease-out}",
+      "@keyframes quizArriva{0%,100%{transform:scale(1)}40%{transform:scale(1.15)}}",
+      "@media (min-height:760px){.quiz-pcarta .quiz-pimg{width:90px;height:90px;font-size:72px}.quiz-pcarta b{font-size:1.22rem}.quiz-pcarta .d{font-size:.84rem}.quiz-pt{font-size:2.8rem}.quiz-riga{height:50px}}",
+      "@media (max-height:700px){.quiz-pcarta .quiz-pimg{width:56px;height:56px;font-size:44px}.quiz-ptit{font-size:1.25rem}.quiz-riga{height:40px}.quiz-pt{font-size:2.2rem}.quiz-ptu{margin-bottom:5px}}",
+      ".quiz-vpot.stretta .quiz-pcarta{gap:3px;padding:6px 6px 8px}.quiz-vpot.stretta .quiz-pcarta .quiz-pimg{width:46px;height:46px;font-size:36px}.quiz-vpot.stretta .quiz-pcarta .d{font-size:.72rem}.quiz-vpot.stretta .quiz-pcarta b{font-size:1rem}",
+      ".quiz-vpot.strettissima{gap:5px}.quiz-vpot.strettissima .quiz-pcarta{gap:2px;padding:4px 5px 6px}.quiz-vpot.strettissima .quiz-pcarta .quiz-pimg{width:36px;height:36px;font-size:28px}.quiz-vpot.strettissima .quiz-pcarta .d{font-size:.68rem;line-height:1.18}.quiz-vpot.strettissima .quiz-pcarta b{font-size:.94rem}.quiz-vpot.strettissima .quiz-ptit{font-size:1.1rem}.quiz-vpot.strettissima .quiz-psotto{font-size:.8rem}.quiz-vpot.strettissima .quiz-pno{padding:9px 20px}",
+      // l'avviso: sopra a tutto, non sposta niente (il posto lo decide posAvviso: mai sopra punteggi, domanda, 500 o risposte)
+      ".quiz-avviso{position:absolute;left:14px;right:14px;top:calc(52px + env(safe-area-inset-top));z-index:12;display:flex;justify-content:center;pointer-events:none}",
+      ".quiz-avviso>span{background:rgba(21,26,46,.97);border:1.5px solid rgba(255,194,71,.65);border-radius:14px;padding:8px 14px;font-weight:900;font-size:.95rem;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.45);opacity:0}",
+      ".quiz-avviso>span.su{animation:quizAvviso 2.6s ease forwards}",
+      ".quiz-avviso>span.corto{padding:4px 12px;font-size:.86rem;border-radius:11px;line-height:1.15}",   // (💥 sulla riga della categoria, se non ci sta)
+      ".quiz-avviso>span.tiri{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 12px;border-color:rgba(255,92,122,.7)}.quiz-tiro{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.quiz-tiro img,.quiz-tiro .quiz-emo{width:18px;height:18px;font-size:15px}",
+      "@keyframes quizAvviso{0%{opacity:0;transform:translateY(-6px) scale(.94)}10%{opacity:1;transform:none}82%{opacity:1}100%{opacity:0}}",
+      ".quiz-vattesa{justify-content:center;gap:10px}.quiz-big{font-size:4rem}.quiz-conto{margin:0;font-weight:800;opacity:.85}",
+      ".quiz-scena>.sl-faccine{align-self:center;flex:none}",
+      ".quiz-giuste{font-weight:700;opacity:.7;font-size:.8em}",
+      ".classifica .punti.quiz-neg{color:#ff8fa3}",
+      ".schermata.quiz-fine>.contenuto{padding-bottom:6px}",   // (il cerchietto delle faccine sporgeva di 3 px e la classifica scorreva)
+      ".schermata.quiz-fine{background:radial-gradient(110% 45% at 88% 0%,rgba(122,91,224,.34),rgba(122,91,224,0) 70%),radial-gradient(90% 40% at 0% 104%,rgba(224,34,90,.2),rgba(224,34,90,0) 72%),linear-gradient(180deg,#1c1942 0%,#11142e 70%)}",
+      ".schermata.quiz-fine .classifica li:not(.vincitore){box-shadow:inset 0 0 0 1px rgba(255,255,255,.1),inset 0 1.5px 0 rgba(255,255,255,.12),0 4px 0 rgba(0,0,0,.35)}",
+      ".schermata.quiz-fine .classifica li.vincitore{box-shadow:inset 0 0 0 1.5px rgba(255,194,71,.75),inset 0 1.5px 0 rgba(255,255,255,.2),0 4px 0 rgba(70,48,0,.6),0 12px 26px -10px rgba(255,194,71,.4)}",
+      // telefono alto, poi basso, poi la domanda che non ci sta: tutto un po' più stretto
+      "@media (min-height:760px){.quiz-q{font-size:1.32rem;padding:14px 16px}.quiz-r{font-size:1.2rem}.quiz-risp{gap:10px}.quiz-opz .nm{font-size:1.35rem}.quiz-opz img{width:62px;height:62px}}",
+      "@media (max-height:700px){.quiz-q{font-size:1.1rem;padding:10px 12px}.quiz-r{font-size:1.02rem;min-height:42px}.quiz-scena{gap:6px}.quiz-vtitolo{font-size:1.25rem}.quiz-opz{min-height:56px}.quiz-opz img{width:46px;height:46px}.quiz-aico img{width:min(28vw,104px);height:min(28vw,104px)}.quiz-anome{font-size:1.65rem}}",
+      ".quiz-vdom.stretta .quiz-riga{height:38px}.quiz-vdom.stretta .quiz-pt{font-size:2rem}.quiz-vdom.strettissima .quiz-riga{height:34px}.quiz-vdom.strettissima .quiz-pt{font-size:1.8rem}.quiz-vdom.strettissima .quiz-ptu{margin-bottom:4px}",
+      ".quiz-vdom.stretta .quiz-q{font-size:1.02rem;padding:8px 10px}.quiz-vdom.stretta .quiz-r{min-height:38px;font-size:.98rem;padding:4px 10px}.quiz-vdom.stretta .quiz-risp{gap:6px}",
+      ".quiz-vdom.strettissima .quiz-q{font-size:.95rem;padding:6px 10px;line-height:1.22}.quiz-vdom.strettissima .quiz-r{min-height:34px;font-size:.92rem;padding:3px 8px}.quiz-vdom.strettissima .quiz-risp{gap:5px}.quiz-vdom.strettissima .quiz-chi{font-size:.68rem}.quiz-vdom.strettissima .quiz-tiri{display:none!important}",
+      // 👀 al risultato i nomi sulle risposte sempre interi (adattaRis): ra = le risposte secondo quello che hanno dentro, rb = più piccole,
+      //   rc = via la riga dei tiri e la domanda più piccola, rd = i nomi senza gettone
+      ".quiz-vdom.ra .quiz-r{flex:1 0 auto;min-height:0;max-height:none;padding-top:4px;padding-bottom:4px}",
+      ".quiz-vdom.rb .quiz-r{font-size:.9rem;line-height:1.1;padding:3px 9px}.quiz-vdom.rb .quiz-risp{gap:5px}.quiz-vdom.rb .quiz-chi{font-size:.68rem;gap:1px 7px;margin-top:1px}.quiz-vdom.rb .quiz-tk .g{width:15px;height:15px}",
+      ".quiz-vdom.rc .quiz-tiri{display:none!important}.quiz-vdom.rc .quiz-q{font-size:.9rem;padding:5px 9px;line-height:1.2}.quiz-vdom.rc .quiz-esito{height:24px;font-size:1rem}",
+      ".quiz-vdom.rd .quiz-tk .g{display:none}.quiz-vdom.rd .quiz-r{font-size:.84rem;line-height:1.05;padding:2px 8px}.quiz-vdom.rd .quiz-risp{gap:4px}.quiz-vdom.rd .quiz-tk{gap:2px}",
+      ".quiz-scena.quiz-con-targa{padding-bottom:calc(62px + env(safe-area-inset-bottom))}",
+      ".schermata.quiz-fine-targa{padding-bottom:calc(58px + env(safe-area-inset-bottom))}",
+      // 🔀 lo Smistamento
+      ".quiz-vsm{justify-content:flex-start;align-items:stretch}",
+      ".quiz-smintro,.quiz-smgioco,.quiz-smris,.quiz-smguarda{display:none;flex:1 1 auto;min-height:0;flex-direction:column}",
+      ".quiz-vsm[data-m=intro] .quiz-smintro,.quiz-vsm[data-m=gioco] .quiz-smgioco,.quiz-vsm[data-m=ris] .quiz-smris,.quiz-vsm[data-m=guarda] .quiz-smguarda{display:flex}",
+      ".quiz-smintro{align-items:center;justify-content:center;gap:12px;text-align:center}",
+      ".quiz-smsorpresa{font-weight:900;font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;color:#ffc247}",
+      ".quiz-smintro.entra .quiz-smsorpresa{animation:quizPop .5s cubic-bezier(.3,1.6,.5,1)}.quiz-smintro.entra .quiz-smico{animation:quizPop .55s .1s cubic-bezier(.3,1.6,.5,1) both}",
+      ".quiz-smico img,.quiz-smico .quiz-emo{width:min(26vw,100px);height:min(26vw,100px);font-size:80px}",
+      ".quiz-smnome{font-weight:900;font-size:1.7rem;line-height:1.15}",
+      ".quiz-smspiega{font-weight:700;color:#dfe2f2;font-size:1rem;line-height:1.38;max-width:22em}.quiz-smspiega b{color:#ffc247}",
+      ".quiz-smconto{font-weight:900;font-size:3rem;line-height:1.1;color:#ffc247;min-height:1.15em}",
+      ".quiz-smlati{flex:none;display:flex;gap:10px;width:100%}",
+      ".quiz-smlato{position:relative;flex:1 1 0;min-width:0;display:flex;align-items:center;gap:8px;padding:12px;min-height:60px;box-sizing:border-box;border-radius:16px;font-weight:900;font-size:1.08rem;line-height:1.15;overflow:hidden;background:linear-gradient(180deg,#2b2e4c,#1a1c33);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.22),0 4px 0 #0b0c1a}",
+      ".quiz-smlato.sx{border-left:6px solid #4fd8ff}.quiz-smlato.dx{border-right:6px solid #ff9a4a;justify-content:flex-end;text-align:right}",
+      ".quiz-smlato i{position:relative;font-style:normal;font-size:1.4rem;flex:none}.quiz-smlato.sx i{color:#4fd8ff}.quiz-smlato.dx i{color:#ff9a4a}.quiz-smlato .tx{position:relative;min-width:0}",
+      ".quiz-smlato .lu,.quiz-smlato .es{position:absolute;inset:0;opacity:0;pointer-events:none}",
+      ".quiz-smlato.sx .lu{background:linear-gradient(90deg,rgba(79,216,255,.6),rgba(79,216,255,.12))}.quiz-smlato.dx .lu{background:linear-gradient(270deg,rgba(255,154,74,.6),rgba(255,154,74,.12))}",
+      ".quiz-smlato.ok .es{background:rgba(62,224,168,.6);animation:quizSmEs .5s ease-out}.quiz-smlato.no .es{background:rgba(255,92,122,.65);animation:quizSmEs .5s ease-out}",
+      "@keyframes quizSmEs{0%{opacity:1}100%{opacity:0}}",
+      ".quiz-smgioco,.quiz-smguarda{gap:8px}",
+      ".quiz-smtesta{flex:none;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:900;font-size:1.05rem;text-align:center;line-height:1.2}.quiz-smtesta img,.quiz-smtesta .quiz-emo{width:26px;height:26px;font-size:22px;flex:none}",
+      ".quiz-smbar{flex:none;height:8px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}.quiz-smbar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#3ee0a8,#ffc247);transform-origin:left center}.quiz-smbar.poco i{background:linear-gradient(90deg,#ff5c7a,#ffc247)}",
+      ".quiz-smstato{position:relative;flex:none;display:flex;justify-content:space-between;align-items:baseline;font-weight:800;font-size:.95rem;color:#cdd1e6}.quiz-smstato b{font-size:1.35rem;color:#ffc247;font-weight:900}.quiz-smstato b.neg{color:#ff8fa3}",
+      ".quiz-smpiu{position:absolute;right:0;top:-14px;font-weight:900;font-size:1rem;opacity:0;pointer-events:none}.quiz-smpiu.su{animation:quizSmPiu .7s ease-out}.quiz-smpiu.ok{color:#3ee0a8}.quiz-smpiu.no{color:#ff6b86}",
+      "@keyframes quizSmPiu{0%{opacity:0;transform:translateY(6px)}20%{opacity:1}100%{opacity:0;transform:translateY(-12px)}}",
+      ".quiz-smpila{position:relative;flex:1 1 auto;min-height:140px}",
+      ".quiz-smcarta{position:absolute;inset:0;margin:auto;width:min(90%,340px);height:min(84%,230px);box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:14px 16px;border-radius:24px;background:linear-gradient(180deg,#fffaf0,#f0e6d2);color:#1a1c33;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.42),inset 0 -4px 0 rgba(0,0,0,.08);touch-action:none;cursor:grab;z-index:2}",
+      ".quiz-smcarta.dietro{z-index:1;transform:translateY(14px) scale(.93);background:linear-gradient(180deg,#e4d9c3,#cfc2a8);box-shadow:0 6px 16px rgba(0,0,0,.35);pointer-events:none}.quiz-smcarta.dietro>*{visibility:hidden}",   /* (la carta dopo: piena e senza scritta, la parola esce quando viene avanti) */
+      ".quiz-smcarta.entra{transition:transform .16s ease-out,opacity .16s ease-out}.quiz-smcarta.presa{cursor:grabbing}",
+      ".quiz-smcarta .w{max-width:100%;font-weight:900;font-size:var(--smf,2.3rem);line-height:1.12;overflow-wrap:normal;word-break:keep-all}",
+      ".quiz-smcarta .s{font-weight:700;font-size:1rem;color:#5b5f7a}",
+      ".quiz-smfermo{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;font-weight:900;font-size:1.6rem}.quiz-smfermo.on{display:flex;animation:quizPop .4s cubic-bezier(.3,1.6,.5,1)}.quiz-smfermo small{font-size:1rem;font-weight:700;color:#cdd1e6}",
+      ".quiz-smaiuto{flex:none;text-align:center;font-weight:700;font-size:.92rem;color:#cdd1e6;min-height:1.25em;transition:opacity .4s}.quiz-smaiuto.via{opacity:0}",
+      ".quiz-smgl{flex:1 1 auto;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:7px;padding-top:4px}",
+      ".quiz-smgr{flex:none;display:flex;align-items:center;gap:8px;font-weight:800;font-size:.92rem}.quiz-smgr .nm{flex:0 0 32%;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.quiz-smgr .br{flex:1 1 auto;height:10px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}.quiz-smgr .br i{display:block;height:100%;width:100%;background:#3ee0a8;transform-origin:left center;transform:scaleX(0);transition:transform .3s}.quiz-smgr b{flex:none;min-width:2.6em;text-align:right;color:#ffc247}",
+      ".quiz-smris{gap:10px;align-items:stretch;justify-content:center}",
+      ".quiz-smtit{flex:none;text-align:center;font-weight:900;font-size:1.3rem;line-height:1.2}",
+      ".quiz-smrighe{flex:0 1 auto;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:6px}",
+      ".quiz-smriga{flex:none;display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:14px;background:rgba(6,7,18,.45);font-weight:800}.quiz-smriga.io{box-shadow:0 0 0 2px rgba(255,194,71,.75)}",
+      ".quiz-smriga .md{flex:none;width:1.8em;text-align:center}.quiz-smriga .nm{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.quiz-smriga .gs{flex:none;font-size:.82rem;color:#cdd1e6;font-weight:700}",
+      ".quiz-smriga b{flex:none;min-width:3.6em;text-align:right;color:#3ee0a8;font-weight:900}.quiz-smriga b.neg{color:#ff8fa3}.quiz-smriga b.zero{color:#cdd1e6}",
+      ".quiz-smpremi{flex:none;display:flex;flex-direction:column;gap:5px;text-align:center;font-weight:800;font-size:.95rem;line-height:1.3}.quiz-smpremi em{font-style:normal;color:#ffc247}",
+      ".quiz-vab{justify-content:flex-start;align-items:stretch}",
+      ".quiz-vab[data-m=intro] .quiz-smintro,.quiz-vab[data-m=gioco] .quiz-smgioco,.quiz-vab[data-m=ris] .quiz-smris,.quiz-vab[data-m=guarda] .quiz-smguarda{display:flex}",
+      ".quiz-abvs{flex:none;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:900;font-size:1.05rem;text-transform:uppercase;letter-spacing:.04em}.quiz-abvs .sx{color:#4fd8ff}.quiz-abvs .dx{color:#ff9a4a}.quiz-abvs i{font-style:normal}",
+      ".quiz-abteste{flex:none;display:flex;column-gap:var(--abcorr,30%);font-weight:900;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase}.quiz-abteste span{flex:1 1 0;min-width:0;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.quiz-abteste .sx{color:#4fd8ff}.quiz-abteste .dx{color:#ff9a4a}",
+      ".quiz-abtav{position:relative;flex:1 1 auto;min-height:220px}",
+      ".quiz-abgr{position:absolute;inset:0;display:flex;column-gap:var(--abcorr,30%)}.quiz-abgr.entra{animation:quizAbEntra .28s ease-out both}.quiz-abgr.esce{animation:quizAbEsce .25s ease-in both;pointer-events:none}",
+      "@keyframes quizAbEntra{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}@keyframes quizAbEsce{to{opacity:0;transform:translateY(-14px)}}",
+      ".quiz-abcol{flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:clamp(12px,2.3vh,24px)}",
+      ".quiz-abp{position:relative;flex:0 1 clamp(58px,9.5vh,86px);min-height:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:5px 7px;box-sizing:border-box;border-radius:14px;background:rgba(10,12,28,.62);border:2px solid rgba(255,255,255,.16);color:#f4f5fb;font-weight:800;line-height:1.14;cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;overflow:hidden;transition:transform .12s ease-out,border-color .15s}",
+      ".quiz-abp.sx{border-left:4px solid rgba(79,216,255,.75)}.quiz-abp.dx{border-right:4px solid rgba(255,154,74,.75)}",
+      ".quiz-abp .tx{max-width:100%;font-size:var(--abf,1rem);line-height:1.14;overflow-wrap:normal;word-break:normal}",
+      ".quiz-abp .kb{position:absolute;top:3px;font-style:normal;font-size:.68rem;font-weight:900;color:#a6acc8}.quiz-abp.sx .kb{left:7px}.quiz-abp.dx .kb{right:7px}",
+      ".quiz-abp.sel{border-color:#ffc247;background:rgba(255,194,71,.24);transform:scale(1.04);box-shadow:0 0 0 3px rgba(255,194,71,.35)}",
+      ".quiz-abp.fatto{cursor:default;border-color:var(--abc,#3ee0a8)}.quiz-abp.fatto .kb{display:none}.quiz-abp.fatto:after{content:'✓';position:absolute;top:2px;right:7px;font-size:.8rem;font-weight:900;color:var(--abc,#3ee0a8)}.quiz-abp.dx.fatto:after{right:auto;left:7px}",
+      ".quiz-abp.no{border-color:#ff5c7a;background:rgba(255,92,122,.32);animation:quizAbNo .45s ease}",
+      "@keyframes quizAbNo{20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}",
+      ".quiz-abl{position:absolute;height:4px;margin-top:-2px;border-radius:2px;transform-origin:0 50%;pointer-events:none;background:var(--abc,#3ee0a8);box-shadow:0 0 8px var(--abc,#3ee0a8);z-index:2}",
+      ".quiz-abl:before,.quiz-abl:after{content:'';position:absolute;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--abc,#3ee0a8)}.quiz-abl:before{left:-5px}.quiz-abl:after{right:-5px}",
+      ".quiz-abl.via{transition:opacity .45s;opacity:0}",
+      ".quiz-smris.entra .quiz-smriga{animation:quizEntra .35s ease both}.quiz-smris.entra .quiz-smpremi{animation:quizEntra .4s .3s ease both}",
+    ].join("");
+    document.head.appendChild(st);
+  }
+
+  window.SG_QUIZ_GRAFICA = { stile: stile, fondoCat: fondoCat, varsCat: varsCat };   // (🎨 per il foglio dei 29 colori delle prove: quiz/foglio-colori.html)
+
+  SG.registra({
+    id: ID, nome: "Il Quiz", icona: "💡", tema: "oro",
+    descrizione: "Votate la categoria e rispondete tutti insieme: giusta prendi punti, sbagliata li perdi. E intanto mandate i poteri agli amici!",
+    giocatoriMin: MIN, giocatoriMax: MAX, difficolta: 2,
+    // 🧪 «Prova da solo» la vede solo il proprietario (account IL PAPPONE): lui contro 3 Bot, le regole vere, 15 domande
+    modi: [ { modo: "prova", icona: "🧪", nome: "Prova da solo", sotto: "Solo per te: tu contro 3 Bot, 15 domande", soloPer: "IL PAPPONE", diretto: true } ],
+    soloOnline: true,
+    postiOnline: 10,
+    ritardatari: RITARDATARI,
+    riprende: true,
+    riserva: true,
+    riassunto: function (imp) { var l = LUNGHEZZE[imp.lung] ? imp.lung : "normale"; return NOMI_L[l] + " · " + LUNGHEZZE[l] + " categorie da 3 domande · " + MANO_L[l] + " poteri a testa" + niente(imp); },
+    regole: [
+      "Prima di ogni giro escono <b>3 categorie</b>: votate dal telefono e si gioca la più votata. Arrivano <b>3 domande</b>: ⭐ facile, ⭐⭐ media, ⭐⭐⭐ difficile.",
+      "La domanda si scrive lettera per lettera: quando è finita escono le <b>4 risposte</b>. Rispondete <b>tutti insieme</b>, un tocco solo. La facile vale <b>400</b>, la media <b>500</b>, la difficile <b>600</b>: il valore resta fermo qualche secondo (la difficile di più), poi scende fino a 0.",
+      "<b>Giusta</b>: prendi quello che vale in quel momento. <b>Sbagliata</b>: lo perdi! Se non sai, non rispondere: 0 punti.",
+      "Hai <b>4 poteri</b> per tutta la partita. Prima di ogni domanda (tranne la prima) c'è la <b>schermata dei poteri</b>: tocca un potere, poi a chi mandarlo. Uno a domanda.",
+      "🟢 Melma · 💣 Bombe · 🧊 Ghiaccio · 🎠 Giostra · 🐛 Tarlo · ⏱️ Fretta: colpiscono solo le risposte, la domanda resta pulita. Sulla stessa persona al massimo <b>3</b> insieme, e la colpisci una volta sola per categoria.",
+      "A metà partita arriva una <b>sfida a sorpresa</b> (nella Lunga due): una delle due, a caso. Giusta <b>+100</b>, sbagliata <b>−100</b>, chi è veloce ne fa di più; le parole e le coppie sono le stesse per tutti, ma ognuno le vede in un ordine diverso.",
+      "🔀 <b>Smistamento</b>: una parola alla volta, trascinala dalla sua parte (es. Calciatore o Cantante?). 🔗 <b>Abbinamento</b>: due colonne, tocca un pezzo e il suo compagno (es. la squadra e la sua città); finite 5 coppie ne arrivano altre 5. Chi ospita può spegnerle una per una nel ⚙️."
+    ],
+    impostazioni: function (box, dove, aiuti) {
+      var el = aiuti.el;
+      dove.lung = "normale";
+      box.appendChild(el("div", { class: "etichetta", text: "Quanto dura" }));
+      var g = el("div", { class: "modo-griglia", style: "grid-template-columns:repeat(3,1fr)" });
+      ["corta", "normale", "lunga"].forEach(function (k) {
+        var b = el("button", { class: "modo-chip" + (k === "normale" ? " attiva" : ""), style: "justify-content:center;flex-direction:column", onclick: function () {
+          dove.lung = k; [].forEach.call(g.children, function (c) { c.classList.remove("attiva"); }); b.classList.add("attiva");
+        } }, [el("div", { class: "mt", text: NOMI_L[k] }), el("div", { class: "md", text: LUNGHEZZE[k] * DOM_GIRO + " domande · " + MANO_L[k] + " poteri" })]);
+        g.appendChild(b);
+      });
+      box.appendChild(g);
+      // 🔀🔗 le sfide a sorpresa, una riga per sfida, accese di partenza (una regola di prima «Sfide speciali: No» le spegne tutte e due)
+      [["sm", "🔀 Smistamento", "Butta ogni parola dalla sua parte"], ["ab", "🔗 Abbinamento", "Unisci ogni pezzo al suo compagno"]].forEach(function (sf) {
+        var k = sf[0]; dove[k] = regolaSfida(dove, k);
+        box.appendChild(el("div", { class: "etichetta", text: sf[1] }));
+        var gs = el("div", { class: "modo-griglia", style: "grid-template-columns:repeat(2,1fr)" });
+        [[true, "Sì", sf[2]], [false, "No", "Non esce"]].forEach(function (x) {
+          var b = el("button", { class: "modo-chip" + (x[0] === dove[k] ? " attiva" : ""), "data-sfida": k + (x[0] ? "-si" : "-no"), style: "justify-content:center;flex-direction:column", onclick: function () {
+            dove[k] = x[0]; [].forEach.call(gs.children, function (c) { c.classList.remove("attiva"); }); b.classList.add("attiva");
+          } }, [el("div", { class: "mt", text: x[1] }), el("div", { class: "md", text: x[2] })]);
+          gs.appendChild(b);
+        });
+        box.appendChild(gs);
+      });
+      delete dove.sfide;
+    },
+    avvia: function (t) {
+      if (t.linkParams && t.linkParams.stanza) return ospite(t, t.linkParams.stanza);
+      var modo = (t.impostazioni || {}).modo;
+      if (modo === "online" || modo === "prova") return host(t);
+      return senzaRete(t);   // (si gioca solo online)
+    }
+  });
+})();
+
