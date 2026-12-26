@@ -1,0 +1,2076 @@
+// 🎲 IL TABELLONE — il mazzo degli amici (13 dic 2026). I testi sono quelli dei fogli del proprietario (REGOLE_TABELLONE.docx e
+// REGOLE_BOSS.pdf, copie in D:/SG-tabellone-prove/regole/), così come sono. Una sola frase cambiata: nella 3/26 l'inizio è neutro.
+// Un secondo mazzo («pubblico») si aggiunge accanto a questo, con la stessa forma: il gioco non cambia.
+//   caselle: numero → chiave della sfida: LA tabella casella → sfida (1-71, come sul disegno «drago»; 71 = l'arrivo «Sei un bollito»)
+//   sfide: titolo, icona, testo, tipo (come la fa il gioco) e i numeri che servono al tipo
+//   preset: i tasti pronti di «Chi beve?» (chi: "io" = chi fa la sfida, "tutti", "altri"; n = quanti shottini)
+//   bevono: i nomi sulla casella, un tocco = 1 shottino segnato (chi: "tutti"/"altri"; uno = un tocco di nuovo lo toglie; piu = si tocca più volte, − toglie)
+//   rifiuta: il tasto «🙅 Si rifiuta: beve N» (solo dove la sfida non ha già la sua misura per chi non ce la fa)
+//   liste: scioglilingua e Democrazia del proprietario (+ «…Aggiunte» nostre, a parte); Serenata e Memery scritte da noi
+window.SG_TABELLONE_MAZZI = window.SG_TABELLONE_MAZZI || {};
+window.SG_TABELLONE_MAZZI.amici = {
+  nome: "Il mazzo degli amici",
+  caselle: {
+    1: "casa", 17: "casa", 33: "casa", 43: "casa", 61: "casa", 66: "casa",
+    2: "compagno", 22: "compagno",
+    3: "president", 26: "president",
+    4: "toty", 28: "toty",
+    5: "ruota", 25: "ruota",
+    6: "somma", 21: "somma",
+    7: "rima", 37: "rima",
+    8: "promett", 54: "promett",
+    9: "mimmedesimo", 55: "mimmedesimo",
+    10: "flautaro", 19: "flautaro",
+    11: "talpa", 44: "talpa", 67: "talpa",
+    12: "paianty", 52: "paianty",
+    13: "trex", 34: "trex",
+    14: "serenata", 35: "serenata",
+    15: "bimbum", 40: "bimbum",
+    16: "miguardi", 31: "miguardi", 59: "miguardi",
+    18: "beerbong", 56: "beerbong",
+    20: "prove", 49: "prove",
+    23: "sottrazione", 36: "sottrazione",
+    24: "paccr", 53: "paccr",
+    27: "democrazia", 58: "democrazia",
+    29: "contrario", 63: "contrario",
+    30: "goat", 47: "goat",
+    32: "mezzostack", 64: "mezzostack",
+    38: "balzamo", 45: "balzamo",
+    39: "retegui", 57: "retegui",
+    41: "memery", 46: "memery",
+    42: "voto", 50: "voto",
+    48: "titolare",
+    51: "leftright", 65: "leftright",
+    60: "fantastici", 69: "fantastici",
+    62: "zolla",
+    68: "indietro", 70: "indietro",   // (sul tabellone: «Sottrazione not stonks ×2»)
+    71: "bollito"                     // l'arrivo
+  },
+  sfide: {
+    casa: { titolo: "Casa", icona: "🏠", tipo: "casa", tutti: 1,
+      testo: "Crafting table e fornace, letteralmente sei a CASA. Offri da bere, quindi bevono tutti." },
+    compagno: { titolo: "Compagno di bevute", icona: "🍻", tipo: "compagno", turni: 3,
+      testo: "Holijund ha De Bruyne, Lautaro ha Thuram e tu chi hai? Scegli chi deve bere insieme a te ogni volta che devi bere tu (dura per 3 turni)." },
+    president: { titolo: "Who's your president?", icona: "🎓", tipo: "quiz", shot: { 1: 3, 2: 2, 3: 1 },
+      testo: "Questa è la casella di Kekko, qui dovrai rispondere ad una domanda di cultura generale, puoi scegliere se averla: facile, media o difficile. La differenza sta nel fatto che se sbagli la facile bevi 3 shottini, se sbagli la media 2 se sbagli la difficile 1. Quanto te la rischi? (Kekko sceglie l'argomento della domanda)" },
+    toty: { titolo: "Absolute Totynema", icona: "🃏", tipo: "toty", shot: 1,
+      testo: "Bevi uno shottino, hitta la move del toty e prendi questo toty-jolly che ti permetterà di delegare una tua futura sfida a chiunque tu voglia." },
+    ruota: { titolo: "Ruota Fortunata", icona: "🎡", tipo: "ruota",   // (14 dic 2026: «Ruota della fortuna» è il nome del programma TV: nelle scritte mai, regola fissa)
+      testo: "Eccoti nei panni di Gerry Scotti / Samira scegli una persona del sesso opposto che sarà la tua / il tuo Samira / Gerry che girerà la ruota con il numero degli shottini per prima, una volta visto il numero gira tu la ruota dei nomi per scoprire chi dovrà berli. Buona fortuna" },
+    somma: { titolo: "Somma stonks", icona: "📈", tipo: "muovi", verso: 1,
+      testo: "No, la sfida non è fare un intervento da cartellino rosso e portati a casa crociati e caviglie, bensì prendi e tira di nuovo il dado e scopri di quante caselle vai avanti, buona fortuna." },
+    // (14 dic 2026, il proprietario: il gioco delle rime si fa dal telefono; chi si rifiuta beve 3, chi lo fa male ne beve 1)
+    // (14 dic 2026, il Cervello per il proprietario: il tasto «🎤 Apri il gioco delle rime» apre «Rime a ritmo» da qui; senza rete si fa dal telefono)
+    rima: { titolo: "Rima Sosa", icona: "🎤", tipo: "rima", male: 1, rifiuta: 3,
+      testo: "Sei un trapper, inizia dicendo una frase a cui tutti gli altri devono agganciarsi facendo una rima, ad esempio (io bevo vino…) se qualcuno si blocca o non fa la rima beve, in caso contrario devi essere tu a chiudere con l'ultima rima. Si gioca col gioco delle rime (si apre da qui, o dal telefono): chi si rifiuta beve 3 shottini, chi lo fa male ne beve 1.",
+      nota: "🎤 Il gioco delle rime parte da qui: 8 barre sulla base Trap, le parole le scegliete voi." },
+    promett: { titolo: "To promett", icona: "💪", tipo: "flessioni", quante: 5,
+      testo: "Uomo!! Fai subito 5 flessioni, se non arrivi a 5 bevi per quante flessioni ti mancano per arrivare a 5. V'facc fa nu grand' fisic, vo promett." },
+    mimmedesimo: { titolo: "Mimmedesimo", icona: "🪞", tipo: "penitenza", pen: "terza", turni: 1, inizio: true, errore: 2,
+      testo: "Sappiamo che hai molta fiducia nelle tue capacità, ma per tutto il round sarai il tuo stesso ammiratore, parla in 3° persona, se sbagli bevi 2 shottini e la penitenza si allunga di un'altro round" },
+    flautaro: { titolo: "Flautaro nelle big", icona: "👻", tipo: "penitenza", pen: "fantasma", turni: 1, inizio: true,
+      testo: "Sei Lautaro Martinez nelle big quindi letteralmente un fantasma, da questo momento, nessuno può parlarti o risponderti. Se qualcuno lo fa, beve. Se tu riesci a far parlare qualcuno, beve lui e tu torni visibile." },
+    // (14 dic 2026, il proprietario: dove la regola dice «beve» senza numero, 1 shottino; e il conto lo fa il gioco: un tocco sul nome)
+    talpa: { titolo: "La Talpa", icona: "🐀", tipo: "testo", bevono: { chi: "altri", uno: true, domanda: "Chi tradisci? Tocca chi beve: 1 shottino." },
+      testo: "ZIKULII MA CHE FAI?? Tradisci un tuo compagno e lo obblighi a bere." },
+    paianty: { titolo: "Paianty", icona: "🎨", tipo: "paianty", shot: 2, secondi: 60,
+      testo: "Ei Ei Ei.. Disegna con la bocca, se gli altri non capiscono cosa hai disegnato, bevi 2 shottini." },
+    trex: { titolo: "Il T-Rex", icona: "🦖", tipo: "penitenza", pen: "trex", turni: 1,
+      testo: "Le maiste chiede il conto, sono 7.30€ per una bottiglietta d'acqua, se non vuoi pagare devi tenere i gomiti attaccati ai fianchi come un T-Rex fino al prossimo turno. Se devi bere, devi farlo in questa posizione, se tiri i dadi devi farlo in questa posizione. Se stacchi i gomiti bevi doppio." },
+    serenata: { titolo: "Serenata", icona: "🎧", tipo: "serenata", shot: 2,
+      testo: "Disperenati perché ora c'è da fare la classica whisper challenge, scopri il pezzo scelto per te, ascoltalo a tutto volume nelle orecchie e cerca di capire cosa ti sta dicendo una persona scelta dalla ruota dei nomi, se non capisci bevi 2 shottini, scopriamo se sei una vera baddies." },
+    bimbum: { titolo: "Bim-Bum-Bamba", icona: "✊", tipo: "mani", avversari: 3, rifiuta: 3, cosa: "carta sasso forbici",
+      testo: "Sfida 3 partecipanti a carta sasso forbici, bevi ogni volta che perdi, invece per ogni turno che vinci beve l'avversario." },
+    miguardi: { titolo: "Mi Guardi", icona: "👀", tipo: "testo", conto: 3, bevono: { chi: "tutti", domanda: "Chi ha incrociato lo sguardo? Tocca i nomi: 1 shottino a testa." },
+      testo: "Classico sabato sera a Napoli centro, tutti al tavolo fanno parte di una baby gang e guai ad incrociare gli sguardi. Ora tutti abbassate la testa, scegliete chi guardare e al 3 tutti su. Se due persone incrociano lo sguardo bevono." },
+    beerbong: { titolo: "Beer Bong", icona: "🏓", tipo: "beerbong", tentativi: 3,
+      testo: "Questa è la classica sfida beer pong, hai 3 tentativi, per ogni centro scegli chi deve bere e per ogni errore bevi tu, scopriamo quanta aura hai." },
+    // (14 dic 2026, il proprietario: «chi si rifiuta di fare la sfida beve 3 shottini… solo dov'è necessario»: qui, a Bim-Bum-Bamba e a Mezzo stack)
+    prove: { titolo: "Non ho le prove", icona: "🕵️", tipo: "testo", rifiuta: 3, bevono: { chi: "tutti", uno: true, domanda: "Chi ha riso o distolto lo sguardo per primo? Tocca chi beve: 1 shottino." },
+      testo: "Credi che il tuo amico abbia avuto contatti con Alfonso Signorini di recente ma non hai le prove? La gara degli sguardi chiarirà tutto, scegli il tuo avversario, chi ride o distoglie lo sguardo per primo, beve." },
+    sottrazione: { titolo: "Sottrazione not stonks", icona: "📉", tipo: "muovi", verso: -1,
+      testo: "Cacchiarola quell'imprudente di Alessio ti ha tranciato, lancia di nuovo il dado e scopri di quante caselle torni indietro (nun t preoccupà e ra n'facc)." },
+    paccr: { titolo: "O'paccr ro'surdat", icona: "🫳", tipo: "testo",
+      preset: [{ t: "Indovinato: bevono tutti", chi: "tutti", n: 1 }, { t: "Sbagliato: bevi tu", chi: "io", n: 1 }],
+      testo: "Chi capita qui deve poggiare la fronte sul tavolo, uno da dietro ti toccherà il collo o la spalla se indovini chi è stato bevono tutti. Sennò bevi tu." },
+    democrazia: { titolo: "Democrazia", icona: "🗳️", tipo: "democrazia",
+      testo: "Da questo momento contano solo i numeri. Scegli un tema dal foglio democrazia, scrivi il tuo voto segreto sul fogliettino. Chi si ritrova nel gruppo più piccolo (la minoranza) beve. Se c'è un pareggio, meglio ancora, bevono tutti!" },
+    contrario: { titolo: "Tutto al contrario", icona: "🙃", tipo: "contrario", domande: 4, shot: 1,
+      testo: "Qui vince l'ignoranza, 4 domande a risposta multipla, ma devi dire quella sbagliata, se dici quella giusta bevi." },
+    goat: { titolo: "IL GOAT", icona: "🐐", tipo: "goat", volte: 3, shot: 1,
+      testo: "Che per te sia Messi, Ronaldo o Berardi non importa, dai la lista degli scioglilingua alla persona alla tua destra o alla tua sinistra che ne sceglierà uno per te, da ripetere 3 volte velocemente, se sbagli bevi." },
+    mezzostack: { titolo: "Mezzo stack", icona: "🂡", tipo: "mani", avversari: 3, rifiuta: 3, cosa: "7 e mezzo",
+      testo: "32.. per i veri esperti il \u201cmezzo stack\u201d Scegli 3 avversari con cui giocare a 7 e mezzo, bevi per ogni mano che perdi e bevono gli altri quando perdono loro." },
+    balzamo: { titolo: "Balzamo st'ora", icona: "🌍", tipo: "penitenza", pen: "lingua", turni: 1, inizio: true, errore: 2,
+      testo: "Casella di Imma, se in futuro vuoi trovare lavoro scegli una lingua e per tutta la durata del round parla quella lingua, se parli italiano per sbaglio bevi 2 shottini." },
+    retegui: { titolo: "Re te gui", icona: "⚽", tipo: "retegui", shot: 4,
+      testo: "Chiudi gli occhi ed immagina, sei contro Antonio al fantacalcio ed hai subito poker da retegui, bevi 4 shottini." },
+    memery: { titolo: "Memery", icona: "🧠", tipo: "memery", carte: 8, secondi: 15, shot: 2,
+      testo: "Vediamo se sei ancora lucido, hai 15 secondi ricorda la sequenza di 8 carte, se non la ricordi bevi 2 shottini." },
+    voto: { titolo: "Voto segreto", icona: "🤫", tipo: "voto",
+      testo: "Sei nel confessionale del grande fratello, prima che arrivi Signorini a giocare con te, scrivi su un foglio il nome di chi vuoi far bere, il nome con più voti beve." },
+    titolare: { titolo: "Voglio essere titolare", icona: "🦵", tipo: "titolare",
+      testo: "BASTA PANCHINA!! Entra a gamba tesa nelle caviglie del primo sul tabellone e scambiatevi il posto, se invece sei già primo scambiati di posto con l'ultimo." },
+    leftright: { titolo: "Left or right", icona: "↔️", tipo: "leftright",
+      testo: "Scegli destra o sinistra, l'intelligenza artificiale sceglierà e dirà chi è salvo." },
+    fantastici: { titolo: "I Fantastici 4", icona: "👏", tipo: "testo", bevono: { chi: "tutti", piu: true, domanda: "Chi sbaglia? Ogni tocco sul nome è 1 shottino (− per toglierlo)." },
+      testo: "Si inizia a contare a giro: 1, 2, 3... ma ogni volta che si incontra il numero 4, un suo multiplo quindi (8, 12 e via discorrendo) o un numero che lo contiene (come 14, 24 eccetera..), bisogna battere le mani invece di dirlo. Chi sbaglia, beve." },
+    zolla: { titolo: "Zolla di campo", icona: "🕳️", tipo: "zolla", esce: 5,
+      testo: "Accidenti a te, hai scelto di prenotare il campo alla gioventù parthenope a scampia e caschi in una zolla. Non puoi passare finché non fai un numero tra 5 e 6 ogni volta che tiri il dado bevi, se vuoi che il signore delle casacche venga prima senza aspettare di nuovo il tuo turno puoi bere un altro shottino per tirare la seconda volta, ma se vuoi tirare per la terza volta ne bevi 2, per la quarta 3 e così via." },
+    // (68 e 70: la regola l'ha detta il proprietario al Cervello il 13 dic 2026; la frase è nostra)
+    indietro: { titolo: "Sottrazione not stonks ×2", icona: "📉", tipo: "muovi", verso: -2,
+      testo: "Come la Sottrazione not stonks, ma doppia: lancia di nuovo il dado e torni indietro del doppio del numero che fai." },
+    bollito: { titolo: "Sei un bollito", icona: "🍲", tipo: "arrivo",
+      testo: "Sei arrivato in fondo al tabellone: la partita è finita." },
+    vuota: { titolo: "Casella libera", icona: "😮‍💨", tipo: "vuota",
+      testo: "Qui non succede niente: respira." }
+  },
+  liste: {
+    // IL GOAT: gli scioglilingua del proprietario (SCIOGLILINGUA.pdf, 13 dic 2026), così come sono (solo «trenitni» → «trentini»)
+    scioglilingua: [
+      "La Capra: Sopra la panca la capra campa, sotto la panca la capra crepa.",
+      "Le Tigri: Tre tigri contro tre tigri.",
+      "Le Acciughe: Sette acciughe secche.",
+      "La Rana: Una rara rana nera sulla rena errò.",
+      "Il Piatto: In un piatto poco cupo poco pepe cape.",
+      "Le Navi: Nove navi nuove navigavano.",
+      "Gli Spettri: Stanno stretti sotto i letti sette spettri a denti stretti.",
+      "I Kiwi: Li vuoi quei kiwi? E se non vuoi quei kiwi, che kiwi vuoi?",
+      "Trentatré trentini: Trentatré trentini entrarono a Trento tutti e trentatrè trotterellando.",
+      "Supercalifragilistichespiralidoso",
+      "BONUS: Non è la macchina che guidi che guida, lei non si fida di chi alla guida non guida, sgrida chi non guida"
+    ],
+    // (le nostre aggiunte, nello stesso stile: il proprietario ha detto «puoi aggiungerne anche altri»)
+    scioglilinguaAggiunte: [
+      "Apelle: Apelle figlio di Apollo fece una palla di pelle di pollo.",
+      "Il Pepe: Il papà pesa e pesta il pepe a Pisa, e Pisa pesa il pepe al papà.",
+      "Il Cielo: Sereno è, sereno sarà, se non sarà sereno si rasserenerà.",
+      "L'Arcivescovo: Se l'arcivescovo di Costantinopoli si disarcivescoviscostantinopolizzasse, vi disarcivescoviscostantinopolizzereste voi?",
+      "Il Pittore: Paolo, povero pittore, pitta per poco prezzo porte, portoni, pareti e pavimenti."
+    ],
+    // DEMOCRAZIA: i temi del proprietario (DEMOCRAZIA_.pdf, 13 dic 2026): [tema, prima scelta, seconda scelta]. Il gruppo più piccolo beve; pareggio = tutti
+    democrazia: [
+      ["The alla pesca o al limone?", "Alla pesca", "Al limone"], ["Dolce o salato?", "Dolce", "Salato"], ["Estate o inverno?", "Estate", "Inverno"],
+      ["Cane o gatto?", "Cane", "Gatto"], ["Mare o montagna?", "Mare", "Montagna"], ["Film o serie tv?", "Film", "Serie tv"],
+      ["Pizza o sushi?", "Pizza", "Sushi"], ["Ketchup o maionese?", "Ketchup", "Maionese"], ["Coca o fanta?", "Coca", "Fanta"],
+      ["Giorno o notte?", "Giorno", "Notte"], ["Acqua naturale o frizzante?", "Naturale", "Frizzante"], ["Piscina o mare?", "Piscina", "Mare"]
+    ],
+    // (le nostre aggiunte, nello stesso stile)
+    democraziaAggiunte: [
+      ["Pandoro o panettone?", "Pandoro", "Panettone"], ["Messi o Ronaldo?", "Messi", "Ronaldo"], ["Spritz o birra?", "Spritz", "Birra"],
+      ["Pasta o riso?", "Pasta", "Riso"], ["Treno o aereo?", "Treno", "Aereo"], ["Alba o tramonto?", "Alba", "Tramonto"]
+    ],
+    // (le frasi da sussurrare a chi ha la musica nelle orecchie)
+    serenata: [
+      "Stasera offro io a tutti", "Il gatto ha mangiato la mia pizza", "Domani vado in palestra alle sei",
+      "Ho perso le chiavi della macchina", "La carbonara con la panna è buonissima", "Il mio idolo è Gerry Scotti",
+      "Ho comprato un paio di mocassini viola", "Mia nonna gioca meglio di te a carte", "Questa canzone mi fa piangere",
+      "Voglio un cane che si chiama Gennaro", "Sabato prossimo andiamo in montagna", "Ho sognato di vincere al fantacalcio",
+      "Il caffè della macchinetta fa schifo", "Mi sono innamorato del barista", "Chi ha finito le patatine?", "Domani mi taglio i capelli"
+    ],
+    // (le carte di Memery)
+    memery: ["🍕", "⚽", "🐸", "🚀", "🎸", "🍩", "🦁", "🌵", "🎲", "🍉", "🐙", "👑", "🔥", "🍺", "🦄", "⏰", "🎈", "🧀", "🐧", "🌈"]
+  }
+};
+
+/* =========================================================
+   🎲 Il Tabellone (id «tabellone») — 🧰 creato il 13 dic 2026 con .agents/skills/nuovo-gioco/crea-gioco.js
+   Il percorso a 69 caselle del proprietario e dei suoi amici (dado, pedine, una sfida per casella, shottini), su UN computer
+   attaccato alla TV (passo 1). Decisioni: docs/giochi/tabellone.md. I testi: data/tabellone-amici.js (il «mazzo»).
+   COME È FATTO (pensato per il passo 2, i telefoni come telecomandi):
+   - lo STATO (S) è tutto qui sul computer ed è un oggetto semplice (si salva a ogni mossa: la partita non si perde);
+   - ogni mossa è un'AZIONE separata, fai({ t: "…" }), anche quelle a caso (dado, ruote, domande): nel passo 2 i telefoni
+     manderanno solo le azioni e il computer resterà quello che decide;
+   - il DISEGNO legge lo stato e cambia solo i pezzi che cambiano (niente lampeggio).
+   ========================================================= */
+(function () {
+  "use strict";
+
+  var ID = "tabellone";
+  var MIN = 2, MAX = 12;
+  var ARRIVO = 71;                       // «Sei un bollito»: basta arrivarci o superarla (il proprietario, 13 dic 2026)
+  var K_SALVA = "sg-tabellone-partita";   // la partita in corso, su questo computer
+  // 🔀 gli interruttori delle regole decise col proprietario (13 dic 2026)
+  var BRINDISI = true;            // chi arriva su una casella già occupata: 1 shottino lui e 1 ognuno di quelli che ci sono (non alla partenza)
+  var ZOLLA_ESCE_SOLTANTO = false; // zolla: col 5 o 6 si avanza di quel numero (false) oppure si esce soltanto e si tira al turno dopo (true)
+  var RUOTA_SHOT = 3;             // la ruota degli shottini va da 1 a 3
+  var SFIDA_DOPO_SPOSTAMENTI = true; // (13 dic 2026, giro 3) dopo Somma, Sottrazione, lo scambio e la 68/70 si fa la sfida della casella dove si arriva
+  var CATENA_MAX = 6;             // ...ma al massimo 6 spostamenti di fila nello stesso turno, poi ci si ferma lì
+
+  // ---- 🗺️ IL TABELLONE: l'immagine e le posizioni delle caselle ----
+  // L'immagine del proprietario (Affinity, «drago.png» 4.976x3.968, ridotta a webp 2.000 px). Se cambia, si cambiano SOLO queste tre righe:
+  // IMMAGINE (il file), RAPPORTO (larghezza / altezza dell'immagine) e POSIZIONI (il centro di ogni casella, in % dell'immagine:
+  // [x, y], la prima è la partenza in basso a sinistra, poi la 1, la 2… fino alla 71, a spirale). Con IMMAGINE = null il percorso provvisorio.
+  var IMMAGINE = "carte/tabellone/drago.webp";
+  var RAPPORTO = 4976 / 3968;
+  var POSIZIONI = [
+    [5.2, 94.1], [16.6, 94.1], [27.9, 94.1], [39.0, 94.1], [50.1, 94.1], [61.1, 94.1], [72.1, 94.1], [83.1, 94.1], [94.7, 94.1], [94.7, 81.0], [94.7, 68.6], [94.7, 56.1],
+    [94.7, 43.6], [94.7, 31.1], [94.7, 18.8], [94.7, 5.9], [83.1, 5.9], [72.1, 5.9], [61.1, 5.9], [50.1, 5.9], [39.0, 5.9], [27.9, 5.9], [16.6, 5.9], [5.2, 5.9],
+    [5.2, 18.8], [5.2, 31.1], [5.2, 43.6], [5.2, 56.1], [5.2, 68.6], [5.2, 81.0], [16.6, 81.0], [27.9, 81.0], [39.0, 81.0], [50.1, 81.0], [61.1, 81.0], [72.1, 81.0],
+    [83.1, 81.0], [83.1, 68.6], [83.1, 56.1], [83.1, 43.6], [83.1, 31.1], [83.1, 18.8], [72.1, 18.8], [61.1, 18.8], [50.1, 18.8], [39.0, 18.8], [27.9, 18.8], [16.6, 18.8],
+    [16.6, 31.1], [16.6, 43.6], [16.6, 56.1], [16.6, 68.6], [27.9, 68.6], [39.0, 68.6], [50.1, 68.6], [61.1, 68.6], [72.1, 68.6], [72.1, 56.1], [72.1, 43.6], [72.1, 31.1],
+    [61.1, 31.1], [50.1, 31.1], [39.0, 31.1], [27.9, 31.1], [27.9, 43.6], [27.9, 56.1], [39.0, 56.1], [50.1, 56.1], [61.1, 56.1], [61.1, 43.6], [50.1, 43.6], [39.0, 43.6]
+  ];
+
+  // ---- le penitenze che durano (il segno accanto al nome) ----
+  var PEN = {
+    compagno: { icona: "🍻", nome: "Compagno di bevute" },
+    trex: { icona: "🦖", nome: "T-Rex: gomiti attaccati" },
+    terza: { icona: "🪞", nome: "Parla in terza persona" },
+    lingua: { icona: "🌍", nome: "Parla un'altra lingua" },
+    fantasma: { icona: "👻", nome: "Fantasma: nessuno gli parla" },
+    zolla: { icona: "🕳️", nome: "Nella zolla: serve 5 o 6" }
+  };
+  var FACCINE_SALA = ["😀","😎","🤠","🥳","🤩","😈"];   // (le faccine gialle della vecchia «La sala» non hanno il gettone grande: al loro posto l'animaletto)
+  var EMO = ["🦊", "🐯", "🦄", "🐼", "🐸", "🦁", "🐙", "🐧", "🦉", "🐢", "🐬", "🐻"];
+  var COL = ["lampone", "ciano", "oro", "verde", "viola", "arancio", "acqua", "magenta", "lime", "blu", "rosso", "lampone"];
+  var PAIANTY_RISERVA = ["gatto", "cane", "pizza", "sole", "casa", "albero", "barca", "chitarra", "pallone", "gelato", "fiore", "luna"];
+
+  function fmtN(n) { var s = String(Math.round(Math.abs(n || 0))).replace(/\B(?=(\d{3})+(?!\d))/g, "."); return (n < 0 ? "−" : "") + s; }
+  function caso(n) { return Math.floor(Math.random() * n); }
+  function mescola(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = caso(i + 1), x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
+  function leggiL(k) { try { return JSON.parse(localStorage.getItem(k) || "null"); } catch (e) { return null; } }
+  function scriviL(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+
+  // =========================================================
+  //  LO STATO E LE AZIONI (tutto sul computer)
+  // =========================================================
+  var S = null;   // lo stato della partita
+  var TV = null;  // il tavolo del core (t)
+
+  function mazzo() { var M = window.SG_TABELLONE_MAZZI || {}; return M[(S && S.mazzo) || "amici"] || M.amici; }
+  function sfidaDi(n) { var M = mazzo(), k = (M.caselle || {})[n] || "vuota"; return { k: k, s: M.sfide[k] || M.sfide.vuota }; }
+  function sfidaCas(c) { if (c && c.forza) { var M = mazzo(); return { k: c.forza, s: M.sfide[c.forza] || M.sfide.vuota }; } return sfidaDi(c.n); }
+  function lista(nome) { var L = (mazzo() || {}).liste || {}; return (L[nome] || []).concat(L[nome + "Aggiunte"] || []); }   // (le voci del proprietario, poi le nostre)
+  function pById(id) { for (var i = 0; i < S.players.length; i++) if (S.players[i].id === id) return S.players[i]; return null; }
+  function cur() { return S.players[S.turno] || S.players[0]; }
+  function penDi(p, k) { for (var i = 0; i < p.pen.length; i++) if (p.pen[i].k === k) return p.pen[i]; return null; }
+  // 🍻 i compagni di bevuta (14 dic 2026, il proprietario: «l'emoticon mettila ad entrambi i compagni e dello stesso colore nei contorni»):
+  // ogni coppia ha un colore suo (scelto quando nasce e salvato nella penitenza, così resta uguale per tutta la durata e dopo una ripresa);
+  // il 🍻 e il contorno a TUTTI E DUE, e chi è in due coppie ha due 🍻 e due anelli (uno per colore). Il lampone resta per chi è di turno.
+  var COPPIE_COL = ["--n-sfida", "--n-carte", "--n-mini", "--n-parole", "--n-festa"];
+  function coppie() {
+    var out = [], usati = {};
+    S.players.forEach(function (p) { var x = penDi(p, "compagno"); if (x && x.con !== p.id && pById(x.con)) out.push({ a: p.id, b: x.con, col: x.col }); });
+    out.forEach(function (c) { if (c.col != null) usati[c.col] = 1; });
+    out.forEach(function (c) { if (c.col == null) { var k = 0; while (usati[k] && k < COPPIE_COL.length) k++; c.col = k % COPPIE_COL.length; usati[c.col] = 1; } });   // (partite salvate prima)
+    return out;
+  }
+  function colCoppia(i) { return "var(" + COPPIE_COL[i % COPPIE_COL.length] + ")"; }
+  function coppieDi(id) { return coppie().filter(function (c) { return c.a === id || c.b === id; }); }
+  function colLibero(senza) { var u = {}; coppie().forEach(function (c) { if (c.a !== senza) u[c.col] = 1; }); for (var k = 0; k < COPPIE_COL.length; k++) if (!u[k]) return k; return (coppie().length) % COPPIE_COL.length; }
+
+  function gettoneDi(nome, i) {
+    var cuore = window.SGCuore, io = cuore && cuore.profiloAttivo && cuore.profiloAttivo();
+    if (io && nome === io.nome && cuore.mioGettone) { var m = cuore.mioGettone(); if (m) return m; }
+    // la faccina scelta nella schermata dei nomi (la stessa pedina), se no un animaletto sempre uguale per quel posto
+    // (come «Prepariamo la partita»: la faccina scelta nell'elenco, il colore del posto)
+    var gr = (cuore && cuore.gruppo) || [], f = gr[i] && gr[i].nome && gr[i].nome.trim() === nome ? gr[i].emoji : null;
+    var E = (cuore && cuore.prepara && cuore.prepara.EMO) || EMO;
+    var ok = f && (E.indexOf(f) >= 0 || (window.SGGettone && SGGettone.emojiOk && SGGettone.emojiOk(f) && FACCINE_SALA.indexOf(f) < 0));
+    return { g: 1, e: ok ? f : E[i % E.length], c: [COL[i % COL.length]] };
+  }
+  function nuovoStato(nomi) {
+    return { v: 1, mazzo: "amici", k: 0,
+      pid: Math.random().toString(36).slice(2, 8), tel: {}, tvCodice: null,   // (pid: questa partita, per i telefoni; tel: chi gioca → il suo telefono)
+      players: nomi.map(function (n, i) { return { id: "g" + i, nome: n, gt: gettoneDi(n, i), pos: 0, shot: 0, nt: 0, pen: [], jolly: 0 }; }),
+      turno: 0, fase: "tira", dado: null, cam: null, cas: null, log: [], ruota: null, zollaTiri: 0, arrivato: null };
+  }
+
+  // shottini: ogni cambio è una riga del registro (così «annulla l'ultimo» lo toglie, compagno di bevute compreso)
+  function beviRiga(righe) {
+    var fatte = [];
+    righe.forEach(function (r) {
+      var p = pById(r[0]); if (!p) return;
+      var n = r[1]; if (p.shot + n < 0) n = -p.shot; if (!n) return;
+      p.shot += n; fatte.push([p.id, n]);
+      if (n > 0 && !r[2]) {   // 🍻 il compagno di bevute beve insieme
+        var c = penDi(p, "compagno"), q = c && pById(c.con);
+        if (q && !righe.some(function (x) { return x[0] === q.id; })) { q.shot += n; fatte.push([q.id, n, 1]); }
+      }
+    });
+    if (fatte.length) { S.log.push(fatte); if (S.log.length > 300) S.log.shift(); S.ultimo = { k: ++S.k, r: fatte }; }
+  }
+  function beve(id, n) { beviRiga([[id, n]]); }
+  function chiDi(chi) {   // "io" = chi fa la sfida, "tutti", "altri"
+    var io = S.cas ? S.cas.chi : cur().id;
+    if (chi === "io") return [io];
+    if (chi === "tutti") return S.players.map(function (p) { return p.id; });
+    if (chi === "altri") return S.players.filter(function (p) { return p.id !== io; }).map(function (p) { return p.id; });
+    return [].concat(chi);
+  }
+
+  function mettiPen(id, k, turni, extra) {
+    var p = pById(id); if (!p) return;
+    p.pen = p.pen.filter(function (x) { return x.k !== k; });
+    // fino = il conto dei turni fatti da chi la porta: «inizio» = sparisce quando tocca di nuovo a lui, se no alla fine del suo turno
+    var inizio = extra && extra.inizio, x = { k: k, fino: turni ? p.nt + (inizio ? 0 : 1) + turni : null };
+    if (extra) Object.keys(extra).forEach(function (q) { x[q] = extra[q]; });
+    p.pen.push(x);
+  }
+  function togliPen(id, k) { var p = pById(id); if (p) p.pen = p.pen.filter(function (x) { return x.k !== k; }); }
+  // le sfide che lasciano un segno (si spostano se la sfida passa a un altro col toty-jolly)
+  function segno(sf, id, togli) {
+    var s = sf.s;
+    if (s.tipo === "penitenza") { if (togli) togliPen(id, s.pen); else mettiPen(id, s.pen, s.turni || 0, s.inizio ? { inizio: true } : null); }
+    if (s.tipo === "zolla") { if (togli) togliPen(id, "zolla"); else mettiPen(id, "zolla", 0); }
+  }
+
+  function muovi(p, d, poi) {
+    var da = p.pos, a = Math.max(0, Math.min(ARRIVO, p.pos + d));
+    p.pos = a;
+    if (a === da) { dopoCammino(p, poi); return; }
+    S.cam = { id: p.id, da: da, a: a, k: ++S.k, poi: poi }; S.fase = "cammina";
+  }
+  // dove si arriva: «apri» = la sfida (dopo il dado), «zolla» = uscito dalla zolla, «cas:<chiave>» = spostato da una sfida
+  function dopoCammino(p, poi) {
+    if (poi === "apri") return apri(p);
+    if (poi === "zolla") return apri(p, "zolla");
+    if (poi && poi.indexOf("cas:") === 0 && SFIDA_DOPO_SPOSTAMENTI) return apri(p, poi.slice(4));
+    S.fase = "casella"; if (S.cas) S.cas.rev++;
+  }
+  // apri(p, via): p = chi arriva (di solito chi ha il turno); via = da dove arriva (la sfida di prima che l'ha spostato, o «zolla»)
+  function apri(p, via) {
+    p = p || cur();
+    var sf = sfidaDi(p.pos), forza = null;
+    if (via && via !== "zolla") S.catena = (S.catena || 0) + 1;
+    if (via && via !== "zolla" && S.catena > CATENA_MAX) forza = "basta";
+    else if (via === "zolla" && sf.k === "indietro") forza = "tranquillo";   // (uscito dalla zolla col 6 sulla 68: resta lì tranquillo)
+    S.cas = { n: p.pos, k: forza ? "vuota" : sf.k, chi: p.id, da: p.id, kk: ++S.k, rev: 0, d: {}, forza: forza ? "vuota" : null };
+    if (forza) S.cas.d.nota = forza === "basta" ? "✋ Basta spostamenti per questo turno: ci si ferma qui." : "😮‍💨 Uscito dalla zolla: qui resti tranquillo, niente sfida.";
+    if (via && via !== "zolla" && !forza) S.cas.d.arrivo = via;
+    S.fase = "casella";
+    if (forza) sf = sfidaCas(S.cas);
+    if (sf.k === "zolla" && p.zollaFatta) S.cas.d.giaPagata = true; else segno(sf, p.id);
+    // 🥂 il brindisi: chi arriva dove c'è già qualcuno
+    var li = BRINDISI && p.pos > 0 && p.pos < ARRIVO ? S.players.filter(function (q) { return q.id !== p.id && q.pos === p.pos; }) : [];
+    if (li.length) { beviRiga([[p.id, 1]].concat(li.map(function (q) { return [q.id, 1, 1]; }))); S.cas.d.brindisi = li.map(function (q) { return q.id; }); }
+  }
+  function esceZolla(p, v) {
+    togliPen(p.id, "zolla"); p.zollaFatta = true;
+    if (ZOLLA_ESCE_SOLTANTO) { S.cas = { n: p.pos, k: "zolla", chi: p.id, da: p.id, kk: ++S.k, rev: 0, d: { ritiro: true, v: v, uscito: true } }; S.fase = "casella"; }
+    else { S.cas = null; muovi(p, v, "zolla"); }
+  }
+  function fineTurno() {
+    var p = cur();
+    p.nt++;
+    S.players.forEach(function (q) { q.pen = q.pen.filter(function (x) { return x.fino == null || x.inizio || q.nt < x.fino; }); });
+    S.cas = null; S.cam = null; S.zollaTiri = 0; S.catena = 0;
+    var arr = S.players.filter(function (q) { return q.pos >= ARRIVO; })[0];
+    if (arr) { S.fase = "fine"; S.arrivato = arr.id; return; }
+    S.turno = (S.turno + 1) % S.players.length; S.fase = "tira";
+    var nq = cur(); nq.pen = nq.pen.filter(function (x) { return !(x.inizio && x.fino != null && nq.nt >= x.fino); });
+  }
+  function tiraDado() { var v = 1 + caso(6); S.dado = { v: v, k: ++S.k }; return v; }
+
+  // ---- le pescate a caso (le fa il computer: nel passo 2 resta così) ----
+  function domandaQuiz(arg, liv) {
+    var D = window.SG_QUIZ_DOM, A = window.SG_QUIZ_ARG; if (!D || !A) return null;
+    var args = arg && D[arg] ? [arg] : A.map(function (a) { return a.id; }).filter(function (id) { return D[id] && D[id].length; });
+    for (var t = 0; t < 30; t++) {
+      var a = args[caso(args.length)], l = (D[a] || []).filter(function (q) { return !liv || q[0] === liv; });
+      if (!l.length) continue;
+      var q = l[caso(l.length)];
+      return { arg: a, d: q[0], q: q[1], giusta: q[2], opz: mescola(q.slice(2, 6)) };
+    }
+    return null;
+  }
+  // 🎓 «Who's your president?»: tutte le domande del Quiz. Facile = nessuna risposta sullo schermo (si saltano quelle che senza le scelte
+  // non stanno in piedi), media = la giusta + 2 sbagliate a caso, difficile = tutte e 4
+  var SENZA_SCELTE_NO = /\b(di|tra|fra) (questi|queste|questo|questa|i seguenti|le seguenti)\b|seguent|\b(quale|quali|chi|cosa|che cosa)\s+(tra|fra)\b|\b(quale|quali) (dei|delle|degli)\b/i;
+  function argQuiz() { var D = window.SG_QUIZ_DOM || {}; return (window.SG_QUIZ_ARG || []).filter(function (a) { return (D[a.id] || []).length; }); }
+  function domandaPresident(arg, liv) {
+    var D = window.SG_QUIZ_DOM; if (!D || !D[arg]) return null;
+    var l = D[arg].filter(function (q) { return liv > 1 || !(SENZA_SCELTE_NO.test(q[1]) || /\bNON\b/.test(q[1])); });
+    var viste = S.qViste || (S.qViste = []), nuove = l.filter(function (q) { return viste.indexOf(q[1].slice(0, 50)) < 0; });
+    if (!nuove.length) nuove = l; if (!nuove.length) return null;
+    var q = nuove[caso(nuove.length)];
+    viste.push(q[1].slice(0, 50)); if (viste.length > 400) viste.shift();
+    var opz = liv === 3 ? mescola(q.slice(2, 6)) : liv === 2 ? mescola([q[2]].concat(mescola(q.slice(3, 6)).slice(0, 2))) : null;
+    return { arg: arg, d: q[0], q: q[1], giusta: q[2], opz: opz };
+  }
+  function parolaPaianty() {
+    var tx = window.SG_SCARA_FACILI, l = tx ? tx.split("|").map(function (x) { return x.split("/")[0].trim(); }).filter(Boolean) : PAIANTY_RISERVA;
+    return l[caso(l.length)];
+  }
+
+  function fai(a) {
+    if (!S || !a) return;
+    var p = cur(), c = S.cas, sf = c ? sfidaCas(c) : null;
+    switch (a.t) {
+      case "tira":
+        if (S.fase !== "tira") return;
+        var v = tiraDado();
+        if (penDi(p, "zolla")) {   // 🕳️ la zolla: ogni tiro uno shottino, i tiri in più nello stesso turno costano 1, 2, 3…
+          S.zollaTiri = 1; beve(p.id, 1);
+          if (v >= 5) esceZolla(p, v);
+          else { S.cas = { n: p.pos, k: "zolla", chi: p.id, da: p.id, kk: ++S.k, rev: 0, d: { ritiro: true, v: v } }; S.fase = "casella"; }
+        } else muovi(p, v, "apri");
+        break;
+      case "zollaRitira":
+        if (!c || !c.d.ritiro) return;
+        S.zollaTiri++; beve(p.id, Math.max(1, S.zollaTiri - 1));
+        var vz = tiraDado(); c.d.v = vz; c.rev++;
+        if (vz >= 5) esceZolla(p, vz);
+        break;
+      case "arrivato":   // la pedina ha finito di camminare
+        if (S.fase !== "cammina" || !S.cam || a.k !== S.cam.k) return;
+        var poi = S.cam.poi, chiCam = pById(S.cam.id) || p; S.cam = null;
+        dopoCammino(chiCam, poi);
+        break;
+      case "beve": beve(a.id, a.n); break;
+      case "conta":   // 🍻 un tocco sul nome nella casella: +1 (col compagno di bevute), o −: toglie proprio quella riga
+        if (!c || !pById(a.id)) return;
+        var cnt = c.d.conta || (c.d.conta = {}), mie = cnt[a.id] || (cnt[a.id] = []);
+        if (a.n > 0) { var lg = S.log.length; beve(a.id, 1); if (S.log.length > lg) mie.push(S.log[S.log.length - 1]); }
+        else { var rr = mie.pop(); if (!rr) return; beviRiga(rr.map(function (x) { return [x[0], -x[1], 1]; })); }
+        c.rev++;
+        break;
+      case "preset": beviRiga(chiDi(a.chi).map(function (id) { return [id, a.n]; })); break;
+      case "annulla":
+        var r = S.log.pop(); if (!r) return;
+        r.forEach(function (x) { var q = pById(x[0]); if (q) q.shot = Math.max(0, q.shot - x[1]); });
+        if (c && c.d.conta) { var rj = JSON.stringify(r); Object.keys(c.d.conta).forEach(function (id) { var L = c.d.conta[id]; if (L.length && JSON.stringify(L[L.length - 1]) === rj) { L.pop(); c.rev++; } }); }   // (annullato un tocco della casella: il nome si spegne)
+        S.ultimo = { k: ++S.k, r: r.map(function (x) { return [x[0], -x[1]]; }) };
+        break;
+      case "avanti":
+        if (S.fase !== "casella") return;
+        fineTurno();
+        break;
+      case "jolly":   // 🃏 il toty-jolly: la sfida la fa un altro
+        if (!c || c.chi !== c.da || !(p.jolly > 0) || !pById(a.id) || a.id === p.id) return;
+        p.jolly--; segno(sf, c.chi, true); c.chi = a.id; segno(sf, c.chi); c.rev++;
+        break;
+      case "set":   // una scelta senza niente a caso (argomento, avversari, «svela»…)
+        if (!c) return;
+        Object.keys(a.set || {}).forEach(function (q) { c.d[q] = a.set[q]; }); c.rev++;
+        break;
+      case "esito":   // l'esito di una sfida: gli shottini (una volta sola) e la scritta
+        if (!c || c.d.esito) return;
+        c.d.esito = a.testo || "ok"; if (a.n) beve(a.id || c.chi, a.n); c.rev++;
+        break;
+      case "presArg":   // l'argomento: una volta scelto non si riprende nella stessa partita (finiti tutti, si ricomincia)
+        if (!c || c.d.arg) return;
+        var usati = S.argUsati || (S.argUsati = []), liberi = argQuiz().map(function (x) { return x.id; }).filter(function (id) { return usati.indexOf(id) < 0; });
+        if (!liberi.length) { usati.length = 0; liberi = argQuiz().map(function (x) { return x.id; }); }
+        var ag = a.arg === "caso" ? liberi[caso(liberi.length)] : a.arg;
+        if (liberi.indexOf(ag) < 0) return;
+        usati.push(ag); c.d.arg = ag; c.rev++;
+        break;
+      case "quiz":
+        if (!c) return;
+        var dq = domandaPresident(c.d.arg, a.liv); if (!dq) return;
+        c.d.liv = a.liv; c.d.q = dq; c.d.svela = false; c.rev++;
+        break;
+      case "contrario":
+        if (!c) return;
+        c.d.qq = []; for (var i = 0; i < (sf.s.domande || 4); i++) { var x = domandaQuiz(null, 1); if (x) c.d.qq.push(x); }
+        c.d.i = 0; c.d.svela = false; c.rev++;
+        break;
+      case "contrarioRisposta":
+        if (!c || !c.d.qq || c.d.i >= c.d.qq.length) return;
+        if (a.giusta) beve(c.chi, sf.s.shot || 1);
+        c.d.i++; c.d.svela = false; c.rev++;
+        break;
+      case "paianty": if (!c) return; c.d.parola = parolaPaianty(); c.d.via = 0; c.rev++; break;
+      case "memery":
+        if (!c) return;
+        c.d.carte = mescola(lista("memery")).slice(0, sf.s.carte || 8); c.d.via = ++S.k; c.d.mostra = false; c.rev++;
+        break;
+      case "goat": if (!c) return; c.d.scelte = mescola(lista("scioglilingua")).slice(0, 3); c.d.scelto = null; c.rev++; break;
+      case "serenata":
+        if (!c) return;
+        var altri = S.players.filter(function (q) { return q.id !== c.chi; });
+        var gr0 = giroRuota(altri.length); c.d.giro = { v: gr0.v, piano: gr0.piano, k: ++S.k, voci: altri.map(function (q) { return q.id; }) };
+        c.d.frase = mescola(lista("serenata"))[0] || "Stasera offro io"; c.rev++;
+        break;
+      case "ruotaShot":   // la Ruota della fortuna: prima gli shottini (1-5), poi i nomi
+        if (!c) return; var gr1 = giroRuota(RUOTA_SHOT); c.d.gs = { v: gr1.v, piano: gr1.piano, k: ++S.k }; c.rev++; break;
+      case "ruotaNomi":
+        if (!c) return; var gr2 = giroRuota(S.players.length); c.d.gn = { v: gr2.v, piano: gr2.piano, k: ++S.k, voci: S.players.map(function (q) { return q.id; }) }; c.rev++; break;
+      case "stonks":
+        if (!c || c.d.v) return;
+        var vs = tiraDado(); c.d.v = vs; c.rev++;
+        muovi(pById(c.chi), vs * (sf.s.verso || 1), "cas:" + sf.k);
+        break;
+      case "scambia":   // Voglio essere titolare
+        if (!c || c.d.fatto) return;
+        var io = pById(c.chi), lui = pById(a.id); if (!io || !lui) return;
+        var t1 = io.pos; io.pos = lui.pos; lui.pos = t1; c.d.fatto = lui.id; c.rev++;
+        if (SFIDA_DOPO_SPOSTAMENTI && io.pos !== lui.pos) { c.d.poi = ++S.k; }   // (la sfida dove arriva: col tasto, dopo aver visto lo scambio)
+        break;
+      case "vaiSfida":   // dopo lo scambio di «Voglio essere titolare»: la sfida dove è arrivato
+        if (!c || !c.d.poi) return;
+        apri(pById(c.chi), sf.k);
+        break;
+      case "leftright":
+        if (!c || c.d.lato) return;
+        c.d.scelta = a.lato; c.d.lato = caso(2) ? "destra" : "sinistra"; c.d.k = ++S.k; c.rev++;
+        break;
+      case "compagno":
+        if (!c || !pById(a.id) || a.id === c.chi) return;
+        mettiPen(c.chi, "compagno", sf.s.turni || 3, { con: a.id, col: colLibero(c.chi) }); c.d.con = a.id; c.rev++;
+        break;
+      case "toty":
+        if (!c || c.d.preso) return;
+        c.d.preso = true; var tp = pById(c.chi); tp.jolly = (tp.jolly || 0) + 1; beve(c.chi, sf.s.shot || 1); c.rev++;
+        break;
+      case "mani":   // una mano persa (carta sasso forbici, 7 e mezzo)
+        if (!c) return; c.d.mani = (c.d.mani || 0) + 1; beve(a.id, 1); c.rev++; break;
+      case "tiro":   // beer pong: centro (beve chi sceglie) o errore (beve chi tira)
+        if (!c || (c.d.tiri || 0) >= (sf.s.tentativi || 3)) return;
+        c.d.tiri = (c.d.tiri || 0) + 1; beve(a.id || c.chi, 1); c.d.centro = false; c.rev++;
+        break;
+      case "vota":
+        if (!c) return; c.d.voti = c.d.voti || {}; c.d.voti[a.da] = a.per; c.d.aperto = null; c.rev++; break;
+      case "tema":
+        if (!c) return;
+        var temi = lista("democrazia"); c.d.tema = a.i == null ? temi[caso(temi.length)] : temi[a.i]; c.d.voti = {}; c.rev++;
+        break;
+      case "penErr":   // ha sbagliato con la penitenza addosso (terza persona, lingua): beve e (terza persona) un round in più
+        var pp = pById(a.id), xp = pp && penDi(pp, a.k); if (!xp) return;
+        beve(pp.id, a.n || 2); if (xp.fino != null) xp.fino++;   // (ogni errore allunga di un turno: T-Rex, terza persona e lingua)
+        break;
+      case "penTogli": togliPen(a.id, a.k); break;
+      case "fantasma":   // 👻 chi ha parlato beve 1; se l'ha fatto parlare lui, torna visibile
+        var fp = pById(a.id); if (!fp || !penDi(fp, "fantasma") || !pById(a.chi)) return;
+        beve(a.chi, 1); if (a.torna) togliPen(a.id, "fantasma");
+        break;
+      case "sposta": var ps = pById(a.id); if (ps) ps.pos = Math.max(0, Math.min(ARRIVO, ps.pos + a.d)); break;
+      case "ruota": var gr3 = giroRuota(a.tipo === "shot" ? RUOTA_SHOT : S.players.length); S.ruota = a.tipo === "shot" ? { tipo: "shot", v: gr3.v, piano: gr3.piano, k: ++S.k } : { tipo: "nomi", v: gr3.v, piano: gr3.piano, k: ++S.k, voci: S.players.map(function (q) { return q.id; }) }; break;
+      case "ruotaChiudi": S.ruota = null; break;
+      case "finisci":   // 🏁 fine a mano: vince chi è più avanti
+        if (S.fase === "fine") return;
+        var avanti = S.players.slice().sort(function (x, y) { return y.pos - x.pos; })[0];
+        S.cas = null; S.cam = null; S.fase = "fine"; S.arrivato = avanti.id; S.amano = true;
+        break;
+      case "riprendi": if (S.fase === "fine" && S.amano) { S.fase = "tira"; S.arrivato = null; S.amano = false; } break;
+      default: return;
+    }
+    scriviL(K_SALVA, S);
+    disegna();
+  }
+
+  // =========================================================
+  //  📱 I TELEFONI (passo 2, 13 dic 2026): fanno da telecomando, la partita resta sul computer.
+  //  Il computer apre una stanza (SGNet.ospita) col codice sulla TV; il telefono apre #gioco=tabellone&tv=CODICE, sceglie
+  //  «Chi sei?» (vale l'ultimo) e manda solo le mosse: il dado al suo turno, i voti. Il computer manda a tutti una «foto»
+  //  piccola (vm) e a uno solo i segreti (la parola di Paianty, la frase della Serenata). Chi non è collegato fa tutto dal PC.
+  // =========================================================
+  var RETE = null;   // { h, codice, vmTx, pr: {pid: testo del segreto mandato}, aperto }
+  function indirizzoTel(c) { return location.origin + location.pathname.replace(/[^/]*$/, "") + "#gioco=" + ID + "&tv=" + c; }
+  function legato(pid) { return !!(RETE && S && S.tel && S.tel[pid]); }
+  function pidDi(dev) { var t = (S && S.tel) || {}; for (var k in t) if (t[k] === dev) return k; return null; }
+  function telefoniApri(mostra) {
+    if (!RETE) {
+      if (!window.SGNet || (SGNet.disponibile && !SGNet.disponibile())) { if (TV.pillola) TV.pillola("📵 Il collegamento non è disponibile"); return; }
+      RETE = { h: null, codice: null, vmTx: "", pr: {}, aperto: false };
+      var R = RETE;
+      R.h = SGNet.ospita(ID, {
+        onConnesso: function () { if (RETE === R) { mandaVm(true); disegna(); } },
+        onMsg: function (from, m) { if (RETE === R) telMsg(from, m); },
+        onAddio: function (from) { if (RETE !== R || !S || !S.tel) return; var p = pidDi(from); if (p) { delete S.tel[p]; scriviL(K_SALVA, S); mandaVm(true); disegna(); } },
+        onErrore: function () {}
+      }, S.tvCodice ? { codice: S.tvCodice } : {});
+      if (!R.h) { RETE = null; return; }
+      R.codice = R.h.codice; S.tvCodice = R.codice; S.tel = S.tel || {};
+      R.iv = setInterval(function () { if (RETE === R) mandaTasti(false); else clearInterval(R.iv); }, 500);
+      scriviL(K_SALVA, S);
+    }
+    if (mostra !== false) RETE.aperto = true;
+    disegna();
+  }
+  function telefoniChiudi() {
+    if (!RETE) return;
+    try { RETE.h.invia({ t: "vm", p: S && S.pid, chiuso: 1 }); } catch (e) {}
+    try { RETE.h.chiudi(); } catch (e) {}
+    clearInterval(RETE.iv);
+    RETE = null; if (S) { S.tel = {}; S.tvCodice = null; S.comando = null; }
+  }
+  function telMsg(from, m) {
+    if (!m || !S) return;
+    var tel = S.tel || (S.tel = {});
+    function lega(id) {
+      Object.keys(tel).forEach(function (k) { if (tel[k] === from) delete tel[k]; });   // (un telefono, un nome)
+      tel[id] = from; scriviL(K_SALVA, S);
+    }
+    if (m.t === "join" || m.t === "sono") {
+      // «sono»: scelto in «Chi sei?» (vale l'ultimo); «join»: rientro (dopo il blocco dello schermo) solo se quel nome è libero o già suo
+      if (m.p === S.pid && m.id && pById(m.id) && (m.t === "sono" || !tel[m.id] || tel[m.id] === from)) lega(m.id);
+      RETE.pr = {}; RETE.comTx = ""; mandaVm(true); disegna(); return;
+    }
+    if (m.t === "lascia") { var pl = pidDi(from); if (pl) { delete tel[pl]; if (S.comando === pl) S.comando = null; scriviL(K_SALVA, S); } mandaVm(true); disegna(); return; }
+    var pid = pidDi(from); if (!pid) return;
+    var com = S.comando === pid;   // 🎮 il telecomando unico (18 dic 2026): un telefono comanda per tutti
+    if (m.t === "comando") { if (m.on) S.comando = pid; else if (com) S.comando = null; scriviL(K_SALVA, S); RETE.comTx = ""; mandaVm(true); disegna(); return; }
+    if (m.t === "tira") { if (S.fase === "tira" && (cur().id === pid || (com && m.per === cur().id))) fai({ t: "tira" }); return; }
+    if (m.t === "clic" && com) {   // un tasto della casella toccato sul telecomando: il PC lo tocca uguale (solo se è ancora quello)
+      var tt = tastiTel();
+      if (m.k === tt.k && tt.el[m.i]) { tt.el[m.i].click(); }
+      setTimeout(function () { mandaTasti(true); }, 60);
+      return;
+    }
+    if (m.t === "az" && com && S.fase === "tira") {
+      if (m.az === "annulla") fai({ t: "annulla" });
+      else if (m.az === "nomi" || m.az === "shot") fai({ t: "ruota", tipo: m.az });
+      return;
+    }
+    if (m.t === "vota") {
+      var c = S.cas; if (!c || c.d.svelato) return;
+      var s = sfidaCas(c).s; if (s.tipo !== "voto" && s.tipo !== "democrazia") return;
+      if (s.tipo === "democrazia" ? !c.d.tema || (m.per !== 1 && m.per !== 2) : !pById(m.per)) return;
+      if (c.d.voti && pid in c.d.voti) return;   // (un voto solo)
+      fai({ t: "vota", da: pid, per: m.per });
+    }
+  }
+  function segretoPer(pid) {
+    var c = S.cas; if (!c || S.fase !== "casella") return null;
+    var s = sfidaCas(c).s;
+    if (s.tipo === "paianty" && c.chi === pid && c.d.parola) return { tit: "🎨 La parola da disegnare sul foglio", testo: c.d.parola };
+    if (s.tipo === "serenata" && c.d.giro && c.d.frase && RETE && RETE.serenata === c.kk && c.d.giro.voci[c.d.giro.v] === pid) return { tit: "🤫 La frase da dire a " + nome(c.chi), testo: c.d.frase };
+    return null;
+  }
+  function mandaVm(forza) {
+    if (!RETE || !RETE.h || !S) return;
+    var c = S.cas, cas = null;
+    if (c && S.fase === "casella") {
+      var sf = sfidaCas(c), s = sf.s, v = null;
+      if ((s.tipo === "voto" || s.tipo === "democrazia") && c.d) {
+        var demo = s.tipo === "democrazia";
+        v = c.d.svelato ? { fatto: 1 } : { demo: demo ? 1 : 0, tema: demo && c.d.tema ? c.d.tema[0] : null, opz: demo && c.d.tema ? [c.d.tema[1], c.d.tema[2]] : null, votati: Object.keys(c.d.voti || {}) };
+      }
+      cas = { n: c.n, tit: s.titolo, ico: s.icona, chi: c.chi, voto: v };
+    }
+    var vm = { t: "vm", p: S.pid, f: S.fase, turno: S.turno, arr: S.arrivato || null, tel: S.tel || {}, cas: cas, com: S.comando || null, ruota: S.ruota ? 1 : 0,
+      players: S.players.map(function (p) { return { id: p.id, nome: p.nome, gt: p.gt, pos: p.pos, shot: p.shot }; }) };
+    var tx = JSON.stringify(vm);
+    if (forza || tx !== RETE.vmTx) { RETE.vmTx = tx; RETE.h.invia(vm); }
+    // i segreti: a uno solo (anche «niente» quando finisce, così il telefono lo toglie)
+    Object.keys(S.tel || {}).forEach(function (pid) {
+      var sg = segretoPer(pid), st = JSON.stringify(sg);
+      if (!forza && RETE.pr[pid] === st) return;
+      RETE.pr[pid] = st;
+      RETE.h.inviaA(S.tel[pid], { t: "priv", a: S.tel[pid], p: S.pid, s: sg });
+    });
+    mandaTasti(forza);
+  }
+  // 🎮 i tasti della schermata per il telecomando: quelli che sul PC si toccano col mouse (casella aperta, ruota del lato),
+  // con un numero; il telefono rimanda il numero e il PC tocca proprio quel tasto. MAI i segreti: niente «tieni premuto»
+  // (parola di Paianty, frase della Serenata), niente voti per gli altri (data-tel="no"), niente gioco delle rime.
+  function tastiTel() {
+    var el_ = [], l = [];
+    if (!UI || RIME_IN || !S) return { el: el_, l: l, k: "" };
+    var zone = [];
+    if (UI.velo.classList.contains("su") && !UI.velo.classList.contains("fine")) zone.push(UI.velo);
+    else if (S.fase === "casella" && UI.carta.classList.contains("su")) zone.push(UI.carta);
+    var scelta = UI.carta.querySelector(".tabellone-arg");   // (mentre si sceglie l'argomento o il tema: niente «Chi beve?», come sul telefono)
+    zone.forEach(function (z) {
+      [].forEach.call(z.querySelectorAll("button, [role=button]"), function (b) {
+        if (b.disabled || b.closest("[data-tel=no], .tabellone-segreto, .tabellone-regola-v, .tabellone-rime") || b.classList.contains("tabellone-regola-b")) return;
+        if (scelta && b.closest(".tabellone-preset, .tabellone-tessere")) return;
+        var g = "tasto", tx = (b.textContent || "").replace(/\s+/g, " ").trim(), al = b.getAttribute("aria-label") || "";
+        if (b.classList.contains("tabellone-tes")) { g = "nome"; var tn = b.querySelector(".tabellone-tnome"), tc = b.querySelector(".tabellone-tn"); tx = (tn ? tn.textContent : tx) + " +1" + (tc ? " · 🥃" + tc.textContent : ""); }
+        else if (b.classList.contains("tabellone-meno") || b.classList.contains("tabellone-nb-meno")) { g = "meno"; tx = "−"; }
+        else if (b.closest(".tabellone-arg")) g = "corto";   // (argomenti e temi: tanti, corti, in griglia fitta)
+        else if (b.classList.contains("tabellone-nb")) { g = "nome"; tx = tx.replace(/−$/, "").trim(); }
+        else if (b.classList.contains("tabellone-avanti")) g = "avanti";
+        else if (b.classList.contains("tabellone-annulla")) g = "piccolo";
+        else if (b.classList.contains("forte") || b.classList.contains("tabellone-p")) g = "forte";
+        if (al === "Chiudi" && !tx) tx = "✕ Chiudi";
+        el_.push(b); l.push({ tx: tx.slice(0, 120), g: g, s: b.classList.contains("scelto") ? 1 : 0 });
+      });
+    });
+    return { el: el_, l: l, k: S.k + "|" + (S.cas ? S.cas.kk + "." + S.cas.rev : "") + "|" + l.map(function (x) { return x.tx; }).join("¦") };
+  }
+  function mandaTasti(forza) {
+    if (!RETE || !RETE.h || !S || !S.comando || !(S.tel || {})[S.comando]) return;
+    var tt = tastiTel(), m = { t: "com", a: S.tel[S.comando], p: S.pid, k: tt.k, l: tt.l }, tx = JSON.stringify(m);
+    if (!forza && tx === RETE.comTx) return;
+    RETE.comTx = tx; RETE.h.inviaA(S.tel[S.comando], m);
+  }
+  // ---- ▦ il QR del pannello dei telefoni: un generatore piccolo, tutto qui (niente librerie da scaricare).
+  //      Modo «byte», correzione M (regge riflessi e TV lontane), versioni 1-9 (fino a 180 lettere), maschera col punteggio più basso.
+  function qrModuli(testo) {
+    var by = []; unescape(encodeURIComponent(testo)).split("").forEach(function (ch) { by.push(ch.charCodeAt(0)); });
+    var ECC = [0, 10, 16, 26, 18, 24, 16, 18, 22, 22], BLK = [0, 1, 1, 1, 2, 2, 4, 4, 4, 5];
+    function grezzi(v) { var r = (16 * v + 128) * v + 64; if (v >= 2) { var na = Math.floor(v / 7) + 2; r -= (25 * na - 10) * na - 55; if (v >= 7) r -= 36; } return r; }
+    function dati(v) { return Math.floor(grezzi(v) / 8) - ECC[v] * BLK[v]; }
+    var ver = 1; while (ver <= 9 && dati(ver) * 8 < 4 + 8 + by.length * 8) ver++;
+    if (ver > 9) return null;
+    // i bit: modo 0100, lunghezza, i byte, chiusura, riempitivo
+    var bit = [];
+    function metti(x, n) { for (var i = n - 1; i >= 0; i--) bit.push((x >>> i) & 1); }
+    metti(4, 4); metti(by.length, 8); by.forEach(function (b) { metti(b, 8); });
+    var cap = dati(ver) * 8;
+    metti(0, Math.min(4, cap - bit.length)); metti(0, (8 - bit.length % 8) % 8);
+    for (var pad = 0xEC; bit.length < cap; pad ^= 0xEC ^ 0x11) metti(pad, 8);
+    var cw = []; for (var i = 0; i < bit.length; i += 8) { var x = 0; for (var j = 0; j < 8; j++) x = (x << 1) | bit[i + j]; cw.push(x); }
+    // Reed-Solomon e blocchi intrecciati
+    function mul(a, b) { var z = 0; for (var i = 7; i >= 0; i--) { z = (z << 1) ^ ((z >>> 7) * 0x11D); z ^= ((b >>> i) & 1) * a; } return z; }
+    var gr = ECC[ver], div = []; for (i = 0; i < gr; i++) div.push(0); div[gr - 1] = 1;
+    for (var ii = 0, rad = 1; ii < gr; ii++) { for (j = 0; j < gr; j++) { div[j] = mul(div[j], rad); if (j + 1 < gr) div[j] ^= div[j + 1]; } rad = mul(rad, 2); }
+    function resto(d) { var r = div.map(function () { return 0; }); d.forEach(function (b) { var f = b ^ r.shift(); r.push(0); for (var k = 0; k < gr; k++) r[k] ^= mul(div[k], f); }); return r; }
+    var nb = BLK[ver], tot = Math.floor(grezzi(ver) / 8), corti = nb - tot % nb, lc = Math.floor(tot / nb), blocchi = [], k = 0;
+    for (i = 0; i < nb; i++) { var d = cw.slice(k, k + lc - gr + (i < corti ? 0 : 1)); k += d.length; var e = resto(d); if (i < corti) d.push(0); blocchi.push(d.concat(e)); }
+    var fin = []; for (i = 0; i < blocchi[0].length; i++) for (j = 0; j < nb; j++) if (i !== lc - gr || j >= corti) fin.push(blocchi[j][i]);
+    // la griglia
+    var n = ver * 4 + 17, M = [], F = [];
+    for (i = 0; i < n; i++) { M.push([]); F.push([]); for (j = 0; j < n; j++) { M[i].push(false); F[i].push(false); } }
+    function set(x, y, v) { M[y][x] = !!v; F[y][x] = true; }
+    for (i = 0; i < n; i++) { set(6, i, i % 2 === 0); set(i, 6, i % 2 === 0); }
+    [[3, 3], [n - 4, 3], [3, n - 4]].forEach(function (c) {
+      for (var dy = -4; dy <= 4; dy++) for (var dx = -4; dx <= 4; dx++) { var xx = c[0] + dx, yy = c[1] + dy, di = Math.max(Math.abs(dx), Math.abs(dy)); if (xx >= 0 && xx < n && yy >= 0 && yy < n) set(xx, yy, di !== 2 && di !== 4); }
+    });
+    if (ver > 1) {
+      var na = Math.floor(ver / 7) + 2, passo = Math.ceil((ver * 4 + 4) / (na * 2 - 2)) * 2, pos = [6];
+      for (var p = n - 7; pos.length < na; p -= passo) pos.splice(1, 0, p);
+      pos.forEach(function (a, ia) { pos.forEach(function (b, ib) {
+        if ((ia === 0 && ib === 0) || (ia === 0 && ib === na - 1) || (ia === na - 1 && ib === 0)) return;
+        for (var dy = -2; dy <= 2; dy++) for (var dx = -2; dx <= 2; dx++) set(a + dx, b + dy, Math.max(Math.abs(dx), Math.abs(dy)) !== 1);
+      }); });
+    }
+    function formato(mk) {
+      var dd = mk, r = dd; for (var i = 0; i < 10; i++) r = (r << 1) ^ ((r >>> 9) * 0x537);   // (correzione M = 00)
+      var b = ((dd << 10) | r) ^ 0x5412, g = function (i) { return (b >>> i) & 1; };
+      for (i = 0; i <= 5; i++) set(8, i, g(i));
+      set(8, 7, g(6)); set(8, 8, g(7)); set(7, 8, g(8));
+      for (i = 9; i < 15; i++) set(14 - i, 8, g(i));
+      for (i = 0; i < 8; i++) set(n - 1 - i, 8, g(i));
+      for (i = 8; i < 15; i++) set(8, n - 15 + i, g(i));
+      set(8, n - 8, 1);
+    }
+    formato(0);
+    if (ver >= 7) {
+      var rv = ver; for (i = 0; i < 12; i++) rv = (rv << 1) ^ ((rv >>> 11) * 0x1F25);
+      var bv = (ver << 12) | rv;
+      for (i = 0; i < 18; i++) { var bb = (bv >>> i) & 1, a1 = n - 11 + i % 3, b1 = Math.floor(i / 3); set(a1, b1, bb); set(b1, a1, bb); }
+    }
+    // i dati, a zig-zag
+    var q = 0;
+    for (var dx2 = n - 1; dx2 >= 1; dx2 -= 2) {
+      if (dx2 === 6) dx2 = 5;
+      for (var vv = 0; vv < n; vv++) for (j = 0; j < 2; j++) {
+        var xq = dx2 - j, su = ((dx2 + 1) & 2) === 0, yq = su ? n - 1 - vv : vv;
+        if (!F[yq][xq] && q < fin.length * 8) { M[yq][xq] = ((fin[q >>> 3] >>> (7 - (q & 7))) & 1) === 1; q++; }
+      }
+    }
+    var MASCHERE = [function (x, y) { return (x + y) % 2 === 0; }, function (x, y) { return y % 2 === 0; }, function (x) { return x % 3 === 0; }, function (x, y) { return (x + y) % 3 === 0; },
+      function (x, y) { return (Math.floor(x / 3) + Math.floor(y / 2)) % 2 === 0; }, function (x, y) { return x * y % 2 + x * y % 3 === 0; },
+      function (x, y) { return (x * y % 2 + x * y % 3) % 2 === 0; }, function (x, y) { return ((x + y) % 2 + x * y % 3) % 2 === 0; }];
+    function applica(mk) { for (var y = 0; y < n; y++) for (var x = 0; x < n; x++) if (!F[y][x] && MASCHERE[mk](x, y)) M[y][x] = !M[y][x]; }
+    function punteggio() {
+      var pt = 0, neri = 0, x, y;
+      for (var verso = 0; verso < 2; verso++) for (y = 0; y < n; y++) { var corsa = 0, prec = null; for (x = 0; x < n; x++) { var c = verso ? M[x][y] : M[y][x]; if (c === prec) { corsa++; if (corsa === 5) pt += 3; else if (corsa > 5) pt++; } else { corsa = 1; prec = c; } } }
+      for (y = 0; y < n - 1; y++) for (x = 0; x < n - 1; x++) { var c0 = M[y][x]; if (c0 === M[y][x + 1] && c0 === M[y + 1][x] && c0 === M[y + 1][x + 1]) pt += 3; }
+      for (y = 0; y < n; y++) for (x = 0; x < n; x++) if (M[y][x]) neri++;
+      return pt + Math.floor(Math.abs(neri * 20 - n * n * 10) / (n * n)) * 10;
+    }
+    var meglio = 0, minimo = Infinity;
+    for (var mk = 0; mk < 8; mk++) { applica(mk); formato(mk); var s = punteggio(); if (s < minimo) { minimo = s; meglio = mk; } applica(mk); }
+    applica(meglio); formato(meglio);
+    return M;
+  }
+  function qrSvg(testo) {
+    var M = qrModuli(testo); if (!M) return null;
+    var n = M.length, b = 4, d = "";
+    for (var y = 0; y < n; y++) for (var x = 0; x < n; x++) if (M[y][x]) d += "M" + (x + b) + " " + (y + b) + "h1v1h-1z";
+    var NS = "http://www.w3.org/2000/svg", s = document.createElementNS(NS, "svg"), r = document.createElementNS(NS, "rect"), p = document.createElementNS(NS, "path");
+    s.setAttribute("viewBox", "0 0 " + (n + 2 * b) + " " + (n + 2 * b)); s.setAttribute("shape-rendering", "crispEdges"); s.setAttribute("class", "tabellone-qr");
+    s.setAttribute("role", "img"); s.setAttribute("aria-label", "QR per collegare il telefono"); s.setAttribute("data-testo", testo);
+    r.setAttribute("width", "100%"); r.setAttribute("height", "100%"); r.setAttribute("fill", "#fff");
+    p.setAttribute("d", d); p.setAttribute("fill", "#000");
+    s.appendChild(r); s.appendChild(p);
+    return s;
+  }
+  // il riquadro «📱 Telefoni» sul PC: il codice grande, l'indirizzo, chi è collegato
+  function telefoniRiquadro() {
+    if (!UI) return;
+    var aperto = RETE && RETE.aperto;
+    if (!UI.telBox) { UI.telBox = el("div", { class: "tabellone-telbox" }); UI.s.querySelector(".tabellone-scena").appendChild(UI.telBox); }
+    UI.telBox.classList.toggle("su", !!aperto);
+    if (!aperto) { UI.telKey = null; return; }
+    var key = RETE.codice + "|" + JSON.stringify(S.tel || {}) + "|" + S.players.length + "|" + (S.comando || "");
+    if (key === UI.telKey) return; UI.telKey = key;
+    svuota(UI.telBox);
+    var lista = el("div", { class: "tabellone-tel-lista" });
+    S.players.forEach(function (p) { lista.appendChild(el("div", { class: "tabellone-tel-p" + (legato(p.id) ? " si" : "") }, [disco(p.gt, 30), el("b", { text: p.nome }), el("span", { text: legato(p.id) ? (S.comando === p.id ? "🎮 telecomando" : "📱 collegato") : "dal PC" })])); });
+    var ind = indirizzoTel(RETE.codice), qr = qrSvg(ind);
+    UI.telBox.appendChild(el("div", { class: "tabellone-tel-card" }, [
+      el("div", { class: "tabellone-tel-qrcol" }, [
+        qr || el("div", { class: "tabellone-tel-cod" }, [el("b", { text: RETE.codice })]),
+        el("div", { class: "tabellone-tel-ind", text: ind.replace(/^https?:\/\//, "") }),
+        el("div", { class: "tabellone-tel-cod" }, [el("small", { text: "Codice" }), el("b", { text: RETE.codice })])
+      ]),
+      el("div", { class: "tabellone-tel-dx" }, [
+      el("h2", { text: "📱 I telefoni come telecomando" }),
+      el("p", { class: "tabellone-tel-passi", text: "Inquadrate il QR con la fotocamera del telefono, poi toccate il vostro nome." }),
+      el("p", { class: "tabellone-c-nota", text: "Chi non si collega gioca dal computer come sempre." }),
+      lista,
+      el("div", { class: "tabellone-riga-t" }, [
+        chiudiEt(tasto("✅ Fatto", function () { RETE.aperto = false; disegna(); }, "forte")),
+        tasto("📵 Scollega tutti i telefoni", function () { TV.conferma("Scollegare i telefoni?", "Si continua tutto dal computer.", "Scollega", function () { telefoniChiudi(); scriviL(K_SALVA, S); disegna(); }); })
+      ])
+      ])
+    ]));
+  }
+
+
+  // =========================================================
+  //  IL DISEGNO (una volta la schermata, poi solo i pezzi che cambiano)
+  // =========================================================
+  var UI = null;
+  function el(tag, a, figli) { return (TV || window.SGCuore).el(tag, a, figli); }
+  function svuota(n) { while (n.firstChild) n.removeChild(n.firstChild); }
+  function testo(n, tx) { tx = String(tx); if (n.textContent !== tx) n.textContent = tx; }
+  function disco(g, px, cls) {
+    var d = el("span", { class: "tabellone-disco" + (cls ? " " + cls : "") }), G = window.SGGettone;
+    if (G && G.svg) d.innerHTML = G.svg(g, { quadrato: true, px: px }); else d.textContent = g.e || "🙂";
+    return d;
+  }
+  function nome(id) { var p = pById(id); return p ? p.nome : "?"; }
+  function sul(n) { return S.players.filter(function (p) { return p.pos === n; }); }
+
+  function creaSchermo() {
+    stile();
+    var t = TV, s = t.schermata({}); s.classList.add("tabellone-piena");
+    UI = { s: s, righe: {}, pedine: {}, tessere: {}, chiaveCarta: null, chiaveStriscia: null, giri: {}, timer: {}, int: [], camK: null, dadoK: null, ruotaK: null, fineK: null };
+    // ---- il tabellone ----
+    UI.tavola = el("div", { class: "tabellone-tavola" + (IMMAGINE ? " con-immagine" : "") });
+    if (IMMAGINE) UI.tavola.appendChild(el("img", { class: "tabellone-img", src: IMMAGINE, alt: "" }));
+    else percorsoProvvisorio(UI.tavola);
+    UI.pedLayer = el("div", { class: "tabellone-pedine" }); UI.tavola.appendChild(UI.pedLayer);
+    UI.dado = el("div", { class: "tabellone-dado" }); UI.tavola.appendChild(UI.dado);
+    UI.carta = el("div", { class: "tabellone-carta" });
+    UI.tav = el("div", { class: "tabellone-tav" }, [UI.tavola, UI.carta]);
+    // ---- il lato: chi gioca, i conti, gli attrezzi ----
+    var esci = el("button", { class: "tabellone-esci", "aria-label": "Esci", text: "‹", onclick: function () {
+      TV.conferma("Uscire dalla partita?", "La partita resta salvata su questo computer: riaprendo Il Tabellone la riprendi.", "Esci", function () { if (RETE) { try { RETE.h.invia({ t: "vm", p: S.pid, chiuso: 1 }); RETE.h.chiudi(); } catch (e) {} RETE = null; } TV.esci(); });
+    } });
+    UI.turno = el("div", { class: "tabellone-turno" });
+    UI.lista = el("div", { class: "tabellone-lista" });
+    UI.tira = el("button", { class: "btn btn-primario tabellone-tira", onclick: function () { fai({ t: "tira" }); } });
+    UI.annulla = el("button", { class: "tabellone-att", onclick: function () { fai({ t: "annulla" }); } }, [el("span", { text: "↶" }), el("small", { text: "Annulla l'ultimo" })]);
+    UI.telTasto = el("span", { text: "📱" });
+    var att = el("div", { class: "tabellone-attrezzi" }, [
+      el("button", { class: "tabellone-att", onclick: function () { telefoniApri(); } }, [UI.telTasto, el("small", { text: "Telefoni" })]),
+      el("button", { class: "tabellone-att", onclick: function () { fai({ t: "ruota", tipo: "nomi" }); } }, [el("span", { text: "🎡" }), el("small", { text: "Ruota dei nomi" })]),
+      el("button", { class: "tabellone-att", onclick: function () { fai({ t: "ruota", tipo: "shot" }); } }, [el("span", { text: "🥃" }), el("small", { text: "Ruota degli shottini" })]),
+      UI.annulla,
+      el("button", { class: "tabellone-att tabellone-fine", onclick: function () {
+        TV.conferma("Finire la partita adesso?", "Vince chi è più avanti sul tabellone; poi la classifica di chi ha bevuto di più.", "Finisci", function () { fai({ t: "finisci" }); });
+      } }, [el("span", { text: "🏁" }), el("small", { text: "Fine" })])
+    ]);
+    UI.lato = el("div", { class: "tabellone-lato" }, [el("div", { class: "tabellone-testa" }, [esci, UI.turno]), UI.lista, att, UI.tira]);
+    UI.velo = el("div", { class: "tabellone-velo" });   // ruote e classifica, sopra tutto
+    UI.menu = el("div", { class: "tabellone-menu" });
+    s._contenuto.appendChild(el("div", { class: "tabellone-scena" }, [UI.tav, UI.lato, UI.velo, UI.menu]));
+    TV.mostra(s);
+    // la tavola resta della forma dell'immagine e grande quanto lo spazio
+    function misura() {
+      if (!UI || !document.body.contains(UI.s)) return;
+      var w = UI.tav.clientWidth, h = UI.tav.clientHeight; if (!w || !h) return;
+      var bw = w / h > RAPPORTO ? h * RAPPORTO : w, bh = bw / RAPPORTO;
+      UI.tavola.style.width = Math.floor(bw) + "px"; UI.tavola.style.height = Math.floor(bh) + "px";
+      UI.bw = bw; UI.bh = bh; piazzaPedine(true);
+    }
+    UI.misura = misura;
+    if (window.ResizeObserver) new ResizeObserver(function () { requestAnimationFrame(misura); }).observe(UI.tav);
+    else window.addEventListener("resize", misura);
+    document.addEventListener("pointerdown", function (e) { if (UI && UI.menu.classList.contains("su") && !UI.menu.contains(e.target)) UI.menu.classList.remove("su"); }, true);
+    requestAnimationFrame(misura);
+  }
+  function percorsoProvvisorio(box) {
+    var linea = "<svg class='tabellone-strada' viewBox='0 0 100 100' preserveAspectRatio='none'><polyline points='" +
+      POSIZIONI.map(function (p) { return p[0] + "," + p[1]; }).join(" ") + "' /></svg>";
+    var w = el("div", { class: "tabellone-strada-box" }); w.innerHTML = linea; box.appendChild(w);
+    POSIZIONI.forEach(function (p, n) {
+      var sf = n ? sfidaDi(n) : null;
+      box.appendChild(el("div", { class: "tabellone-cas" + (n === 0 ? " via" : n === ARRIVO ? " arrivo" : "") + (sf && sf.k === "vuota" ? " vuota" : ""), style: "left:" + p[0] + "%;top:" + p[1] + "%" }, [
+        el("b", { text: n === 0 ? "VIA" : String(n) }), el("i", { text: n === 0 ? "🎲" : n === ARRIVO ? "🏁" : sf.s.icona })
+      ]));
+    });
+  }
+
+  // 🎤 Rima Sosa → il gioco delle rime (14 dic 2026, il Cervello per il proprietario): «Apri il gioco delle rime» lo scarica in silenzio,
+  // si sceglie la categoria con un tocco e parte un giro corto (8 barre, la base di partenza: 🌙 Trap, 75 rimbalzi) per chi è sulla casella;
+  // finito (o uscito) si torna alla casella coi suoi tasti. Senza rete la casella resta com'era, con una riga che lo dice.
+  var RIME_IN = false;   // (il giro delle rime è a schermo: disegna() non rifà la schermata, i telefoni ricevono lo stato lo stesso)
+  var RIMA = null, RIME_BARRE = 8, RIME_BASE = "trap";
+  function rimeTasti(RM, chi) {
+    var g = window.SGCuore && SGCuore.giocoDa && SGCuore.giocoDa("rime");
+    var box = el("div", { class: "tabellone-rime" });
+    if (!g) return box;
+    if (RM.giro) box.appendChild(nota(RM.giro === "finito" ? "🎤 Giro finito: com'è andata? Toccate qui sotto chi l'ha fatto male o si è rifiutato." : "🎤 Giro lasciato a metà: chi si è rifiutato beve 3."));
+    if (RM.gioco === "carica") { box.appendChild(nota("⏳ Arriva il gioco delle rime…")); return box; }
+    if (RM.gioco === "errore") box.appendChild(nota("📶 Il gioco delle rime non arriva (manca la rete?): fatelo dal telefono come sempre."));
+    if (RM.gioco === "categoria" && window.SGRime) {
+      box.appendChild(nota("Le parole di " + chi.nome + ": quali?"));
+      box.appendChild(riga(SGRime.categorie().map(function (ct) { return tasto(ct.nome, function () { rimeVia(RM, chi, ct.id); }, "num"); })));
+      return box;
+    }
+    box.appendChild(tasto(RM.giro ? "🎤 Rifai il giro delle rime" : "🎤 Apri il gioco delle rime", function () {
+      var cu = window.SGCuore, pronto = window.SGRime && (!cu.giocoPronto || cu.giocoPronto(g));
+      if (pronto) { RM.gioco = "categoria"; UI.chiaveCarta = null; carta(); return; }
+      RM.gioco = "carica"; UI.chiaveCarta = null; carta();
+      var kk = RM.kk, fatto = function (ok) { if (RIMA !== RM || RM.kk !== kk || !UI) return; RM.gioco = ok && window.SGRime ? "categoria" : "errore"; UI.chiaveCarta = null; carta(); };
+      (cu.scaricaGioco ? cu.scaricaGioco(g) : Promise.reject()).then(function () { fatto(true); }, function () { fatto(false); });
+    }, "forte rime"));
+    return box;
+  }
+  function rimeVia(RM, chi, cat) {
+    RM.gioco = null; RIME_IN = true;
+    try {
+      SGRime.giro(TV, { barre: RIME_BARRE, base: RIME_BASE, categoria: cat, giocatori: [chi.nome], turno: RIME_BARRE, poi: function (e) {
+        RM.giro = e && e.finito ? "finito" : "uscito"; RIME_IN = false;
+        if (TV && S) { UI = null; disegna(); }
+      } });
+    } catch (er) { RM.gioco = "errore"; RIME_IN = false; UI = null; disegna(); }
+  }
+  function disegna() {
+    if (!TV) return;
+    if (RIME_IN) { if (RETE) mandaVm(); return; }
+    if (!UI || !document.body.contains(UI.s)) creaSchermo();
+    var p = cur();
+    // ---- il turno e il tasto del dado ----
+    testo(UI.turno, S.fase === "fine" ? "🏁 Partita finita" : "Tocca a " + p.nome);
+    var zolla = !!penDi(p, "zolla");
+    testo(UI.tira, zolla ? "🎲 Tira, " + p.nome + " (zolla: serve 5 o 6)" : "🎲 Tira il dado, " + p.nome);
+    UI.tira.disabled = S.fase !== "tira";
+    UI.tira.classList.toggle("spento", S.fase !== "tira");
+    UI.annulla.disabled = !S.log.length;
+    righe();
+    dadoECammino();
+    piazzaPedine(false);
+    carta();
+    ruotaVelo();
+    fineVelo();
+    if (RETE) { telefoniRiquadro(); mandaVm(); } else if (UI.telBox) UI.telBox.classList.remove("su");
+    testo(UI.telTasto, RETE ? "📱 " + Object.keys(S.tel || {}).length : "📱");
+  }
+
+  // ---- chi gioca: gettone, nome, shottini, segni delle penitenze ----
+  function righe() {
+    S.players.forEach(function (p, i) {
+      var r = UI.righe[p.id];
+      if (!r) {
+        r = UI.righe[p.id] = { box: el("button", { class: "tabellone-riga", onclick: function () { menuGiocatore(p.id, r.box); } }), nome: el("span", { class: "tabellone-nome" }),
+          segni: el("span", { class: "tabellone-segni" }), shot: el("span", { class: "tabellone-shot" }), cas: el("span", { class: "tabellone-pos" }), kS: null };
+        r.disco = disco(p.gt, 34); r.box.appendChild(r.disco);
+        r.box.appendChild(el("span", { class: "tabellone-nomi" }, [r.nome, r.segni]));
+        r.box.appendChild(r.cas); r.box.appendChild(r.shot);
+        UI.lista.appendChild(r.box);
+      }
+      testo(r.nome, p.nome + (legato(p.id) ? " 📱" : ""));
+      testo(r.shot, "🥃 " + fmtN(p.shot));
+      var vp = S.fase === "cammina" && S.cam && S.cam.id === p.id ? (UI.cammina && UI.cammina.id === p.id ? UI.cammina.ora : S.cam.da) : p.pos;   // (mentre cammina: dove è adesso, non dove arriva)
+      testo(r.cas, vp === 0 ? "VIA" : vp >= ARRIVO ? "🏁" : "n° " + vp);
+      // i segni: si cliccano (T-Rex, terza persona, lingua: ha sbagliato; fantasma: chi ha parlato)
+      var cps = coppieDi(p.id), kC = cps.map(function (c) { return c.a + ">" + c.b + ":" + c.col; }).join(",");
+      var kS = p.pen.map(function (x) { return x.k; }).join(",") + "|" + (p.jolly || 0) + "|" + kC;
+      if (kS !== r.kS) {
+        r.kS = kS; svuota(r.segni);
+        p.pen.forEach(function (x) {
+          if (x.k === "compagno") return;   // (i 🍻 vanno dopo, uno per coppia)
+          var sp = el("span", { class: "tabellone-segno" + (SBAGLIA[x.k] || x.k === "fantasma" ? " si" : ""), role: "button", text: PEN[x.k].icona, title: PEN[x.k].nome });
+          sp.addEventListener("click", function (e) { e.stopPropagation(); segnoClic(p.id, x.k, r.box); });
+          r.segni.appendChild(sp);
+        });
+        cps.forEach(function (c) {
+          var sp = el("span", { class: "tabellone-segno coppia", text: PEN.compagno.icona, title: "Compagno di bevute con " + nome(c.a === p.id ? c.b : c.a) });
+          sp.style.setProperty("--cp", colCoppia(c.col)); r.segni.appendChild(sp);
+        });
+        anelli(r.disco, cps);
+        if (p.jolly) r.segni.appendChild(el("span", { class: "tabellone-segno", text: "🃏".repeat(Math.min(3, p.jolly)) }));
+      }
+      r.box.title = cps.filter(function (c) { return c.b === p.id; }).map(function (c) { return "Compagno di bevute con " + nome(c.a) + " · "; }).join("") + p.pen.map(function (x) { return PEN[x.k].nome + (x.k === "compagno" ? " con " + nome(x.con) : "") + (x.fino != null ? " (ancora " + (x.fino - p.nt) + " turn" + (x.fino - p.nt === 1 ? "o" : "i") + ")" : ""); }).join(" · ");
+      r.box.classList.toggle("attivo", i === S.turno && S.fase !== "fine");
+    });
+    // il «+1» che salta fuori accanto a chi beve
+    if (S.ultimo && S.ultimo.k !== UI.ultimoK) {
+      UI.ultimoK = S.ultimo.k;
+      S.ultimo.r.forEach(function (x) {
+        var r = UI.righe[x[0]]; if (!r) return;
+        var b = el("span", { class: "tabellone-piu" + (x[1] < 0 ? " meno" : ""), text: (x[1] > 0 ? "+" : "−") + Math.abs(x[1]) + (x[2] ? " 🍻" : "") });
+        r.box.appendChild(b); setTimeout(function () { if (b.parentNode) b.parentNode.removeChild(b); }, 1300);
+      });
+    }
+  }
+  // cliccare il segno: chi sbaglia beve e la penitenza dura un turno in più (il fantasma: chi ha parlato)
+  var SBAGLIA = { trex: 2, terza: 2, lingua: 2 };
+  function segnoClic(id, k, vicino) {
+    if (SBAGLIA[k]) return fai({ t: "penErr", id: id, k: k, n: SBAGLIA[k] });
+    if (k !== "fantasma") return menuGiocatore(id, vicino);
+    var p = pById(id), m = UI.menu; svuota(m);
+    m.appendChild(el("div", { class: "tabellone-menu-tit" }, [disco(p.gt, 26), el("b", { text: "👻 " + p.nome })]));
+    function nomi(torna) {
+      svuota(m);
+      m.appendChild(el("div", { class: "tabellone-menu-tit" }, [el("b", { text: torna ? "Chi ha fatto parlare? (beve 1)" : "Chi gli ha parlato? (beve 1)" })]));
+      S.players.forEach(function (q) { if (q.id !== id) m.appendChild(el("button", { class: "tabellone-voce", onclick: function () { m.classList.remove("su"); fai({ t: "fantasma", id: id, chi: q.id, torna: torna }); } }, [disco(q.gt, 22), el("span", { text: " " + q.nome })])); });
+    }
+    m.appendChild(el("button", { class: "tabellone-voce", text: "🗣️ Qualcuno gli ha parlato", onclick: function () { nomi(false); } }));
+    m.appendChild(el("button", { class: "tabellone-voce", text: "👀 Ha fatto parlare qualcuno: torna visibile", onclick: function () { nomi(true); } }));
+    apriMenu(vicino);
+  }
+  function apriMenu(vicino) {
+    if (!UI.menu.querySelector(".tabellone-menu-x")) UI.menu.insertBefore(chiudiEt(el("button", { class: "tabellone-menu-x", text: "✕", onclick: function () { UI.menu.classList.remove("su"); } })), UI.menu.firstChild);
+    var m = UI.menu, r = vicino.getBoundingClientRect(), sc = UI.s.getBoundingClientRect();
+    m.style.top = Math.max(8, Math.min(r.top - sc.top, sc.height - 420)) + "px";
+    m.style.right = (sc.right - r.left + 8) + "px"; m.style.left = "";
+    if (telefono()) { m.style.left = "10px"; m.style.right = "10px"; }   // (📱 sul telefono il lato sta sotto: il menu al centro, intero)
+    m.classList.add("su");
+  }
+  function menuGiocatore(id, vicino) {
+    var p = pById(id), m = UI.menu; if (!p) return;
+    svuota(m);
+    function voce(tx, fn) { m.appendChild(el("button", { class: "tabellone-voce", text: tx, onclick: function () { m.classList.remove("su"); fn(); } })); }
+    m.appendChild(el("div", { class: "tabellone-menu-tit" }, [disco(p.gt, 26), el("b", { text: p.nome })]));
+    voce("🥃 +1 shottino", function () { fai({ t: "beve", id: id, n: 1 }); });
+    voce("🥃 −1 shottino", function () { fai({ t: "beve", id: id, n: -1 }); });
+    p.pen.forEach(function (x) {
+      if (x.k === "terza") voce("🪞 Ha sbagliato: beve 2 e un giro in più", function () { fai({ t: "penErr", id: id, k: "terza", n: 2 }); });
+      if (x.k === "lingua") voce("🌍 Ha parlato italiano: beve 2 e un giro in più", function () { fai({ t: "penErr", id: id, k: "lingua", n: 2 }); });
+      if (x.k === "trex") voce("🦖 Ha staccato i gomiti: beve 2 e un turno in più", function () { fai({ t: "penErr", id: id, k: "trex", n: 2 }); });
+      if (x.k === "fantasma") return voce("👻 Fantasma: chi ha parlato?", function () { segnoClic(id, "fantasma", vicino); });
+      voce("✕ Togli «" + PEN[x.k].nome + "»", function () { fai({ t: "penTogli", id: id, k: x.k }); });
+    });
+    voce("◀ Pedina indietro di 1", function () { fai({ t: "sposta", id: id, d: -1 }); });
+    voce("Pedina avanti di 1 ▶", function () { fai({ t: "sposta", id: id, d: 1 }); });
+    apriMenu(vicino);
+  }
+
+  // l'anello (o i due anelli) del colore della coppia attorno a gettone e pedina
+  function anelli(nodo, cps) {
+    nodo.classList.toggle("coppia", cps.length > 0); nodo.classList.toggle("coppia2", cps.length > 1);
+    if (cps[0]) nodo.style.setProperty("--cp1", colCoppia(cps[0].col)); else nodo.style.removeProperty("--cp1");
+    if (cps[1]) nodo.style.setProperty("--cp2", colCoppia(cps[1].col)); else nodo.style.removeProperty("--cp2");
+  }
+  // ---- le pedine ----
+  function xy(pos, i, n) {
+    var P = POSIZIONI[Math.max(0, Math.min(POSIZIONI.length - 1, pos))], x = P[0] / 100 * UI.bw, y = P[1] / 100 * UI.bh;
+    if (n > 1) { var r = Math.min(UI.bw, UI.bh) * (IMMAGINE ? .045 : .035), a = (i / n) * Math.PI * 2 - Math.PI / 2; x += Math.cos(a) * r; y += Math.sin(a) * r; }
+    return [x, y];
+  }
+  function piazzaPedine(subito) {
+    if (!UI.bw) return;
+    var lato = Math.max(26, Math.round(Math.min(UI.bw, UI.bh) * (IMMAGINE ? .095 : .065)));
+    var gruppi = {};
+    S.players.forEach(function (p) {
+      var pos = UI.cammina && UI.cammina.id === p.id ? UI.cammina.ora : p.pos;
+      (gruppi[pos] = gruppi[pos] || []).push(p.id);
+    });
+    S.players.forEach(function (p, i) {
+      var d = UI.pedine[p.id];
+      if (!d) { d = UI.pedine[p.id] = el("div", { class: "tabellone-pedina" }); d.appendChild(disco(p.gt, 96)); UI.pedLayer.appendChild(d); }
+      if (d._lato !== lato) { d._lato = lato; d.style.setProperty("--lt", lato + "px"); d.style.width = d.style.height = lato + "px"; d.style.marginLeft = d.style.marginTop = (-lato / 2) + "px"; }
+      var pos = UI.cammina && UI.cammina.id === p.id ? UI.cammina.ora : p.pos, g = gruppi[pos], q = xy(pos, g.indexOf(p.id), g.length);
+      d.classList.toggle("senza-passo", !!subito);
+      d.style.transform = "translate(" + q[0].toFixed(1) + "px," + q[1].toFixed(1) + "px)";
+      d.classList.toggle("di-turno", i === S.turno && S.fase !== "fine");
+      var cpp = coppieDi(p.id), kP = cpp.map(function (c) { return c.col; }).join(",");
+      if (d._kP !== kP) { d._kP = kP; anelli(d, cpp); }   // (si tocca solo se la coppia cambia)
+      d.style.zIndex = UI.cammina && UI.cammina.id === p.id ? 4 : i === S.turno ? 3 : 2;
+    });
+    if (subito) requestAnimationFrame(function () { for (var k in UI.pedine) UI.pedine[k].classList.remove("senza-passo"); });
+  }
+  // ---- il dado e il cammino (animazioni corte; alla fine il gioco va avanti da solo) ----
+  function dadoECammino() {
+    if (S.dado && S.dado.k !== UI.dadoK) {
+      UI.dadoK = S.dado.k;
+      var v = S.dado.v, facce = "⚀⚁⚂⚃⚄⚅", n = 0;
+      UI.dado.classList.remove("su", "fermo"); void UI.dado.offsetWidth; UI.dado.classList.add("su");
+      UI.dadoFino = Date.now() + 900;
+      clearInterval(UI.dadoInt);
+      UI.dadoInt = setInterval(function () {
+        n++;
+        if (n < 9) { testo(UI.dado, facce.charAt(caso(6))); return; }
+        clearInterval(UI.dadoInt); testo(UI.dado, facce.charAt(v - 1)); UI.dado.classList.add("fermo");
+        setTimeout(function () { if (UI && UI.dado) UI.dado.classList.remove("su", "fermo"); }, 900);
+      }, 70);
+      testo(UI.dado, facce.charAt(caso(6)));
+      try { if (navigator.vibrate) navigator.vibrate(20); } catch (e) {}
+    }
+    if (S.fase === "cammina" && S.cam && S.cam.k !== UI.camK) {
+      UI.camK = S.cam.k;
+      var c = S.cam, passo = c.a > c.da ? 1 : -1;
+      UI.cammina = { id: c.id, ora: c.da };
+      var attesa = Math.max(0, (UI.dadoFino || 0) - Date.now());
+      setTimeout(function step() {
+        if (!UI || !UI.cammina || UI.camK !== c.k) return;
+        if (UI.cammina.ora === c.a) {
+          UI.cammina = null;
+          setTimeout(function () { fai({ t: "arrivato", k: c.k }); }, 250);
+          return;
+        }
+        UI.cammina.ora += passo; piazzaPedine(false); righe();
+        var dp = UI.pedine[c.id]; if (dp) { dp.classList.remove("salta"); void dp.offsetWidth; dp.classList.add("salta"); }   // (un saltello a ogni casella)
+        setTimeout(step, 260);
+      }, attesa);
+    }
+    // (una partita ripresa a metà cammino: si arriva subito)
+    if (S.fase === "cammina" && S.cam && !UI.cammina && UI.camK === S.cam.k && !UI.camAttesa) { UI.camAttesa = true; setTimeout(function () { UI.camAttesa = false; if (S.fase === "cammina" && S.cam) fai({ t: "arrivato", k: S.cam.k }); }, 4000); }
+  }
+
+  // =========================================================
+  //  LA CASELLA APERTA: la sfida e «Chi beve?»
+  // =========================================================
+  function carta() {
+    var aperta = S.fase === "casella" && S.cas;
+    var aspetta = aperta && UI.dadoFino && Date.now() < UI.dadoFino + 700 && S.cas.d.ritiro;
+    if (aspetta) { clearTimeout(UI.cartaT); UI.cartaT = setTimeout(carta, UI.dadoFino + 720 - Date.now()); }
+    UI.carta.classList.toggle("su", !!aperta && !aspetta);
+    if (!aperta) { UI.chiaveCarta = null; pulisciTimer(); return; }
+    var c = S.cas, chiave = c.kk + "|" + c.rev + "|" + c.chi + "|" + (RETE ? Object.keys(S.tel || {}).sort().join(",") : "");   // (chi ha il telefono cambia la carta: parola, frase, voti)
+    if (chiave !== UI.chiaveCarta) { UI.chiaveCarta = chiave; costruisciCarta(); }
+    // i conti dei giocatori nella striscia «Chi beve?» (solo il testo)
+    S.players.forEach(function (p) { var t = UI.tessere[p.id]; if (t) testo(t.n, fmtN(p.shot)); });
+    if (UI.annulla2) UI.annulla2.disabled = !S.log.length;
+  }
+  function pulisciTimer() { UI.int.forEach(clearInterval); UI.int = []; }
+  function costruisciCarta() {
+    pulisciTimer();
+    var c = S.cas, sf = c.k === "zolla" && c.d.ritiro ? { k: "zolla", s: sfidaDi(c.n).s } : sfidaCas(c), s = sf.s, chi = pById(c.chi), da = pById(c.da);
+    var box = UI.carta; svuota(box);
+    // ---- la testata ----
+    var testa = el("div", { class: "tabellone-c-testa" }, [
+      el("span", { class: "tabellone-c-num", text: c.n === 0 ? "VIA" : "Casella " + c.n }),
+      ritaglio(c.n) || el("span", { class: "tabellone-c-ico", text: s.icona }),
+      el("h2", { class: "tabellone-c-tit", text: c.d.ritiro ? "Ancora nella zolla" : s.titolo }),
+      el("span", { class: "tabellone-c-chi" }, [disco(chi.gt, 30), el("b", { text: chi.nome }), c.chi !== c.da ? el("small", { text: " (col toty-jolly di " + da.nome + ")" }) : null])
+    ]);
+    box.appendChild(testa);
+    var corpo = el("div", { class: "tabellone-c-corpo" });
+    var conRuota = (c.d.gs || c.d.giro) && !c.d.ritiro;   // (c'è una ruota: la regola è già letta, si fa più piccola e la ruota ci sta tutta)
+    if (!c.d.ritiro) corpo.appendChild(el("p", { class: "tabellone-c-testo" + (s.testo.length > 330 ? " lungo" : "") + (conRuota ? " con-ruota" : ""), text: s.testo }));
+    // 📱 sul telefono la regola sta in 4 righe (con la ruota sparisce): 📖 la apre tutta sopra la carta, un tocco la chiude
+    box.classList.toggle("con-ruota", s.tipo === "ruota" || s.tipo === "serenata");
+    if (!c.d.ritiro && (s.testo.length > 170 || s.tipo === "ruota" || s.tipo === "serenata")) corpo.appendChild(el("button", { class: "tabellone-regola-b", text: "📖 Leggi la regola", onclick: function () {
+      var v = el("div", { class: "tabellone-regola-v", role: "button", "aria-label": "Chiudi", onclick: function () { if (v.parentNode) v.parentNode.removeChild(v); } }, [
+        el("h2", { class: "tabellone-c-tit", text: s.icona + " " + s.titolo }), el("p", { text: s.testo }), el("p", { class: "tabellone-c-nota", text: "Tocca per tornare alla sfida" })]);
+      box.appendChild(v);
+    } }));
+    if (c.d.nota) corpo.appendChild(el("p", { class: "tabellone-c-nota", text: c.d.nota }));
+    if (c.d.arrivo) { var sv = (mazzo().sfide || {})[c.d.arrivo]; if (sv) testa.appendChild(el("span", { class: "tabellone-pill tabellone-arrivo", text: "↪ arrivato con «" + sv.titolo + "»" })); }
+    if (c.d.brindisi) corpo.appendChild(el("p", { class: "tabellone-c-nota tabellone-brindisi", text: "🥂 Brindisi! " + chi.nome + " è arrivato da " + c.d.brindisi.map(nome).join(", ") + ": uno shottino a testa (già segnato)." }));
+    var w = el("div", { class: "tabellone-c-widget" }); corpo.appendChild(w);
+    box.appendChild(corpo);
+    var preset = [];
+    widget(w, c, s, chi, preset);
+    // il toty-jolly: chi ce l'ha può passare la sfida a un altro
+    if (c.chi === c.da && da.jolly > 0 && !c.d.ritiro && !c.d.esito) {
+      var jb = el("button", { class: "tabellone-pill", text: "🃏 Usa il toty-jolly: la fa un altro", onclick: function () {
+        svuota(w); w.appendChild(el("p", { class: "tabellone-c-nota", text: "Chi fa la sfida al posto di " + da.nome + "?" }));
+        w.appendChild(nomiBottoni(S.players.filter(function (p) { return p.id !== da.id; }), function (p) { fai({ t: "jolly", id: p.id }); }));
+      } });
+      testa.appendChild(jb);
+    }
+    box.appendChild(striscia(s, preset));
+  }
+  // il disegno della casella, ritagliato dal tabellone del proprietario (la sua grafica, grande accanto al titolo)
+  var RIT_W = .106, RIT_H = .12;   // quanto è grande una casella, in parti dell'immagine
+  function ritaglio(n) {
+    if (!IMMAGINE || !POSIZIONI[n]) return null;
+    var cx = POSIZIONI[n][0] / 100, cy = POSIZIONI[n][1] / 100;
+    var px = (cx - RIT_W / 2) / (1 - RIT_W) * 100, py = (cy - RIT_H / 2) / (1 - RIT_H) * 100;
+    return el("span", { class: "tabellone-c-foto", style: "background-image:url(" + IMMAGINE + ");background-size:" + (100 / RIT_W).toFixed(2) + "% " + (100 / RIT_H).toFixed(2) + "%;background-position:" + px.toFixed(2) + "% " + py.toFixed(2) + "%;aspect-ratio:" + (RIT_W * RAPPORTO / RIT_H).toFixed(3) });
+  }
+  function nomiBottoni(gente, fn, sceltiFn) {
+    var g = el("div", { class: "tabellone-nomi-b" });
+    gente.forEach(function (p) {
+      var b = el("button", { class: "tabellone-nb" + (sceltiFn && sceltiFn(p) ? " scelto" : ""), onclick: function () { fn(p); } }, [disco(p.gt, 30), el("span", { text: p.nome })]);
+      g.appendChild(b);
+    });
+    return g;
+  }
+  // ◀ il tasto «indietro» del telefono chiude i pannelli dal loro tasto «Chiudi» (js/cuore/indietro.js: aria-label «Chiudi»)
+  function noTel(n) { n.setAttribute("data-tel", "no"); return n; }   // (🎮 non va sul telecomando: i voti degli altri)
+  function chiudiEt(b) { b.setAttribute("aria-label", "Chiudi"); return b; }
+  function tasto(tx, fn, cls) { return el("button", { class: "tabellone-tasto" + (cls ? " " + cls : ""), text: tx, onclick: fn }); }
+  function riga(figli) { return el("div", { class: "tabellone-riga-t" }, figli); }
+  function nota(tx) { return el("p", { class: "tabellone-c-nota", text: tx }); }
+  function grande(tx, cls) { return el("div", { class: "tabellone-grande" + (cls ? " " + cls : ""), text: tx }); }
+  function esitoFatto(c) { return c.d.esito ? nota(c.d.esito) : null; }
+  // tieni premuto per vedere (le cose segrete del passo 1: uno alla volta, gli altri non guardano)
+  function segreto(etichetta, valore) {
+    var vis = el("div", { class: "tabellone-segreto-v", text: valore });
+    var b = el("button", { class: "tabellone-segreto" }, [el("span", { class: "tabellone-segreto-e", text: etichetta }), vis]);
+    function su(e) { e.preventDefault(); b.classList.add("vedo"); }
+    function giu() { b.classList.remove("vedo"); }
+    b.addEventListener("pointerdown", su); ["pointerup", "pointerleave", "pointercancel", "blur"].forEach(function (k) { b.addEventListener(k, giu); });
+    return b;
+  }
+  function conto(nodo, chiave, secondi, fine) {   // un conto alla rovescia che sopravvive ai ridisegni
+    var T = UI.timer[chiave] || (UI.timer[chiave] = { fino: Date.now() + secondi * 1000, fatto: false });
+    function giro() {
+      var r = Math.max(0, Math.ceil((T.fino - Date.now()) / 1000));
+      testo(nodo, r > 0 ? "⏱️ " + r : "⏱️ Tempo!");
+      nodo.classList.toggle("ultimi", r <= 5);
+      if (r <= 0 && !T.fatto) { T.fatto = true; if (fine) fine(); }
+      return r;
+    }
+    if (giro() > 0) { var iv = setInterval(function () { if (giro() <= 0) clearInterval(iv); }, 250); UI.int.push(iv); }
+  }
+
+  function widget(w, c, s, chi, preset) {
+    var d = c.d;
+    function add(x) { if (x) w.appendChild(x); }
+    function esito(okTx, koTx, n) {
+      if (d.esito) return add(esitoFatto(c));
+      add(riga([tasto(okTx, function () { fai({ t: "esito", testo: "✅ " + okTx.replace(/^✅\s*/, "") }); }, "ok"),
+        tasto(koTx, function () { fai({ t: "esito", n: n, testo: "🍻 " + chi.nome + " beve " + n }); }, "ko")]));
+    }
+    switch (s.tipo) {
+      case "casa":
+        preset.push({ t: "🏠 Bevono tutti", chi: "tutti", n: s.tutti || 1, forte: true });
+        break;
+      case "retegui":
+        preset.push({ t: "⚽ " + chi.nome + " beve " + s.shot, chi: "io", n: s.shot, forte: true });
+        break;
+      case "toty":
+        if (!d.preso) add(tasto("🃏 Prendi il toty-jolly e bevi " + (s.shot || 1), function () { fai({ t: "toty" }); }, "forte"));
+        else add(nota("🃏 " + chi.nome + " ha il toty-jolly: lo usa quando vuole, all'apertura di una sua casella."));
+        break;
+      case "compagno":
+        if (!d.con) { add(nota("Chi beve insieme a " + chi.nome + " per " + (s.turni || 3) + " turni?")); add(nomiBottoni(S.players.filter(function (p) { return p.id !== chi.id; }), function (p) { fai({ t: "compagno", id: p.id }); })); }
+        else add(nota("🍻 " + nome(d.con) + " beve insieme a " + chi.nome + " per " + (s.turni || 3) + " turni: l'app lo segna da sola."));
+        break;
+      case "penitenza":
+        var pn = PEN[s.pen];
+        add(grande(pn.icona + " " + pn.nome));
+        add(nota(s.pen === "fantasma" ? "Il segno 👻 resta sotto il nome di " + chi.nome + " fino al suo prossimo turno. Chi gli parla beve 1; se lui fa parlare qualcuno, beve l'altro e lui torna visibile: cliccate il 👻 sotto il suo nome." :
+          "Il segno " + pn.icona + " resta sotto il nome di " + chi.nome + (s.inizio ? " finché non tocca di nuovo a lui" : " fino alla fine del suo prossimo turno") + ", poi sparisce da solo." +
+          (SBAGLIA[s.pen] ? " Se sbaglia, cliccate il " + pn.icona + " sotto il suo nome: beve " + SBAGLIA[s.pen] + " e dura un turno in più." : "")));
+        break;
+      case "zolla":
+        if (d.giaPagata) { add(nota("✅ La zolla l'hai già pagata: " + chi.nome + " passa tranquillo.")); break; }
+        if (d.uscito) { add(grande("🎲 " + d.v + " · fuori dalla zolla!")); add(nota("Si riparte dal prossimo turno.")); break; }
+        if (d.ritiro) {
+          var costo = Math.max(1, S.zollaTiri);
+          add(grande("🎲 " + d.v + (d.v >= 5 ? " · fuori!" : " · resti nella zolla")));
+          add(nota(chi.nome + " ha già bevuto " + (S.zollaTiri === 1 ? "lo shottino del tiro" : "per i tiri") + ". Serve 5 o 6."));
+          add(riga([tasto("🎲 Ritira subito (bevi " + costo + ")", function () { fai({ t: "zollaRitira" }); }, "forte")]));
+        } else add(nota("🕳️ " + chi.nome + " resta qui: dal prossimo turno ogni tiro costa uno shottino, finché non esce 5 o 6."));
+        break;
+      case "quiz":
+        if (!window.SG_QUIZ_DOM) {
+          add(nota("Le domande stanno arrivando…"));
+          caricaQuiz(function () { UI.chiaveCarta = null; carta(); });
+          break;
+        }
+        if (!d.arg) {
+          add(nota("Kekko sceglie l'argomento (quelli già usati sono spenti):"));
+          var ga = el("div", { class: "tabellone-arg corti" }), usati = S.argUsati || [], tutti = argQuiz();
+          if (tutti.every(function (a) { return usati.indexOf(a.id) >= 0; })) usati = [];   // (finiti tutti: si ricomincia)
+          tutti.forEach(function (a) {
+            var u = usati.indexOf(a.id) >= 0;
+            ga.appendChild(el("button", { class: "tabellone-nb" + (u ? " usato" : ""), disabled: u ? "disabled" : null, onclick: function () { if (!u) fai({ t: "presArg", arg: a.id }); } }, [el("span", { text: a.icona + " " + a.corto })]));
+          });
+          ga.appendChild(el("button", { class: "tabellone-nb", onclick: function () { fai({ t: "presArg", arg: "caso" }); } }, [el("span", { text: "🎲 A caso" })]));
+          add(ga);
+        } else if (!d.q) {
+          var aq = argQuiz().filter(function (a) { return a.id === d.arg; })[0];
+          add(nota((aq ? aq.icona + " " + aq.nome + " · " : "") + "Quanto te la rischi?"));
+          add(riga([1, 2, 3].map(function (l) { return tasto(["", "😌 Facile · senza risposte · sbagli: " + s.shot[1], "😬 Media · 3 risposte · sbagli: " + s.shot[2], "🔥 Difficile · 4 risposte · sbagli: " + s.shot[3]][l], function () { fai({ t: "quiz", liv: l }); }); })));
+        } else {
+          add(grande(d.q.q, "domanda"));
+          if (d.q.opz) {
+            var gq = el("div", { class: "tabellone-opz" + (d.q.opz.length === 3 ? " tre" : "") });
+            d.q.opz.forEach(function (o, i) { gq.appendChild(el("div", { class: "tabellone-o" + (d.svela && o === d.q.giusta ? " giusta" : ""), text: "ABCD".charAt(i) + ". " + o })); });
+            add(gq);
+          } else if (!d.svela) add(nota("Si risponde a voce, poi «Mostra la risposta»."));
+          if (!d.svela) add(riga([tasto("👁️ Mostra la risposta", function () { fai({ t: "set", set: { svela: true } }); }, "forte")]));
+          else { if (!d.q.opz) add(grande("✔️ " + d.q.giusta, "risposta")); esito("✅ Giusta", "❌ Sbagliata: beve " + s.shot[d.liv], s.shot[d.liv]); }
+        }
+        break;
+      case "contrario":
+        if (!window.SG_QUIZ_DOM) { add(nota("Le domande stanno arrivando…")); caricaQuiz(function () { UI.chiaveCarta = null; carta(); }); break; }
+        if (!d.qq) { add(tasto("🙃 Via con le " + (s.domande || 4) + " domande", function () { fai({ t: "contrario" }); }, "forte")); break; }
+        if (d.i >= d.qq.length) { add(nota("Finite le " + d.qq.length + " domande.")); break; }
+        var q = d.qq[d.i];
+        add(nota("Domanda " + (d.i + 1) + " di " + d.qq.length + " · " + chi.nome + " deve dire una risposta SBAGLIATA"));
+        add(grande(q.q, "domanda"));
+        var go = el("div", { class: "tabellone-opz" });
+        q.opz.forEach(function (o, i) { go.appendChild(el("div", { class: "tabellone-o" + (d.svela && o === q.giusta ? " giusta" : ""), text: "ABCD".charAt(i) + ". " + o })); });
+        add(go);
+        if (!d.svela) add(riga([tasto("👁️ Svela la giusta", function () { fai({ t: "set", set: { svela: true } }); })]));
+        add(riga([tasto("😎 Ha detto una sbagliata", function () { fai({ t: "contrarioRisposta", giusta: false }); }, "ok"),
+          tasto("🍻 Ha detto la giusta: beve " + (s.shot || 1), function () { fai({ t: "contrarioRisposta", giusta: true }); }, "ko")]));
+        break;
+      case "memery":
+        if (!d.carte) { add(tasto("▶ Via: " + (s.secondi || 15) + " secondi per guardare", function () { fai({ t: "memery" }); }, "forte")); break; }
+        var cc = el("div", { class: "tabellone-carte" }), tempo = el("div", { class: "tabellone-tempo" });
+        var chiaveT = "mem" + d.via, coperte = UI.timer[chiaveT] && UI.timer[chiaveT].fatto && !d.mostra;
+        d.carte.forEach(function (e, i) { cc.appendChild(el("div", { class: "tabellone-cm" + (coperte ? " coperta" : ""), text: coperte ? String(i + 1) : e })); });
+        add(tempo); add(cc);
+        conto(tempo, chiaveT, s.secondi || 15, function () { [].forEach.call(cc.children, function (x, i) { x.classList.add("coperta"); x.textContent = String(i + 1); }); });
+        if (!d.mostra) add(riga([tasto("👁️ Mostra le carte", function () { fai({ t: "set", set: { mostra: true } }); })]));
+        esito("✅ Le ha ricordate", "❌ Sbagliato: beve " + s.shot, s.shot);
+        break;
+      case "paianty":
+        if (!d.parola) { add(tasto("🎨 Pesca la parola", function () { fai({ t: "paianty" }); }, "forte")); break; }
+        if (legato(chi.id)) add(grande("📱 La parola è sul telefono di " + chi.nome));   // (collegato: la vede solo lui)
+        else add(segreto("🙈 Solo " + chi.nome + " guarda: tieni premuto per vedere la parola", d.parola));
+        var tp = el("div", { class: "tabellone-tempo" });
+        if (d.via) { add(tp); conto(tp, "pai" + d.via, s.secondi || 60); }
+        add(riga([tasto("🔄 Un'altra parola", function () { fai({ t: "paianty" }); }), d.via ? null : tasto("⏱️ Via: " + (s.secondi || 60) + " secondi", function () { fai({ t: "set", set: { via: ++S.k } }); })]));
+        esito("✅ Hanno capito", "❌ Non hanno capito: beve " + s.shot, s.shot);
+        break;
+      case "serenata":
+        if (!d.giro) { add(nota("Scegliete il pezzo e mettete le cuffie a " + chi.nome + ". Chi parla lo sceglie la ruota dei nomi.")); add(tasto("🎡 Gira la ruota dei nomi", function () { fai({ t: "serenata" }); }, "forte")); break; }
+        var chiParla = pById(d.giro.voci[d.giro.v]);
+        add(ruotaNodo(d.giro.voci.map(nome), d.giro.v, d.giro.k, function () {
+          if (UI.carta.querySelector(".tabellone-dopo-ruota")) return;
+          var dopo = el("div", { class: "tabellone-dopo-ruota" });
+          if (RETE && RETE.serenata !== c.kk) { RETE.serenata = c.kk; setTimeout(function () { mandaVm(); }, 0); }   // (la frase al telefono solo a ruota ferma: niente spoiler)
+          if (legato(chiParla.id)) dopo.appendChild(grande("📱 " + chiParla.nome + ": la frase è sul tuo telefono"));
+          else dopo.appendChild(segreto("🤫 " + chiParla.nome + ": tieni premuto per leggere la frase da dire", d.frase));
+          w.appendChild(dopo);
+          if (!d.esito) { var r2 = el("div"); w.appendChild(r2); var tmp = w; w = r2; esito("✅ Ha capito", "❌ Non ha capito: beve " + s.shot, s.shot); w = tmp; }
+          else w.appendChild(esitoFatto(c));
+        }, d.giro.piano));
+        break;
+      case "ruota":
+        if (!d.gs) { add(nota("1. Samira / Gerry gira la ruota degli shottini.")); add(tasto("🥃 Gira la ruota degli shottini", function () { fai({ t: "ruotaShot" }); }, "forte")); break; }
+        var nShot = d.gs.v + 1;
+        if (!d.gn) {
+          add(ruotaNodo(VOCI_SHOT(), d.gs.v, d.gs.k, function () {
+            if (w.querySelector(".tabellone-dopo-ruota")) return;
+            w.appendChild(el("div", { class: "tabellone-dopo-ruota" }, [grande("🥃 " + nShot + (nShot === 1 ? " shottino" : " shottini")), nota("2. Ora " + chi.nome + " gira la ruota dei nomi."),
+              tasto("🎡 Gira la ruota dei nomi", function () { fai({ t: "ruotaNomi" }); }, "forte")]));
+          }, d.gs.piano));
+          break;
+        }
+        var chiBeve = pById(d.gn.voci[d.gn.v]);
+        add(ruotaNodo(d.gn.voci.map(nome), d.gn.v, d.gn.k, function () {
+          if (w.querySelector(".tabellone-dopo-ruota")) return;
+          var dr = el("div", { class: "tabellone-dopo-ruota" }, [grande("🍻 " + chiBeve.nome + " beve " + nShot)]);
+          if (!d.esito) dr.appendChild(tasto("🍻 Segna: " + chiBeve.nome + " +" + nShot, function () { fai({ t: "esito", id: chiBeve.id, n: nShot, testo: "🍻 " + chiBeve.nome + " ha bevuto " + nShot }); }, "forte"));
+          else dr.appendChild(esitoFatto(c));
+          w.appendChild(dr);
+        }, d.gn.piano));
+        break;
+      case "muovi":
+        if (!d.v) add(tasto("🎲 Tira di nuovo", function () { fai({ t: "stonks" }); }, "forte"));
+        else { var dv = d.v * Math.abs(s.verso || 1); add(grande("🎲 " + d.v + " · " + (s.verso > 0 ? "avanti" : "indietro") + " di " + dv + (dv === 1 ? " casella" : " caselle"))); }
+        break;
+      case "flessioni":
+        if (d.esito) { add(esitoFatto(c)); break; }
+        add(nota("Quante ne ha fatte?"));
+        var gf = el("div", { class: "tabellone-riga-t" });
+        for (var f = 0; f <= (s.quante || 5); f++) (function (f) {
+          var manca = (s.quante || 5) - f;
+          gf.appendChild(tasto(String(f), function () { fai({ t: "esito", n: manca, testo: manca ? "🍻 " + f + " su " + (s.quante || 5) + ": " + chi.nome + " beve " + manca : "💪 Tutte e " + f + "!" }); }, "num"));
+        })(f);
+        add(gf);
+        break;
+      case "mani":
+        if (!d.avv) {
+          d.sel = d.sel || [];
+          add(nota("Chi sfida " + chi.nome + " a " + s.cosa + "? (fino a " + s.avversari + ")"));
+          add(nomiBottoni(S.players.filter(function (p) { return p.id !== chi.id; }), function (p) {
+            var i = d.sel.indexOf(p.id); if (i >= 0) d.sel.splice(i, 1); else if (d.sel.length < s.avversari) d.sel.push(p.id);
+            UI.chiaveCarta = null; carta();
+          }, function (p) { return d.sel.indexOf(p.id) >= 0; }));
+          if (d.sel.length) add(tasto("▶ Si gioca: " + chi.nome + " contro " + d.sel.map(nome).join(", "), function () { fai({ t: "set", set: { avv: d.sel.slice(), mani: 0 } }); }, "forte"));
+          break;
+        }
+        add(nota("A ogni mano tocca chi ha perso: lo shottino si segna da solo. Mani giocate: " + (d.mani || 0)));
+        add(nomiBottoni([chi].concat(d.avv.map(pById)), function (p) { fai({ t: "mani", id: p.id }); }));
+        break;
+      case "beerbong":
+        var tiri = d.tiri || 0, tot = s.tentativi || 3;
+        add(grande("🏓 Tiro " + Math.min(tot, tiri + 1) + " di " + tot));
+        if (tiri >= tot) { add(nota("Finiti i " + tot + " tiri.")); break; }
+        if (d.centro) { add(nota("Centro! Chi beve? Tocca un nome.")); add(nomiBottoni(S.players.filter(function (p) { return p.id !== chi.id; }), function (p) { fai({ t: "tiro", id: p.id }); })); }
+        else add(riga([tasto("🎯 Centro", function () { fai({ t: "set", set: { centro: true } }); }, "ok"), tasto("❌ Errore: beve " + chi.nome, function () { fai({ t: "tiro" }); }, "ko")]));
+        break;
+      case "goat":
+        if (!d.scelte) { add(tasto("🐐 Pesca gli scioglilingua", function () { fai({ t: "goat" }); }, "forte")); break; }
+        if (!d.scelto) {
+          add(nota("Chi è a destra o a sinistra di " + chi.nome + " ne sceglie uno:"));
+          d.scelte.forEach(function (x, i) { add(tasto(x, function () { fai({ t: "set", set: { scelto: i + 1 } }); }, "lungo")); });
+          break;
+        }
+        add(nota("Da ripetere " + (s.volte || 3) + " volte, veloce:"));
+        add(grande(d.scelte[d.scelto - 1], "scioglilingua"));
+        esito("✅ Detto bene", "❌ Ha sbagliato: beve " + (s.shot || 1), s.shot || 1);
+        break;
+      case "voto":
+      case "democrazia":
+        votazione(w, c, s, chi, preset);
+        break;
+      case "titolare":
+        if (d.fatto) { add(grande("🦵 " + chi.nome + " ⇄ " + nome(d.fatto))); break; }
+        var altri = S.players.filter(function (p) { return p.id !== chi.id; });
+        var primo = altri.slice().sort(function (a, b) { return b.pos - a.pos; })[0], ultimo = altri.slice().sort(function (a, b) { return a.pos - b.pos; })[0];
+        var sonoPrimo = chi.pos >= primo.pos, contro = sonoPrimo ? ultimo : primo;
+        add(nota(sonoPrimo ? chi.nome + " è già primo: si scambia con l'ultimo." : "Il primo sul tabellone è " + primo.nome + "."));
+        add(tasto("⚽ Scambia il posto con " + contro.nome, function () { fai({ t: "scambia", id: contro.id }); }, "forte"));
+        break;
+      case "leftright":
+        if (!d.lato) { add(riga([tasto("⬅️ Sinistra", function () { fai({ t: "leftright", lato: "sinistra" }); }), tasto("Destra ➡️", function () { fai({ t: "leftright", lato: "destra" }); })])); break; }
+        var lr = grande("🤖 L'intelligenza artificiale sceglie…", "lr");
+        add(nota(chi.nome + " ha scelto " + d.scelta + "."));
+        add(lr);
+        var fatto = UI.giri["lr" + d.k];
+        var svelaLR = function () {
+          UI.giri["lr" + d.k] = true;
+          var salvo = d.scelta === d.lato;
+          testo(lr, "🤖 " + d.lato.toUpperCase() + " · " + (salvo ? "😮‍💨 " + chi.nome + " è salvo" : "🍻 " + chi.nome + " beve"));
+          if (!salvo && !d.esito && !w.querySelector(".tabellone-tasto.forte")) w.appendChild(tasto("🍻 Segna: " + chi.nome + " +1", function () { fai({ t: "esito", n: 1, testo: "🍻 " + chi.nome + " ha bevuto" }); }, "forte"));
+          if (d.esito) w.appendChild(esitoFatto(c));
+        };
+        if (fatto) svelaLR(); else setTimeout(function () { if (UI.carta.contains(lr)) svelaLR(); }, 1400);
+        break;
+      case "rima":   // 🎤 (14 dic 2026, il proprietario: il gioco delle rime dal telefono; chi si rifiuta beve 3, chi lo fa male 1)
+        if (s.nota) add(nota(s.nota));
+        RIMA = RIMA && RIMA.kk === c.kk ? RIMA : { kk: c.kk, modo: null, fatti: [], gioco: null, giro: null };   // (fuori da UI: resta dopo il giro delle rime)
+        add(rimeTasti(RIMA, chi));
+        var RM = RIMA, modi = [["male", "😬 Fatto male: beve " + s.male, s.male], ["rifiuta", "🙅 Si rifiuta: beve " + s.rifiuta, s.rifiuta]];
+        add(riga(modi.map(function (m) { var b = tasto(m[1], function () { RM.modo = RM.modo === m[0] ? null : m[0]; UI.chiaveCarta = null; carta(); }, RM.modo === m[0] ? "forte" : "ko"); return b; })));
+        if (RM.modo) {
+          var mm = modi.filter(function (m) { return m[0] === RM.modo; })[0];
+          add(nota(RM.modo === "male" ? "Chi l'ha fatto male? (+" + mm[2] + ")" : "Chi si rifiuta? (+" + mm[2] + ")"));
+          add(nomiBottoni(S.players, function (p) { RM.fatti.push(p.nome + (RM.modo === "male" ? " +" + s.male : " +" + s.rifiuta)); var n = mm[2]; RM.modo = null; fai({ t: "beve", id: p.id, n: n }); UI.chiaveCarta = null; carta(); }));
+        }
+        if (RM.fatti.length) add(nota("🍻 " + RM.fatti.join(" · ")));
+        add(nota("✅ Tutti bravi? Allora nessuno beve: avanti."));
+        break;
+      case "testo":
+        if (s.nota) add(nota(s.nota));
+        if (s.conto) {
+          var cn = el("div", { class: "tabellone-tempo grande-conto" });
+          add(riga([tasto("⏱️ Conto: " + s.conto + ", 2, 1… su!", function () {
+            var n = s.conto; testo(cn, String(n)); cn.classList.add("su");
+            var iv = setInterval(function () { n--; testo(cn, n > 0 ? String(n) : "SU! 👀"); if (n <= 0) clearInterval(iv); }, 900); UI.int.push(iv);
+          })]));
+          add(cn);
+        }
+        break;
+      case "vuota": break;
+    }
+    // 🍻 chi beve, con un tocco sul nome (14 dic 2026, il proprietario: «alcune volte il gioco non li conta in automatico»)
+    if (s.bevono) {
+      var bv = s.bevono, cnt = d.conta || {};
+      add(nota(bv.domanda));
+      var gb = el("div", { class: "tabellone-nomi-b" });
+      S.players.filter(function (p) { return bv.chi !== "altri" || p.id !== chi.id; }).forEach(function (p) {
+        var n = (cnt[p.id] || []).length;
+        var kids = [disco(p.gt, 30), el("span", { text: p.nome })];
+        if (n) kids.push(el("b", { class: "tabellone-nb-n", text: "🥃" + (n > 1 ? "×" + n : "") }));
+        if (n && bv.piu) kids.push(el("span", { class: "tabellone-nb-meno", role: "button", "aria-label": "Togli uno shottino a " + p.nome, text: "−", onclick: function (e) { e.stopPropagation(); fai({ t: "conta", id: p.id, n: -1 }); } }));
+        gb.appendChild(el("button", { class: "tabellone-nb" + (n ? " scelto" : ""), onclick: function () { fai({ t: "conta", id: p.id, n: n && !bv.piu ? -1 : 1 }); } }, kids));
+      });
+      add(gb);
+      if (!bv.piu) add(el("p", { class: "tabellone-c-nota piccola", text: "Tocco sbagliato? Toccate di nuovo il nome e lo shottino si toglie." }));
+    }
+    // 🙅 chi si rifiuta di fare la sfida (solo dove la sfida non ha già la sua misura)
+    if (s.rifiuta) {
+      if (d.esito && /^🙅/.test(d.esito)) add(esitoFatto(c));
+      else if (!d.esito && !(d.mani > 0) && !(d.conta && Object.keys(d.conta).some(function (q) { return d.conta[q].length; }))) add(riga([tasto("🙅 Si rifiuta: beve " + s.rifiuta, function () { fai({ t: "esito", n: s.rifiuta, testo: "🙅 " + chi.nome + " si rifiuta: beve " + s.rifiuta }); }, "ko")]));
+    }
+    if (s.preset) s.preset.forEach(function (x) { preset.push({ t: x.t, chi: x.chi, n: x.n, forte: true }); });
+  }
+
+  // 🤫 i voti segreti sullo stesso computer: uno alla volta, gli altri non guardano
+  function votazione(w, c, s, chi, preset) {
+    var d = c.d, demo = s.tipo === "democrazia";
+    function add(x) { if (x) w.appendChild(x); }
+    if (demo && !d.tema) {
+      add(nota("Scegliete il tema:"));
+      var gt = el("div", { class: "tabellone-arg" });
+      lista("democrazia").forEach(function (t, i) { gt.appendChild(el("button", { class: "tabellone-nb", onclick: function () { fai({ t: "tema", i: i }); } }, [el("span", { text: t[0] })])); });
+      gt.appendChild(el("button", { class: "tabellone-nb", onclick: function () { fai({ t: "tema" }); } }, [el("span", { text: "🎲 A caso" })]));
+      add(gt); return;
+    }
+    if (demo) add(grande("🗳️ " + d.tema[0], "domanda"));
+    d.voti = d.voti || {};
+    var manca = S.players.filter(function (p) { return !(p.id in d.voti); });
+    // 📱 chi ha il telefono vota da lì; dal PC votano gli altri (e, se serve, «vota dal PC» anche per chi ha il telefono)
+    UI.dalPC = UI.dalPC || {};
+    var daPC = manca.filter(function (p) { return !legato(p.id) || UI.dalPC[c.kk + "|" + p.id]; }), aspettaTel = manca.filter(function (p) { return daPC.indexOf(p) < 0; });
+    if (manca.length && !d.svelato && !daPC.length) {
+      add(nota("Votati " + (S.players.length - manca.length) + " su " + S.players.length + "."));
+      add(grande("📱 Votano dal telefono: " + aspettaTel.map(function (p) { return p.nome; }).join(", ")));
+      add(noTel(riga(aspettaTel.map(function (p) { return tasto("🖥️ Vota dal PC per " + p.nome, function () { UI.dalPC[c.kk + "|" + p.id] = 1; UI.chiaveCarta = null; carta(); }); }))));
+      add(riga([tasto("📣 Chiudi il voto", function () { fai({ t: "set", set: { svelato: true } }); }, "forte")]));
+      return;
+    }
+    if (manca.length && !d.svelato) {
+      var v = daPC[0];
+      add(nota("Votati " + (S.players.length - manca.length) + " su " + S.players.length + "." + (aspettaTel.length ? " 📱 Dal telefono: " + aspettaTel.map(function (p) { return p.nome; }).join(", ") + "." : "")));
+      if (UI.aperto !== c.kk + "|" + v.id) {
+        add(grande("🙈 Tocca a " + v.nome + " votare: gli altri girano la testa"));
+        add(noTel(riga([tasto("Sono " + v.nome + ": voto", function () { UI.aperto = c.kk + "|" + v.id; UI.chiaveCarta = null; carta(); }, "forte"),
+          tasto("Salta " + v.nome, function () { fai({ t: "vota", da: v.id, per: null }); })])));
+      } else {
+        add(nota(v.nome + ", " + (demo ? "scegli:" : "chi vuoi far bere?") + " (il voto sparisce subito)"));
+        if (demo) add(noTel(riga([tasto(d.tema[1], function () { UI.aperto = null; fai({ t: "vota", da: v.id, per: 1 }); }), tasto(d.tema[2], function () { UI.aperto = null; fai({ t: "vota", da: v.id, per: 2 }); })])));
+        else add(noTel(nomiBottoni(S.players, function (p) { UI.aperto = null; fai({ t: "vota", da: v.id, per: p.id }); })));
+      }
+      if (S.players.length - manca.length >= 2 || aspettaTel.length) add(riga([tasto(S.players.length - manca.length >= 2 ? "📣 Svela adesso" : "📣 Chiudi il voto", function () { fai({ t: "set", set: { svelato: true } }); })]));
+      return;
+    }
+    if (!d.svelato) { add(tasto("📣 Svela i voti", function () { fai({ t: "set", set: { svelato: true } }); }, "forte")); return; }
+    var conti = {};
+    Object.keys(d.voti).forEach(function (k) { var x = d.voti[k]; if (x != null) conti[x] = (conti[x] || 0) + 1; });
+    if (demo) {
+      var a = conti[1] || 0, b = conti[2] || 0, chiA = [], chiB = [];
+      Object.keys(d.voti).forEach(function (k) { if (d.voti[k] === 1) chiA.push(k); if (d.voti[k] === 2) chiB.push(k); });
+      add(riga([grande(d.tema[1] + ": " + a, a < b ? "poco" : ""), grande(d.tema[2] + ": " + b, b < a ? "poco" : "")]));
+      if (a === b) preset.push({ t: "⚖️ Pareggio: bevono tutti", chi: "tutti", n: 1, forte: true });
+      else { var minor = a < b ? chiA : chiB; add(nota("Minoranza: " + (minor.map(nome).join(", ") || "nessuno"))); if (minor.length) preset.push({ t: "🍻 Beve la minoranza", chi: minor, n: 1, forte: true }); }
+    } else {
+      var ord = Object.keys(conti).sort(function (x, y) { return conti[y] - conti[x]; });
+      var gl = el("div", { class: "tabellone-voti" });
+      ord.forEach(function (id) { gl.appendChild(el("div", { class: "tabellone-voto" }, [disco(pById(id).gt, 30), el("b", { text: nome(id) }), el("span", { text: conti[id] + (conti[id] === 1 ? " voto" : " voti") })])); });
+      add(gl);
+      if (ord.length) { var max = conti[ord[0]], top = ord.filter(function (id) { return conti[id] === max; }); preset.push({ t: "🍻 Beve " + top.map(nome).join(" e "), chi: top, n: 1, forte: true }); }
+    }
+  }
+
+  // «Chi beve?»: i tasti pronti dalla regola, tutti i nomi (+1 col tocco, −1 piccolo), annulla e avanti
+  function striscia(s, preset) {
+    var c = S.cas, io = pById(c.chi), solo = s.tipo === "penitenza" || s.tipo === "compagno" || s.tipo === "rima" || !!s.bevono;   // (coi nomi già sulla casella: niente doppioni)   // (le penitenze che durano: niente «Chi beve?», si legge e avanti)
+    var tutti = [{ t: "🍻 " + io.nome + " +1", chi: "io", n: 1 }, { t: "🍻 Bevono tutti +1", chi: "tutti", n: 1 }];
+    var vis = {}, lst = [];
+    preset.concat(tutti).forEach(function (x) { var k = JSON.stringify([x.chi, x.n]); if (!vis[k]) { vis[k] = 1; lst.push(x); } });
+    var pr = el("div", { class: "tabellone-preset" }, [el("span", { class: "tabellone-cb", text: "Chi beve?" })]);
+    lst.forEach(function (x) { pr.appendChild(el("button", { class: "tabellone-p" + (x.forte ? " forte" : ""), text: x.t, onclick: function () { fai({ t: "preset", chi: x.chi, n: x.n }); } })); });
+    var gr = el("div", { class: "tabellone-tessere" });
+    UI.tessere = {};
+    S.players.forEach(function (p) {
+      var n = el("span", { class: "tabellone-tn", text: fmtN(p.shot) });
+      var meno = el("span", { class: "tabellone-meno", role: "button", "aria-label": "Togli uno shottino a " + p.nome, text: "−", onclick: function (e) { e.stopPropagation(); fai({ t: "beve", id: p.id, n: -1 }); } });
+      var b = el("button", { class: "tabellone-tes" + (p.id === c.chi ? " io" : ""), onclick: function () { fai({ t: "beve", id: p.id, n: 1 }); } }, [disco(p.gt, 30), el("span", { class: "tabellone-tnome", text: p.nome }), el("span", { class: "tabellone-tpiu" }, [el("small", { text: "🥃" }), n]), meno]);
+      UI.tessere[p.id] = { b: b, n: n };
+      gr.appendChild(b);
+    });
+    UI.annulla2 = el("button", { class: "tabellone-annulla", text: "↶ Annulla l'ultimo", onclick: function () { fai({ t: "annulla" }); } });
+    UI.annulla2.disabled = !S.log.length;
+    var fine = c.n >= ARRIVO;
+    var av = c.d.poi ? el("button", { class: "btn btn-primario tabellone-avanti", text: "▶ La sfida della casella " + io.pos, onclick: function () { fai({ t: "vaiSfida" }); } })
+      : el("button", { class: "btn btn-primario tabellone-avanti", text: c.d.ritiro ? "Passa il turno ▶" : fine ? "🏁 Fine partita ▶" : "Avanti ▶", onclick: function () { fai({ t: "avanti" }); } });
+    if (solo) { UI.tessere = {}; return el("div", { class: "tabellone-striscia" }, [el("div", { class: "tabellone-piede" }, [UI.annulla2, el("span", { class: "tabellone-suggerimento", text: s.tipo === "rima" ? "Toccate «Fatto male» o «Si rifiuta», poi il nome" : s.bevono ? "Un tocco sul nome: lo shottino è segnato" : "Il segno resta sotto il nome: si clicca quando sbaglia" }), av])]); }
+    return el("div", { class: "tabellone-striscia" }, [pr, gr, el("div", { class: "tabellone-piede" }, [UI.annulla2, el("span", { class: "tabellone-suggerimento", text: "Tocca un nome: +1 shottino" }), av])]);
+  }
+
+  // =========================================================
+  //  LE RUOTE (dei nomi e degli shottini): girano solo con transform, il risultato lo decide l'azione
+  // =========================================================
+  // 🎡 la ruota (14 dic 2026, il proprietario: «Prendi quelle che abbiamo già sulla ruota della fortuna, sulla miniasta… i numeri si
+  // ripetono più volte, i nomi si ripetono più volte, così c'è sempre più suspense»): la ruotina della Mini Asta (js/games/asta.js,
+  // pianoRuota + discoRuota + ruotina), portata qui. Ogni voce ha lo stesso numero di spicchi (le probabilità di prima), in giro
+  // ripetuto (due uguali mai vicini); i nomi DENTRO gli spicchi, accorciati con «…»; pallini d'oro su cui batte la lancetta.
+  // Dove si ferma lo decide l'azione (stato salvato: «piano»), e si ferma appena entrata o quasi uscita dallo spicchio: fino
+  // all'ultimo non si capisce. Si anima solo il transform del disco.
+  function VOCI_SHOT() { var v = []; for (var i = 1; i <= RUOTA_SHOT; i++) v.push(String(i)); return v; }
+  var COL_RUOTA = ["#e0225a", "#7c5cff", "#1c9fd6", "#e0a90a", "#22a37a", "#ff7a2f", "#d6409f", "#3c8ce7", "#8e6cff", "#5fa83b"];   // (come la Mini Asta)
+  var PALLINI_SPICCHIO = 2, RUOTA_MS = 6000;
+  function ripRuota(N) { return N <= 2 ? 8 : N === 3 ? 5 : N === 4 ? 4 : N <= 6 ? 3 : 2; }
+  function pianoRuota(N, v) {
+    var rip = ripRuota(N), quale = caso(rip), fra = caso(2) ? 0.08 + Math.random() * 0.14 : 0.78 + Math.random() * 0.14;
+    return { K: N * rip, sp: quale * N + v, fra: Math.round(fra * 1000) / 1000, giri: 5 + caso(2) };
+  }
+  function giroRuota(N) { var v = caso(N); return { v: v, piano: pianoRuota(N, v) }; }
+  function chiaroDi(c, f) { var n = parseInt(String(c).slice(1), 16) || 0, r = n >> 16, g = n >> 8 & 255, b = n & 255; return "rgb(" + Math.round(r + (255 - r) * f) + "," + Math.round(g + (255 - g) * f) + "," + Math.round(b + (255 - b) * f) + ")"; }
+  function discoRuota(cv, K, voci, lato, vinto) {
+    var N = voci.length, dpr = Math.min(2, window.devicePixelRatio || 1), r = lato / 2, passo = Math.PI * 2 / K;
+    cv.width = cv.height = Math.round(lato * dpr); cv.style.width = cv.style.height = lato + "px";
+    var c = cv.getContext("2d"); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, lato, lato); c.translate(r, r);
+    var corte = voci.every(function (v) { return v.length <= 2; }), fs = Math.round(lato * (corte ? 0.1 : K > 16 ? 0.052 : 0.064));
+    for (var j = 0; j < K; j++) {
+      var i = j % N, a0 = -Math.PI / 2 + j * passo, col = COL_RUOTA[i % COL_RUOTA.length], g = c.createRadialGradient(0, 0, r * 0.15, 0, 0, r);
+      g.addColorStop(0, chiaroDi(col, 0.45)); g.addColorStop(1, col);
+      c.beginPath(); c.moveTo(0, 0); c.arc(0, 0, r - 2, a0, a0 + passo); c.closePath(); c.fillStyle = g; c.fill(); c.strokeStyle = "rgba(255,255,255,.75)"; c.lineWidth = 2; c.stroke();
+      c.save(); c.rotate(a0 + passo / 2); c.textAlign = "right"; c.textBaseline = "middle"; c.font = "900 " + fs + "px system-ui,sans-serif";
+      var t = voci[i], mx = r * 0.6;
+      if (c.measureText(t).width > mx) { while (t.length > 1 && c.measureText(t + "…").width > mx) t = t.slice(0, -1); t = t.replace(/\s+$/, "") + "…"; }   // (accorciato bene)
+      c.shadowColor = "rgba(0,0,0,.45)"; c.shadowBlur = 3; c.fillStyle = "#fff"; c.fillText(t, r - lato * 0.08, 0); c.restore();
+      if (vinto != null && i !== vinto) { c.beginPath(); c.moveTo(0, 0); c.arc(0, 0, r - 2, a0, a0 + passo); c.closePath(); c.fillStyle = "rgba(8,10,22,.62)"; c.fill(); }
+    }
+    var pg = Math.max(4, Math.round(lato * 0.024 * 10) / 10), rp = r - 5 - pg;
+    c.save(); c.shadowColor = "rgba(0,0,0,.5)"; c.shadowBlur = 3; c.shadowOffsetY = 1;
+    for (var h = 0; h < K * PALLINI_SPICCHIO; h++) {
+      var an = -Math.PI / 2 + h * passo / PALLINI_SPICCHIO, rr = h % PALLINI_SPICCHIO ? pg / 2 : pg, px = Math.cos(an) * rp, py = Math.sin(an) * rp, gp = c.createRadialGradient(px - rr * 0.35, py - rr * 0.35, rr * 0.1, px, py, rr);
+      gp.addColorStop(0, "#fffbe6"); gp.addColorStop(0.55, "#ffd66b"); gp.addColorStop(1, "#d99a12");
+      c.beginPath(); c.arc(px, py, rr, 0, Math.PI * 2); c.fillStyle = gp; c.fill();
+    }
+    c.restore();
+  }
+  // voci: le scritte; idx: quella che esce; k: la chiave del giro (girata una volta sola); pi: il piano salvato nello stato; grande: sopra il tabellone
+  var DOPO_RUOTA = 140;   // (il posto per l'esito e il tasto sotto la ruota: «🥃 3 shottini», la frase, «Gira la ruota dei nomi»)
+  function telefono() { return !!(window.matchMedia && window.matchMedia("(max-aspect-ratio:1/1)").matches); }   // (lo stesso confine dello stile)
+  function ruotaNodo(voci, idx, k, dopo, pi, grande) {
+    var N = voci.length;
+    pi = pi || { K: N * ripRuota(N), sp: idx, fra: 0.5, giri: 5 };   // (partite salvate prima della ruota nuova)
+    var K = pi.K, passoG = 360 / K, fin = pi.giri * 360 - (pi.sp + pi.fra) * passoG;
+    var w = window.innerWidth || 360, h = window.innerHeight || 640;
+    var lato = Math.round(telefono() && !grande ? Math.max(200, Math.min(w - 64, h * 0.62)) : w < 700 ? Math.max(200, Math.min(w * 0.8 - 22, h * 0.42)) : grande ? Math.min(560, h * 0.56) : Math.max(220, Math.min(380, w * 0.21, h * 0.33)));
+    var cv = el("canvas", { class: "rg-disco disco" }); cv.setAttribute("data-voci", voci.join(",")); cv.setAttribute("data-spicchi", K);
+    discoRuota(cv, K, voci, lato, null);
+    var luci = ""; for (var q = 0; q < 24; q++) { var an = q * Math.PI * 2 / 24; luci += '<circle cx="' + (50 + 48.3 * Math.sin(an)).toFixed(2) + '" cy="' + (50 - 48.3 * Math.cos(an)).toFixed(2) + '" r="1.35" class="' + (q % 2 ? "rg-l2" : "rg-l1") + '"/>'; }
+    var freccia = el("div", { class: "rg-freccia" }), perno = el("div", { class: "rg-gira", text: "?" });
+    var tutto = el("div", { class: "rg-tutto tabellone-rg", style: "width:" + (lato + 22) + "px;height:" + (lato + 22) + "px" }, [el("div", { class: "rg-bordo", html: '<svg viewBox="0 0 100 100">' + luci + "</svg>" }), cv, freccia, perno]);
+    // 📱 sul telefono la ruota si fa grande quanto lo spazio libero nella carta, col posto per l'esito e il tasto sotto (niente scorrimento)
+    var adattata = false, fermo = false;
+    function adatta() {
+      if (adattata || !telefono() || grande) return;
+      var corpo = tutto.parentNode && tutto.closest(".tabellone-c-corpo"), wg = tutto.parentNode; if (!corpo || !document.body.contains(corpo)) return;
+      adattata = true;
+      var dopoC = wg.querySelector(".tabellone-dopo-ruota") ? 0 : DOPO_RUOTA;
+      var rc = corpo.getBoundingClientRect(), fondo = wg.getBoundingClientRect().bottom - rc.top + corpo.scrollTop;
+      var troppo = fondo + dopoC - corpo.clientHeight;
+      if (troppo <= 0) return;
+      var nuovo = Math.max(140, Math.floor(lato - troppo)); if (nuovo >= lato) return;
+      lato = nuovo; tutto.style.width = tutto.style.height = (lato + 22) + "px"; discoRuota(cv, K, voci, lato, fermo ? idx : null);
+    }
+    function fermata(vivo) {
+      fermo = true; adatta();
+      discoRuota(cv, K, voci, lato, idx); tutto.classList.add("vinto"); perno.textContent = voci[idx].length <= 2 ? voci[idx] : "🎯";
+      cv.style.transform = "rotate(" + fin.toFixed(2) + "deg)";
+      if (vivo) { try { if (navigator.vibrate) navigator.vibrate([30, 40, 30]); } catch (e) {} }
+      setTimeout(function () { if (document.body.contains(tutto)) { adatta(); dopo(); } }, 0);
+    }
+    if (UI.giri[k]) { fermata(false); return tutto; }
+    var parte = null, tacca = null;
+    function giro(t) {
+      if (!document.body.contains(tutto)) { if (parte !== null && t - parte > 200) return; }   // (tolta dallo schermo: si ferma)
+      if (parte === null) { parte = t; adatta(); }
+      var x = Math.max(0, Math.min(1, (t - parte) / RUOTA_MS)), e = 1 - Math.pow(1 - x, 3), ang = fin * e;
+      cv.style.transform = "rotate(" + ang.toFixed(2) + "deg)";
+      var tq = Math.floor(ang / (passoG / PALLINI_SPICCHIO));   // un tic per ogni pallino che passa sotto la lancetta
+      if (tacca !== null && tq !== tacca && x < 1) { freccia.classList.remove("tic"); void freccia.offsetWidth; freccia.classList.add("tic"); }
+      tacca = tq;
+      if (x >= 1) { UI.giri[k] = true; fermata(true); return; }
+      requestAnimationFrame(giro);
+    }
+    requestAnimationFrame(giro);
+    return tutto;
+  }
+  function ruotaVelo() {
+    var r = S.ruota, v = UI.velo;
+    if (S.fase === "fine") return;
+    if (!r) { if (UI.ruotaK) { UI.ruotaK = null; v.classList.remove("su"); svuota(v); } return; }
+    if (UI.ruotaK === r.k) return;
+    UI.ruotaK = r.k; svuota(v); v.classList.add("su");
+    var voci = r.tipo === "shot" ? VOCI_SHOT() : r.voci.map(nome);
+    var esito = el("div", { class: "tabellone-grande" });
+    var box = el("div", { class: "tabellone-velo-box" }, [el("h2", { text: r.tipo === "shot" ? "🥃 La ruota degli shottini" : "🎡 La ruota dei nomi" }),
+      ruotaNodo(voci, r.v, "v" + r.k, function () { testo(esito, r.tipo === "shot" ? "🥃 " + (r.v + 1) + (r.v ? " shottini" : " shottino") : "👉 " + voci[r.v]); }, r.piano, true),
+      esito, el("div", { class: "tabellone-riga-t" }, [tasto("🔄 Gira ancora", function () { fai({ t: "ruota", tipo: r.tipo }); }), chiudiEt(tasto("✕ Chiudi", function () { fai({ t: "ruotaChiudi" }); }, "forte"))])]);
+    v.appendChild(box);
+  }
+
+  // =========================================================
+  //  LA FINE: chi è arrivato e la classifica di chi ha bevuto di più
+  // =========================================================
+  function fineVelo() {
+    if (S.fase !== "fine") { if (UI.fineK) { UI.fineK = null; UI.velo.classList.remove("su", "fine"); svuota(UI.velo); } return; }
+    var k = "fine" + S.arrivato; if (UI.fineK === k) return;
+    UI.fineK = k; UI.ruotaK = null; var v = UI.velo; svuota(v); v.classList.add("su", "fine");
+    var ord = S.players.slice().sort(function (a, b) { return b.shot - a.shot; });
+    var ol = el("ol", { class: "tabellone-classifica" + (ord.length > 8 ? " fitta" : "") });
+    ord.forEach(function (p) {
+      var pos = 1 + ord.filter(function (q) { return q.shot > p.shot; }).length;
+      ol.appendChild(el("li", { class: pos === 1 ? "primo" : "" }, [el("span", { class: "tabellone-med", text: ["🥇", "🥈", "🥉"][pos - 1] || pos + "°" }), disco(p.gt, 34), el("b", { text: p.nome }), el("span", { class: "tabellone-shot", text: "🥃 " + fmtN(p.shot) })]));
+    });
+    var arr = pById(S.arrivato);
+    v.appendChild(el("div", { class: "tabellone-velo-box largo" }, [
+      el("h2", { text: S.amano ? "🏁 Partita finita: più avanti " + arr.nome : "🏁 " + arr.nome + " è arrivato alla " + ARRIVO + "!" }),
+      el("p", { class: "tabellone-c-nota", text: "🍻 Chi ha bevuto di più" }), ol,
+      el("div", { class: "tabellone-riga-t" }, [S.amano ? tasto("↶ Torna al tabellone", function () { fai({ t: "riprendi" }); }) : null,
+        tasto("🏆 Chiudi la partita", chiudi, "forte")])
+    ]));
+  }
+  function chiudi() {
+    scriviL(K_SALVA, null);
+    telefoniChiudi();
+    // la classifica del core: per posto sul tabellone (chi è arrivato è primo); i «punti» sono gli shottini bevuti
+    var ord = S.players.slice().sort(function (a, b) { return (b.id === S.arrivato) - (a.id === S.arrivato) || b.pos - a.pos; });
+    TV.fine(ord.map(function (p) {
+      return { nome: p.nome, pos: p.id === S.arrivato ? 1 : 1 + ord.filter(function (q) { return q.id === S.arrivato || q.pos > p.pos; }).length, punti: p.shot };
+    }));
+  }
+
+  // le domande del Quiz (Who's your president?, Tutto al contrario): si scaricano col pezzo del Quiz
+  var quizInArrivo = null;
+  function caricaQuiz(fn) {
+    if (window.SG_QUIZ_DOM) return fn && fn();
+    var C = window.SGCuore;
+    if (!quizInArrivo && C && C.caricaPezzo) quizInArrivo = C.caricaPezzo("quiz").catch(function () { quizInArrivo = null; });
+    if (quizInArrivo && fn) quizInArrivo.then(function () { if (window.SG_QUIZ_DOM) fn(); });
+  }
+
+  // =========================================================
+  //  LA PARTITA: sullo stesso computer (t.giocatori = i nomi). Nel passo 2 i telefoni manderanno le azioni a fai()
+  // =========================================================
+  function locale(t) {
+    TV = t; UI = null; RIME_IN = false;
+    var nomi = (t.giocatori || []).slice(0, MAX);
+    S = nuovoStato(nomi);
+    if (RETE) { S.tvCodice = RETE.codice; RETE.pr = {}; }   // (una partita nuova con i telefoni già collegati: la stanza resta, «Chi sei?» di nuovo)
+    // le parole di Paianty e le domande del Quiz arrivano in sottofondo
+    try { var C = window.SGCuore; if (C && C.caricaPezzo) { caricaQuiz(); if (!window.SG_SCARA_FACILI) C.caricaPezzo("scarabocchio").catch(function () {}); } } catch (e) {}
+    var prima = leggiL(K_SALVA);
+    disegna();
+    if (prima && prima.v === 1 && prima.fase !== "fine" && prima.players && prima.players.map(function (p) { return p.nome; }).join("|") === nomi.join("|")) {
+      // (la partita di prima resta salvata finché non si decide: se si ricarica di nuovo, si ritrova)
+      t.conferma("Riprendere la partita di prima?", "Stessi giocatori: le pedine e gli shottini ripartono da dove erano.", "Riprendi", function () {
+        S = prima; S.ruota = null;
+        if (S.fase === "cammina" && S.cam) { var pc = pById(S.cam.id) || cur(), poi = S.cam.poi; S.cam = null; dopoCammino(pc, poi); }   // (la pedina era già arrivata: si apre la casella)
+        if (UI) { pulisciTimer(); clearInterval(UI.dadoInt); }
+        if (RETE) { S.tvCodice = RETE.codice; RETE.pr = {}; } else if (S.tvCodice) setTimeout(function () { telefoniApri(false); }, 0);   // (i telefoni rientrano da soli: stesso codice)
+        UI = null; scriviL(K_SALVA, S); disegna();
+      });
+    } else scriviL(K_SALVA, S);
+    // (per le prove e le foto: leggere lo stato, mandare un'azione, aprire una casella a scelta)
+    window.__tabellone = { stato: function () { return S; }, fai: fai,
+      tel: function () { return RETE ? { codice: RETE.codice, tel: S.tel } : null; }, telefoni: telefoniApri, qrSvg: qrSvg,
+      vai: function (n) { if (S.fase !== "tira") return; cur().pos = n; apri(); scriviL(K_SALVA, S); disegna(); } };
+  }
+
+
+  // =========================================================
+  //  📱 IL TELECOMANDO (sul telefono): #gioco=tabellone&tv=CODICE (il core chiama g.telecomando)
+  // =========================================================
+  function telecomando(codice) {
+    var C = window.SGCuore; stile();
+    var KT = "sg-tabellone-tel-" + codice;   // { p: la partita, id: chi sono } (per rientrare da solo)
+    var T = { h: null, mio: null, vm: null, priv: null, com: null, stato: "collego", chiave: null };
+    var s = C.schermata({}); s.classList.add("tabellone-tel");
+    var box = el("div", { class: "tabellone-t" }); s._contenuto.appendChild(box);
+    if (C.mostra) C.mostra(s);
+    function salvato() { var x = leggiL(KT); return x && T.vm && x.p === T.vm.p ? x.id : null; }
+    function io() { var id = salvato(); return id && T.vm && T.vm.tel && T.vm.tel[id] === T.mio ? id : null; }
+    function giocatore(id) { return T.vm ? T.vm.players.filter(function (p) { return p.id === id; })[0] : null; }
+    function invia(m) { if (T.h) try { T.h.invia(m); } catch (e) {} }
+    function join() { var x = leggiL(KT) || {}; invia({ t: "join", id: x.id || null, p: x.p || null }); }
+    function vibra(ms) { try { if (navigator.vibrate) navigator.vibrate(ms); } catch (e) {} }
+    function esci() {
+      invia({ t: "lascia" });
+      try { sessionStorage.removeItem("sg-tv"); } catch (e) {}
+      setTimeout(function () { try { T.h && (T.h.esci ? T.h.esci() : T.h.chiudi && T.h.chiudi()); } catch (e) {} C.tornaHome(); }, 150);
+    }
+    function render() {
+      var me = io(), vm = T.vm, chiave = JSON.stringify([T.stato, me, vm && vm.p, vm && vm.f, vm && vm.turno, vm && vm.cas, vm && vm.tel, vm && vm.chiuso, T.priv && T.priv.s, vm && vm.players.map(function (p) { return p.nome + p.gt.e; }), vm && vm.com, vm && vm.ruota, T.com && T.com.k, T.com && JSON.stringify(T.com.l)]);
+      if (chiave === T.chiave) return; T.chiave = chiave;
+      svuota(box);
+      var testa = el("div", { class: "tabellone-t-testa" }, [
+        el("button", { class: "tabellone-esci", "aria-label": "Esci", text: "‹", onclick: function () { C.chiediConferma ? C.chiediConferma("Lasciare il telecomando?", "Sul computer la partita va avanti: lì si gioca anche per te.", "Esci", esci) : esci(); } }),
+        el("b", { text: "🎲 Il Tabellone" }), el("small", { text: "Codice " + codice })
+      ]);
+      box.appendChild(testa);
+      function msg(ico, tx, sotto) { box.appendChild(el("div", { class: "tabellone-t-msg" }, [el("div", { class: "tabellone-t-ico", text: ico }), el("p", { text: tx }), sotto ? el("small", { text: sotto }) : null])); }
+      if (vm && vm.chiuso) return msg("📵", "La TV ha chiuso il collegamento", "Si continua dal computer.");
+      if (!vm) return msg(T.stato === "via" ? "⏳" : "📡", T.stato === "via" ? "Il computer non si sente…" : "Mi collego alla TV…", T.stato === "errore" ? "Controlla il codice e la connessione." : "Resta su questa pagina.");
+      if (!me) {
+        box.appendChild(el("h2", { class: "tabellone-t-tit", text: "Chi sei?" }));
+        box.appendChild(el("p", { class: "tabellone-c-nota", text: "Tocca il tuo nome: da qui tiri il dado e voti." }));
+        var g = el("div", { class: "tabellone-t-nomi" });
+        vm.players.forEach(function (p) {
+          var preso = vm.tel && vm.tel[p.id];
+          g.appendChild(el("button", { class: "tabellone-t-nome" + (preso ? " preso" : ""), onclick: function () { scriviL(KT, { p: vm.p, id: p.id }); invia({ t: "sono", id: p.id, p: vm.p }); join(); vibra(15); } }, [disco(p.gt, 44), el("b", { text: p.nome }), preso ? el("small", { text: "📱 già collegato" }) : null]));
+        });
+        box.appendChild(g);
+        return;
+      }
+      var mio = giocatore(me);
+      testa.appendChild(el("button", { class: "tabellone-t-io", onclick: function () { scriviL(KT, null); invia({ t: "lascia" }); T.chiave = null; setTimeout(render, 50); } }, [disco(mio.gt, 30), el("span", { text: mio.nome }), el("small", { text: "cambia" })]));
+      var chiTocca = vm.players[vm.turno] || {};
+      // 🎮 il telecomando unico (18 dic 2026, il proprietario: «possiamo fare che una sola persona dal telefono tira i dadi di tutti?»)
+      var comIo = vm.com === me, chiCom = vm.com && giocatore(vm.com);
+      box.appendChild(el("button", { class: "tabellone-t-com" + (comIo ? " su" : ""), onclick: function () { invia({ t: "comando", on: !comIo }); vibra(20); } }, [
+        el("b", { text: comIo ? "🎮 Comandi tu per tutti" : "🎮 Comando io per tutti" }),
+        el("small", { text: comIo ? "Tocca per spegnere" : chiCom ? "Ora ce l'ha " + chiCom.nome + ": tocca per prenderlo" : "Tiri il dado e vai avanti per tutti, senza mouse" })]));
+      if (vm.f === "fine") { var vv = giocatore(vm.arr); return msg("🏁", "Partita finita" + (vv ? ": arriva " + vv.nome + "!" : ""), "Guardate la classifica sulla TV."); }
+      if (T.priv && T.priv.s) {
+        box.appendChild(el("div", { class: "tabellone-t-segreto" }, [el("small", { text: T.priv.s.tit }), el("b", { text: T.priv.s.testo }), el("span", { text: "Solo tu la vedi: non farla vedere!" })]));
+        vibra(40);
+      }
+      var v = vm.cas && vm.cas.voto;
+      if (comIo) return comando(me, chiTocca, v, msg);
+      if (v && !v.fatto) {
+        var votato = (v.votati || []).indexOf(me) >= 0;
+        if (v.demo && !v.tema) msg("🗳️", "Democrazia: si sceglie il tema sulla TV");
+        else if (votato) msg("✅", "Hai votato", "Votati " + v.votati.length + " su " + vm.players.length + ". Aspettiamo gli altri.");
+        else {
+          box.appendChild(el("h2", { class: "tabellone-t-tit", text: v.demo ? "🗳️ " + v.tema : "🤫 Chi vuoi far bere?" }));
+          box.appendChild(el("p", { class: "tabellone-c-nota", text: "Il voto è segreto: sulla TV si vede solo quanti hanno votato." }));
+          var gv = el("div", { class: "tabellone-t-nomi" + (v.demo ? " due" : "") });
+          if (v.demo) v.opz.forEach(function (o, i) { gv.appendChild(el("button", { class: "tabellone-t-nome", onclick: function () { invia({ t: "vota", per: i + 1 }); vibra(20); } }, [el("b", { text: o })])); });
+          else vm.players.forEach(function (p) { gv.appendChild(el("button", { class: "tabellone-t-nome", onclick: function () { invia({ t: "vota", per: p.id }); vibra(20); } }, [disco(p.gt, 40), el("b", { text: p.nome })])); });
+          box.appendChild(gv);
+        }
+        return;
+      }
+      if (vm.f === "tira" && chiTocca.id === me) {
+        box.appendChild(el("button", { class: "tabellone-t-dado", onclick: function () { invia({ t: "tira" }); vibra(30); this.disabled = true; } }, [el("span", { text: "🎲" }), el("b", { text: "Tira il dado" })]));
+        vibra([60, 60, 60]);
+        return;
+      }
+      if (vm.cas) msg(vm.cas.ico || "🎲", "Casella " + vm.cas.n + " · " + vm.cas.tit, (giocatore(vm.cas.chi) || {}).nome === mio.nome ? "Tocca a te: guarda la TV!" : "Guardate la TV.");
+      else msg("📺", "Tocca a " + (chiTocca.nome || "…"), chiTocca.id === me ? "" : "Quando tocca a te, qui compare il dado.");
+    }
+    // 🎮 il telecomando: il dado di chiunque, e la casella coi tasti del PC (arrivano col messaggio «com», solo a questo telefono)
+    function comando(me, chiTocca, v, msg) {
+      var vm = T.vm, mioVoto = false;
+      if (v && !v.fatto && !(v.demo && !v.tema) && (v.votati || []).indexOf(me) < 0) {
+        mioVoto = true;   // (il mio voto, segreto: solo per me)
+        var gv = el("div", { class: "tabellone-t-nomi piccoli" + (v.demo ? " due" : "") });
+        if (v.demo) v.opz.forEach(function (o, i) { gv.appendChild(el("button", { class: "tabellone-t-nome", onclick: function () { invia({ t: "vota", per: i + 1 }); vibra(20); } }, [el("b", { text: o })])); });
+        else vm.players.forEach(function (p) { gv.appendChild(el("button", { class: "tabellone-t-nome", onclick: function () { invia({ t: "vota", per: p.id }); vibra(20); } }, [disco(p.gt, 22), el("b", { text: p.nome })])); });
+        box.appendChild(el("div", { class: "tabellone-t-mio-voto" }, [el("b", { text: v.demo ? "🗳️ Il tuo voto: " + v.tema : "🤫 Il tuo voto: chi vuoi far bere?" }), gv]));
+      }
+      if (vm.f === "tira" && !vm.ruota) {
+        box.appendChild(el("button", { class: "tabellone-t-dado", onclick: function () { invia({ t: "tira", per: chiTocca.id }); vibra(30); this.disabled = true; } }, [el("span", { text: "🎲" }), chiTocca.gt ? disco(chiTocca.gt, 40) : null, el("b", { text: "Tira il dado per " + (chiTocca.nome || "…") })]));
+        box.appendChild(el("div", { class: "tabellone-t-riga" }, [
+          el("button", { class: "tabellone-t-pic", onclick: function () { invia({ t: "az", az: "annulla" }); vibra(15); } }, [el("span", { text: "↶ Annulla l'ultimo" })]),
+          el("button", { class: "tabellone-t-pic", onclick: function () { invia({ t: "az", az: "nomi" }); vibra(15); } }, [el("span", { text: "🎡 Ruota dei nomi" })]),
+          el("button", { class: "tabellone-t-pic", onclick: function () { invia({ t: "az", az: "shot" }); vibra(15); } }, [el("span", { text: "🥃 Ruota degli shottini" })])]));
+        return;
+      }
+      if (vm.f === "cammina") return msg("🚶", "La pedina di " + (chiTocca.nome || "…") + " cammina…", "Guardate la TV.");
+      var c = vm.cas, chiC = c && giocatore(c.chi);
+      box.appendChild(el("div", { class: "tabellone-t-cas" }, [el("span", { text: c ? (c.ico || "🎲") : "🎡" }), el("b", { text: c ? "Casella " + c.n + " · " + c.tit : "La ruota" }), chiC ? el("small", { text: chiC.nome }) : null]));
+      var L = (T.com && T.com.l) || [], k = T.com && T.com.k;
+      if (!L.length) return msg("📺", "Guardate la TV", "Qui non c'è niente da toccare.");
+      var corpo = el("div", { class: "tabellone-t-tasti" }), piede = el("div", { class: "tabellone-t-riga piede" }), griglia = null, ultimo = null;
+      L.forEach(function (x, i) {
+        function clic() { invia({ t: "clic", k: k, i: i }); vibra(15); }
+        if (mioVoto && (x.g === "nome" || x.g === "meno")) return;   // (prima il mio voto: «Chi beve?» dopo, così sta tutto senza scorrere)
+        if (x.g === "meno") { if (ultimo) ultimo.appendChild(el("span", { class: "tabellone-t-meno", role: "button", "aria-label": "Togli uno shottino", text: "−", onclick: function (e) { e.stopPropagation(); clic(); } })); return; }
+        var b = el("button", { class: "tabellone-t-b " + x.g + (x.s ? " scelto" : ""), text: x.tx, onclick: clic });
+        if (x.g === "nome" || x.g === "corto") { if (!griglia || griglia._g !== x.g) { griglia = el("div", { class: "tabellone-t-griglia" + (x.g === "corto" ? " corti" : "") }); griglia._g = x.g; corpo.appendChild(griglia); } griglia.appendChild(b); ultimo = b; return; }
+        griglia = null; ultimo = null;
+        if (x.g === "avanti" || x.g === "piccolo") piede.appendChild(b); else corpo.appendChild(b);
+      });
+      box.appendChild(corpo); box.appendChild(piede);
+    }
+    T.h = SGNet.entra(codice, {
+      onAperto: function (id) { T.mio = id; T.stato = "dentro"; join(); render(); },
+      onMsg: function (m) {
+        if (!m || !m.t) return;
+        if (m.t === "vm") {
+          T.vm = m; if (m.p && T.priv && T.priv.p !== m.p) T.priv = null;
+          // il mio nome è rimasto libero (il PC mi aveva scollegato: schermo spento a lungo): mi ricollego da solo
+          var sv = salvato(); if (sv && m.tel && !m.tel[sv] && T.mio && Date.now() - (T.ultJoin || 0) > 3000) { T.ultJoin = Date.now(); join(); }
+        }
+        else if (m.t === "priv") { if (m.a !== T.mio) return; T.priv = m; }
+        else if (m.t === "com") { if (m.a !== T.mio) return; T.com = m; }
+        else return;
+        render();
+      },
+      onChiuso: function () { T.vm = T.vm || { players: [] }; T.vm.chiuso = 1; render(); },
+      onHostVia: function () { T.stato = "via"; render(); },
+      onHostNuovo: function () { T.stato = "dentro"; join(); render(); },
+      onErrore: function () { T.stato = "errore"; render(); }
+    });
+    window.__tabelloneTel = { stato: function () { return T; } };
+    render();
+  }
+
+  var cssFatto = false;
+  function stile() {
+    if (cssFatto) return; cssFatto = true;
+    var st = document.createElement("style");
+    st.textContent = [
+      // 📱 il riquadro dei telefoni sul PC
+      ".tabellone-telbox{position:absolute;inset:0;z-index:8;display:none;align-items:center;justify-content:center;background:rgba(6,8,18,.78)}.tabellone-telbox.su{display:flex}",
+      ".tabellone-tel-qrcol{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:10px}.tabellone-qr{display:block;width:min(56vh,560px);height:auto;border-radius:14px}",
+      ".tabellone-tel-qrcol .tabellone-tel-ind{font-size:clamp(12px,.85vw,17px);font-weight:700;opacity:.75;padding:4px 10px;max-width:min(56vh,560px);text-align:center}",
+      ".tabellone-tel-qrcol .tabellone-tel-cod b{font-size:clamp(22px,2vw,40px)}.tabellone-tel-qrcol .tabellone-tel-cod small{font-size:.9em}",
+      ".tabellone-tel-dx{flex:1;min-width:0;display:flex;flex-direction:column;gap:14px}.tabellone-tel-passi{margin:0;font-size:clamp(20px,1.8vw,36px);font-weight:800;line-height:1.25}",
+      ".tabellone-tel-card{width:min(1500px,94%);display:flex;flex-direction:row;align-items:center;gap:clamp(20px,2.4vw,48px);padding:clamp(18px,2vw,36px);border-radius:24px;background:linear-gradient(180deg,rgba(21,26,46,.98),rgba(10,12,24,.99));border:1px solid var(--o-filo-oro);box-shadow:0 30px 80px rgba(0,0,0,.6)}",
+      ".tabellone-tel-card h2{margin:0;font-size:clamp(24px,2.4vw,46px);font-weight:900}",
+      ".tabellone-tel-ind{font-size:clamp(18px,1.6vw,32px);font-weight:800;padding:10px 16px;border-radius:14px;background:var(--o-carta);border:1px solid var(--o-filo);word-break:break-all}",
+      ".tabellone-tel-cod{display:flex;align-items:baseline;gap:16px}.tabellone-tel-cod small{font-weight:800;opacity:.8;font-size:1.1em}.tabellone-tel-cod b{font-size:clamp(48px,6vw,120px);letter-spacing:.12em;color:var(--n-lampone);line-height:1}",
+      ".tabellone-tel-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}.tabellone-tel-p{display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:12px;background:var(--o-carta);border:1px solid var(--o-filo);opacity:.7}.tabellone-tel-p.si{opacity:1;border-color:var(--n-carte)}.tabellone-tel-p span{margin-left:auto;font-size:.85em;font-weight:800}",
+      // 📱 il telecomando sul telefono
+      ".tabellone-tel .tabellone-t{display:flex;flex-direction:column;gap:14px;min-height:calc(var(--alt,100dvh) - 40px);padding:4px 2px 18px;box-sizing:border-box}",
+      ".tabellone-t-testa{display:flex;align-items:center;gap:10px}.tabellone-t-testa small{opacity:.6;font-weight:800}",
+      ".tabellone-t-io{margin-left:auto;display:flex;align-items:center;gap:6px;padding:4px 10px 4px 4px;border-radius:999px;border:1px solid var(--o-filo-oro);background:var(--o-carta);color:#fff;font:inherit;font-weight:800}.tabellone-t-io small{opacity:.6;font-weight:700}.tabellone-t-io .tabellone-disco{width:30px;height:30px}",
+      ".tabellone-t-tit{margin:6px 0 0;font-size:1.7em;font-weight:900;line-height:1.15}",
+      ".tabellone-t-nomi{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tabellone-t-nomi.due{grid-template-columns:1fr}",
+      ".tabellone-t-nome{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:96px;padding:12px 8px;border-radius:18px;border:1px solid var(--o-filo-oro);background:var(--o-carta-2);color:#fff;font:inherit;font-size:1.1em;cursor:pointer}.tabellone-t-nome.preso{opacity:.55}.tabellone-t-nome small{font-size:.75em;opacity:.8}.tabellone-t-nome .tabellone-disco{width:44px;height:44px}",
+      ".tabellone-t-nome:active{transform:scale(.97)}",
+      ".tabellone-t-msg{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px}.tabellone-t-msg p{margin:0;font-size:1.4em;font-weight:900}.tabellone-t-msg small{opacity:.75;font-weight:700}.tabellone-t-ico{font-size:4em;line-height:1}",
+      ".tabellone-t-dado{flex:1;min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border-radius:28px;border:0;background:var(--n-lampone);color:#fff;font:inherit;font-size:1.6em;font-weight:900;box-shadow:0 20px 50px rgba(224,34,90,.45);cursor:pointer}.tabellone-t-dado span{font-size:3.2em;line-height:1}.tabellone-t-dado:disabled{opacity:.5}",
+      ".tabellone-t-segreto{display:flex;flex-direction:column;gap:8px;padding:18px;border-radius:20px;background:var(--o-carta-viva);border:2px solid var(--n-lampone);text-align:center}.tabellone-t-segreto b{font-size:2em;line-height:1.15}.tabellone-t-segreto small{font-weight:800;opacity:.85}.tabellone-t-segreto span{font-size:.85em;opacity:.7}",
+      ".schermata.tabellone-piena{padding:0!important;min-height:0;height:var(--alt,100dvh);overflow:hidden}",
+      ".schermata.tabellone-piena>.testa,.schermata.tabellone-piena>.piede{display:none}",
+      ".schermata.tabellone-piena>.contenuto{height:100%;margin:0;padding:0}",
+      // 🖥️ sul computer (la TV) la partita prende tutta la larghezza
+      "@media (hover:hover) and (pointer:fine) and (min-width:900px) and (min-aspect-ratio:5/4){#app:has(> .schermata.tabellone-piena){max-width:none}}",
+      ".tabellone-scena{position:relative;height:var(--alt,100dvh);box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) clamp(270px,23vw,420px);gap:clamp(8px,1.2vw,20px);padding:clamp(8px,1.2vw,20px);overflow:hidden;user-select:none;-webkit-user-select:none;font-size:clamp(14px,1.05vw,22px)}",
+      "@media (max-aspect-ratio:1/1){.tabellone-scena{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}.tabellone-lista{max-height:28vh}}",
+      // le ruote
+      // il velo (ruote dal lato, classifica)
+      ".tabellone-velo{position:absolute;inset:0;z-index:20;display:none;align-items:center;justify-content:center;background:rgba(5,6,14,.78)}",
+      ".tabellone-velo.su{display:flex}",
+      ".tabellone-velo-box{display:flex;flex-direction:column;align-items:center;gap:16px;padding:clamp(16px,2vw,40px);border-radius:24px;background:var(--o-carta-piena);border:1px solid var(--o-filo-oro);max-height:96%;overflow:auto}",
+      ".tabellone-velo-box h2{margin:0;font-size:clamp(22px,2.2vw,46px);font-weight:900;text-align:center}.tabellone-velo-box.largo{min-width:min(92%,760px)}",
+      ".tabellone-classifica{list-style:none;margin:0;padding:0;width:100%;display:flex;flex-direction:column;gap:6px}",
+      ".tabellone-classifica li{display:flex;align-items:center;gap:12px;padding:8px 14px;border-radius:14px;background:var(--o-carta);font-size:1.2em}",
+      ".tabellone-classifica.fitta li{padding:4px 12px;font-size:1em}.tabellone-classifica li.primo{background:var(--o-carta-viva);border:1px solid var(--n-lampone)}",
+      ".tabellone-classifica b{flex:1}.tabellone-med{width:2em;text-align:center;font-weight:900}",
+      // il tabellone
+      ".tabellone-tav{position:relative;min-width:0;min-height:0;display:flex;align-items:center;justify-content:center}",
+      ".tabellone-tavola{position:relative;border-radius:18px;background:radial-gradient(120% 120% at 50% 0%,var(--o-carta-2),var(--o-fondo-2));border:1px solid var(--o-filo-oro);box-shadow:0 20px 60px rgba(0,0,0,.45);overflow:hidden}",
+      ".tabellone-tavola.con-immagine{background:none}",
+      ".tabellone-img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}",
+      ".tabellone-strada-box{position:absolute;inset:0}.tabellone-strada{width:100%;height:100%}",
+      ".tabellone-strada polyline{fill:none;stroke:var(--o-filo-oro);stroke-width:1.4;stroke-linejoin:round;vector-effect:non-scaling-stroke;stroke-dasharray:6 6}",
+      ".tabellone-cas{position:absolute;width:7.6%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:var(--o-carta);border:2px solid var(--o-filo-oro);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;box-shadow:inset 0 2px 0 rgba(255,255,255,.08)}",
+      ".tabellone-cas b{font-size:clamp(9px,.95vw,20px);font-weight:900;opacity:.75}.tabellone-cas i{font-style:normal;font-size:clamp(12px,1.5vw,30px);margin-top:2px}",
+      ".tabellone-cas.via,.tabellone-cas.arrivo{background:var(--o-carta-viva);border-color:var(--n-lampone)}.tabellone-cas.vuota{opacity:.55}",
+      ".tabellone-pedine{position:absolute;inset:0;pointer-events:none}",
+      ".tabellone-pedina{position:absolute;left:0;top:0;transition:transform .24s ease-out;filter:drop-shadow(0 4px 6px rgba(0,0,0,.6))}",
+      ".tabellone-pedina.senza-passo{transition:none}.tabellone-pedina .tabellone-disco,.tabellone-pedina svg{width:100%;height:100%;display:block}",
+      ".tabellone-pedina.di-turno::after{content:'';position:absolute;inset:-7px;border-radius:50%;border:5px solid var(--n-lampone);box-shadow:0 0 18px 4px var(--n-lampone);animation:tabelloneGira 1.4s ease-in-out infinite}",
+      ".tabellone-pedina.di-turno .tabellone-disco{transform:scale(1.1)}.tabellone-pedina.salta .tabellone-disco{animation:tabelloneSalto .25s ease-out}",
+      "@keyframes tabelloneSalto{0%{transform:translateY(0) scale(1.1)}45%{transform:translateY(-38%) scale(1.22)}100%{transform:translateY(0) scale(1.1)}}",
+      "@keyframes tabelloneGira{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.15);opacity:.5}}",
+      ".tabellone-dado{position:absolute;left:50%;top:50%;z-index:6;font-size:clamp(150px,17vw,340px);line-height:1;transform:translate(-50%,-50%) scale(.3);opacity:0;pointer-events:none;color:#fff;text-shadow:0 10px 40px rgba(0,0,0,.7),0 0 60px rgba(255,46,136,.55);padding:.06em .16em .14em;border-radius:.22em;background:rgba(10,12,24,.88);box-shadow:0 0 0 4px var(--n-lampone),0 20px 60px rgba(0,0,0,.7)}",
+      ".tabellone-dado.su{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(0);animation:tabelloneDado .6s ease-out}",
+      ".tabellone-dado.fermo{transform:translate(-50%,-50%) scale(1.15)}",
+      "@keyframes tabelloneDado{0%{transform:translate(-50%,-50%) scale(.3) rotate(-200deg)}100%{transform:translate(-50%,-50%) scale(1) rotate(0)}}",
+      // il lato
+      ".tabellone-lato{display:flex;flex-direction:column;gap:10px;min-height:0}",
+      ".tabellone-testa{display:flex;align-items:center;gap:10px}",
+      ".tabellone-esci{width:40px;height:40px;flex:none;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font:inherit;font-size:1.4rem;font-weight:900;cursor:pointer}",
+      ".tabellone-turno{font-weight:900;font-size:1.35em;line-height:1.15}",
+      ".tabellone-lista{flex:1 1 auto;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:6px}",
+      ".tabellone-riga{position:relative;display:flex;align-items:center;gap:10px;width:100%;padding:7px 10px;border-radius:14px;border:1px solid var(--o-filo);background:var(--o-carta);color:#fff;font:inherit;text-align:left;cursor:pointer}",
+      ".tabellone-riga.attivo{border-color:var(--n-lampone);background:var(--o-carta-viva);box-shadow:0 0 0 2px var(--n-lampone) inset}",
+      ".tabellone-disco{display:inline-flex;flex:none;align-items:center;justify-content:center}.tabellone-disco svg{display:block}",
+      // 🍻 le coppie: anello del colore della coppia (due anelli per chi è in due coppie) e il 🍻 con lo stesso contorno
+      // (uno stacco scuro tra il bordo del gettone e l'anello della coppia, così non si confondono)
+      ".tabellone-disco.coppia{border-radius:50%;box-shadow:0 0 0 2px var(--o-fondo),0 0 0 5px var(--cp1)}.tabellone-disco.coppia2{box-shadow:0 0 0 2px var(--o-fondo),0 0 0 5px var(--cp1),0 0 0 8px var(--cp2)}",
+      ".tabellone-pedina.coppia{border-radius:50%;box-shadow:0 0 0 calc(var(--lt,96px) * .03) var(--o-fondo),0 0 0 calc(var(--lt,96px) * .1) var(--cp1)}.tabellone-pedina.coppia2{box-shadow:0 0 0 calc(var(--lt,96px) * .03) var(--o-fondo),0 0 0 calc(var(--lt,96px) * .1) var(--cp1),0 0 0 calc(var(--lt,96px) * .18) var(--cp2)}",
+      ".tabellone-pedina.di-turno.coppia::after{inset:calc(var(--lt,96px) * -.1 - 7px)}.tabellone-pedina.di-turno.coppia2::after{inset:calc(var(--lt,96px) * -.18 - 7px)}",   // (l'anello del turno fuori da quelli della coppia)
+      // 🎡 la ruota della Mini Asta (le classi rg-* sono comuni, in css/styles.css): qui il perno non si tocca e la ruota sta al centro
+      ".tabellone-rg{margin:6px auto;flex:none}.tabellone-rg .rg-gira{animation:none;cursor:default;display:flex;align-items:center;justify-content:center;font-size:clamp(18px,2.2vw,40px)}",
+      ".tabellone-rg.vinto .rg-gira{transform:translate(-50%,-50%) scale(1.12);transition:transform .3s}",
+      ".tabellone-segno.coppia{padding:0 5px;border-radius:8px;box-shadow:0 0 0 2px var(--cp) inset;background:color-mix(in srgb,var(--cp) 28%,transparent)}",
+      ".tabellone-nomi{flex:1;min-width:0;display:flex;flex-direction:column}.tabellone-nome{font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
+      ".tabellone-segni{font-size:.95em;line-height:1.2;min-height:0;display:flex;gap:4px;flex-wrap:wrap}",
+      ".tabellone-segno.si{cursor:pointer;padding:0 4px;border-radius:8px;background:rgba(255,255,255,.1);outline:1px solid var(--o-filo)}.tabellone-segno.si:hover{background:rgba(255,255,255,.22)}",
+      ".tabellone-arrivo{cursor:default;font-size:.8em}",
+      ".tabellone-pos{font-size:.8em;opacity:.65;font-weight:700}.tabellone-shot{font-weight:900;font-size:1.15em;min-width:3.2em;text-align:right}",
+      ".tabellone-piu{position:absolute;right:8px;top:-6px;font-weight:900;font-size:1.6em;color:var(--o-ambra);text-shadow:0 2px 8px rgba(0,0,0,.8);animation:tabellonePiu 1.6s ease-out forwards;pointer-events:none}.tabellone-piu.meno{color:var(--n-sfida)}",
+      "@keyframes tabellonePiu{0%{opacity:0;transform:translateY(8px) scale(.7)}20%{opacity:1;transform:translateY(0) scale(1.2)}100%{opacity:0;transform:translateY(-44px) scale(1)}}",
+      ".tabellone-attrezzi{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}",
+      ".tabellone-att{display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 4px;border-radius:12px;border:1px solid var(--o-filo);background:var(--o-carta);color:#fff;font:inherit;cursor:pointer}",
+      ".tabellone-att span{font-size:1.4em;line-height:1}.tabellone-att small{font-size:.68em;opacity:.8;text-align:center;line-height:1.1}.tabellone-att:disabled{opacity:.35;cursor:default}",
+      ".tabellone-tira{margin:0;width:100%;min-height:64px;font-size:1.25em!important}.tabellone-tira.spento{opacity:.35}",
+      // il menu di un giocatore
+      ".tabellone-menu{position:absolute;z-index:30;display:none;flex-direction:column;gap:4px;padding:10px;min-width:260px;border-radius:16px;background:var(--o-carta-piena);border:1px solid var(--o-filo-oro);box-shadow:0 20px 50px rgba(0,0,0,.6)}",
+      ".tabellone-menu.su{display:flex}.tabellone-menu-x~.tabellone-menu-tit,.tabellone-menu-x+.tabellone-menu-tit{padding-right:38px}.tabellone-menu-x{position:absolute;top:6px;right:6px;width:30px;height:30px;border-radius:50%;border:1px solid var(--o-filo-oro);background:transparent;color:#fff;font:inherit;font-weight:900;cursor:pointer}.tabellone-menu-tit{display:flex;align-items:center;gap:8px;padding:2px 4px 6px}",
+      ".tabellone-voce{padding:9px 12px;border-radius:10px;border:0;background:rgba(255,255,255,.06);color:#fff;font:inherit;font-weight:700;text-align:left;cursor:pointer}.tabellone-voce:hover{background:rgba(255,255,255,.14)}",
+      // la casella aperta
+      ".tabellone-carta{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;gap:10px;padding:clamp(12px,1.6vw,30px);border-radius:20px;background:linear-gradient(180deg,rgba(21,26,46,.97),rgba(10,12,24,.98));border:1px solid var(--o-filo-oro);box-shadow:0 30px 80px rgba(0,0,0,.6);opacity:0;transform:scale(.96);pointer-events:none;transition:opacity .2s,transform .2s}",
+      ".tabellone-carta.su{opacity:1;transform:none;pointer-events:auto}",
+      ".tabellone-c-testa{display:flex;align-items:center;gap:12px;flex-wrap:wrap}",
+      ".tabellone-c-num{padding:4px 12px;border-radius:999px;background:var(--o-carta-viva);border:1px solid var(--n-lampone);font-weight:900}",
+      ".tabellone-c-foto{height:clamp(120px,18vh,220px);border-radius:16px;border:2px solid var(--o-filo-oro);box-shadow:0 10px 30px rgba(0,0,0,.5);flex:0 0 auto;background-repeat:no-repeat}",
+      ".tabellone-c-ico{font-size:2.4em;line-height:1}.tabellone-c-tit{margin:0;font-size:clamp(24px,2.6vw,54px);font-weight:900;line-height:1.05}",
+      ".tabellone-c-chi{display:flex;align-items:center;gap:6px;margin-left:auto;font-size:1.15em}",
+      ".tabellone-pill{padding:7px 14px;border-radius:999px;border:1px solid var(--o-filo-oro);background:var(--o-carta);color:#fff;font:inherit;font-weight:800;cursor:pointer}",
+      ".tabellone-c-corpo{flex:1 1 auto;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:12px}",
+      ".tabellone-c-testo{margin:0;max-width:44ch;font-size:clamp(19px,1.85vw,40px);line-height:1.32;font-weight:700;letter-spacing:.005em}.tabellone-c-testo.lungo{max-width:52ch;font-size:clamp(16px,1.45vw,32px)}.tabellone-c-testo.con-ruota{max-width:70ch;font-size:clamp(14px,1.05vw,22px);opacity:.85}",
+      ".tabellone-c-widget{display:flex;flex-direction:column;gap:10px;align-items:flex-start}",
+      ".tabellone-c-nota{margin:0;font-weight:800;opacity:.85;font-size:1.05em}.tabellone-brindisi{color:var(--o-ambra);opacity:1}",
+      ".tabellone-grande{font-size:clamp(20px,2vw,44px);font-weight:900;line-height:1.2}.tabellone-grande.domanda{font-size:clamp(20px,2.1vw,46px)}.tabellone-grande.risposta{color:var(--n-carte)}.tabellone-grande.poco{color:var(--o-ambra)}",
+      ".tabellone-grande.scioglilingua{font-size:clamp(22px,2.4vw,52px)}",
+      ".tabellone-riga-t{display:flex;flex-wrap:wrap;gap:10px;align-items:center}",
+      ".tabellone-tasto{padding:12px 20px;border-radius:14px;border:1px solid var(--o-filo-oro);background:var(--o-carta-2);color:#fff;font:inherit;font-weight:800;font-size:1.1em;cursor:pointer}",
+      ".tabellone-tasto:hover{background:rgba(255,255,255,.14)}.tabellone-tasto.rime{font-size:1.25em;padding:.7em 1.4em;margin:4px 0 6px}.tabellone-rime{display:flex;flex-direction:column;align-items:flex-start;gap:6px}.tabellone-tasto.forte{border-color:var(--n-lampone);background:var(--o-carta-viva);box-shadow:0 0 0 1px var(--n-lampone) inset}",
+      ".tabellone-tasto.ok{border-color:var(--n-carte)}.tabellone-tasto.ko{border-color:var(--o-ambra)}.tabellone-tasto.num{min-width:3em;font-size:1.4em}.tabellone-tasto.lungo{text-align:left;font-weight:700}",
+      ".tabellone-nomi-b,.tabellone-arg{display:flex;flex-wrap:wrap;gap:8px}",
+      ".tabellone-nb{display:flex;align-items:center;gap:8px;padding:8px 14px 8px 8px;border-radius:999px;border:1px solid var(--o-filo-oro);background:var(--o-carta-2);color:#fff;font:inherit;font-weight:800;font-size:1.05em;cursor:pointer}",
+      ".tabellone-arg .tabellone-nb{padding:9px 14px}.tabellone-nb.scelto{border-color:var(--n-lampone);background:var(--o-carta-viva)}.tabellone-nb-n{font-size:.9em}.tabellone-nb-meno{display:inline-grid;place-items:center;width:1.6em;height:1.6em;margin-left:2px;border-radius:50%;background:rgba(0,0,0,.35);border:1px solid var(--o-filo-oro);font-weight:900}.tabellone-c-nota.piccola{font-size:.85em;font-weight:700;opacity:.65}",
+      ".tabellone-nb.usato{opacity:.32;cursor:default;filter:grayscale(1)}.tabellone-opz.tre{grid-template-columns:1fr 1fr 1fr}",
+      ".tabellone-opz{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}.tabellone-o{padding:10px 14px;border-radius:12px;background:var(--o-carta);border:1px solid var(--o-filo);font-weight:800;font-size:1.1em}.tabellone-o.giusta{border-color:var(--n-carte);color:var(--n-carte)}",
+      ".tabellone-carte{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;width:100%}",
+      ".tabellone-cm{aspect-ratio:3/4;border-radius:12px;background:#f5f1e6;color:#111;display:flex;align-items:center;justify-content:center;font-size:clamp(28px,3.4vw,72px);box-shadow:0 6px 18px rgba(0,0,0,.4);transition:transform .25s}",
+      ".tabellone-cm.coperta{background:var(--o-carta-viva);border:2px solid var(--n-lampone);color:#fff;font-size:clamp(18px,1.8vw,36px);font-weight:900}",
+      ".tabellone-tempo{font-size:clamp(24px,2.4vw,52px);font-weight:900;font-variant-numeric:tabular-nums}.tabellone-tempo.ultimi{color:var(--o-ambra)}",
+      ".tabellone-tempo.grande-conto{font-size:clamp(48px,6vw,130px)}",
+      ".tabellone-segreto{position:relative;min-width:min(100%,640px);min-height:110px;padding:16px 22px;border-radius:18px;border:2px dashed var(--o-filo-oro);background:var(--o-carta);color:#fff;font:inherit;cursor:pointer;touch-action:none}",
+      ".tabellone-segreto-e{font-weight:800;font-size:1.1em}.tabellone-segreto-v{display:none;font-size:clamp(28px,3vw,64px);font-weight:900;color:var(--n-mini)}",
+      ".tabellone-segreto.vedo .tabellone-segreto-e{display:none}.tabellone-segreto.vedo .tabellone-segreto-v{display:block}.tabellone-segreto.vedo{border-style:solid;border-color:var(--n-mini)}",
+      ".tabellone-voti{display:flex;flex-wrap:wrap;gap:8px}.tabellone-voto{display:flex;align-items:center;gap:8px;padding:8px 14px 8px 8px;border-radius:999px;background:var(--o-carta);font-size:1.1em}",
+      ".tabellone-dopo-ruota{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}",   // (in riga: sotto la ruota il tasto resta in vista)
+      // «Chi beve?»
+      ".tabellone-striscia{flex:none;display:flex;flex-direction:column;gap:8px;padding-top:10px;border-top:1px solid var(--o-filo-oro)}",
+      ".tabellone-preset{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.tabellone-cb{font-weight:900;font-size:1.2em;margin-right:6px}",
+      ".tabellone-p{padding:9px 16px;border-radius:999px;border:1px solid var(--o-filo-oro);background:var(--o-carta-2);color:#fff;font:inherit;font-weight:800;cursor:pointer}.tabellone-p.forte{border-color:var(--o-ambra);color:var(--o-ambra)}",
+      ".tabellone-tessere{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:6px}",
+      ".tabellone-tes{position:relative;display:flex;align-items:center;gap:8px;padding:6px 34px 6px 6px;border-radius:14px;border:1px solid var(--o-filo);background:var(--o-carta);color:#fff;font:inherit;cursor:pointer;text-align:left}",
+      ".tabellone-tes:hover{border-color:var(--o-ambra)}.tabellone-tes.io{border-color:var(--n-lampone)}",
+      ".tabellone-tnome{flex:1;min-width:0;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tabellone-tpiu{font-weight:900;font-size:1.15em}",
+      ".tabellone-meno{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;font-weight:900}",
+      ".tabellone-meno:hover{background:rgba(255,255,255,.25)}",
+      ".tabellone-piede{display:flex;align-items:center;gap:12px}.tabellone-suggerimento{flex:1;opacity:.6;font-size:.9em;text-align:center}",
+      ".tabellone-annulla{padding:10px 16px;border-radius:12px;border:1px solid var(--o-filo-oro);background:transparent;color:#fff;font:inherit;font-weight:800;cursor:pointer}.tabellone-annulla:disabled{opacity:.35}",
+      ".tabellone-avanti{width:auto!important;min-width:220px;margin:0!important;font-size:1.2em!important}",
+      // 🎮 il telecomando unico (18 dic 2026): l'interruttore, il dado per chiunque, i tasti della casella (niente scorrimento a 360x640)
+      ".tabellone-t-com{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:9px 14px;border-radius:16px;border:1px dashed var(--o-filo-oro);background:transparent;color:#fff;font:inherit;text-align:left;cursor:pointer}.tabellone-t-com b{font-size:1.05em}.tabellone-t-com small{opacity:.7;font-weight:700}" +
+      ".tabellone-t-com.su{border:2px solid var(--n-lampone);background:var(--o-carta-viva);padding:6px 12px;flex-direction:row;align-items:baseline;gap:8px}.tabellone-t-com.su small{font-size:.8em}" +
+      ".tabellone-tel .tabellone-t:has(.tabellone-t-com.su){gap:6px;min-height:calc(var(--alt,100dvh) - 56px);padding-bottom:8px}.tabellone-t:has(.tabellone-t-com.su) .tabellone-t-dado{min-height:160px}.tabellone-t-dado .tabellone-disco{display:block}" +
+      ".tabellone-t-riga{display:flex;gap:6px}.tabellone-t-riga>*{flex:1}.tabellone-t-pic{padding:10px 6px;border-radius:14px;border:1px solid var(--o-filo-oro);background:var(--o-carta-2);color:#fff;font:inherit;font-size:.85em;font-weight:800;cursor:pointer}" +
+      ".tabellone-t-cas{display:flex;align-items:center;gap:8px;font-size:1.05em}.tabellone-t-cas span{font-size:1.6em}.tabellone-t-cas small{margin-left:auto;font-weight:800;opacity:.8}" +
+      ".tabellone-t-tasti{flex:1;min-height:0;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start}.tabellone-t-tasti>.tabellone-t-b{flex:1 1 40%;min-width:0}.tabellone-t-tasti>.tabellone-t-griglia{flex:1 1 100%}.tabellone-t-griglia.corti{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.tabellone-t-griglia.corti .tabellone-t-b{padding:5px 3px;font-size:.76em;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}" +
+      ".tabellone-t-b{position:relative;padding:8px 10px;border-radius:14px;border:1px solid var(--o-filo-oro);background:var(--o-carta-2);color:#fff;font:inherit;font-size:.95em;font-weight:800;text-align:center;cursor:pointer;line-height:1.2}" +
+      ".tabellone-t-b.forte{border:2px solid var(--n-lampone)}.tabellone-t-b.scelto{background:var(--o-carta-viva);border-color:var(--n-lampone)}" +
+      ".tabellone-t-griglia{display:grid;grid-template-columns:1fr 1fr;gap:5px}.tabellone-t-griglia .tabellone-t-b{padding:6px 26px 6px 8px;font-size:.88em;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}" +
+      ".tabellone-t-meno{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:22px;height:22px;border-radius:50%;background:rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center}" +
+      ".tabellone-t-riga.piede .tabellone-t-b.avanti{flex:2;background:var(--n-lampone);border-color:var(--n-lampone);font-size:1.1em}.tabellone-t-riga.piede .tabellone-t-b.piccolo{font-size:.85em}" +
+      ".tabellone-t-mio-voto{display:flex;flex-direction:column;gap:6px;padding:10px;border-radius:16px;border:2px solid var(--n-lampone)}.tabellone-t-nomi.piccoli{gap:6px}.tabellone-t-nomi.piccoli .tabellone-t-nome{min-height:0;padding:6px;flex-direction:row;font-size:.95em}",
+      // 📱 sul telefono (14 dic 2026, il proprietario: «adesso devo scorrere con lo schermo e non si vede per intera»): la casella aperta
+      // prende tutto lo schermo, testata in una riga, la regola in 4 righe (📖 per leggerla tutta), i nomi su 4 colonne; con la ruota
+      // la regola sparisce e la ruota si fa grande quanto lo spazio (ruotaNodo, adatta). Niente scorrimento per giocare. La carta è piena (dietro non si vede la lista).
+      "@media (max-aspect-ratio:1/1){.tabellone-tav{position:static}.tabellone-carta{inset:0;padding:10px;gap:8px;border-radius:16px;font-size:15px;background:linear-gradient(180deg,rgba(21,26,46,.97),rgba(10,12,24,.98)),var(--o-fondo-2)}" +
+      ".tabellone-c-testa{gap:8px}.tabellone-c-num{padding:2px 8px;font-size:.8em}.tabellone-c-foto{height:50px;border-radius:10px}.tabellone-c-ico{font-size:1.6em}" +
+      ".tabellone-c-tit{font-size:20px;flex:1 1 120px;min-width:0}.tabellone-c-chi{font-size:.95em}.tabellone-c-chi .tabellone-disco{display:none}" +
+      ".tabellone-c-corpo{gap:8px}.tabellone-c-testo,.tabellone-c-testo.lungo{font-size:14.5px;line-height:1.3;max-width:none;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}" +
+      ".tabellone-carta.con-ruota .tabellone-c-testo{display:none}.tabellone-c-corpo .tabellone-regola-b{display:inline-flex}" +
+      ".tabellone-carta.con-ruota .tabellone-preset,.tabellone-carta.con-ruota .tabellone-tessere{display:none}" +
+      ".tabellone-c-widget{gap:8px}.tabellone-c-nota{font-size:.95em}.tabellone-tasto{padding:9px 14px;font-size:1em}.tabellone-nb{padding:5px 10px 5px 5px;font-size:.95em;gap:6px}.tabellone-nomi-b,.tabellone-arg{gap:6px}" +
+      ".tabellone-grande{font-size:1.35em}.tabellone-tempo{font-size:26px}" +
+      ".tabellone-striscia{gap:6px;padding-top:6px}.tabellone-cb{font-size:1em;margin-right:2px}.tabellone-preset{gap:6px}.tabellone-p{padding:6px 11px;font-size:.9em}" +
+      ".tabellone-tessere{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}.tabellone-tes{flex-direction:column;gap:1px;padding:4px 2px 3px;text-align:center;align-items:center;border-radius:10px}" +
+      ".tabellone-tes .tabellone-disco{width:24px;height:24px;display:block}.tabellone-tes .tabellone-disco svg{width:100%;height:100%}.tabellone-tnome{font-size:.8em;max-width:100%}.tabellone-tpiu{font-size:.9em}" +
+      ".tabellone-meno{right:2px;top:2px;transform:none;width:20px;height:20px;font-size:.85em}" +
+      ".tabellone-carta:has(.tabellone-arg) .tabellone-preset,.tabellone-carta:has(.tabellone-arg) .tabellone-tessere{display:none}" +
+      ".tabellone-arg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;width:100%}.tabellone-arg .tabellone-nb{padding:6px 8px;font-size:.85em;justify-content:center;min-width:0}.tabellone-arg .tabellone-nb span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tabellone-arg.corti{grid-template-columns:repeat(3,minmax(0,1fr))}.tabellone-arg.corti .tabellone-nb{padding:6px 4px;font-size:.8em}" +
+      ".tabellone-tel-card{flex-direction:column;width:94%;max-height:96%;overflow:auto;box-sizing:border-box;padding:12px;gap:10px;border-radius:18px}.tabellone-qr{width:min(46vw,27vh)}.tabellone-tel-qrcol{gap:6px}.tabellone-tel-qrcol .tabellone-tel-ind,.tabellone-tel .tabellone-c-nota,.tabellone-tel-dx>.tabellone-c-nota{display:none}" +
+      ".tabellone-tel-qrcol .tabellone-tel-cod b{font-size:26px}.tabellone-tel-dx{gap:8px;width:100%}.tabellone-tel-card h2{font-size:18px}.tabellone-tel-passi{font-size:15px}.tabellone-tel-lista{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.tabellone-tel-p{padding:4px 6px;font-size:.85em}" +
+      ".tabellone-menu{min-width:0}" +
+      ".tabellone-piede{gap:8px}.tabellone-suggerimento{display:none}.tabellone-annulla{padding:8px 10px;font-size:.9em}.tabellone-avanti{min-width:0;flex:1;font-size:1.05em!important}}",
+      ".tabellone-regola-b{display:none;align-self:flex-start;padding:4px 12px;border-radius:999px;border:1px solid var(--o-filo-oro);background:transparent;color:#fff;font:inherit;font-size:.85em;font-weight:800;cursor:pointer}" +
+      ".tabellone-regola-v{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;gap:12px;padding:16px;border-radius:inherit;background:rgba(10,12,24,.98);overflow:auto}.tabellone-regola-v p{margin:0;font-size:16px;line-height:1.4;font-weight:700}"
+    ].join("");
+    document.head.appendChild(st);
+  }
+
+  SG.registra({
+    id: ID, nome: "Il Tabellone", icona: "🎲", tema: "oro",
+    descrizione: "Il percorso a caselle da bere: dado, pedine e una sfida per casella",
+    giocatoriMin: MIN, giocatoriMax: MAX, difficolta: 1,
+    faccine: "tutte",   // (in «Prepariamo la partita» la scelta larga delle faccine, js/cuore/prepara.js)
+    modi: [{ modo: "telefono", icona: "🖥️", nome: "Sul computer", sotto: "Tutti davanti alla TV", amici: true, min: 2 }],
+    riassunto: function () { return "Percorso da " + ARRIVO + " caselle"; },
+    regole: [
+      "Si gioca su <b>un computer attaccato alla TV</b>: a turno si tira il <b>dado</b> e la pedina cammina da sola.",
+      "Ogni casella ha la sua <b>sfida</b>: si apre a tutto schermo, poi <b>«Chi beve?»</b> (tocca un nome: +1 shottino).",
+      "Le <b>penitenze che durano</b> (T-Rex, fantasma, compagno di bevute…) le ricorda l'app accanto al nome.",
+      "<b>Rima Sosa</b>: il gioco delle rime parte dalla casella (<b>🎤 Apri il gioco delle rime</b>: 8 barre, si sceglie la categoria) o dal telefono; chi <b>si rifiuta</b> beve <b>3</b> shottini, chi lo fa <b>male</b> ne beve <b>1</b>.",
+      "Vince chi arriva per primo alla <b>" + ARRIVO + "</b>; alla fine la classifica di <b>chi ha bevuto di più</b>.",
+      "Si gioca solo da maggiorenni e con la testa: <b>bevete responsabilmente</b>."
+    ],
+    avvia: function (t) { return locale(t); },
+    telecomando: function (codice) { return telecomando(codice); }   // (📱 il telefono come telecomando: #gioco=tabellone&tv=CODICE)
+  });
+})();
+
